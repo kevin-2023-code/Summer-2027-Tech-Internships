@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-28T20:09:07.215Z",
-  "count": 4584,
+  "listingsChangedAt": "2026-11-28T21:08:33.201Z",
+  "count": 4586,
   "listings": [
+    {
+      "id": "616ff6f6-77b9-4e9d-84c8-f63d5dd69390",
+      "company": "Hydromenta Systems",
+      "title": "Firmware Engineering Intern",
+      "locations": [
+        "Mequon, WI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494266153/",
+      "url": "https://trueinterview.io/jobs/hydromenta-systems-firmware-engineering-intern-616ff6f677b9",
+      "postedAt": "2026-11-28T19:25:00.000Z",
+      "updatedAt": "2026-11-28T19:25:00.000Z"
+    },
     {
       "id": "a96dd313-0f38-4cc3-adfa-c6e2ec3f6f24",
       "company": "Roundone",
@@ -1524,6 +1549,31 @@
       "updatedAt": "2026-11-27T06:00:00.000Z"
     },
     {
+      "id": "c0df8b7b-a0a8-432e-b8d0-18aa342f4665",
+      "company": "Baker Hughes",
+      "title": "Intern - Modelling and Data Analytics - 2027",
+      "locations": [
+        "Farnborough, United Kingdom"
+      ],
+      "cities": [],
+      "countries": [
+        "United Kingdom"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.bakerhughes.com/global/en/job/BAHUGLOBALR173444EXTERNALENGLOBAL/Intern-Modelling-and-Data-Analytics-2027",
+      "url": "https://trueinterview.io/jobs/baker-hughes-intern-modelling-and-data-analytics-2027-c0df8b7ba0a8",
+      "postedAt": "2026-11-27T06:00:00.000Z",
+      "updatedAt": "2026-11-27T06:00:00.000Z"
+    },
+    {
       "id": "23c5e86c-9847-4457-aead-4ba6c6ffa7ce",
       "company": "BetaNXT",
       "title": "Intern, Product Engineering",
@@ -1575,6 +1625,31 @@
       "updatedAt": "2026-11-27T06:00:00.000Z"
     },
     {
+      "id": "d6235ade-993c-4e0c-9c51-f10f9d2f3a17",
+      "company": "Honeywell",
+      "title": "Intern Bachelors Embedded Eng",
+      "locations": [
+        "India"
+      ],
+      "cities": [],
+      "countries": [
+        "India"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/161642",
+      "url": "https://trueinterview.io/jobs/honeywell-intern-bachelors-embedded-eng-d6235ade993c",
+      "postedAt": "2026-11-27T06:00:00.000Z",
+      "updatedAt": "2026-11-27T06:00:00.000Z"
+    },
+    {
       "id": "e43df8f9-1605-4df1-b8f2-a0ffa2c8ac7d",
       "company": "Inria",
       "title": "Master Internship in Generative Modeling",
@@ -1611,9 +1686,9 @@
         "Singapore"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "DevOps Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -1677,6 +1752,33 @@
       "updatedAt": "2026-11-27T06:00:00.000Z"
     },
     {
+      "id": "e573eaad-982c-4d65-af1f-2b71d20f2785",
+      "company": "Micron Technology",
+      "title": "Intern - F10 Manufacturing Dry Etch",
+      "locations": [
+        "Singapore, Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.micron.com/careers/job/45785389",
+      "url": "https://trueinterview.io/jobs/micron-technology-intern-f10-manufacturing-dry-etch-e573eaad982c",
+      "postedAt": "2026-11-27T06:00:00.000Z",
+      "updatedAt": "2026-11-27T06:00:00.000Z"
+    },
+    {
       "id": "43038676-df98-47c3-9c0d-03e33c972df4",
       "company": "Micron Technology",
       "title": "Intern - FAC Mechanical",
@@ -1727,6 +1829,60 @@
       "source": "indeed",
       "applyUrl": "https://careers.micron.com/careers/job/45785458",
       "url": "https://trueinterview.io/jobs/micron-technology-intern-manufacturing-cvd-technician-1f9f4e9f3566",
+      "postedAt": "2026-11-27T06:00:00.000Z",
+      "updatedAt": "2026-11-27T06:00:00.000Z"
+    },
+    {
+      "id": "e8e0929d-8f18-4ad4-bee4-aad298957fb8",
+      "company": "Micron Technology",
+      "title": "Intern - Probe Automation",
+      "locations": [
+        "Singapore, Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.micron.com/careers/job/45785328",
+      "url": "https://trueinterview.io/jobs/micron-technology-intern-probe-automation-e8e0929d8f18",
+      "postedAt": "2026-11-27T06:00:00.000Z",
+      "updatedAt": "2026-11-27T06:00:00.000Z"
+    },
+    {
+      "id": "fed6c5f7-b655-4871-8ca1-1f6203388b88",
+      "company": "Micron Technology",
+      "title": "Intern - Probe Equipment Technician",
+      "locations": [
+        "Singapore, Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.micron.com/careers/job/45785041",
+      "url": "https://trueinterview.io/jobs/micron-technology-intern-probe-equipment-technician-fed6c5f7b655",
       "postedAt": "2026-11-27T06:00:00.000Z",
       "updatedAt": "2026-11-27T06:00:00.000Z"
     },
@@ -3555,7 +3711,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "IT & Support",
       "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -3715,7 +3871,7 @@
       "remote": "onsite",
       "category": "Data & AI",
       "family": "Data & AI",
-      "role": "Data Scientist",
+      "role": "Data Analyst",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -113710,32 +113866,6 @@
       "updatedAt": "2026-10-07T20:17:28.000Z"
     },
     {
-      "id": "2d1adfd0-911d-4294-b448-70b6abbef597",
-      "company": "Woolpert",
-      "title": "Geospatial Field Internship (Summer 2027)",
-      "locations": [
-        "Port Orchard, WA",
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/woolpert/jobs/4426488009",
-      "url": "https://trueinterview.io/jobs/woolpert-geospatial-field-internship-summer-2027-2d1adfd0911d",
-      "postedAt": "2026-10-07T20:11:35.000Z",
-      "updatedAt": "2026-10-07T20:11:35.000Z"
-    },
-    {
       "id": "2b4a7b1b-41ef-47f5-b081-41210715f7d4",
       "company": "Meta",
       "title": "Detection & Response Security Engineer, Intern (Summer 2027)",
@@ -118715,83 +118845,6 @@
       "url": "https://trueinterview.io/jobs/cannondesign-structural-student-intern-f7e6d38d2841",
       "postedAt": "2026-09-28T21:37:41.000Z",
       "updatedAt": "2026-09-29T21:19:49.000Z"
-    },
-    {
-      "id": "682ddad9-545d-49ad-b83f-dd99d7dd03d2",
-      "company": "Freeform",
-      "title": "Manufacturing Engineering Intern, CNC Machining (Summer 2027)",
-      "locations": [
-        "Los Angeles, CA (On-site)"
-      ],
-      "cities": [
-        "Los Angeles, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/freeformfuturecorp/jobs/8004101003",
-      "url": "https://trueinterview.io/jobs/freeform-manufacturing-engineering-intern-cnc-machining-summer-2027-682ddad9545d",
-      "postedAt": "2026-09-29T20:57:55.000Z",
-      "updatedAt": "2026-09-29T20:57:55.000Z"
-    },
-    {
-      "id": "5c4bff63-5ea8-4db9-b7a7-803273208051",
-      "company": "SGS",
-      "title": "Project Engineer - Intern",
-      "locations": [
-        "Suwanee, Georgia, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/SGS/744000152533359-project-engineer-intern",
-      "url": "https://trueinterview.io/jobs/sgs-project-engineer-intern-5c4bff635ea8",
-      "postedAt": "2026-09-29T20:43:59.000Z",
-      "updatedAt": "2026-09-29T20:43:59.000Z"
-    },
-    {
-      "id": "73fa67ae-25ec-47f6-bb2e-8fb53e746a5e",
-      "company": "Helion",
-      "title": "Process Engineering Summer Intern",
-      "locations": [
-        "Everett, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.ashbyhq.com/helion/7fe24e8e-365b-40bf-aad8-309fbd429e5e/application",
-      "url": "https://trueinterview.io/jobs/helion-process-engineering-summer-intern-73fa67ae25ec",
-      "postedAt": "2026-09-29T20:20:16.000Z",
-      "updatedAt": "2026-09-29T20:20:16.000Z"
     }
   ]
 }
