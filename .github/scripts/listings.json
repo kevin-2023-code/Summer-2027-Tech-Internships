@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-28T22:08:50.094Z",
-  "count": 4595,
+  "listingsChangedAt": "2026-11-28T23:08:31.548Z",
+  "count": 4603,
   "listings": [
     {
       "id": "001d2ef0-95c1-42ad-b0c3-06abf53215c8",
@@ -57,6 +57,33 @@
       "url": "https://trueinterview.io/jobs/hydromenta-systems-firmware-engineering-intern-616ff6f677b9",
       "postedAt": "2026-11-28T19:25:00.000Z",
       "updatedAt": "2026-11-28T19:25:00.000Z"
+    },
+    {
+      "id": "a657cc11-d4e2-4088-b10f-249b7b0b3cba",
+      "company": "Marvell Technology",
+      "title": "Data Center Silicon Hardware Engineering Intern - BS - 2027 Co-Op",
+      "locations": [
+        "Ottawa, Ontario, Canada"
+      ],
+      "cities": [
+        "Ottawa, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4469794103/",
+      "url": "https://trueinterview.io/jobs/marvell-technology-data-center-silicon-hardware-engineering-intern-a657cc11d4e2",
+      "postedAt": "2026-11-28T18:54:00.000Z",
+      "updatedAt": "2026-11-28T18:54:00.000Z"
     },
     {
       "id": "a96dd313-0f38-4cc3-adfa-c6e2ec3f6f24",
@@ -53162,6 +53189,31 @@
       "updatedAt": "2026-11-06T07:00:00.000Z"
     },
     {
+      "id": "9d9fdeea-bf72-4148-ad1e-376de365192d",
+      "company": "Amazon Web Services",
+      "title": "Stagiaire consultant associé en livraison – AIML, Associate Delivery Consultant Intern – AIML, AWS Professional Services",
+      "locations": [
+        "Montréal, Canada"
+      ],
+      "cities": [],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.amazon.jobs/jobs/10602927/stagiaire-consultant-associ-en-livraison--aiml-associate-delivery-consultant-intern--aiml-aws-professional-services?cmpid=DA_INAD200785B",
+      "url": "https://trueinterview.io/jobs/amazon-web-services-stagiaire-consultant-associe-en-livraison-aiml-9d9fdeeabf72",
+      "postedAt": "2026-11-06T06:00:00.000Z",
+      "updatedAt": "2026-11-06T06:00:00.000Z"
+    },
+    {
       "id": "6901b3e7-34cd-4f45-8742-f54441075bad",
       "company": "Collins Aerospace",
       "title": "Mechanical Engineering Co-op (Summer/Fall 2027)",
@@ -67376,7 +67428,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -67426,7 +67478,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -67502,9 +67554,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Hardware & Engineering",
       "family": "Hardware & Engineering",
-      "role": "Other",
+      "role": "Hardware Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -67529,9 +67581,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -67827,6 +67879,31 @@
       "updatedAt": "2026-11-03T00:03:00.000Z"
     },
     {
+      "id": "bad1341e-9300-459a-8b17-9bc11091f504",
+      "company": "Arch Insurance Group Inc.",
+      "title": "Data and Analytics Intern",
+      "locations": [
+        "Farmington, Connecticut, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://archgroup.wd1.myworkdayjobs.com/Careers/job/Farmington-CT-United-States-of-America/Data-and-Analytics-Intern_R26_845",
+      "url": "https://trueinterview.io/jobs/arch-insurance-group-inc-data-and-analytics-intern-bad1341e9300",
+      "postedAt": "2026-11-03T00:00:00.000Z",
+      "updatedAt": "2026-11-03T00:00:00.000Z"
+    },
+    {
       "id": "6c93b97f-075b-4947-b056-230865d971f5",
       "company": "BHE (Berkshire Hathaway Energy)",
       "title": "Intern - Gas Engineering",
@@ -67844,7 +67921,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -67882,6 +67959,31 @@
       "updatedAt": "2026-11-03T00:00:00.000Z"
     },
     {
+      "id": "6cd037c6-4af8-47e2-bf20-fd53f7d3d983",
+      "company": "Centene Corporation",
+      "title": "Business Analyst Undergraduate Summer Intern",
+      "locations": [
+        "Missouri, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Business-Analyst-Undergraduate-Summer-Intern_1667827",
+      "url": "https://trueinterview.io/jobs/centene-corporation-business-analyst-undergraduate-summer-intern-6cd037c64af8",
+      "postedAt": "2026-11-03T00:00:00.000Z",
+      "updatedAt": "2026-11-03T00:00:00.000Z"
+    },
+    {
       "id": "8a5af410-2051-4d90-ba27-8b9a0daebd54",
       "company": "Google",
       "title": "Software Engineer II, Co-op and Marketplaces",
@@ -67898,8 +68000,8 @@
       "category": "Software",
       "family": "Software",
       "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
+      "seniority": "junior",
+      "level": "experienced",
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
@@ -67949,6 +68051,112 @@
       "source": "career-sites",
       "applyUrl": "https://highmarkhealth.wd1.myworkdayjobs.com/highmark/job/PA-Working-at-Home---Pennsylvania/Summer-2027-Healthcare-Analytics-Data-Science-Graduate-Intern_J288345",
       "url": "https://trueinterview.io/jobs/highmark-health-summer-2027-healthcare-analytics-data-science-67ea1dee2fb2",
+      "postedAt": "2026-11-03T00:00:00.000Z",
+      "updatedAt": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "id": "494709c8-8e00-4529-b0e8-ead85bc14d6e",
+      "company": "JM&A Group",
+      "title": "AI & Decision Science Intern",
+      "locations": [
+        "Deerfield Beach, Florida, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://jmfamily.wd1.myworkdayjobs.com/JMFamily_External/job/Florida---Deerfield-Beach/AI---Decision-Science-Intern_JR105095",
+      "url": "https://trueinterview.io/jobs/jm-and-a-group-ai-and-decision-science-intern-494709c88e00",
+      "postedAt": "2026-11-03T00:00:00.000Z",
+      "updatedAt": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "id": "ca9888aa-89d9-4fe1-8b84-54b380373cc5",
+      "company": "Johnson & Johnson Innovative Medicine",
+      "title": "EM Center of Excellence Intern",
+      "locations": [
+        "Hopewell Township, New Jersey, United States",
+        "New Brunswick, New Jersey, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States",
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://jj.wd5.myworkdayjobs.com/JJ/job/Titusville-New-Jersey-United-States-of-America/EM-Center-of-Excellence-Intern_R-103760",
+      "url": "https://trueinterview.io/jobs/johnson-and-johnson-innovative-medicine-em-center-of-excellence-ca9888aa89d9",
+      "postedAt": "2026-11-03T00:00:00.000Z",
+      "updatedAt": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "id": "7d93c4cf-b901-4fce-8efa-b3466d049865",
+      "company": "Kabam",
+      "title": "Game Project Coordinator Co-Op",
+      "locations": [
+        "Vancouver, British Columbia, Canada"
+      ],
+      "cities": [
+        "Vancouver, BC"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://jobs.lever.co/kabam/df6fabf1-7bcf-4b1a-9103-530a0e855864",
+      "url": "https://trueinterview.io/jobs/kabam-game-project-coordinator-co-op-7d93c4cfb901",
+      "postedAt": "2026-11-03T00:00:00.000Z",
+      "updatedAt": "2026-11-03T00:00:00.000Z"
+    },
+    {
+      "id": "cd6dc3a3-9dee-4e5a-bebf-584d9bdd4cec",
+      "company": "Vizient",
+      "title": "2027 Summer Internship - Digital Collaboration & Data Insights",
+      "locations": [
+        "Chicago, Illinois, United States"
+      ],
+      "cities": [
+        "Chicago, IL"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Digital-Collaboration---Data-Insights_35969R",
+      "url": "https://trueinterview.io/jobs/vizient-2027-summer-internship-digital-collaboration-and-data-cd6dc3a39dee",
       "postedAt": "2026-11-03T00:00:00.000Z",
       "updatedAt": "2026-11-03T00:00:00.000Z"
     },
