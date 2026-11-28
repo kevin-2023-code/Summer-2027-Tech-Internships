@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-28T17:08:13.008Z",
+  "listingsChangedAt": "2026-11-28T18:11:01.105Z",
   "count": 4555,
   "listings": [
+    {
+      "id": "5d492bec-be7d-4711-bec3-8c91d34e3849",
+      "company": "Marketeq Talent",
+      "title": "AI Frontend Engineer Intern (U.S.A Only)",
+      "locations": [
+        "Miami, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Frontend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496038364/",
+      "url": "https://trueinterview.io/jobs/marketeq-talent-ai-frontend-engineer-intern-u-s-a-only-5d492becbe7d",
+      "postedAt": "2026-11-28T17:16:00.000Z",
+      "updatedAt": "2026-11-28T17:16:00.000Z"
+    },
     {
       "id": "90aa1d9d-24aa-46ce-a04b-c4c988ebcb87",
       "company": "ASML",
@@ -2557,35 +2582,6 @@
       "url": "https://trueinterview.io/jobs/clera-product-engineer-intern-mobile-eeaead11d193",
       "postedAt": "2026-11-26T14:02:34.000Z",
       "updatedAt": "2026-11-26T14:02:34.000Z"
-    },
-    {
-      "id": "5cb03c89-6f14-463e-8da8-e0e33acae602",
-      "company": "Docusign",
-      "title": "Product Manager Intern",
-      "locations": [
-        "San Francisco, CA",
-        "Seattle, WA"
-      ],
-      "cities": [
-        "San Francisco, CA",
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4494983105/",
-      "url": "https://trueinterview.io/jobs/docusign-product-manager-intern-5cb03c896f14",
-      "postedAt": "2026-11-26T12:28:00.000Z",
-      "updatedAt": "2026-11-26T12:28:00.000Z"
     },
     {
       "id": "ed7c4b62-463d-4e67-bfe5-0c814120f4cc",
@@ -65619,6 +65615,33 @@
       "updatedAt": "2026-11-03T06:00:00.000Z"
     },
     {
+      "id": "d9bcb180-58aa-480f-af70-6ea13f946f54",
+      "company": "CIBC",
+      "title": "Business Analyst Co-op (Winter 2027)",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://cibc.wd3.myworkdayjobs.com/en-US/search/job/Toronto-ON/Business-Analyst-Co-op--Winter-2027-_2622741-1",
+      "url": "https://trueinterview.io/jobs/cibc-business-analyst-co-op-winter-2027-d9bcb18058aa",
+      "postedAt": "2026-11-03T06:00:00.000Z",
+      "updatedAt": "2026-11-03T06:00:00.000Z"
+    },
+    {
       "id": "e7900962-2d0e-4ce9-8d34-3aef0c243795",
       "company": "Ciena",
       "title": "Stagiaire en développement logiciel - Software developer Intern/Co-op",
@@ -65631,9 +65654,9 @@
         "Canada"
       ],
       "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -65657,7 +65680,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Embedded Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -65760,7 +65783,7 @@
       "remote": "onsite",
       "category": "Software",
       "family": "Software",
-      "role": "Software Engineer",
+      "role": "DevOps Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -65812,7 +65835,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -65889,7 +65912,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -66045,7 +66068,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -118021,32 +118044,6 @@
       "url": "https://trueinterview.io/jobs/helion-process-engineering-summer-intern-73fa67ae25ec",
       "postedAt": "2026-09-29T20:20:16.000Z",
       "updatedAt": "2026-09-29T20:20:16.000Z"
-    },
-    {
-      "id": "6a4f7e58-6c25-4c8f-8316-854a7b03dc87",
-      "company": "Epic Games",
-      "title": "Product Management Intern",
-      "locations": [
-        "Cary,North Carolina,United States",
-        "Cary"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://epicgames.com/careers/jobs/6161289004?gh_jid=6161289004",
-      "url": "https://trueinterview.io/jobs/epic-games-product-management-intern-6a4f7e586c25",
-      "postedAt": "2026-09-29T17:22:52.000Z",
-      "updatedAt": "2026-09-29T17:22:52.000Z"
     }
   ]
 }
