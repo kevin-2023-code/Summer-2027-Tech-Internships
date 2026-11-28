@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-28T15:08:54.902Z",
-  "count": 4552,
+  "listingsChangedAt": "2026-11-28T16:13:04.018Z",
+  "count": 4554,
   "listings": [
     {
       "id": "90aa1d9d-24aa-46ce-a04b-c4c988ebcb87",
@@ -23,8 +23,8 @@
       "category": "Data & AI",
       "family": "Data & AI",
       "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
+      "seniority": "junior",
+      "level": "experienced",
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
@@ -32,6 +32,135 @@
       "url": "https://trueinterview.io/jobs/asml-machine-learning-algo-intern-internship-90aa1d9d24aa",
       "postedAt": "2026-11-28T14:31:00.000Z",
       "updatedAt": "2026-11-28T14:31:00.000Z"
+    },
+    {
+      "id": "bbe6eb74-09a9-4186-bd82-c40288448399",
+      "company": "Bennett Thrasher",
+      "title": "IT Intern - AI & Automation",
+      "locations": [
+        "Atlanta, GA"
+      ],
+      "cities": [
+        "Atlanta, GA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4470036229/",
+      "url": "https://trueinterview.io/jobs/bennett-thrasher-it-intern-ai-and-automation-bbe6eb7409a9",
+      "postedAt": "2026-11-28T14:23:00.000Z",
+      "updatedAt": "2026-11-28T14:23:00.000Z"
+    },
+    {
+      "id": "32076c03-f849-4330-9abe-58fec56e57a3",
+      "company": "REDLattice, Inc.",
+      "title": "Summer 2027 Cybersecurity Internship (Offensive Cyber Operations & Mobile Vulnerability Research)",
+      "locations": [
+        "Chantilly, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495368812/",
+      "url": "https://trueinterview.io/jobs/redlattice-inc-summer-2027-cybersecurity-internship-offensive-cyber-32076c03f849",
+      "postedAt": "2026-11-28T14:16:00.000Z",
+      "updatedAt": "2026-11-28T14:16:00.000Z"
+    },
+    {
+      "id": "be503e5f-d2b7-432a-a8c1-c5af2109fdd7",
+      "company": "EMC Insurance Companies",
+      "title": "Cybersecurity Intern",
+      "locations": [
+        "Iowa, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "IT & Support",
+      "role": "Security Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4479860484/",
+      "url": "https://trueinterview.io/jobs/emc-insurance-companies-cybersecurity-intern-be503e5fd2b7",
+      "postedAt": "2026-11-28T12:51:00.000Z",
+      "updatedAt": "2026-11-28T12:51:00.000Z"
+    },
+    {
+      "id": "f647a33d-646b-439c-ad61-e923e2094dd2",
+      "company": "Allied Solutions LLC",
+      "title": "UX Design Intern",
+      "locations": [
+        "Carmel, IN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4461365945/",
+      "url": "https://trueinterview.io/jobs/allied-solutions-llc-ux-design-intern-f647a33d646b",
+      "postedAt": "2026-11-28T12:49:00.000Z",
+      "updatedAt": "2026-11-28T12:49:00.000Z"
+    },
+    {
+      "id": "69baf346-37b5-4a30-bbbf-4d286024b535",
+      "company": "General Motors",
+      "title": "2027 Summer Intern, SEAM, Embodied AI (Masters)",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4480159469/",
+      "url": "https://trueinterview.io/jobs/general-motors-2027-summer-intern-seam-embodied-ai-masters-69baf34637b5",
+      "postedAt": "2026-11-28T12:49:00.000Z",
+      "updatedAt": "2026-11-28T12:49:00.000Z"
     },
     {
       "id": "9d96d6ad-7c42-4763-8ba6-c6c4b40c0b1a",
@@ -48125,33 +48254,6 @@
       "updatedAt": "2026-11-07T12:06:00.000Z"
     },
     {
-      "id": "818a90bf-e9c2-4fd0-af33-d807cc76091a",
-      "company": "Meta",
-      "title": "Research Scientist Intern, Monetization Ranking & AI Foundations (PhD)",
-      "locations": [
-        "Menlo Park, CA"
-      ],
-      "cities": [
-        "Menlo Park, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486613503/",
-      "url": "https://trueinterview.io/jobs/meta-research-scientist-intern-monetization-ranking-and-ai-818a90bfe9c2",
-      "postedAt": "2026-11-07T11:46:00.000Z",
-      "updatedAt": "2026-11-07T11:46:00.000Z"
-    },
-    {
       "id": "d705f70c-2fb6-4e17-8fc6-8bc51c6af747",
       "company": "Mill",
       "title": "Computer Vision Intern, Fall/Winter 2026",
@@ -48462,31 +48564,6 @@
       "url": "https://trueinterview.io/jobs/tiktok-geo-content-product-manager-intern-tiktok-local-services-ee5cd08afcdd",
       "postedAt": "2026-11-07T05:03:00.000Z",
       "updatedAt": "2026-11-07T05:03:00.000Z"
-    },
-    {
-      "id": "c93e253b-4ee8-4d64-b968-4c1aee3a11b5",
-      "company": "Zoox",
-      "title": "AI Workflows & Safety Decision Making Intern [2027]",
-      "locations": [
-        "Foster City, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://jobs.lever.co/zoox/0168ad29-2fd8-4c91-865c-b9fff8aa30c1",
-      "url": "https://trueinterview.io/jobs/zoox-ai-workflows-and-safety-decision-making-intern-2027-c93e253b4ee8",
-      "postedAt": "2026-11-07T04:46:00.000Z",
-      "updatedAt": "2026-11-07T04:46:00.000Z"
     },
     {
       "id": "487541b2-8ea6-4381-84ea-2fb5cdf0d58f",
@@ -49064,31 +49141,6 @@
       "url": "https://trueinterview.io/jobs/t-mobile-summer-2027-software-engineer-hr-data-products-internship-6845ceaadc5d",
       "postedAt": "2026-11-07T00:08:00.000Z",
       "updatedAt": "2026-11-07T00:09:00.000Z"
-    },
-    {
-      "id": "637007a2-26a1-4afe-9b09-26ddca347c8b",
-      "company": "Astranis Space Technologies",
-      "title": "Embedded Software Developer, Network/Payload Intern (Winter 2027)",
-      "locations": [
-        "San Francisco Bay Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487355478/",
-      "url": "https://trueinterview.io/jobs/astranis-space-technologies-embedded-software-developer-network-637007a226a1",
-      "postedAt": "2026-11-07T00:05:00.000Z",
-      "updatedAt": "2026-11-07T00:05:00.000Z"
     },
     {
       "id": "05fead44-f67c-45db-abfd-801686d55ca5",
@@ -49710,31 +49762,6 @@
       "updatedAt": "2026-11-06T20:18:00.000Z"
     },
     {
-      "id": "cf419613-54ab-4d99-8a66-05da9de6763c",
-      "company": "Rivian",
-      "title": "UIUC Research Park Intern - ML AI Motor Controls Algorithm",
-      "locations": [
-        "Champaign, IL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487317813/",
-      "url": "https://trueinterview.io/jobs/rivian-uiuc-research-park-intern-ml-ai-motor-controls-algorithm-cf41961354ab",
-      "postedAt": "2026-11-06T20:18:00.000Z",
-      "updatedAt": "2026-11-06T20:18:00.000Z"
-    },
-    {
       "id": "9598752c-ecdb-40d3-b8db-b9041c696f00",
       "company": "Tinder",
       "title": "Data Scientist Intern",
@@ -50124,31 +50151,6 @@
       "updatedAt": "2026-11-06T19:21:56.000Z"
     },
     {
-      "id": "97814173-be12-4f66-b318-dc8da2b50dea",
-      "company": "U-Haul",
-      "title": "Data Analyst Spring Internship",
-      "locations": [
-        "Phoenix, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488180482/",
-      "url": "https://trueinterview.io/jobs/u-haul-data-analyst-spring-internship-97814173be12",
-      "postedAt": "2026-11-06T19:19:00.000Z",
-      "updatedAt": "2026-11-06T19:19:00.000Z"
-    },
-    {
       "id": "0976cabb-a273-47bd-b9f4-3a4222ac1eb5",
       "company": "Enovation Controls",
       "title": "Manufacturing Software Engineering Intern - Summer 2027",
@@ -50170,33 +50172,6 @@
       "url": "https://trueinterview.io/jobs/enovation-controls-manufacturing-software-engineering-intern-summer-0976cabba273",
       "postedAt": "2026-11-06T19:12:24.000Z",
       "updatedAt": "2026-11-06T19:12:24.000Z"
-    },
-    {
-      "id": "18714ac0-f3fd-4681-a62e-0342cded64db",
-      "company": "Skydio",
-      "title": "UX Product Design Intern - Winter 2027",
-      "locations": [
-        "San Mateo, California, United States"
-      ],
-      "cities": [
-        "San Mateo, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/skydio/1f3826bd-12da-41c5-a8ad-7b4efc9483b1",
-      "url": "https://trueinterview.io/jobs/skydio-ux-product-design-intern-winter-2027-18714ac0f3fd",
-      "postedAt": "2026-11-06T17:49:17.000Z",
-      "updatedAt": "2026-11-06T17:49:17.000Z"
     },
     {
       "id": "bf8b3652-6ece-487e-b43f-ea339e62c574",
@@ -51468,33 +51443,6 @@
       "updatedAt": "2026-11-06T12:26:00.000Z"
     },
     {
-      "id": "d1525ef5-6742-434b-b613-b0c752bb477e",
-      "company": "Rivian",
-      "title": "Software Engineering Intern - Machine Learning Research, Perception (Spring 2027 Co-Op)",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "cities": [
-        "Palo Alto, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4479178485/",
-      "url": "https://trueinterview.io/jobs/rivian-software-engineering-intern-machine-learning-research-d1525ef56742",
-      "postedAt": "2026-11-06T12:19:00.000Z",
-      "updatedAt": "2026-11-06T12:19:00.000Z"
-    },
-    {
       "id": "aed3c1dc-d897-4e2a-8980-fbef1c995607",
       "company": "Nissan Motor Corporation",
       "title": "Machine Learning Research Mapping Intern - Spring 2027 - Santa Clara, CA",
@@ -51570,33 +51518,6 @@
       "url": "https://trueinterview.io/jobs/regent-actuation-engineering-intern-summer-0d15974599f5",
       "postedAt": "2026-11-06T12:01:21.000Z",
       "updatedAt": "2026-11-06T12:01:21.000Z"
-    },
-    {
-      "id": "ff2caac9-be9d-4723-bb8d-128a475f6a14",
-      "company": "TikTok",
-      "title": "POI Content Product Manager Intern (TikTok Local Services) - 2027 Summer",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486973728/",
-      "url": "https://trueinterview.io/jobs/tiktok-poi-content-product-manager-intern-tiktok-local-services-ff2caac9be9d",
-      "postedAt": "2026-11-06T11:22:00.000Z",
-      "updatedAt": "2026-11-06T11:22:00.000Z"
     },
     {
       "id": "e0becf81-1fa8-4f7e-b182-2423ec56d630",
@@ -65618,6 +65539,29 @@
       "source": "indeed",
       "applyUrl": "https://avisbudget.wd1.myworkdayjobs.com/ABG_Careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---Transformation-Engineer-Summer-2027-Intern_R0190388",
       "url": "https://trueinterview.io/jobs/avis-budget-group-accelerate-transformation-engineer-summer-2027-c6ffd6d820d6",
+      "postedAt": "2026-11-03T06:00:00.000Z",
+      "updatedAt": "2026-11-03T06:00:00.000Z"
+    },
+    {
+      "id": "b986e8ef-adcf-4e6f-bcbe-ff8226a25d01",
+      "company": "BEC GmbH",
+      "title": "Internship / Working Student: AR/VR & Medical Software Development",
+      "locations": [
+        "Magdeburg, Deutschland"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.b-e-c.de/de?id=a76403",
+      "url": "https://trueinterview.io/jobs/bec-gmbh-internship-working-student-ar-vr-and-medical-software-b986e8efadcf",
       "postedAt": "2026-11-03T06:00:00.000Z",
       "updatedAt": "2026-11-03T06:00:00.000Z"
     },
@@ -90890,6 +90834,158 @@
       "url": "https://trueinterview.io/jobs/meta-wireless-engineering-intern-1f74f892fd7d",
       "postedAt": "2026-10-28T23:17:00.000Z",
       "updatedAt": "2026-10-28T23:17:00.000Z"
+    },
+    {
+      "id": "178e102c-9857-4c1b-879e-79eb00bcc07e",
+      "company": "TCOM, L.P.",
+      "title": "Electrical Engineering Intern",
+      "locations": [
+        "Sioux Falls, SD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4481371461/",
+      "url": "https://trueinterview.io/jobs/tcom-l-p-electrical-engineering-intern-178e102c9857",
+      "postedAt": "2026-10-28T23:14:00.000Z",
+      "updatedAt": "2026-10-28T23:14:00.000Z"
+    },
+    {
+      "id": "354ef5f0-31bd-40db-9a15-c31b919b36d8",
+      "company": "Raytheon",
+      "title": "Electrical Engineering Intern (Summer 2027)",
+      "locations": [
+        "El Segundo, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4484742873/",
+      "url": "https://trueinterview.io/jobs/raytheon-electrical-engineering-intern-summer-2027-354ef5f031bd",
+      "postedAt": "2026-10-28T23:05:00.000Z",
+      "updatedAt": "2026-10-28T23:05:00.000Z"
+    },
+    {
+      "id": "a0cea2e8-0466-4f92-bfdc-27e1531cffee",
+      "company": "Spectral AI",
+      "title": "Hardware Engineering Intern",
+      "locations": [
+        "Dallas, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4482571212/",
+      "url": "https://trueinterview.io/jobs/spectral-ai-hardware-engineering-intern-a0cea2e80466",
+      "postedAt": "2026-10-28T23:05:00.000Z",
+      "updatedAt": "2026-10-28T23:05:00.000Z"
+    },
+    {
+      "id": "b7443b7b-2bcd-4b44-9906-8327b99d7385",
+      "company": "Leidos",
+      "title": "Data Engineer Intern",
+      "locations": [
+        "Fort Belvoir, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4482551933/",
+      "url": "https://trueinterview.io/jobs/leidos-data-engineer-intern-b7443b7b2bcd",
+      "postedAt": "2026-10-28T23:03:00.000Z",
+      "updatedAt": "2026-10-28T23:03:00.000Z"
+    },
+    {
+      "id": "bc68ce71-0609-4573-96dc-3da07248b81a",
+      "company": "Virtu Financial",
+      "title": "2027 Internship - Frontend Engineer (UI)",
+      "locations": [
+        "New York, United States"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Frontend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4484757309/",
+      "url": "https://trueinterview.io/jobs/virtu-financial-2027-internship-frontend-engineer-ui-bc68ce710609",
+      "postedAt": "2026-10-28T22:53:00.000Z",
+      "updatedAt": "2026-10-28T22:53:00.000Z"
+    },
+    {
+      "id": "0bd2188f-0ce0-4339-becc-87df84bc765c",
+      "company": "Ingersoll Rand",
+      "title": "Manufacturing Engineer Co-Op",
+      "locations": [
+        "Charleroi, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4484740822/",
+      "url": "https://trueinterview.io/jobs/ingersoll-rand-manufacturing-engineer-co-op-0bd2188f0ce0",
+      "postedAt": "2026-10-28T22:52:00.000Z",
+      "updatedAt": "2026-10-28T22:52:00.000Z"
     },
     {
       "id": "71a98f85-db59-4d5f-8027-372714ee7494",
@@ -117923,59 +118019,6 @@
       "url": "https://trueinterview.io/jobs/epic-games-product-management-intern-6a4f7e586c25",
       "postedAt": "2026-09-29T17:22:52.000Z",
       "updatedAt": "2026-09-29T17:22:52.000Z"
-    },
-    {
-      "id": "3ca375c9-a2c9-4d3e-818d-0af7b72a5430",
-      "company": "Cfd Research Corporation",
-      "title": "(University of Alabama) INTERN - Hypersonic Research Engineer – M&S Summer 2027",
-      "locations": [
-        "Huntsville, AL",
-        "HQ - Huntsville, AL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Hardware & Engineering",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://www.cfd-research.com/jobs?gh_jid=4424155009",
-      "url": "https://trueinterview.io/jobs/cfd-research-corporation-university-of-alabama-intern-hypersonic-3ca375c9a2c9",
-      "postedAt": "2026-09-29T16:07:21.000Z",
-      "updatedAt": "2026-09-29T16:07:21.000Z"
-    },
-    {
-      "id": "c27007d1-9b03-44ab-b6c4-407f755fad77",
-      "company": "Delivery Hero",
-      "title": "Intern Data Analyst I People Strategy Global HQ",
-      "locations": [
-        "Barcelona, Spain"
-      ],
-      "cities": [
-        "Barcelona"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/DeliveryHero/744000152474589-intern-data-analyst-i-people-strategy-global-hq",
-      "url": "https://trueinterview.io/jobs/delivery-hero-intern-data-analyst-i-people-strategy-global-hq-c27007d19b03",
-      "postedAt": "2026-09-29T15:21:03.000Z",
-      "updatedAt": "2026-09-29T15:21:03.000Z"
     }
   ]
 }
