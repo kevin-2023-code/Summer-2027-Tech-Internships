@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-28T16:13:04.018Z",
-  "count": 4554,
+  "listingsChangedAt": "2026-11-28T17:08:13.008Z",
+  "count": 4555,
   "listings": [
     {
       "id": "90aa1d9d-24aa-46ce-a04b-c4c988ebcb87",
@@ -215,6 +215,35 @@
       "updatedAt": "2026-11-28T00:34:00.000Z"
     },
     {
+      "id": "2f1acc5a-cd6e-48cc-bdb7-3704d7195a94",
+      "company": "CN (Canadian National Railway)",
+      "title": "Intern-Stage Identity and Access Management - Integration - Gestion des identités et des accès - Intégration",
+      "locations": [
+        "Montreal, Québec, CA, H3B 2M9",
+        "Montreal, Quebec, CA, H3B 2M9"
+      ],
+      "cities": [
+        "Montreal, QC"
+      ],
+      "countries": [
+        "United States",
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://careers.cn.ca/job/Montreal-Intern-Stage-Identity-and-Access-Management-Integration-Gestion-des-identit%C3%A9s-et-des-acc%C3%A8s-Int-Qu%C3%A9b-H3B-2M9/608486817/",
+      "url": "https://trueinterview.io/jobs/cn-canadian-national-railway-intern-stage-identity-and-access-2f1acc5acd6e",
+      "postedAt": "2026-11-27T23:53:18.000Z",
+      "updatedAt": "2026-11-27T23:53:18.000Z"
+    },
+    {
       "id": "2a3b7606-5858-4664-923f-7843d0c6919e",
       "company": "CN (Canadian National Railway)",
       "title": "Intern-Stage Onboard and Network Developer - Développeur de systèmes de bord et de réseau",
@@ -231,8 +260,8 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -242,6 +271,32 @@
       "url": "https://trueinterview.io/jobs/cn-canadian-national-railway-intern-stage-onboard-and-network-2a3b76065858",
       "postedAt": "2026-11-27T23:53:18.000Z",
       "updatedAt": "2026-11-27T23:53:18.000Z"
+    },
+    {
+      "id": "b514ed58-9c3f-439e-bd16-6b850c4347b1",
+      "company": "CN (Canadian National Railway)",
+      "title": "Intern-Analytique des données environnementales et tableaux de bord",
+      "locations": [
+        "Vaughan, ON, CA, L4K 1B9"
+      ],
+      "cities": [],
+      "countries": [
+        "United States",
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://careers.cn.ca/job/Vaughan-Intern-Analytique-des-donn%C3%A9es-environnementales-et-tableaux-de-bord-ON-L4K-1B9/608476917/",
+      "url": "https://trueinterview.io/jobs/cn-canadian-national-railway-intern-analytique-des-donnees-b514ed589c3f",
+      "postedAt": "2026-11-27T23:53:15.000Z",
+      "updatedAt": "2026-11-27T23:53:15.000Z"
     },
     {
       "id": "20d0b78a-20f9-45c7-914c-02aabee09cb2",
@@ -271,6 +326,32 @@
       "url": "https://trueinterview.io/jobs/cn-canadian-national-railway-intern-stage-software-engineering-20d0b78a20f9",
       "postedAt": "2026-11-27T23:53:14.000Z",
       "updatedAt": "2026-11-27T23:53:14.000Z"
+    },
+    {
+      "id": "7e16796c-ab75-47df-a2a0-2aba2d4aab9d",
+      "company": "CN (Canadian National Railway)",
+      "title": "Intern-Stage Environmental Data Analytics and Dashboards",
+      "locations": [
+        "Vaughan, ON, CA, L4K 1B9"
+      ],
+      "cities": [],
+      "countries": [
+        "United States",
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://careers.cn.ca/job/Vaughan-Intern-Stage-Environmental-Data-Analytics-and-Dashboards-ON-L4K-1B9/608477017/",
+      "url": "https://trueinterview.io/jobs/cn-canadian-national-railway-intern-stage-environmental-data-7e16796cab75",
+      "postedAt": "2026-11-27T23:53:12.000Z",
+      "updatedAt": "2026-11-27T23:53:12.000Z"
     },
     {
       "id": "2431fd75-b1e6-470c-9c78-e3df4f826bd3",
@@ -49036,34 +49117,6 @@
       "updatedAt": "2026-11-07T00:21:21.000Z"
     },
     {
-      "id": "e3cf7acc-aa71-47a0-a46c-2eb4aa237d99",
-      "company": "Notion",
-      "title": "Software Engineering Intern, iOS (Summer 2027)",
-      "locations": [
-        "New York, NY",
-        "New York, New York"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Mobile Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://jobs.ashbyhq.com/notion/27090d0f-07d3-419b-adaa-837b5e22f947",
-      "url": "https://trueinterview.io/jobs/notion-software-engineering-intern-ios-summer-2027-e3cf7accaa71",
-      "postedAt": "2026-11-07T00:18:00.000Z",
-      "updatedAt": "2026-11-07T00:18:00.000Z"
-    },
-    {
       "id": "c9fc0791-9cb9-4e85-a2ad-649becda3af5",
       "company": "Samsung Electronics America",
       "title": "Samsung Care AI Data Analytic Intern",
@@ -65529,9 +65582,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -65772,6 +65825,31 @@
       "updatedAt": "2026-11-03T06:00:00.000Z"
     },
     {
+      "id": "c250a363-a506-42be-9c61-636de1fc11a7",
+      "company": "Optotune",
+      "title": "R&D Internship in Technology Development",
+      "locations": [
+        "Zürich, Switzerland"
+      ],
+      "cities": [],
+      "countries": [
+        "Switzerland"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.eu.lever.co/optotune/926be1ef-89e8-4684-8477-8cd80aa77af0",
+      "url": "https://trueinterview.io/jobs/optotune-r-and-d-internship-in-technology-development-c250a363a506",
+      "postedAt": "2026-11-03T06:00:00.000Z",
+      "updatedAt": "2026-11-03T06:00:00.000Z"
+    },
+    {
       "id": "70c1e178-50a1-4c77-acb9-9c3dce401335",
       "company": "Pernod Ricard",
       "title": "Supplier Carbon Analyst Intern - March 2027",
@@ -65835,9 +65913,9 @@
         "Canada"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -109904,33 +109982,6 @@
       "updatedAt": "2026-10-14T00:00:00.000Z"
     },
     {
-      "id": "1b05c10d-5b0e-4616-b9e3-3a290536bb84",
-      "company": "wing",
-      "title": "Logistics Systems Intern, Summer 2027",
-      "locations": [
-        "Palo Alto, California"
-      ],
-      "cities": [
-        "Palo Alto, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://wing.com/careers/8872483002?gh_jid=8872483002",
-      "url": "https://trueinterview.io/jobs/wing-logistics-systems-intern-summer-2027-1b05c10d5b0e",
-      "postedAt": "2026-10-14T00:00:00.000Z",
-      "updatedAt": "2026-10-14T00:00:00.000Z"
-    },
-    {
       "id": "39546a61-97c7-40ed-92bd-6b49f6b311be",
       "company": "wing",
       "title": "Machine Learning Engineering Intern, Summer 2027",
@@ -111575,29 +111626,6 @@
       "source": "1point3acres",
       "applyUrl": "https://www.1point3acres.com/jobs/01m4hjn2kthcy9n82taptxq8mm",
       "url": "https://trueinterview.io/jobs/databricks-evergreen-product-design-intern-2027-start-e7f77de4621d",
-      "postedAt": "2026-10-10T00:00:00.000Z",
-      "updatedAt": "2026-10-10T00:00:00.000Z"
-    },
-    {
-      "id": "15e70692-c460-4f31-9c18-223abafce113",
-      "company": "ford",
-      "title": "PD Engineer - Intern",
-      "locations": [
-        "Naucalpan de Juárez, México, México"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://www.1point3acres.com/jobs/01m4c0fkkvqshsq682pf9ja1tx",
-      "url": "https://trueinterview.io/jobs/ford-pd-engineer-intern-15e70692c460",
       "postedAt": "2026-10-10T00:00:00.000Z",
       "updatedAt": "2026-10-10T00:00:00.000Z"
     },
