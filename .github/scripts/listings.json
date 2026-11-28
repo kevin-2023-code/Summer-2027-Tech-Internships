@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-28T18:11:01.105Z",
-  "count": 4555,
+  "listingsChangedAt": "2026-11-28T19:08:16.552Z",
+  "count": 4564,
   "listings": [
+    {
+      "id": "59d34992-b691-4606-8b99-1fff8740e0d5",
+      "company": "Arm",
+      "title": "AI Applications Team - Internship",
+      "locations": [
+        "Budapest, Budapest, Hungary"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4487337079/",
+      "url": "https://trueinterview.io/jobs/arm-ai-applications-team-internship-59d34992b691",
+      "postedAt": "2026-11-28T17:18:00.000Z",
+      "updatedAt": "2026-11-28T17:18:00.000Z"
+    },
     {
       "id": "5d492bec-be7d-4711-bec3-8c91d34e3849",
       "company": "Marketeq Talent",
@@ -213,6 +238,31 @@
       "updatedAt": "2026-11-28T09:06:00.000Z"
     },
     {
+      "id": "91b14f30-44c0-4a94-89b5-c86ae101279c",
+      "company": "CREM Canada",
+      "title": "Web Developer Intern",
+      "locations": [
+        "Hamilton, Canada"
+      ],
+      "cities": [],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Frontend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ca.indeed.com/viewjob?jk=07307aede658b2f2",
+      "url": "https://trueinterview.io/jobs/crem-canada-web-developer-intern-91b14f3044c0",
+      "postedAt": "2026-11-28T04:28:12.000Z",
+      "updatedAt": "2026-11-28T04:28:12.000Z"
+    },
+    {
       "id": "3f4a353e-31f3-4aa6-ac4a-ff3a8b565da4",
       "company": "Tesla",
       "title": "Internship, SI Hardware Physical Design Engineer, SI Hardware (Winter/Spring 2027)",
@@ -238,6 +288,31 @@
       "url": "https://trueinterview.io/jobs/tesla-internship-si-hardware-physical-design-engineer-si-hardware-3f4a353e31f3",
       "postedAt": "2026-11-28T00:34:00.000Z",
       "updatedAt": "2026-11-28T00:34:00.000Z"
+    },
+    {
+      "id": "b6d3ceda-a358-4b78-a184-449903327f2f",
+      "company": "Arm",
+      "title": "Software Engineering Intern – Workflow Monitoring and Analytics",
+      "locations": [
+        "Sophia Antipolis, Provence-Alpes-Côte d'Azur, France"
+      ],
+      "cities": [],
+      "countries": [
+        "France"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4479647352/",
+      "url": "https://trueinterview.io/jobs/arm-software-engineering-intern-workflow-monitoring-and-analytics-b6d3cedaa358",
+      "postedAt": "2026-11-28T00:00:00.000Z",
+      "updatedAt": "2026-11-28T00:00:00.000Z"
     },
     {
       "id": "2f1acc5a-cd6e-48cc-bdb7-3704d7195a94",
@@ -1248,6 +1323,56 @@
       "updatedAt": "2026-11-27T06:07:00.000Z"
     },
     {
+      "id": "8bea690b-4ed0-4409-a974-8562044d7115",
+      "company": "ABB",
+      "title": "Internship in Mechanical Engineering R&D f/m/d (80-100%)",
+      "locations": [
+        "Untersiggenthal, Switzerland"
+      ],
+      "cities": [],
+      "countries": [
+        "Switzerland"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Untersiggenthal-Aargau-Switzerland/Internship-in-Mechanical-Engineering-R-D-f-m-d--80-100--_JR00054674",
+      "url": "https://trueinterview.io/jobs/abb-internship-in-mechanical-engineering-r-and-d-f-m-d-80-100-8bea690b4ed0",
+      "postedAt": "2026-11-27T06:00:00.000Z",
+      "updatedAt": "2026-11-27T06:00:00.000Z"
+    },
+    {
+      "id": "73327f9d-3b19-426b-b956-3371948e30b8",
+      "company": "AES Corporation",
+      "title": "Co-op - T&D standards Power Systems - (Fall 2027)",
+      "locations": [
+        "Indianapolis, IN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Dayton-OH/Co-op---T-D-standards-Power-Systems----Fall-2027-_R1064780",
+      "url": "https://trueinterview.io/jobs/aes-corporation-co-op-t-and-d-standards-power-systems-fall-2027-73327f9d3b19",
+      "postedAt": "2026-11-27T06:00:00.000Z",
+      "updatedAt": "2026-11-27T06:00:00.000Z"
+    },
+    {
       "id": "9766cb05-6cc5-4946-8fe3-3a8af5c35b5a",
       "company": "Auterion",
       "title": "GNC Intern",
@@ -1267,6 +1392,31 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/z2l1ej3h2us",
       "url": "https://trueinterview.io/jobs/auterion-gnc-intern-9766cb056cc5",
+      "postedAt": "2026-11-27T06:00:00.000Z",
+      "updatedAt": "2026-11-27T06:00:00.000Z"
+    },
+    {
+      "id": "45e0b060-ebff-4777-a7ea-b2c8a99e791a",
+      "company": "Canadian National Railway",
+      "title": "Intern-Stage Onboard and Network Developer - Développeur de systèmes de bord et de réseau",
+      "locations": [
+        "Montréal, Canada"
+      ],
+      "cities": [],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.cn.ca/job/Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau/1626-en_US",
+      "url": "https://trueinterview.io/jobs/canadian-national-railway-intern-stage-onboard-and-network-45e0b060ebff",
       "postedAt": "2026-11-27T06:00:00.000Z",
       "updatedAt": "2026-11-27T06:00:00.000Z"
     },
@@ -1292,6 +1442,56 @@
       "source": "indeed",
       "applyUrl": "https://jobs.inria.fr/public/classic/fr/offres/2026-10760",
       "url": "https://trueinterview.io/jobs/inria-master-internship-in-generative-modeling-e43df8f91605",
+      "postedAt": "2026-11-27T06:00:00.000Z",
+      "updatedAt": "2026-11-27T06:00:00.000Z"
+    },
+    {
+      "id": "f6ec0365-5725-4976-af15-7a211b4bc573",
+      "company": "Reckitt",
+      "title": "Mkt Intern Gaviscon FR BNL",
+      "locations": [
+        "Massy, France"
+      ],
+      "cities": [],
+      "countries": [
+        "France"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.reckitt.com/job-invite/88757/?locale=en_GB",
+      "url": "https://trueinterview.io/jobs/reckitt-mkt-intern-gaviscon-fr-bnl-f6ec03655725",
+      "postedAt": "2026-11-27T06:00:00.000Z",
+      "updatedAt": "2026-11-27T06:00:00.000Z"
+    },
+    {
+      "id": "9d9eafbb-8c34-4b6a-9ac5-876b0fc6b2cb",
+      "company": "Reckitt",
+      "title": "Mkt Intern Veet FR BNL",
+      "locations": [
+        "Massy, France"
+      ],
+      "cities": [],
+      "countries": [
+        "France"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.reckitt.com/job-invite/88789/?locale=en_GB",
+      "url": "https://trueinterview.io/jobs/reckitt-mkt-intern-veet-fr-bnl-9d9eafbb8c34",
       "postedAt": "2026-11-27T06:00:00.000Z",
       "updatedAt": "2026-11-27T06:00:00.000Z"
     },
@@ -1346,6 +1546,33 @@
       "source": "indeed",
       "applyUrl": "https://careers.roche.com/de/de/job/202611-130534",
       "url": "https://trueinterview.io/jobs/roche-internship-protein-language-models-for-therapeutic-antibody-bed4d19283c8",
+      "postedAt": "2026-11-27T06:00:00.000Z",
+      "updatedAt": "2026-11-27T06:00:00.000Z"
+    },
+    {
+      "id": "a50a6c40-db3f-450f-8592-b8cb994151c1",
+      "company": "SAS",
+      "title": "System Engineer-Risk and Fraud Presales intern CareerStart@SAS 2027",
+      "locations": [
+        "Paris, France"
+      ],
+      "cities": [
+        "Paris"
+      ],
+      "countries": [
+        "France"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://global-sas.icims.com/jobs/43441/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/sas-system-engineer-risk-and-fraud-presales-intern-careerstart-sas-a50a6c40db3f",
       "postedAt": "2026-11-27T06:00:00.000Z",
       "updatedAt": "2026-11-27T06:00:00.000Z"
     },
@@ -4008,6 +4235,31 @@
       "source": "indeed",
       "applyUrl": "https://egide.teamtailor.com/jobs/8794804-software-engineer-intern-image-processing-application",
       "url": "https://trueinterview.io/jobs/egide-software-engineer-intern-image-processing-application-6c55dd293cd2",
+      "postedAt": "2026-11-25T06:00:00.000Z",
+      "updatedAt": "2026-11-25T06:00:00.000Z"
+    },
+    {
+      "id": "170adb58-8cf3-409a-8909-e9b3f8d3ee42",
+      "company": "Eversource Energy",
+      "title": "2027 Co-op: Capital Projects",
+      "locations": [
+        "Westwood, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Westwood-MA/XMLNAME-2027-Co-op--Capital-Projects_R-031700",
+      "url": "https://trueinterview.io/jobs/eversource-energy-2027-co-op-capital-projects-170adb588cf3",
       "postedAt": "2026-11-25T06:00:00.000Z",
       "updatedAt": "2026-11-25T06:00:00.000Z"
     },
@@ -11337,31 +11589,6 @@
       "url": "https://trueinterview.io/jobs/morrison-maierle-structural-engineer-internship-1f09e6a321b2",
       "postedAt": "2026-11-20T15:11:34.000Z",
       "updatedAt": "2026-11-20T15:11:34.000Z"
-    },
-    {
-      "id": "5266fb6e-d729-4a0c-9213-363d35092dc8",
-      "company": "Patry Group",
-      "title": "AI Developer Intern (Technical stream)",
-      "locations": [
-        "Kingston, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ca.indeed.com/viewjob?jk=7cc7c79a0cd36f4e",
-      "url": "https://trueinterview.io/jobs/patry-group-ai-developer-intern-technical-stream-5266fb6ed729",
-      "postedAt": "2026-11-20T15:02:34.000Z",
-      "updatedAt": "2026-11-20T15:02:34.000Z"
     },
     {
       "id": "9b3f8f17-311e-4dec-b873-520cbc7858cf",
@@ -66095,8 +66322,8 @@
       "category": "Product & Design",
       "family": "Product & Design",
       "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
+      "seniority": "senior",
+      "level": "experienced",
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
