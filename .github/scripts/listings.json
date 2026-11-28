@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-28T21:08:33.201Z",
-  "count": 4586,
+  "listingsChangedAt": "2026-11-28T22:08:50.094Z",
+  "count": 4595,
   "listings": [
+    {
+      "id": "001d2ef0-95c1-42ad-b0c3-06abf53215c8",
+      "company": "Vortexion Labs",
+      "title": "AI Enablement Graduate Intern",
+      "locations": [
+        "El Segundo, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494253745/",
+      "url": "https://trueinterview.io/jobs/vortexion-labs-ai-enablement-graduate-intern-001d2ef095c1",
+      "postedAt": "2026-11-28T20:55:00.000Z",
+      "updatedAt": "2026-11-28T20:55:00.000Z"
+    },
     {
       "id": "616ff6f6-77b9-4e9d-84c8-f63d5dd69390",
       "company": "Hydromenta Systems",
@@ -3557,9 +3582,9 @@
       "remote": "onsite",
       "category": "Data & AI",
       "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
+      "role": "Machine Learning Engineer",
+      "seniority": "senior",
+      "level": "experienced",
       "kind": "intern",
       "sponsorship": null,
       "source": "indeed",
@@ -3778,6 +3803,33 @@
       "updatedAt": "2026-11-26T06:00:00.000Z"
     },
     {
+      "id": "f1fc79df-6911-4806-a43b-7af806183d9e",
+      "company": "Lucid Motors",
+      "title": "Business Analyst Intern",
+      "locations": [
+        "Amsterdam, Netherlands"
+      ],
+      "cities": [
+        "Amsterdam"
+      ],
+      "countries": [
+        "Netherlands"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/6p945rd07us",
+      "url": "https://trueinterview.io/jobs/lucid-motors-business-analyst-intern-f1fc79df6911",
+      "postedAt": "2026-11-26T06:00:00.000Z",
+      "updatedAt": "2026-11-26T06:00:00.000Z"
+    },
+    {
       "id": "7b2f1cf7-7a1a-4439-bd08-d3cf140b3d7f",
       "company": "Texas Instruments",
       "title": "DevOps SW Engineer for WiFi & MCU System-on-Chip Hardware Development Group Intern",
@@ -3827,6 +3879,33 @@
       "source": "indeed",
       "applyUrl": "https://tmx.wd3.myworkdayjobs.com/fr-CA/TMX_Careers/job/Toronto---100-Adelaide-St-W/Canadian-Capital-Markets---Data-Analyst-Intern_R-6758",
       "url": "https://trueinterview.io/jobs/tmx-group-canadian-capital-markets-data-analyst-intern-e38fe1a69ea7",
+      "postedAt": "2026-11-26T06:00:00.000Z",
+      "updatedAt": "2026-11-26T06:00:00.000Z"
+    },
+    {
+      "id": "a7a53fc9-81ea-4ef9-949f-d43e9e8579f4",
+      "company": "Verisk",
+      "title": "2027 Summer Internship Program - Integration Analyst Intern",
+      "locations": [
+        "London, United Kingdom"
+      ],
+      "cities": [
+        "London"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/4213",
+      "url": "https://trueinterview.io/jobs/verisk-2027-summer-internship-program-integration-analyst-intern-a7a53fc981ea",
       "postedAt": "2026-11-26T06:00:00.000Z",
       "updatedAt": "2026-11-26T06:00:00.000Z"
     },
@@ -3983,6 +4062,31 @@
       "url": "https://trueinterview.io/jobs/mantech-cpp-developer-intern-1282e3db1548",
       "postedAt": "2026-11-26T03:30:00.000Z",
       "updatedAt": "2026-11-26T03:30:00.000Z"
+    },
+    {
+      "id": "b767e6c9-6156-4fed-ae65-0d04ce713427",
+      "company": "Cynapse",
+      "title": "Pre-Sales Technical Engineer Intern",
+      "locations": [
+        "Queenstown, Singapore"
+      ],
+      "cities": [],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://sg.indeed.com/viewjob?jk=556eb0efb15e42a7",
+      "url": "https://trueinterview.io/jobs/cynapse-pre-sales-technical-engineer-intern-b767e6c96156",
+      "postedAt": "2026-11-26T02:50:33.000Z",
+      "updatedAt": "2026-11-26T02:50:33.000Z"
     },
     {
       "id": "d86c7a57-5e65-4695-a0b4-73c936abf479",
@@ -4685,6 +4789,81 @@
       "updatedAt": "2026-11-25T06:18:11.000Z"
     },
     {
+      "id": "325196ba-b059-483c-a2b3-b5393e54546a",
+      "company": "AMD",
+      "title": "2027 Term 2 Internship - Acoustic Microscopy Development for Advanced Package Failure Analysis",
+      "locations": [
+        "Bedok, Singapore"
+      ],
+      "cities": [],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.amd.com/jobs/103691/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/amd-2027-term-2-internship-acoustic-microscopy-development-325196bab059",
+      "postedAt": "2026-11-25T06:00:00.000Z",
+      "updatedAt": "2026-11-25T06:00:00.000Z"
+    },
+    {
+      "id": "11e8dd6e-63da-4b2a-a8b8-f73415f2977a",
+      "company": "AMD",
+      "title": "2027 Term 2 Internship - IC Design Exploration",
+      "locations": [
+        "Tampines, Singapore"
+      ],
+      "cities": [],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.amd.com/jobs/103689/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/amd-2027-term-2-internship-ic-design-exploration-11e8dd6e63da",
+      "postedAt": "2026-11-25T06:00:00.000Z",
+      "updatedAt": "2026-11-25T06:00:00.000Z"
+    },
+    {
+      "id": "d7c580da-3d48-49b6-bb71-484fedef3957",
+      "company": "AMD",
+      "title": "2027 Term 2 Internship - Server Debug, Test & Optimization",
+      "locations": [
+        "Bedok, Singapore"
+      ],
+      "cities": [],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.amd.com/jobs/103683/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/amd-2027-term-2-internship-server-debug-test-and-optimization-d7c580da3d48",
+      "postedAt": "2026-11-25T06:00:00.000Z",
+      "updatedAt": "2026-11-25T06:00:00.000Z"
+    },
+    {
       "id": "10e0da25-1a24-4fdd-b724-79b37ea44948",
       "company": "AMD",
       "title": "2027 Term 2 Internship – Developing AI & Data Science Solutions to Accelerate AMD's Product Development",
@@ -4700,7 +4879,7 @@
       "remote": "onsite",
       "category": "Data & AI",
       "family": "Data & AI",
-      "role": "Data Scientist",
+      "role": "Machine Learning Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -4708,6 +4887,31 @@
       "source": "indeed",
       "applyUrl": "https://careers.amd.com/jobs/103655/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
       "url": "https://trueinterview.io/jobs/amd-2027-term-2-internship-developing-ai-and-data-science-solutions-10e0da251a24",
+      "postedAt": "2026-11-25T06:00:00.000Z",
+      "updatedAt": "2026-11-25T06:00:00.000Z"
+    },
+    {
+      "id": "670131d1-13b8-44bc-955b-a8fdc157d23d",
+      "company": "AMD",
+      "title": "2027 Term 2 Internship – Device Analysis of Advanced technology node Microprocessors",
+      "locations": [
+        "Bedok, Singapore"
+      ],
+      "cities": [],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.amd.com/jobs/103684/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/amd-2027-term-2-internship-device-analysis-of-advanced-technology-670131d113b8",
       "postedAt": "2026-11-25T06:00:00.000Z",
       "updatedAt": "2026-11-25T06:00:00.000Z"
     },
@@ -4723,9 +4927,9 @@
         "Singapore"
       ],
       "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -4989,6 +5193,31 @@
       "updatedAt": "2026-11-25T06:00:00.000Z"
     },
     {
+      "id": "6b27cce7-7f80-4260-bcfc-82da27455eac",
+      "company": "FORTYFOURMAN PTE. LTD.",
+      "title": "AI Intern (Business Applications)",
+      "locations": [
+        "Bukit Timah, Singapore"
+      ],
+      "cities": [],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.mycareersfuture.gov.sg/job/e04a4fec3ba4fb9a0d10fc40d4c409c3",
+      "url": "https://trueinterview.io/jobs/fortyfourman-pte-ltd-ai-intern-business-applications-6b27cce77f80",
+      "postedAt": "2026-11-25T06:00:00.000Z",
+      "updatedAt": "2026-11-25T06:00:00.000Z"
+    },
+    {
       "id": "af42e005-fdeb-4db2-a2bf-0783da3b66a2",
       "company": "G-P",
       "title": "Software Engineering Intern (6-Month Placement: January – June 2027)",
@@ -5017,9 +5246,9 @@
       "updatedAt": "2026-11-25T06:00:00.000Z"
     },
     {
-      "id": "f6ea3997-0ac8-424a-b027-bb5896ebd3a8",
+      "id": "0cd18046-9258-4cdb-a5b0-59e1aa58f437",
       "company": "GE Vernova",
-      "title": "Software Engineering Intern",
+      "title": "Intern-1",
       "locations": [
         "India"
       ],
@@ -5031,6 +5260,31 @@
       "category": "Other",
       "family": "Software",
       "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.gevernova.com/intern-1/job/R5057073",
+      "url": "https://trueinterview.io/jobs/ge-vernova-intern-1-0cd180469258",
+      "postedAt": "2026-11-25T06:00:00.000Z",
+      "updatedAt": "2026-11-25T06:00:00.000Z"
+    },
+    {
+      "id": "f6ea3997-0ac8-424a-b027-bb5896ebd3a8",
+      "company": "GE Vernova",
+      "title": "Software Engineering Intern",
+      "locations": [
+        "India"
+      ],
+      "cities": [],
+      "countries": [
+        "India"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -5163,6 +5417,33 @@
       "source": "indeed",
       "applyUrl": "https://jobs.keysight.com/jobs/56610/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
       "url": "https://trueinterview.io/jobs/keysight-technologies-software-engineering-intern-computer-science-25e58bf905b8",
+      "postedAt": "2026-11-25T06:00:00.000Z",
+      "updatedAt": "2026-11-25T06:00:00.000Z"
+    },
+    {
+      "id": "53bc53d9-365c-41d5-9fa9-66b8cb203d6c",
+      "company": "Micron Technology",
+      "title": "Intern – Yield Analysis & AI",
+      "locations": [
+        "Singapore, Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.micron.com/careers/job/45749837",
+      "url": "https://trueinterview.io/jobs/micron-technology-intern-yield-analysis-and-ai-53bc53d9365c",
       "postedAt": "2026-11-25T06:00:00.000Z",
       "updatedAt": "2026-11-25T06:00:00.000Z"
     },
@@ -5388,6 +5669,31 @@
       "source": "indeed",
       "applyUrl": "https://tql.avature.net/en_US/TQLexternalcareers/JobDetailsPage?jobId=19763",
       "url": "https://trueinterview.io/jobs/total-quality-logistics-tql-software-development-intern-summer-2027-f5897262adb5",
+      "postedAt": "2026-11-25T06:00:00.000Z",
+      "updatedAt": "2026-11-25T06:00:00.000Z"
+    },
+    {
+      "id": "2f0a9f5e-44b8-4e8a-995d-393d027ceb6e",
+      "company": "Trinax Private Limited",
+      "title": "Software Development Intern (Full-Stack or Unity Development)",
+      "locations": [
+        "MacPherson, Singapore"
+      ],
+      "cities": [],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.mycareersfuture.gov.sg/job/960eb51ffafad750d88315adebe5ce16",
+      "url": "https://trueinterview.io/jobs/trinax-private-limited-software-development-intern-full-stack-2f0a9f5e44b8",
       "postedAt": "2026-11-25T06:00:00.000Z",
       "updatedAt": "2026-11-25T06:00:00.000Z"
     },
@@ -48865,33 +49171,6 @@
       "url": "https://trueinterview.io/jobs/copart-data-and-ai-intern-2feafdcdd7f3",
       "postedAt": "2026-11-07T16:30:00.000Z",
       "updatedAt": "2026-11-07T16:30:00.000Z"
-    },
-    {
-      "id": "1cff85f9-ed56-4c50-8c5b-e7c10f84f3e2",
-      "company": "Microsoft",
-      "title": "Research Intern - AI & Human Systems",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488725444/",
-      "url": "https://trueinterview.io/jobs/microsoft-research-intern-ai-and-human-systems-1cff85f9ed56",
-      "postedAt": "2026-11-07T16:28:00.000Z",
-      "updatedAt": "2026-11-07T16:28:00.000Z"
     },
     {
       "id": "312b989b-b830-4ce1-8764-8322b8d74d1d",
@@ -116832,38 +117111,6 @@
       "updatedAt": "2026-10-02T17:31:47.000Z"
     },
     {
-      "id": "2faab77d-7098-4122-81c1-2844264de754",
-      "company": "HarveyAI",
-      "title": "Software Engineering Intern (Winter 2027)",
-      "locations": [
-        "Toronto",
-        "New York",
-        "San Francisco"
-      ],
-      "cities": [
-        "Toronto, ON",
-        "New York, NY",
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "Canada",
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.ashbyhq.com/harvey/d40e15aa-2351-4be8-ac8f-1faf60bfcdbf/application",
-      "url": "https://trueinterview.io/jobs/harveyai-software-engineering-intern-winter-2027-2faab77d7098",
-      "postedAt": "2026-10-02T17:00:57.000Z",
-      "updatedAt": "2026-10-02T17:00:57.000Z"
-    },
-    {
       "id": "689d4711-93c5-4a2b-9187-c6b47e406a3f",
       "company": "Anduril Industries",
       "title": "2027 Industrial Engineer Intern",
@@ -118817,34 +119064,6 @@
       "url": "https://trueinterview.io/jobs/kla-optical-engineer-intern-e7e7827ec9d1",
       "postedAt": "2026-09-30T00:00:00.000Z",
       "updatedAt": "2026-09-30T00:00:00.000Z"
-    },
-    {
-      "id": "f7e6d38d-2841-47cc-a5c6-225ab1ab694c",
-      "company": "Cannondesign",
-      "title": "Structural Student Intern",
-      "locations": [
-        "St. Louis, MO",
-        "St. Louis",
-        "Buffalo, NY",
-        "Buffalo"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "http://www.cannondesign.com/careers/?gh_jid=8853803002",
-      "url": "https://trueinterview.io/jobs/cannondesign-structural-student-intern-f7e6d38d2841",
-      "postedAt": "2026-09-28T21:37:41.000Z",
-      "updatedAt": "2026-09-29T21:19:49.000Z"
     }
   ]
 }
