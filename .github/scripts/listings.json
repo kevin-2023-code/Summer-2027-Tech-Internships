@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-29T01:10:26.571Z",
-  "count": 4592,
+  "listingsChangedAt": "2026-11-29T02:13:35.375Z",
+  "count": 4595,
   "listings": [
     {
       "id": "73c171af-cda9-4522-a9cd-c5a7d223edf5",
@@ -22,7 +22,7 @@
       "remote": "onsite",
       "category": "Software",
       "family": "Software",
-      "role": "Software Engineer",
+      "role": "Frontend Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -20819,6 +20819,56 @@
       "url": "https://trueinterview.io/jobs/prologis-ai-and-automation-it-intern-91b4799dfe58",
       "postedAt": "2026-11-17T16:55:00.000Z",
       "updatedAt": "2026-11-17T16:55:00.000Z"
+    },
+    {
+      "id": "19d0e9a0-cca9-422f-ad27-0e0162671a3e",
+      "company": "Birdseye Security Solutions",
+      "title": "Intern Computer Vision (Dallas)",
+      "locations": [
+        "Dallas, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4490479102/",
+      "url": "https://trueinterview.io/jobs/birdseye-security-solutions-intern-computer-vision-dallas-19d0e9a0cca9",
+      "postedAt": "2026-11-17T16:45:00.000Z",
+      "updatedAt": "2026-11-17T16:45:00.000Z"
+    },
+    {
+      "id": "9c33a3fe-15b5-452e-a0d0-cd4883a05a4f",
+      "company": "InterDigital, Inc.",
+      "title": "PhD Research Intern, AI Lab",
+      "locations": [
+        "Los Altos, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4491591328/",
+      "url": "https://trueinterview.io/jobs/interdigital-inc-phd-research-intern-ai-lab-9c33a3fe15b5",
+      "postedAt": "2026-11-17T16:44:00.000Z",
+      "updatedAt": "2026-11-17T16:44:00.000Z"
     },
     {
       "id": "cce6ce7f-c693-48b5-b60b-f7072ba6542e",
@@ -68987,7 +69037,7 @@
       ],
       "remote": "onsite",
       "category": "Data & AI",
-      "family": "Data & AI",
+      "family": "Software",
       "role": "Machine Learning Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -69014,8 +69064,8 @@
       "category": "Data & AI",
       "family": "Data & AI",
       "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
+      "seniority": "senior",
+      "level": "experienced",
       "kind": "intern",
       "sponsorship": null,
       "source": "ats-boards",
@@ -69048,6 +69098,31 @@
       "url": "https://trueinterview.io/jobs/captech-consulting-internship-ux-product-design-summer-2027-941101765b90",
       "postedAt": "2026-11-02T19:32:00.000Z",
       "updatedAt": "2026-11-02T19:32:00.000Z"
+    },
+    {
+      "id": "637e67e1-2948-4a9b-996a-038f2cb4d44a",
+      "company": "WebstaurantStore",
+      "title": "2027 Full Stack Development Summer Internship",
+      "locations": [
+        "Lititz, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4485740616/",
+      "url": "https://trueinterview.io/jobs/webstaurantstore-2027-full-stack-development-summer-internship-637e67e12948",
+      "postedAt": "2026-11-02T19:31:00.000Z",
+      "updatedAt": "2026-11-02T19:31:00.000Z"
     },
     {
       "id": "3aa0de4f-1a65-4f95-a3ac-dca77c219044",
@@ -69118,7 +69193,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "IT & Support",
       "role": "Security Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -69168,9 +69243,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Data & AI",
       "family": "Software",
-      "role": "Other",
+      "role": "AI Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -69197,7 +69272,7 @@
       "remote": "onsite",
       "category": "Data & AI",
       "family": "Data & AI",
-      "role": "Machine Learning Engineer",
+      "role": "AI Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -69232,6 +69307,31 @@
       "url": "https://trueinterview.io/jobs/zoox-hardware-engineer-intern-vehicle-development-summer-2027-98721d5b63e9",
       "postedAt": "2026-11-02T18:22:48.000Z",
       "updatedAt": "2026-11-02T18:22:48.000Z"
+    },
+    {
+      "id": "e93405b8-9b22-4563-9441-b62d1b63196d",
+      "company": "Kratos Defense and Security Solutions",
+      "title": "Kratos Space Federal Software Internship 2027",
+      "locations": [
+        "Colorado Springs, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4486408957/",
+      "url": "https://trueinterview.io/jobs/kratos-defense-and-security-solutions-kratos-space-federal-software-e93405b89b22",
+      "postedAt": "2026-11-02T18:19:00.000Z",
+      "updatedAt": "2026-11-02T18:19:00.000Z"
     },
     {
       "id": "fa0b94cf-8a19-4e00-86ae-d48cc83226d9",
@@ -117735,32 +117835,6 @@
       "url": "https://trueinterview.io/jobs/dlr-group-civil-engineering-intern-summer-2027-8b0576721c9e",
       "postedAt": "2026-10-01T23:02:38.000Z",
       "updatedAt": "2026-10-01T23:02:38.000Z"
-    },
-    {
-      "id": "41a3e1a8-162d-46dc-a429-4392302220ed",
-      "company": "Memx",
-      "title": "Enterprise IT Intern, Summer 2027 (Hybrid)",
-      "locations": [
-        "United States",
-        "Remote, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/memx/jobs/5441811008",
-      "url": "https://trueinterview.io/jobs/memx-enterprise-it-intern-summer-2027-hybrid-41a3e1a8162d",
-      "postedAt": "2026-10-01T22:07:56.000Z",
-      "updatedAt": "2026-10-01T22:07:56.000Z"
     },
     {
       "id": "c4875a70-5656-444e-9db0-d537d124a375",
