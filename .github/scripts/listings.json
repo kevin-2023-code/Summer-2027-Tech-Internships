@@ -5,9 +5,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-29T19:08:23.406Z",
-  "count": 4617,
+  "listingsChangedAt": "2026-11-29T20:09:37.251Z",
+  "count": 4603,
   "listings": [
+    {
+      "id": "bca74882-8396-4eaf-91b7-42e2649a3479",
+      "company": "OpusClip Analytics Test",
+      "title": "AI Product Management Intern",
+      "locations": [
+        "Mountain View, CA"
+      ],
+      "cities": [
+        "Mountain View, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496097270/",
+      "url": "https://trueinterview.io/jobs/opusclip-analytics-test-ai-product-management-intern-bca748828396",
+      "postedAt": "2026-11-29T19:35:00.000Z",
+      "updatedAt": "2026-11-29T19:35:00.000Z"
+    },
     {
       "id": "20f2137f-8cae-4f98-ae98-369be0dba9e8",
       "company": "Arm",
@@ -1908,6 +1935,31 @@
       "updatedAt": "2026-11-27T06:00:00.000Z"
     },
     {
+      "id": "cc7baec7-0744-4873-8649-670076324cf2",
+      "company": "Baker Hughes",
+      "title": "Intern - Software Developer - 2027",
+      "locations": [
+        "Cramlington, United Kingdom"
+      ],
+      "cities": [],
+      "countries": [
+        "United Kingdom"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.bakerhughes.com/global/en/job/BAHUGLOBALR173441EXTERNALENGLOBAL/Intern-Software-Developer-2027",
+      "url": "https://trueinterview.io/jobs/baker-hughes-intern-software-developer-2027-cc7baec70744",
+      "postedAt": "2026-11-27T06:00:00.000Z",
+      "updatedAt": "2026-11-27T06:00:00.000Z"
+    },
+    {
       "id": "23c5e86c-9847-4457-aead-4ba6c6ffa7ce",
       "company": "BetaNXT",
       "title": "Intern, Product Engineering",
@@ -2219,6 +2271,33 @@
       "source": "indeed",
       "applyUrl": "https://careers.micron.com/careers/job/45785425",
       "url": "https://trueinterview.io/jobs/micron-technology-intern-ssd-equipment-6f928634e6c1",
+      "postedAt": "2026-11-27T06:00:00.000Z",
+      "updatedAt": "2026-11-27T06:00:00.000Z"
+    },
+    {
+      "id": "b99c09db-669b-4c62-ba7f-484ce5671d1e",
+      "company": "Microsoft",
+      "title": "Cambridge Research Intern - Distributed AI systems for agentic workflows",
+      "locations": [
+        "Cambridge, United Kingdom"
+      ],
+      "cities": [
+        "Cambridge"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://apply.careers.microsoft.com/careers/job/1970393557106762?domain=microsoft.com",
+      "url": "https://trueinterview.io/jobs/microsoft-cambridge-research-intern-distributed-ai-systems-b99c09db669b",
       "postedAt": "2026-11-27T06:00:00.000Z",
       "updatedAt": "2026-11-27T06:00:00.000Z"
     },
@@ -2653,7 +2732,8 @@
       "locations": [
         "San Francisco, CA",
         "Los Angeles, CA",
-        "Seattle, WA"
+        "Seattle, WA",
+        "Mountain View, CA"
       ],
       "cities": [
         "San Francisco, CA"
@@ -63812,31 +63892,6 @@
       "updatedAt": "2026-11-04T00:00:00.000Z"
     },
     {
-      "id": "4dbc1eca-9c52-43bd-ada6-fa0c8255c5af",
-      "company": "Compass Group",
-      "title": "AI & Automation Analyst Intern (Charlotte, NC, Summer '27, Hybrid)",
-      "locations": [
-        "Charlotte, North Carolina, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.compassgroupcareers.com/United_States/job/CHARLOTTE-AI-&-Automation-Analyst-Intern-%28Charlotte%2C-NC%2C-Summer-'27%2C-Hybrid%29-NC-28217-4511/1447676300/",
-      "url": "https://trueinterview.io/jobs/compass-group-ai-and-automation-analyst-intern-charlotte-nc-summer-4dbc1eca9c52",
-      "postedAt": "2026-11-04T00:00:00.000Z",
-      "updatedAt": "2026-11-04T00:00:00.000Z"
-    },
-    {
       "id": "77bc7cc3-c8de-4b28-b645-4fdf6ecd6713",
       "company": "Great American Insurance Group",
       "title": "Business Intelligence (Power BI) Intern - Summer 2027",
@@ -63968,33 +64023,6 @@
       "updatedAt": "2026-11-04T00:00:00.000Z"
     },
     {
-      "id": "fdb447b1-720e-47b7-85d2-4c7a795fe3e2",
-      "company": "Plusgrade",
-      "title": "UI/UX Design and Frontend Engineer Intern",
-      "locations": [
-        "Toronto, Ontario, Canada"
-      ],
-      "cities": [
-        "Toronto, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Frontend Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://plusgrade.wd10.myworkdayjobs.com/Plusgrade_External_Site/job/CAN---Toronto/UI-UX-Design-and-Frontend-Engineer-Intern_JR100231",
-      "url": "https://trueinterview.io/jobs/plusgrade-ui-ux-design-and-frontend-engineer-intern-fdb447b1720e",
-      "postedAt": "2026-11-04T00:00:00.000Z",
-      "updatedAt": "2026-11-04T00:00:00.000Z"
-    },
-    {
       "id": "f365fb93-f85b-4c2c-a961-68982f99768b",
       "company": "ProPetro Services, Inc",
       "title": "Supply Chain Analyst Intern",
@@ -64068,31 +64096,6 @@
       "source": "career-sites",
       "applyUrl": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-TX-RICHARDSON-C27--1727-Cityline-Dr--CITYLINE-C27/Software-Platform-Intern--Summer-2027-_01874068",
       "url": "https://trueinterview.io/jobs/rtx-platform-intern-summer-2027-86e8f52af77a",
-      "postedAt": "2026-11-04T00:00:00.000Z",
-      "updatedAt": "2026-11-04T00:00:00.000Z"
-    },
-    {
-      "id": "ca5c2511-05ea-402a-ae0c-e37847dfa3f5",
-      "company": "Software Engineering Institute | Carnegie Mellon University",
-      "title": "Enabling Edge Intelligence (E2I) Intern - Summer 2027",
-      "locations": [
-        "Pittsburgh, Pennsylvania, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://cmu.wd115.myworkdayjobs.com/SEI/job/Pittsburgh-PA/Enabling-Edge-Intelligence--E2I--Intern---Summer-2027_2025308-1",
-      "url": "https://trueinterview.io/jobs/software-engineering-institute-carnegie-mellon-university-enabling-ca5c251105ea",
       "postedAt": "2026-11-04T00:00:00.000Z",
       "updatedAt": "2026-11-04T00:00:00.000Z"
     },
@@ -73199,64 +73202,6 @@
       "url": "https://trueinterview.io/jobs/hubbell-incorporated-2027-summer-intern-engineering-software-d3b6e3211cc6",
       "postedAt": "2026-11-01T15:28:00.000Z",
       "updatedAt": "2026-11-01T15:28:00.000Z"
-    },
-    {
-      "id": "03ea040b-e789-48d0-b284-aade3c7d48c9",
-      "company": "Annapurna Labs",
-      "title": "Cloud Hardware Development Engineer Intern, Annapurna Labs - 2027",
-      "locations": [
-        "Cupertino, CA"
-      ],
-      "cities": [
-        "Cupertino, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4460345281/",
-      "url": "https://trueinterview.io/jobs/annapurna-labs-cloud-hardware-development-engineer-intern-annapurna-03ea040be789",
-      "postedAt": "2026-11-01T15:16:00.000Z",
-      "updatedAt": "2026-11-01T15:16:00.000Z"
-    },
-    {
-      "id": "31a87483-3430-4e36-b036-7278894f3633",
-      "company": "Annapurna Labs",
-      "title": "ASIC Engineer Intern, Annapurna Labs - 2027",
-      "locations": [
-        "Austin, TX",
-        "Seattle, WA",
-        "Cupertino, CA"
-      ],
-      "cities": [
-        "Austin, TX",
-        "Seattle, WA",
-        "Cupertino, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4460339361/",
-      "url": "https://trueinterview.io/jobs/annapurna-labs-asic-engineer-intern-annapurna-labs-2027-31a874833430",
-      "postedAt": "2026-11-01T13:11:00.000Z",
-      "updatedAt": "2026-11-01T15:05:00.000Z"
     },
     {
       "id": "3ae511d8-045a-4b0e-af1b-fdf39115288b",
@@ -84073,83 +84018,6 @@
       "url": "https://trueinterview.io/jobs/rk-industries-project-engineer-intern-summer-2027-178147269fa6",
       "postedAt": "2026-10-29T19:04:00.000Z",
       "updatedAt": "2026-10-29T19:04:00.000Z"
-    },
-    {
-      "id": "87d08b86-e1ad-4c1d-9f4b-efcf040efb02",
-      "company": "WSP in the U.S.",
-      "title": "Geotechnical Engineering Intern - Summer 2027",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475496097/",
-      "url": "https://trueinterview.io/jobs/wsp-in-the-u-s-geotechnical-engineering-intern-summer-2027-87d08b86e1ad",
-      "postedAt": "2026-10-29T19:04:00.000Z",
-      "updatedAt": "2026-10-29T19:04:00.000Z"
-    },
-    {
-      "id": "6be2a7fc-b955-4780-918a-eac5caa7cfe7",
-      "company": "Brunswick Corporation",
-      "title": "Mercury Marine: G3 Software Engineering Intern",
-      "locations": [
-        "Oshkosh, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4459034739/",
-      "url": "https://trueinterview.io/jobs/brunswick-corporation-mercury-marine-g3-software-engineering-intern-6be2a7fcb955",
-      "postedAt": "2026-10-29T19:03:00.000Z",
-      "updatedAt": "2026-10-29T19:03:00.000Z"
-    },
-    {
-      "id": "b30d2150-5cab-4ccc-a8de-8fe7c58065ed",
-      "company": "WSP in the U.S.",
-      "title": "Data Center Electrical Engineering Intern - Summer 2027",
-      "locations": [
-        "Herndon, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4476922859/",
-      "url": "https://trueinterview.io/jobs/wsp-in-the-u-s-data-center-electrical-engineering-intern-summer-b30d21505cab",
-      "postedAt": "2026-10-29T12:40:00.000Z",
-      "updatedAt": "2026-10-29T19:03:00.000Z"
     },
     {
       "id": "c55d1302-c49e-41b4-9cd5-021d9d051a47",
@@ -115213,35 +115081,6 @@
       "updatedAt": "2026-10-08T19:39:05.000Z"
     },
     {
-      "id": "8b40e231-7058-41c8-9529-c87fb0d35c2f",
-      "company": "Charles River Associates",
-      "title": "(2028 Bachelor's/Master's graduates) Data Analytics Consulting Analyst/Associate Intern (Summer 2027)",
-      "locations": [
-        "New York, NY, United States",
-        "New York, NY",
-        "Summit, NJ"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/charlesriverassociates/jobs/8263475",
-      "url": "https://trueinterview.io/jobs/charles-river-associates-2028-bachelor-s-master-s-graduates-data-8b40e2317058",
-      "postedAt": "2026-10-08T19:33:15.000Z",
-      "updatedAt": "2026-10-08T19:33:15.000Z"
-    },
-    {
       "id": "99c83e51-1c61-484d-a72b-22ec4d80ebf7",
       "company": "Landor",
       "title": "Next Gen Design Intern",
@@ -118057,32 +117896,6 @@
       "updatedAt": "2026-10-04T20:14:19.000Z"
     },
     {
-      "id": "8c491577-e2f3-4218-995d-ab02002e73ed",
-      "company": "Tobogganlabs",
-      "title": "Stagiaire en science des données -- Data Science Intern",
-      "locations": [
-        "Montréal, Quebec, Canada",
-        "Montréal – Toboggan Labs"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/tobogganlabs/jobs/8012583003",
-      "url": "https://trueinterview.io/jobs/tobogganlabs-stagiaire-en-science-des-donnees-data-science-intern-8c491577e2f3",
-      "postedAt": "2026-10-04T16:28:11.000Z",
-      "updatedAt": "2026-10-04T16:28:11.000Z"
-    },
-    {
       "id": "f61c2172-a042-43ad-a414-d68f9ec03a19",
       "company": "Hewlett Packard Enterprise",
       "title": "Electric Hardware Engineering Intern",
@@ -118735,32 +118548,6 @@
       "url": "https://trueinterview.io/jobs/attentive-product-management-intern-agentic-integrations-e7ef16806f96",
       "postedAt": "2026-10-01T20:48:30.000Z",
       "updatedAt": "2026-10-01T20:48:30.000Z"
-    },
-    {
-      "id": "8d1df299-ac06-4992-a0b9-e767ea283a13",
-      "company": "Veeam Software",
-      "title": "Competitive Intelligence AI Engineering Intern - Summer 2027",
-      "locations": [
-        "Remote, Georgia, USA",
-        "United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/veeamsoftware/jobs/4955279101",
-      "url": "https://trueinterview.io/jobs/veeam-software-competitive-intelligence-ai-engineering-intern-8d1df299ac06",
-      "postedAt": "2026-10-01T20:00:18.000Z",
-      "updatedAt": "2026-10-01T20:00:18.000Z"
     },
     {
       "id": "9bc56dbc-0b14-4dee-b0fb-fbbf42b026cf",
@@ -119458,172 +119245,6 @@
       "url": "https://trueinterview.io/jobs/base-power-mechanical-engineering-intern-7c2cc40e3cf7",
       "postedAt": "2026-09-30T21:34:37.000Z",
       "updatedAt": "2026-09-30T21:34:37.000Z"
-    },
-    {
-      "id": "a8aacb72-3c3e-47e3-89b6-8bccea6199dd",
-      "company": "Hermeus",
-      "title": "Loads & Dynamics Engineering Intern - Summer 2027",
-      "locations": [
-        "Los Angeles, CA"
-      ],
-      "cities": [
-        "Los Angeles, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.lever.co/hermeus/29c10a11-aa02-4d64-83d0-00001cbd3ac0/apply",
-      "url": "https://trueinterview.io/jobs/hermeus-loads-and-dynamics-engineering-intern-summer-2027-a8aacb723c3e",
-      "postedAt": "2026-09-30T20:04:52.000Z",
-      "updatedAt": "2026-09-30T20:04:52.000Z"
-    },
-    {
-      "id": "b4680b55-25a8-4642-9df9-5ac64ec61c34",
-      "company": "Muon Space",
-      "title": "Flight Software Engineering Intern (Summer 2027)",
-      "locations": [
-        "San Jose, CA",
-        "Muon San Jose"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/muonspace/jobs/5247725007",
-      "url": "https://trueinterview.io/jobs/muon-space-flight-software-engineering-intern-summer-2027-b4680b5525a8",
-      "postedAt": "2026-09-30T19:59:38.000Z",
-      "updatedAt": "2026-09-30T19:59:38.000Z"
-    },
-    {
-      "id": "123f1052-cd93-45d7-85e4-21b6cc70cf9e",
-      "company": "Muon Space",
-      "title": "Thermal Engineering Intern (Summer 2027)",
-      "locations": [
-        "San Jose",
-        "Muon San Jose",
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/muonspace/jobs/5253474007",
-      "url": "https://trueinterview.io/jobs/muon-space-thermal-engineering-intern-summer-2027-123f1052cd93",
-      "postedAt": "2026-09-30T19:47:42.000Z",
-      "updatedAt": "2026-09-30T19:47:42.000Z"
-    },
-    {
-      "id": "5bb7c498-b82c-4cda-8cc6-eb6968ae9b0f",
-      "company": "Capstone Investment Advisors",
-      "title": "Summer 2027 - Quant Internship",
-      "locations": [
-        "London"
-      ],
-      "cities": [
-        "London"
-      ],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Researcher",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/capstoneinvestmentadvisors/jobs/8859054002",
-      "url": "https://trueinterview.io/jobs/capstone-investment-advisors-summer-2027-quant-internship-5bb7c498b82c",
-      "postedAt": "2026-09-30T19:41:10.000Z",
-      "updatedAt": "2026-09-30T19:41:10.000Z"
-    },
-    {
-      "id": "774e9476-9b50-4780-844f-8506578d62b4",
-      "company": "Xcimer Energy",
-      "title": "Summer 2027 Internship - Electrical Engineering",
-      "locations": [
-        "Denver, CO"
-      ],
-      "cities": [
-        "Denver, CO"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/xcimer/87bceb04-faeb-4365-9fed-d8f5cd3fb8ac",
-      "url": "https://trueinterview.io/jobs/xcimer-energy-summer-2027-internship-electrical-engineering-774e94769b50",
-      "postedAt": "2026-09-30T19:32:56.000Z",
-      "updatedAt": "2026-09-30T19:32:56.000Z"
-    },
-    {
-      "id": "e44fd66f-4d67-49a1-b17d-7ece52be1aec",
-      "company": "Muon Space",
-      "title": "Quality Engineering Intern (Summer 2027)",
-      "locations": [
-        "San Jose",
-        "Muon San Jose"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/muonspace/jobs/5253432007",
-      "url": "https://trueinterview.io/jobs/muon-space-quality-engineering-intern-summer-2027-e44fd66f4d67",
-      "postedAt": "2026-09-30T19:26:46.000Z",
-      "updatedAt": "2026-09-30T19:26:46.000Z"
     }
   ]
 }
