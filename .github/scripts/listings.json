@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-29T16:10:13.711Z",
-  "count": 4616,
+  "listingsChangedAt": "2026-11-29T17:08:23.946Z",
+  "count": 4618,
   "listings": [
     {
       "id": "e3fef9b5-d9d0-4150-a034-1391095155c6",
@@ -73544,7 +73544,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -73634,6 +73634,32 @@
       "updatedAt": "2026-11-01T09:11:00.000Z"
     },
     {
+      "id": "d7d616f2-d70c-4c5f-981e-02a05abfe612",
+      "company": "Midland States Bank",
+      "title": "Intern - Associate Solutions Engineer - Data Warehouse",
+      "locations": [
+        "St Louis, MO",
+        "Effingham, IL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4485188775/",
+      "url": "https://trueinterview.io/jobs/midland-states-bank-intern-associate-solutions-engineer-data-d7d616f2d70c",
+      "postedAt": "2026-11-01T07:29:00.000Z",
+      "updatedAt": "2026-11-01T07:29:00.000Z"
+    },
+    {
       "id": "96ddc653-683d-451a-abac-cb0880ce2511",
       "company": "Midland States Bank",
       "title": "Intern - AI Solutions Engineer",
@@ -73647,7 +73673,7 @@
       ],
       "remote": "onsite",
       "category": "Data & AI",
-      "family": "Data & AI",
+      "family": "Software",
       "role": "AI Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -73672,7 +73698,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -73698,7 +73724,7 @@
       "remote": "onsite",
       "category": "Software",
       "family": "Software",
-      "role": "Software Engineer",
+      "role": "Embedded Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -73724,7 +73750,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "IT & Support",
       "role": "Security Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -73735,6 +73761,31 @@
       "url": "https://trueinterview.io/jobs/health-care-service-corporation-early-careers-cybersecurity-ade1afa97ccd",
       "postedAt": "2026-11-01T05:30:00.000Z",
       "updatedAt": "2026-11-01T05:30:00.000Z"
+    },
+    {
+      "id": "d77c089f-77d6-4798-8bf0-852159389007",
+      "company": "HP",
+      "title": "Product Marketing / Portfolio Strategy Intern : Insight & Strategy (Agentic AI Focus)",
+      "locations": [
+        "Spring, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4485925903/",
+      "url": "https://trueinterview.io/jobs/hp-product-marketing-portfolio-strategy-intern-insight-and-strategy-d77c089f77d6",
+      "postedAt": "2026-11-01T05:29:00.000Z",
+      "updatedAt": "2026-11-01T05:29:00.000Z"
     },
     {
       "id": "1b6f2a8e-40e0-4ea2-9fcb-8a9f4faabc16",
@@ -73890,6 +73941,33 @@
       "source": "indeed",
       "applyUrl": "https://jobs.esa.int/job/Villanueva-de-la-Ca%C3%B1ada-Intern-in-the-Science-Operations-Department-AI-Automation-of-Product-Assurance-&-Quality-Engineering/1452874133/",
       "url": "https://trueinterview.io/jobs/european-space-agency-intern-in-the-science-operations-department-c231248d92f5",
+      "postedAt": "2026-11-01T05:00:00.000Z",
+      "updatedAt": "2026-11-01T05:00:00.000Z"
+    },
+    {
+      "id": "1456fab5-2148-48da-9c42-d135c2cc3390",
+      "company": "HP",
+      "title": "College Intern - Process and Digitalization",
+      "locations": [
+        "Singapore, Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Singapore-South-West-Singapore/College-Intern---Process-and-Digitalization_UNI4589-1",
+      "url": "https://trueinterview.io/jobs/hp-college-intern-process-and-digitalization-1456fab52148",
       "postedAt": "2026-11-01T05:00:00.000Z",
       "updatedAt": "2026-11-01T05:00:00.000Z"
     },
@@ -119573,31 +119651,6 @@
       "url": "https://trueinterview.io/jobs/ford-motor-company-product-development-engineer-intern-8c00d98df516",
       "postedAt": "2026-09-30T18:37:10.000Z",
       "updatedAt": "2026-09-30T18:37:10.000Z"
-    },
-    {
-      "id": "d128b8e7-c50f-4ce5-b3e1-fa574d16d4b0",
-      "company": "Dandy",
-      "title": "Summer 2027 Internship - PhD Research Intern",
-      "locations": [
-        "USA - New York NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.ashbyhq.com/dandy/52bcfe21-dfa6-4669-8b58-b995c6e97b31/application",
-      "url": "https://trueinterview.io/jobs/dandy-summer-2027-internship-phd-research-intern-d128b8e7c50f",
-      "postedAt": "2026-09-30T16:49:54.000Z",
-      "updatedAt": "2026-09-30T16:49:54.000Z"
     }
   ]
 }
