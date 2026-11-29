@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-29T07:10:06.653Z",
-  "count": 4592,
+  "listingsChangedAt": "2026-11-29T08:11:26.190Z",
+  "count": 4602,
   "listings": [
+    {
+      "id": "e652c946-f6fa-4e6a-a55e-f95e1b831668",
+      "company": "General Dynamics Mission Systems",
+      "title": "Electrical Design Intern Engineer -Hardware",
+      "locations": [
+        "Pittsfield, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495394786/",
+      "url": "https://trueinterview.io/jobs/general-dynamics-mission-systems-electrical-design-intern-engineer-e652c946f6fa",
+      "postedAt": "2026-11-29T06:12:00.000Z",
+      "updatedAt": "2026-11-29T06:12:00.000Z"
+    },
     {
       "id": "faf72290-9616-4f9e-8fe8-909420734d2f",
       "company": "TaskVerse",
@@ -71363,9 +71388,9 @@
         "United States"
       ],
       "remote": "remote",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -71450,6 +71475,31 @@
       "source": "indeed",
       "applyUrl": "https://careers.se.com/jobs/140549/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
       "url": "https://trueinterview.io/jobs/schneider-electric-tendering-project-engineer-intern-stp27-4750fda9368d",
+      "postedAt": "2026-11-02T06:00:00.000Z",
+      "updatedAt": "2026-11-02T06:00:00.000Z"
+    },
+    {
+      "id": "2078c9e4-6921-4907-af59-a45a64f0430c",
+      "company": "Shield",
+      "title": "Structures / Mechanical Test Co-op - January 2027 Co-op",
+      "locations": [
+        "Dallas, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.lever.co/shieldai/1be0e71a-cf7f-4966-8532-09e6f40bb9dc",
+      "url": "https://trueinterview.io/jobs/shield-structures-mechanical-test-co-op-january-2027-co-op-2078c9e46921",
       "postedAt": "2026-11-02T06:00:00.000Z",
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
@@ -75701,6 +75751,59 @@
       "url": "https://trueinterview.io/jobs/leonardo-drs-2027-summer-full-stack-software-engineering-intern-63ccd70bbf49",
       "postedAt": "2026-10-31T00:41:00.000Z",
       "updatedAt": "2026-10-31T00:41:00.000Z"
+    },
+    {
+      "id": "6ff68957-c336-4405-8f23-015a1977747f",
+      "company": "Nintendo",
+      "title": "Intern - Software Engineer, Performance Tools (NTD)",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://careers.nintendo.com/?gh_jid=4473568009",
+      "url": "https://trueinterview.io/jobs/nintendo-intern-software-engineer-performance-tools-ntd-6ff68957c336",
+      "postedAt": "2026-10-31T00:41:00.000Z",
+      "updatedAt": "2026-10-31T00:41:00.000Z"
+    },
+    {
+      "id": "b4006aad-eddf-4f60-8d7f-0474694941c5",
+      "company": "Firework",
+      "title": "Data Engineer Intern",
+      "locations": [
+        "San Mateo, California, United States",
+        "San Mateo, California"
+      ],
+      "cities": [
+        "San Mateo, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://jobs.lever.co/fireworkhq/36722fbd-2705-4beb-83aa-1884068eaa09",
+      "url": "https://trueinterview.io/jobs/firework-data-engineer-intern-b4006aadeddf",
+      "postedAt": "2026-10-31T00:00:00.000Z",
+      "updatedAt": "2026-10-31T00:08:05.000Z"
     },
     {
       "id": "f8e61fe8-f380-477e-b559-652e442834ae",
@@ -80403,6 +80506,59 @@
       "updatedAt": "2026-10-30T01:18:00.000Z"
     },
     {
+      "id": "e796c040-4bcc-43ca-bb41-b7f13706823a",
+      "company": "Samsung Semiconductor",
+      "title": "Intern, Systems Software Engineering",
+      "locations": [
+        "San Jose, California, United States",
+        "San Jose, CA"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8046887003",
+      "url": "https://trueinterview.io/jobs/samsung-semiconductor-intern-systems-software-engineering-e796c0404bcc",
+      "postedAt": "2026-10-29T22:04:55.000Z",
+      "updatedAt": "2026-10-30T01:18:00.000Z"
+    },
+    {
+      "id": "77dccc9e-6f03-492c-ad96-46f6981326bf",
+      "company": "Sargento",
+      "title": "IT Network Administrator Intern",
+      "locations": [
+        "Plymouth, WI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4484804123/",
+      "url": "https://trueinterview.io/jobs/sargento-it-network-administrator-intern-77dccc9e6f03",
+      "postedAt": "2026-10-30T01:18:00.000Z",
+      "updatedAt": "2026-10-30T01:18:00.000Z"
+    },
+    {
       "id": "fa79cd88-00b7-4f11-af11-d0aab1c82edf",
       "company": "ASML",
       "title": "Co-Op - Optical Engineer (Internship)",
@@ -81449,32 +81605,6 @@
       "applyUrl": "https://www.linkedin.com/jobs/view/4485268314/",
       "url": "https://trueinterview.io/jobs/e2-consulting-engineers-lp-substation-design-engineer-intern-part-cf286d4b87e8",
       "postedAt": "2026-10-30T00:16:00.000Z",
-      "updatedAt": "2026-10-30T00:16:00.000Z"
-    },
-    {
-      "id": "cd1f40bd-f8b9-4e37-8ed5-de9a6f3bb6da",
-      "company": "Nintendo",
-      "title": "Intern - Software Engineer, Connectivity (NTD)",
-      "locations": [
-        "Redmond, Washington, United States",
-        "Redmond, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://careers.nintendo.com/?gh_jid=4472147009",
-      "url": "https://trueinterview.io/jobs/nintendo-intern-software-engineer-connectivity-ntd-cd1f40bdf8b9",
-      "postedAt": "2026-10-29T18:20:04.000Z",
       "updatedAt": "2026-10-30T00:16:00.000Z"
     },
     {
@@ -94217,6 +94347,56 @@
       "updatedAt": "2026-10-28T19:00:00.000Z"
     },
     {
+      "id": "e8c3d0d9-62a8-4a5c-827e-4326866bdc80",
+      "company": "DMA - DuCharme, McMillen & Associates, Inc.",
+      "title": "Cybersecurity Intern - Summer 2027",
+      "locations": [
+        "Fort Wayne, IN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4476509041/",
+      "url": "https://trueinterview.io/jobs/dma-ducharme-mcmillen-and-associates-inc-cybersecurity-intern-e8c3d0d962a8",
+      "postedAt": "2026-10-28T18:58:00.000Z",
+      "updatedAt": "2026-10-28T18:58:00.000Z"
+    },
+    {
+      "id": "f3cbe47d-7fbc-4cde-b272-7a2dcac482fc",
+      "company": "Blue Ventis",
+      "title": "Mechanical Engineering Intern",
+      "locations": [
+        "Louisville, KY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4482542742/",
+      "url": "https://trueinterview.io/jobs/blue-ventis-mechanical-engineering-intern-f3cbe47d7fbc",
+      "postedAt": "2026-10-28T18:56:00.000Z",
+      "updatedAt": "2026-10-28T18:56:00.000Z"
+    },
+    {
       "id": "50cce388-0498-4a61-9cb3-bde5a53d2a86",
       "company": "Avient Corporation",
       "title": "Engineering Co-Op 2027",
@@ -101730,6 +101910,31 @@
       "updatedAt": "2026-10-28T00:00:00.000Z"
     },
     {
+      "id": "700819f7-b0a0-4d9d-9039-c42dc7fdfee4",
+      "company": "filevine",
+      "title": "Security Specialist, Intern",
+      "locations": [
+        "Salt Lake City, Utah"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "1point3acres",
+      "applyUrl": "https://jobs.lever.co/filevine/47d66dab-ae72-4256-90d3-8d9e82904370/apply",
+      "url": "https://trueinterview.io/jobs/filevine-security-specialist-intern-700819f7b0a0",
+      "postedAt": "2026-10-28T00:00:00.000Z",
+      "updatedAt": "2026-10-28T00:00:00.000Z"
+    },
+    {
       "id": "e1f810dd-d405-4368-a429-2c6886cedbf7",
       "company": "Google",
       "title": "Data Science PhD Intern, 2027",
@@ -101942,6 +102147,33 @@
       "source": "1point3acres",
       "applyUrl": "https://jobs.ashbyhq.com/mercor/049bd532-6fb7-4ae6-85a1-788dd31a14ca/application",
       "url": "https://trueinterview.io/jobs/mercor-research-engineer-intern-environments-data-and-post-training-e1d601d00c04",
+      "postedAt": "2026-10-28T00:00:00.000Z",
+      "updatedAt": "2026-10-28T00:00:00.000Z"
+    },
+    {
+      "id": "75797fc5-c95a-4b74-85aa-5b0749b61674",
+      "company": "mercor",
+      "title": "Research Engineer, Intern – Benchmarking",
+      "locations": [
+        "San Francisco"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "senior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "1point3acres",
+      "applyUrl": "https://jobs.ashbyhq.com/mercor/2b1a4fd9-300d-4ae9-b5c8-eacba99bf4ae/application",
+      "url": "https://trueinterview.io/jobs/mercor-research-engineer-intern-benchmarking-75797fc5c95a",
       "postedAt": "2026-10-28T00:00:00.000Z",
       "updatedAt": "2026-10-28T00:00:00.000Z"
     },
@@ -116639,6 +116871,31 @@
       "url": "https://trueinterview.io/jobs/tensorwave-software-engineering-intern-ec0227f58ba4",
       "postedAt": "2026-10-05T16:36:31.000Z",
       "updatedAt": "2026-10-05T16:36:31.000Z"
+    },
+    {
+      "id": "f1145d27-378f-4b8f-bfcf-0e90a1523276",
+      "company": "Aumovio",
+      "title": "Odometry Algorithm Developer Intern",
+      "locations": [
+        "Budapest, Hungary"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/Aumovio/744000153538319-odometry-algorithm-developer-intern",
+      "url": "https://trueinterview.io/jobs/aumovio-odometry-algorithm-developer-intern-f1145d27378f",
+      "postedAt": "2026-10-05T15:02:26.000Z",
+      "updatedAt": "2026-10-05T15:02:26.000Z"
     },
     {
       "id": "234dda4b-4e7e-4dc3-931b-b8d7cf4d1e01",
