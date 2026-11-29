@@ -5,9 +5,61 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-29T15:08:44.388Z",
-  "count": 4613,
+  "listingsChangedAt": "2026-11-29T16:10:13.711Z",
+  "count": 4616,
   "listings": [
+    {
+      "id": "e3fef9b5-d9d0-4150-a034-1391095155c6",
+      "company": "Skydio",
+      "title": "Product Design Engineer Intern",
+      "locations": [
+        "San Mateo, CA"
+      ],
+      "cities": [
+        "San Mateo, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4463690350/",
+      "url": "https://trueinterview.io/jobs/skydio-product-design-engineer-intern-e3fef9b5d9d0",
+      "postedAt": "2026-11-29T14:18:00.000Z",
+      "updatedAt": "2026-11-29T14:18:00.000Z"
+    },
+    {
+      "id": "d985bc88-3ff8-4d32-9e03-ffb1761f5bb5",
+      "company": "Marketeq Talent",
+      "title": "Software QA Internship (U.S.A Only)",
+      "locations": [
+        "Miami, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496086173/",
+      "url": "https://trueinterview.io/jobs/marketeq-talent-software-qa-internship-u-s-a-only-d985bc883ff8",
+      "postedAt": "2026-11-29T13:18:00.000Z",
+      "updatedAt": "2026-11-29T13:18:00.000Z"
+    },
     {
       "id": "ccd95fdb-43db-4be1-8523-93e468c0833e",
       "company": "Crosslinked",
@@ -72280,6 +72332,33 @@
       "updatedAt": "2026-11-02T00:00:00.000Z"
     },
     {
+      "id": "fc19eeca-2d2b-466f-9514-42fb093747c0",
+      "company": "BMO",
+      "title": "Workforce Analyst, Winter 2027 (Co-op/Internship) - 8 Months",
+      "locations": [
+        "Toronto, Ontario, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://bmo.wd3.myworkdayjobs.com/Privileged/job/Toronto-ON-CAN/Workforce-Analyst--Winter-2027--Co-op-Internship----8-Months_R260024513",
+      "url": "https://trueinterview.io/jobs/bmo-workforce-analyst-winter-2027-co-op-internship-8-months-fc19eeca2d2b",
+      "postedAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
       "id": "727f70e8-9c0e-4e2d-878a-7452e53fa4a7",
       "company": "CoStar Group",
       "title": "Data Science Intern – Richmond, VA (Summer 2027)",
@@ -72301,6 +72380,31 @@
       "source": "career-sites",
       "applyUrl": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/US-VA-Richmond/Data-Science-Intern---Richmond--VA--Summer-2027-_R40140",
       "url": "https://trueinterview.io/jobs/costar-group-data-science-intern-richmond-va-summer-2027-727f70e89c0e",
+      "postedAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "ebcf9fe4-ecab-46d6-b9fa-1df4a22d58c5",
+      "company": "Dell Technologies",
+      "title": "Data & AI Intern",
+      "locations": [
+        "Bratislava, Bratislavsky kraj, Slovakia"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/300848",
+      "url": "https://trueinterview.io/jobs/dell-technologies-data-and-ai-intern-ebcf9fe4ecab",
       "postedAt": "2026-11-02T00:00:00.000Z",
       "updatedAt": "2026-11-02T00:00:00.000Z"
     },
@@ -72653,7 +72757,7 @@
       "remote": "onsite",
       "category": "Data & AI",
       "family": "Data & AI",
-      "role": "Data Engineer",
+      "role": "Data Analyst",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -72687,31 +72791,6 @@
       "source": "career-sites",
       "applyUrl": "https://sedgwick.wd1.myworkdayjobs.com/Sedgwick/job/Telecommuter-MA/Data-Analyst-Intern_R79691",
       "url": "https://trueinterview.io/jobs/sedgwick-data-analyst-intern-526637c53223",
-      "postedAt": "2026-11-02T00:00:00.000Z",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "id": "f0cdc428-77f4-4454-8621-d8d3c6a85f45",
-      "company": "Sierra Nevada Corporation",
-      "title": "Data Science Intern (Summer 2027)",
-      "locations": [
-        "Sparks, Nevada, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Sparks-NV/Data-Science-Intern--Summer-2027-_R0031257",
-      "url": "https://trueinterview.io/jobs/sierra-nevada-corporation-data-science-intern-summer-2027-f0cdc42877f4",
       "postedAt": "2026-11-02T00:00:00.000Z",
       "updatedAt": "2026-11-02T00:00:00.000Z"
     },
@@ -72894,6 +72973,31 @@
       "updatedAt": "2026-11-01T17:55:00.000Z"
     },
     {
+      "id": "9c1799b0-6a85-4d65-97ee-13a8a0f978d3",
+      "company": "Gaddr AB",
+      "title": "Fullstack Technical Lead-Intern-Unpaid",
+      "locations": [
+        "Jobba hemifrån, Sweden"
+      ],
+      "cities": [],
+      "countries": [
+        "Sweden"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "senior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://se.indeed.com/viewjob?jk=6793375f41d1bcd5",
+      "url": "https://trueinterview.io/jobs/gaddr-ab-fullstack-technical-lead-intern-unpaid-9c1799b06a85",
+      "postedAt": "2026-11-01T17:11:50.000Z",
+      "updatedAt": "2026-11-01T17:11:50.000Z"
+    },
+    {
       "id": "896709d5-5711-4056-a113-d2322f672bbf",
       "company": "York Space Systems",
       "title": "Software Engineering Intern",
@@ -73030,9 +73134,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -73149,7 +73253,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "IT & Support",
       "role": "Security Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -73160,6 +73264,33 @@
       "url": "https://trueinterview.io/jobs/west-monroe-2027-cybersecurity-and-cloud-and-infrastructure-096a918e386e",
       "postedAt": "2026-11-01T13:11:00.000Z",
       "updatedAt": "2026-11-01T13:11:00.000Z"
+    },
+    {
+      "id": "468703a7-4745-4be1-a215-075dc3501b6e",
+      "company": "Synopsys Inc",
+      "title": "Physics AI Internship (Summer 2027)",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4485951269/",
+      "url": "https://trueinterview.io/jobs/synopsys-inc-physics-ai-internship-summer-2027-468703a74745",
+      "postedAt": "2026-11-01T12:33:00.000Z",
+      "updatedAt": "2026-11-01T12:33:00.000Z"
     },
     {
       "id": "378802e3-ffe4-4de8-872a-c1e7ab9ee0ff",
@@ -73203,7 +73334,7 @@
       "remote": "onsite",
       "category": "Quantitative Finance",
       "family": "Quantitative Finance",
-      "role": "Quantitative Developer",
+      "role": "Quantitative Trader",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -73226,9 +73357,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -118530,34 +118661,6 @@
       "updatedAt": "2026-10-01T20:48:30.000Z"
     },
     {
-      "id": "7ab58b06-5bcc-4d0e-af79-be9ca91e8058",
-      "company": "Gas South",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "Atlanta, Georgia",
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/gassouth/jobs/8247622",
-      "url": "https://trueinterview.io/jobs/gas-south-software-engineering-intern-7ab58b065bcc",
-      "postedAt": "2026-10-01T20:30:28.000Z",
-      "updatedAt": "2026-10-01T20:30:28.000Z"
-    },
-    {
       "id": "8d1df299-ac06-4992-a0b9-e767ea283a13",
       "company": "Veeam Software",
       "title": "Competitive Intelligence AI Engineering Intern - Summer 2027",
@@ -119495,32 +119598,6 @@
       "url": "https://trueinterview.io/jobs/dandy-summer-2027-internship-phd-research-intern-d128b8e7c50f",
       "postedAt": "2026-09-30T16:49:54.000Z",
       "updatedAt": "2026-09-30T16:49:54.000Z"
-    },
-    {
-      "id": "8eea2850-3447-4f39-80b0-b0db9f482f52",
-      "company": "Oliver Agency",
-      "title": "Communication Design Internship",
-      "locations": [
-        "Durban, South Africa",
-        "Pipeline"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/oliver/jobs/8239898",
-      "url": "https://trueinterview.io/jobs/oliver-agency-communication-design-internship-8eea28503447",
-      "postedAt": "2026-09-30T16:07:24.000Z",
-      "updatedAt": "2026-09-30T16:07:24.000Z"
     }
   ]
 }
