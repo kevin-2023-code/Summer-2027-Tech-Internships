@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-29T06:15:13.164Z",
-  "count": 4600,
+  "listingsChangedAt": "2026-11-29T07:10:06.653Z",
+  "count": 4592,
   "listings": [
     {
       "id": "faf72290-9616-4f9e-8fe8-909420734d2f",
@@ -70839,6 +70839,31 @@
       "updatedAt": "2026-11-02T10:16:00.000Z"
     },
     {
+      "id": "505f862b-93b0-4387-b6a7-1d232900bf64",
+      "company": "NielsenIQ",
+      "title": "NIQ Early Career Program: Data and Client Operations Intern (English and German)",
+      "locations": [
+        "Warszawa, Poland"
+      ],
+      "cities": [],
+      "countries": [
+        "Poland"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.smartrecruiters.com/NielsenIQ/744000159096313-niq-early-career-program-data-and-client-operations-intern-spanish-and-english-",
+      "url": "https://trueinterview.io/jobs/nielseniq-niq-early-career-program-data-and-client-operations-505f862b93b0",
+      "postedAt": "2026-11-02T10:11:47.000Z",
+      "updatedAt": "2026-11-02T10:13:57.000Z"
+    },
+    {
       "id": "08c6ac07-f1ea-4887-9d33-e19518a4e87b",
       "company": "Amway",
       "title": "Software Engineer Intern – MyBiz, Summer 2027 (REQ#43551)",
@@ -70862,6 +70887,33 @@
       "url": "https://trueinterview.io/jobs/amway-software-engineer-intern-mybiz-summer-2027-req-43551-08c6ac07f1ea",
       "postedAt": "2026-11-02T09:15:15.000Z",
       "updatedAt": "2026-11-02T09:15:15.000Z"
+    },
+    {
+      "id": "6ba404b9-6c0c-4ccc-b03e-d95f45e9c953",
+      "company": "JawBuddy",
+      "title": "Quality & Data Intern (m/f/d) – Mandatory Internship / Prácticas",
+      "locations": [
+        "Berlin, Deutschland"
+      ],
+      "cities": [
+        "Berlin"
+      ],
+      "countries": [
+        "Germany"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://join.com/companies/jawbuddycom/16901459-quality-and-data-intern-m-f-d-mandatory-internship-practicas?pid=a13795120131dbe48464",
+      "url": "https://trueinterview.io/jobs/jawbuddy-quality-and-data-intern-m-f-d-mandatory-internship-6ba404b96c0c",
+      "postedAt": "2026-11-02T08:14:23.000Z",
+      "updatedAt": "2026-11-02T08:14:23.000Z"
     },
     {
       "id": "8fd04c6a-d4e9-4650-aa2a-d4658e51d3b7",
@@ -75651,59 +75703,6 @@
       "updatedAt": "2026-10-31T00:41:00.000Z"
     },
     {
-      "id": "6ff68957-c336-4405-8f23-015a1977747f",
-      "company": "Nintendo",
-      "title": "Intern - Software Engineer, Performance Tools (NTD)",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.nintendo.com/?gh_jid=4473568009",
-      "url": "https://trueinterview.io/jobs/nintendo-intern-software-engineer-performance-tools-ntd-6ff68957c336",
-      "postedAt": "2026-10-31T00:41:00.000Z",
-      "updatedAt": "2026-10-31T00:41:00.000Z"
-    },
-    {
-      "id": "b4006aad-eddf-4f60-8d7f-0474694941c5",
-      "company": "Firework",
-      "title": "Data Engineer Intern",
-      "locations": [
-        "San Mateo, California, United States",
-        "San Mateo, California"
-      ],
-      "cities": [
-        "San Mateo, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.lever.co/fireworkhq/36722fbd-2705-4beb-83aa-1884068eaa09",
-      "url": "https://trueinterview.io/jobs/firework-data-engineer-intern-b4006aadeddf",
-      "postedAt": "2026-10-31T00:00:00.000Z",
-      "updatedAt": "2026-10-31T00:08:05.000Z"
-    },
-    {
       "id": "f8e61fe8-f380-477e-b559-652e442834ae",
       "company": "Farmers Mutual Hail Insurance",
       "title": "Software Developer Intern",
@@ -80404,59 +80403,6 @@
       "updatedAt": "2026-10-30T01:18:00.000Z"
     },
     {
-      "id": "e796c040-4bcc-43ca-bb41-b7f13706823a",
-      "company": "Samsung Semiconductor",
-      "title": "Intern, Systems Software Engineering",
-      "locations": [
-        "San Jose, California, United States",
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8046887003",
-      "url": "https://trueinterview.io/jobs/samsung-semiconductor-intern-systems-software-engineering-e796c0404bcc",
-      "postedAt": "2026-10-29T22:04:55.000Z",
-      "updatedAt": "2026-10-30T01:18:00.000Z"
-    },
-    {
-      "id": "77dccc9e-6f03-492c-ad96-46f6981326bf",
-      "company": "Sargento",
-      "title": "IT Network Administrator Intern",
-      "locations": [
-        "Plymouth, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484804123/",
-      "url": "https://trueinterview.io/jobs/sargento-it-network-administrator-intern-77dccc9e6f03",
-      "postedAt": "2026-10-30T01:18:00.000Z",
-      "updatedAt": "2026-10-30T01:18:00.000Z"
-    },
-    {
       "id": "fa79cd88-00b7-4f11-af11-d0aab1c82edf",
       "company": "ASML",
       "title": "Co-Op - Optical Engineer (Internship)",
@@ -81503,6 +81449,32 @@
       "applyUrl": "https://www.linkedin.com/jobs/view/4485268314/",
       "url": "https://trueinterview.io/jobs/e2-consulting-engineers-lp-substation-design-engineer-intern-part-cf286d4b87e8",
       "postedAt": "2026-10-30T00:16:00.000Z",
+      "updatedAt": "2026-10-30T00:16:00.000Z"
+    },
+    {
+      "id": "cd1f40bd-f8b9-4e37-8ed5-de9a6f3bb6da",
+      "company": "Nintendo",
+      "title": "Intern - Software Engineer, Connectivity (NTD)",
+      "locations": [
+        "Redmond, Washington, United States",
+        "Redmond, WA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://careers.nintendo.com/?gh_jid=4472147009",
+      "url": "https://trueinterview.io/jobs/nintendo-intern-software-engineer-connectivity-ntd-cd1f40bdf8b9",
+      "postedAt": "2026-10-29T18:20:04.000Z",
       "updatedAt": "2026-10-30T00:16:00.000Z"
     },
     {
@@ -94245,56 +94217,6 @@
       "updatedAt": "2026-10-28T19:00:00.000Z"
     },
     {
-      "id": "e8c3d0d9-62a8-4a5c-827e-4326866bdc80",
-      "company": "DMA - DuCharme, McMillen & Associates, Inc.",
-      "title": "Cybersecurity Intern - Summer 2027",
-      "locations": [
-        "Fort Wayne, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4476509041/",
-      "url": "https://trueinterview.io/jobs/dma-ducharme-mcmillen-and-associates-inc-cybersecurity-intern-e8c3d0d962a8",
-      "postedAt": "2026-10-28T18:58:00.000Z",
-      "updatedAt": "2026-10-28T18:58:00.000Z"
-    },
-    {
-      "id": "f3cbe47d-7fbc-4cde-b272-7a2dcac482fc",
-      "company": "Blue Ventis",
-      "title": "Mechanical Engineering Intern",
-      "locations": [
-        "Louisville, KY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482542742/",
-      "url": "https://trueinterview.io/jobs/blue-ventis-mechanical-engineering-intern-f3cbe47d7fbc",
-      "postedAt": "2026-10-28T18:56:00.000Z",
-      "updatedAt": "2026-10-28T18:56:00.000Z"
-    },
-    {
       "id": "50cce388-0498-4a61-9cb3-bde5a53d2a86",
       "company": "Avient Corporation",
       "title": "Engineering Co-Op 2027",
@@ -101808,31 +101730,6 @@
       "updatedAt": "2026-10-28T00:00:00.000Z"
     },
     {
-      "id": "700819f7-b0a0-4d9d-9039-c42dc7fdfee4",
-      "company": "filevine",
-      "title": "Security Specialist, Intern",
-      "locations": [
-        "Salt Lake City, Utah"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.lever.co/filevine/47d66dab-ae72-4256-90d3-8d9e82904370/apply",
-      "url": "https://trueinterview.io/jobs/filevine-security-specialist-intern-700819f7b0a0",
-      "postedAt": "2026-10-28T00:00:00.000Z",
-      "updatedAt": "2026-10-28T00:00:00.000Z"
-    },
-    {
       "id": "e1f810dd-d405-4368-a429-2c6886cedbf7",
       "company": "Google",
       "title": "Data Science PhD Intern, 2027",
@@ -102045,33 +101942,6 @@
       "source": "1point3acres",
       "applyUrl": "https://jobs.ashbyhq.com/mercor/049bd532-6fb7-4ae6-85a1-788dd31a14ca/application",
       "url": "https://trueinterview.io/jobs/mercor-research-engineer-intern-environments-data-and-post-training-e1d601d00c04",
-      "postedAt": "2026-10-28T00:00:00.000Z",
-      "updatedAt": "2026-10-28T00:00:00.000Z"
-    },
-    {
-      "id": "75797fc5-c95a-4b74-85aa-5b0749b61674",
-      "company": "mercor",
-      "title": "Research Engineer, Intern – Benchmarking",
-      "locations": [
-        "San Francisco"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "senior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.ashbyhq.com/mercor/2b1a4fd9-300d-4ae9-b5c8-eacba99bf4ae/application",
-      "url": "https://trueinterview.io/jobs/mercor-research-engineer-intern-benchmarking-75797fc5c95a",
       "postedAt": "2026-10-28T00:00:00.000Z",
       "updatedAt": "2026-10-28T00:00:00.000Z"
     },
@@ -115207,31 +115077,6 @@
       "updatedAt": "2026-10-07T08:15:33.000Z"
     },
     {
-      "id": "54d5ad3c-3c2e-46db-ab87-1c920e445c8b",
-      "company": "Amazon",
-      "title": "System Engineer internship 2027 (6 months), ESC Managed Operations",
-      "locations": [
-        "DE, BE, Berlin"
-      ],
-      "cities": [],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Site Reliability Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10571716/system-engineer-internship-2027-6-months-esc-managed-operations",
-      "url": "https://trueinterview.io/jobs/amazon-system-engineer-internship-2027-6-months-esc-managed-54d5ad3c3c2e",
-      "postedAt": "2026-10-07T07:00:00.000Z",
-      "updatedAt": "2026-10-07T07:00:00.000Z"
-    },
-    {
       "id": "e7872cbc-53bb-45c9-8bca-67f5b2785da8",
       "company": "Sigmacomputing",
       "title": "AI/ML PhD Intern (Summer 2027)",
@@ -115600,31 +115445,6 @@
       "url": "https://trueinterview.io/jobs/faire-applied-ai-ml-scientist-intern-winter-2027-4d4836a2901b",
       "postedAt": "2026-10-06T20:16:58.000Z",
       "updatedAt": "2026-10-06T20:16:58.000Z"
-    },
-    {
-      "id": "57d36234-5bee-443a-b374-f6337fb4a78a",
-      "company": "JPMorgan Chase",
-      "title": "2027 Consumer & Community Banking - Risk Modeling Associate Program - Summer Internship",
-      "locations": [
-        "Wilmington, DE, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210796061",
-      "url": "https://trueinterview.io/jobs/jpmorgan-chase-2027-consumer-and-community-banking-risk-modeling-57d362345bee",
-      "postedAt": "2026-10-06T20:01:23.000Z",
-      "updatedAt": "2026-10-06T20:01:23.000Z"
     },
     {
       "id": "79967dd1-df30-444a-8a07-fe753ec454ff",
@@ -116819,31 +116639,6 @@
       "url": "https://trueinterview.io/jobs/tensorwave-software-engineering-intern-ec0227f58ba4",
       "postedAt": "2026-10-05T16:36:31.000Z",
       "updatedAt": "2026-10-05T16:36:31.000Z"
-    },
-    {
-      "id": "f1145d27-378f-4b8f-bfcf-0e90a1523276",
-      "company": "Aumovio",
-      "title": "Odometry Algorithm Developer Intern",
-      "locations": [
-        "Budapest, Hungary"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/Aumovio/744000153538319-odometry-algorithm-developer-intern",
-      "url": "https://trueinterview.io/jobs/aumovio-odometry-algorithm-developer-intern-f1145d27378f",
-      "postedAt": "2026-10-05T15:02:26.000Z",
-      "updatedAt": "2026-10-05T15:02:26.000Z"
     },
     {
       "id": "234dda4b-4e7e-4dc3-931b-b8d7cf4d1e01",
