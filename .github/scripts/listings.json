@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-29T02:13:35.375Z",
-  "count": 4595,
+  "listingsChangedAt": "2026-11-29T03:11:23.646Z",
+  "count": 4593,
   "listings": [
     {
       "id": "73c171af-cda9-4522-a9cd-c5a7d223edf5",
@@ -69384,33 +69384,6 @@
       "updatedAt": "2026-11-02T18:17:36.000Z"
     },
     {
-      "id": "89600b69-4671-4f9a-9788-ff748bbca786",
-      "company": "Applied Materials",
-      "title": "Internship Program Manager - B4",
-      "locations": [
-        "Santa Clara, CA"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4480063470/",
-      "url": "https://trueinterview.io/jobs/applied-materials-internship-program-manager-b4-89600b694671",
-      "postedAt": "2026-11-02T06:55:00.000Z",
-      "updatedAt": "2026-11-02T17:45:00.000Z"
-    },
-    {
       "id": "72ee7a07-9e41-4152-8f24-d09f5733409e",
       "company": "Intuitive",
       "title": "Data Science Intern",
@@ -69489,6 +69462,32 @@
       "updatedAt": "2026-11-02T17:28:01.000Z"
     },
     {
+      "id": "a20e5ecc-5cc7-4066-8505-69065f21c264",
+      "company": "SAP IT Business Systeme",
+      "title": "SAP iXp Intern - Data Analytics",
+      "locations": [
+        "Newtown Township, Pennsylvania, United States",
+        "Newtown Square, Pennsylvania, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000159206645-sap-ixp-intern-data-analytics",
+      "url": "https://trueinterview.io/jobs/sap-it-business-systeme-sap-ixp-intern-data-analytics-a20e5ecc5cc7",
+      "postedAt": "2026-11-02T17:19:41.000Z",
+      "updatedAt": "2026-11-02T17:19:41.000Z"
+    },
+    {
       "id": "81429d5f-3b88-405a-a748-785bbcb8fbde",
       "company": "IBM",
       "title": "Confluent - Technical Program Manager - Intern Conversion",
@@ -69505,8 +69504,8 @@
       "category": "Product & Design",
       "family": "Product & Design",
       "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
+      "seniority": "senior",
+      "level": "experienced",
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
@@ -69558,7 +69557,7 @@
       "category": "Software",
       "family": "Software",
       "role": "Software Engineer",
-      "seniority": "intern",
+      "seniority": "new-grad",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -69566,6 +69565,31 @@
       "applyUrl": "https://www.linkedin.com/jobs/view/4484374568/",
       "url": "https://trueinterview.io/jobs/ibm-confluent-software-developer-intern-conversion-27ecf3938619",
       "postedAt": "2026-11-02T17:03:00.000Z",
+      "updatedAt": "2026-11-02T17:04:00.000Z"
+    },
+    {
+      "id": "09e55cd1-d8e1-4645-a79f-aab8a1f7b325",
+      "company": "JMP",
+      "title": "JMP 2027 Summer Internship; DevOps R&D",
+      "locations": [
+        "Cary, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4486411356/",
+      "url": "https://trueinterview.io/jobs/jmp-2027-summer-internship-devops-r-and-d-09e55cd1d8e1",
+      "postedAt": "2026-11-02T17:04:00.000Z",
       "updatedAt": "2026-11-02T17:04:00.000Z"
     },
     {
@@ -69608,9 +69632,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
+      "category": "Quantitative Finance",
+      "family": "Quantitative Finance",
+      "role": "Quantitative Researcher",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -69637,8 +69661,8 @@
       "category": "Data & AI",
       "family": "Data & AI",
       "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
+      "seniority": "senior",
+      "level": "experienced",
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
@@ -69697,6 +69721,29 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4469331975/",
       "url": "https://trueinterview.io/jobs/citadel-quantitative-researcher-post-doctoral-intern-us-d43ac80b6f51",
+      "postedAt": "2026-11-02T16:57:00.000Z",
+      "updatedAt": "2026-11-02T16:57:00.000Z"
+    },
+    {
+      "id": "5f517c29-b874-47da-8590-a0575045f959",
+      "company": "JM&A Group",
+      "title": "AI Intern",
+      "locations": [
+        "Miami-Fort Lauderdale Area"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4486404197/",
+      "url": "https://trueinterview.io/jobs/jm-and-a-group-ai-intern-5f517c29b874",
       "postedAt": "2026-11-02T16:57:00.000Z",
       "updatedAt": "2026-11-02T16:57:00.000Z"
     },
@@ -69765,7 +69812,7 @@
       "remote": "onsite",
       "category": "Quantitative Finance",
       "family": "Quantitative Finance",
-      "role": "Quantitative Developer",
+      "role": "Quantitative Researcher",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -69842,7 +69889,7 @@
       ],
       "remote": "onsite",
       "category": "Data & AI",
-      "family": "Data & AI",
+      "family": "Software",
       "role": "Machine Learning Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -69867,9 +69914,9 @@
         "Poland"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "DevOps Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -116462,33 +116509,6 @@
       "updatedAt": "2026-10-05T19:59:14.000Z"
     },
     {
-      "id": "45f2420a-0118-4673-9b97-bfb0fb56eb74",
-      "company": "Woolpert",
-      "title": "Water Resource Internship (Summer 2027)",
-      "locations": [
-        "Columbia, SC",
-        "Greenville, SC",
-        "Greenville, SC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/woolpert/jobs/4426091009",
-      "url": "https://trueinterview.io/jobs/woolpert-water-resource-internship-summer-2027-45f2420a0118",
-      "postedAt": "2026-10-05T19:44:56.000Z",
-      "updatedAt": "2026-10-05T19:44:56.000Z"
-    },
-    {
       "id": "92eb7c7a-d5e6-4745-a463-efc581891b28",
       "company": "Freeform",
       "title": "Additive Engineering Intern (Spring 2027)",
@@ -116566,31 +116586,6 @@
       "url": "https://trueinterview.io/jobs/tensorwave-developer-community-engagement-intern-a1ea5278d2ab",
       "postedAt": "2026-10-05T16:40:25.000Z",
       "updatedAt": "2026-10-05T16:40:25.000Z"
-    },
-    {
-      "id": "4362df05-75d3-4217-8e58-0b94957f1286",
-      "company": "Tensorwave",
-      "title": "IT Service Desk Intern",
-      "locations": [
-        "Las Vegas, Nevada"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.ashbyhq.com/tensorwave/b98359ff-2f74-4e48-a57a-81bb5f5ef7f5/application",
-      "url": "https://trueinterview.io/jobs/tensorwave-it-service-desk-intern-4362df0575d3",
-      "postedAt": "2026-10-05T16:37:49.000Z",
-      "updatedAt": "2026-10-05T16:37:49.000Z"
     },
     {
       "id": "ec0227f5-8ba4-4abb-814d-96597d6340b3",
@@ -117945,34 +117940,6 @@
       "updatedAt": "2026-10-01T20:30:28.000Z"
     },
     {
-      "id": "46d61e52-b5e6-4f00-8fdf-49c5276cf566",
-      "company": "Gas South",
-      "title": "IT ServiceDesk Summer Internship",
-      "locations": [
-        "Atlanta, GA",
-        "Hybrid (Remote/Office)"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/gassouth/jobs/8247629",
-      "url": "https://trueinterview.io/jobs/gas-south-it-servicedesk-summer-internship-46d61e52b5e6",
-      "postedAt": "2026-10-01T20:27:51.000Z",
-      "updatedAt": "2026-10-01T20:27:51.000Z"
-    },
-    {
       "id": "52213e72-7b88-4716-a920-7a1d80a597bf",
       "company": "Coveo",
       "title": "Corporate Business Intelligence Intern, Winter 2027",
@@ -118941,31 +118908,6 @@
       "url": "https://trueinterview.io/jobs/ford-motor-company-product-development-engineer-intern-8c00d98df516",
       "postedAt": "2026-09-30T18:37:10.000Z",
       "updatedAt": "2026-09-30T18:37:10.000Z"
-    },
-    {
-      "id": "469d60f1-dac7-4d95-b5bf-0b92aa5b6329",
-      "company": "Helion",
-      "title": "Mechanical Engineering Summer 2027 Intern",
-      "locations": [
-        "Everett, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.ashbyhq.com/helion/b73602bd-b644-4a46-9188-fded4b2db606/application",
-      "url": "https://trueinterview.io/jobs/helion-mechanical-engineering-summer-2027-intern-469d60f1dac7",
-      "postedAt": "2026-09-30T17:51:31.000Z",
-      "updatedAt": "2026-09-30T17:51:31.000Z"
     },
     {
       "id": "d128b8e7-c50f-4ce5-b3e1-fa574d16d4b0",
