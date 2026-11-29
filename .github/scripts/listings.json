@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-29T17:08:23.946Z",
-  "count": 4618,
+  "listingsChangedAt": "2026-11-29T18:11:13.254Z",
+  "count": 4622,
   "listings": [
     {
       "id": "e3fef9b5-d9d0-4150-a034-1391095155c6",
@@ -48680,31 +48680,6 @@
       "updatedAt": "2026-11-08T02:52:00.000Z"
     },
     {
-      "id": "9d45fff3-4af1-4eba-9103-6c982d95ae22",
-      "company": "Future Mode",
-      "title": "Data Analyst Intern",
-      "locations": [
-        "Waller, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486658818/",
-      "url": "https://trueinterview.io/jobs/future-mode-data-analyst-intern-9d45fff34af1",
-      "postedAt": "2026-11-08T01:16:00.000Z",
-      "updatedAt": "2026-11-08T01:16:00.000Z"
-    },
-    {
       "id": "f60ca086-79fa-4435-ba08-89896feabdca",
       "company": "Spira AI",
       "title": "AI Design Intern",
@@ -73880,7 +73855,7 @@
       ],
       "remote": "onsite",
       "category": "Data & AI",
-      "family": "Data & AI",
+      "family": "Software",
       "role": "AI Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -73920,6 +73895,54 @@
       "updatedAt": "2026-11-01T05:00:00.000Z"
     },
     {
+      "id": "e80f52c8-bfdd-43d0-ada3-838025d7ace4",
+      "company": "European Space Agency",
+      "title": "Intern in the Human Exploration Science Office - Human Research Project Management",
+      "locations": [
+        "Noordwijk, Netherlands"
+      ],
+      "cities": [],
+      "countries": [
+        "Netherlands"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Human-Exploration-Science-Office-Human-Research-Project-Management/1452990933/",
+      "url": "https://trueinterview.io/jobs/european-space-agency-intern-in-the-human-exploration-science-e80f52c8bfdd",
+      "postedAt": "2026-11-01T05:00:00.000Z",
+      "updatedAt": "2026-11-01T05:00:00.000Z"
+    },
+    {
+      "id": "e3015ec0-6b3d-4be2-9425-2217827dd33d",
+      "company": "European Space Agency",
+      "title": "Intern in the Mission Operations Department - ExoMars Time Correlation Evolution Data Analysis",
+      "locations": [
+        "Darmstadt, Deutschland"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Mission-Operations-Department-ExoMars-Time-Correlation-Evolution-Data-Analysis/1452806733/",
+      "url": "https://trueinterview.io/jobs/european-space-agency-intern-in-the-mission-operations-department-e3015ec06b3d",
+      "postedAt": "2026-11-01T05:00:00.000Z",
+      "updatedAt": "2026-11-01T05:00:00.000Z"
+    },
+    {
       "id": "c231248d-92f5-419a-893c-341752aeda98",
       "company": "European Space Agency",
       "title": "Intern in the Science Operations Department-AI Automation of Product Assurance & Quality Engineering",
@@ -73932,7 +73955,7 @@
       ],
       "remote": "onsite",
       "category": "Data & AI",
-      "family": "Data & AI",
+      "family": "Software",
       "role": "AI Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -73941,6 +73964,81 @@
       "source": "indeed",
       "applyUrl": "https://jobs.esa.int/job/Villanueva-de-la-Ca%C3%B1ada-Intern-in-the-Science-Operations-Department-AI-Automation-of-Product-Assurance-&-Quality-Engineering/1452874133/",
       "url": "https://trueinterview.io/jobs/european-space-agency-intern-in-the-science-operations-department-c231248d92f5",
+      "postedAt": "2026-11-01T05:00:00.000Z",
+      "updatedAt": "2026-11-01T05:00:00.000Z"
+    },
+    {
+      "id": "9cdd8049-97b6-411a-bcc4-8e39563658c9",
+      "company": "European Space Agency",
+      "title": "Intern in the XR Lab",
+      "locations": [
+        "Wahn, Deutschland"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.esa.int/job/Porz-Wahn-Intern-in-the-XR-Lab/1452996933/",
+      "url": "https://trueinterview.io/jobs/european-space-agency-intern-in-the-xr-lab-9cdd804997b6",
+      "postedAt": "2026-11-01T05:00:00.000Z",
+      "updatedAt": "2026-11-01T05:00:00.000Z"
+    },
+    {
+      "id": "9babd20f-37fe-4313-936c-cd3c9c1949f8",
+      "company": "Federal Reserve Bank of Minneapolis",
+      "title": "Undergraduate Intern – Technology Focus",
+      "locations": [
+        "Minneapolis, MN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://rb.wd5.myworkdayjobs.com/en-US/FRS/job/Minneapolis-MN/Undergraduate-Intern---Technology-Focus_R-0000033975-1",
+      "url": "https://trueinterview.io/jobs/federal-reserve-bank-of-minneapolis-undergraduate-intern-technology-9babd20f37fe",
+      "postedAt": "2026-11-01T05:00:00.000Z",
+      "updatedAt": "2026-11-01T05:00:00.000Z"
+    },
+    {
+      "id": "8d495a08-72ba-409c-bf9b-b7c187e8d75a",
+      "company": "HP",
+      "title": "College Intern - Data Analytics in Supply Chain",
+      "locations": [
+        "Singapore, Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Singapore-South-West-Singapore/College-Intern---Data-Analytics-in-Supply-Chain_UNI4031-1",
+      "url": "https://trueinterview.io/jobs/hp-college-intern-data-analytics-in-supply-chain-8d495a0872ba",
       "postedAt": "2026-11-01T05:00:00.000Z",
       "updatedAt": "2026-11-01T05:00:00.000Z"
     },
@@ -73968,6 +74066,31 @@
       "source": "indeed",
       "applyUrl": "https://hp.wd5.myworkdayjobs.com/en-US/ExternalCareerSite/job/Singapore-South-West-Singapore/College-Intern---Process-and-Digitalization_UNI4589-1",
       "url": "https://trueinterview.io/jobs/hp-college-intern-process-and-digitalization-1456fab52148",
+      "postedAt": "2026-11-01T05:00:00.000Z",
+      "updatedAt": "2026-11-01T05:00:00.000Z"
+    },
+    {
+      "id": "75d8b582-b07e-4c36-9b6b-457a8500ad13",
+      "company": "Lord Abbett.com",
+      "title": "Technology Associate, Internship - Summer 2027",
+      "locations": [
+        "Jersey City, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers-lordabbett.icims.com/jobs/2392/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/lord-abbett-com-technology-associate-internship-summer-2027-75d8b582b07e",
       "postedAt": "2026-11-01T05:00:00.000Z",
       "updatedAt": "2026-11-01T05:00:00.000Z"
     },
@@ -115506,33 +115629,6 @@
       "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-wireless-networking-intern-5798fd448b76",
       "postedAt": "2026-10-08T00:00:00.000Z",
       "updatedAt": "2026-10-08T00:00:00.000Z"
-    },
-    {
-      "id": "8289679a-7200-450e-83d7-adbd5eb79a71",
-      "company": "K2 Space",
-      "title": "Mission Operations Engineering Intern – Summer 2027",
-      "locations": [
-        "Los Angeles"
-      ],
-      "cities": [
-        "Los Angeles, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/k2spacecorporation/jobs/5447292008",
-      "url": "https://trueinterview.io/jobs/k2-space-mission-operations-engineering-intern-summer-2027-8289679a7200",
-      "postedAt": "2026-10-07T23:09:59.000Z",
-      "updatedAt": "2026-10-07T23:09:59.000Z"
     },
     {
       "id": "f2aedf30-5332-45fb-bcb7-cfdb3148a576",
