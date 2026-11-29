@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-29T04:11:22.586Z",
-  "count": 4594,
+  "listingsChangedAt": "2026-11-29T05:09:50.382Z",
+  "count": 4595,
   "listings": [
     {
       "id": "73c171af-cda9-4522-a9cd-c5a7d223edf5",
@@ -37826,31 +37826,6 @@
       "updatedAt": "2026-11-12T04:15:00.000Z"
     },
     {
-      "id": "459e891a-6b44-4f83-a9ac-ecb7a8ff12d3",
-      "company": "TaskVerse",
-      "title": "BackEnd Developer Intern",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490023125/",
-      "url": "https://trueinterview.io/jobs/taskverse-backend-developer-intern-459e891a6b44",
-      "postedAt": "2026-11-11T22:37:00.000Z",
-      "updatedAt": "2026-11-12T04:12:00.000Z"
-    },
-    {
       "id": "6e8c198b-85bd-420a-998f-e67c54b3704c",
       "company": "Shive-Hattery",
       "title": "Internship - Software Development",
@@ -70187,6 +70162,33 @@
       "updatedAt": "2026-11-02T15:00:39.000Z"
     },
     {
+      "id": "9ed85ee0-9a5a-4d30-8d40-4c8da961ff03",
+      "company": "SAP IT Business Systeme",
+      "title": "SAP Concur iXp Intern - Data Strategy",
+      "locations": [
+        "Bellevue, Washington, United States"
+      ],
+      "cities": [
+        "Bellevue, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000159154348-sap-concur-ixp-intern-data-strategy",
+      "url": "https://trueinterview.io/jobs/sap-it-business-systeme-sap-concur-ixp-intern-data-strategy-9ed85ee09a5a",
+      "postedAt": "2026-11-02T14:20:06.000Z",
+      "updatedAt": "2026-11-02T14:20:06.000Z"
+    },
+    {
       "id": "fa29ba41-2c31-4e7d-8f9d-0f68a3e116f3",
       "company": "Re:build Manufacturing",
       "title": "Summer Intern Mechanical Engineer",
@@ -70198,9 +70200,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Hardware & Engineering",
       "family": "Hardware & Engineering",
-      "role": "Other",
+      "role": "Hardware Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -70210,6 +70212,58 @@
       "url": "https://trueinterview.io/jobs/re-build-manufacturing-summer-intern-mechanical-engineer-fa29ba412c31",
       "postedAt": "2026-11-02T13:54:42.000Z",
       "updatedAt": "2026-11-02T13:54:42.000Z"
+    },
+    {
+      "id": "98200126-8e47-4663-bd69-6824cb9d6088",
+      "company": "AXA",
+      "title": "Summer 2027 - Operations Metrics and Reporting Intern",
+      "locations": [
+        "Scottsdale, Arizona, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://careers.axa.com/careers-home/jobs/25497",
+      "url": "https://trueinterview.io/jobs/axa-summer-2027-operations-metrics-and-reporting-intern-982001268e47",
+      "postedAt": "2026-11-02T13:49:00.000Z",
+      "updatedAt": "2026-11-02T13:49:00.000Z"
+    },
+    {
+      "id": "d4bc225b-db68-4017-83b1-26dfddd898a7",
+      "company": "Qube Research & Technologies",
+      "title": "2027 - Internship, Business Data Analytics",
+      "locations": [
+        "London"
+      ],
+      "cities": [
+        "London"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002",
+      "url": "https://trueinterview.io/jobs/qube-research-and-technologies-2027-internship-business-data-d4bc225bdb68",
+      "postedAt": "2026-11-02T13:39:14.000Z",
+      "updatedAt": "2026-11-02T13:39:14.000Z"
     },
     {
       "id": "1bb5fc2a-38fa-4fcf-b033-84cc2c9aac19",
@@ -70226,7 +70280,7 @@
       "category": "Software",
       "family": "Software",
       "role": "Security Engineer",
-      "seniority": "new-grad",
+      "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -70275,9 +70329,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -111701,33 +111755,6 @@
       "source": "1point3acres",
       "applyUrl": "https://wing.com/careers/8872471002?gh_jid=8872471002",
       "url": "https://trueinterview.io/jobs/wing-data-infra-software-engineering-intern-summer-2027-be5d9a8ee78b",
-      "postedAt": "2026-10-14T00:00:00.000Z",
-      "updatedAt": "2026-10-14T00:00:00.000Z"
-    },
-    {
-      "id": "4eda8dcb-a5c6-4175-a18a-623dc60e4c7e",
-      "company": "wing",
-      "title": "Hardware Reliability Intern, Summer 2027",
-      "locations": [
-        "Palo Alto, California"
-      ],
-      "cities": [
-        "Palo Alto, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://wing.com/careers/8885631002?gh_jid=8885631002",
-      "url": "https://trueinterview.io/jobs/wing-hardware-reliability-intern-summer-2027-4eda8dcba5c6",
       "postedAt": "2026-10-14T00:00:00.000Z",
       "updatedAt": "2026-10-14T00:00:00.000Z"
     },
