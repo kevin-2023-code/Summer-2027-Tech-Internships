@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-28T23:08:31.548Z",
-  "count": 4603,
+  "listingsChangedAt": "2026-11-29T00:25:29.066Z",
+  "count": 4594,
   "listings": [
     {
       "id": "001d2ef0-95c1-42ad-b0c3-06abf53215c8",
@@ -68055,6 +68055,31 @@
       "updatedAt": "2026-11-03T00:00:00.000Z"
     },
     {
+      "id": "ff32d7f9-2c68-490c-8bb8-8c53295fb85a",
+      "company": "Itron, Inc.",
+      "title": "Intern - Data Analytics and Automation, Finance",
+      "locations": [
+        "Liberty Lake, Washington, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-Washington-Liberty-Lake/Intern---Data-Analytics-and-Automation--Finance_JR103020-1",
+      "url": "https://trueinterview.io/jobs/itron-inc-intern-data-analytics-and-automation-finance-ff32d7f92c68",
+      "postedAt": "2026-11-03T00:00:00.000Z",
+      "updatedAt": "2026-11-03T00:00:00.000Z"
+    },
+    {
       "id": "494709c8-8e00-4529-b0e8-ead85bc14d6e",
       "company": "JM&A Group",
       "title": "AI & Decision Science Intern",
@@ -68346,6 +68371,34 @@
       "updatedAt": "2026-11-02T23:44:00.000Z"
     },
     {
+      "id": "236056ba-dd45-4d26-badc-b8243a0af913",
+      "company": "Modern Technology Solutions, Inc. (MTSI)",
+      "title": "DevSecOps Intern or Co-Op (CI/CD Focus)",
+      "locations": [
+        "Dayton, OH",
+        "Alexandria, VA",
+        "Niceville, FL",
+        "Huntsville, AL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4485795336/",
+      "url": "https://trueinterview.io/jobs/modern-technology-solutions-inc-mtsi-devsecops-intern-or-co-op-ci-236056badd45",
+      "postedAt": "2026-11-02T23:40:00.000Z",
+      "updatedAt": "2026-11-02T23:40:00.000Z"
+    },
+    {
       "id": "a308f684-a8c5-4f78-851c-6d8aa9c2656c",
       "company": "Modern Technology Solutions, Inc. (MTSI)",
       "title": "Software Engineering Intern or Co-Op",
@@ -68357,9 +68410,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -68409,9 +68462,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -68462,9 +68515,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -68517,7 +68570,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "IT & Support",
       "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -68544,7 +68597,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "IT & Support",
       "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -68568,6 +68621,31 @@
         "United States"
       ],
       "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://valmont.wd1.myworkdayjobs.com/en-US/ValmontCareers/job/Valley-NE/Embedded-Systems-Engineering-Intern_R29223",
+      "url": "https://trueinterview.io/jobs/valmont-industries-inc-embedded-systems-engineering-intern-4977afa451ca",
+      "postedAt": "2026-11-02T23:28:00.000Z",
+      "updatedAt": "2026-11-02T23:28:00.000Z"
+    },
+    {
+      "id": "50b45411-3add-47ed-b191-f28e09f4ddf6",
+      "company": "Zebra Technologies",
+      "title": "2027 Summer Internship (US) - AI",
+      "locations": [
+        "Lincolnshire, IL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
       "category": "Other",
       "family": "Software",
       "role": "Other",
@@ -68576,8 +68654,8 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://valmont.wd1.myworkdayjobs.com/en-US/ValmontCareers/job/Valley-NE/Embedded-Systems-Engineering-Intern_R29223",
-      "url": "https://trueinterview.io/jobs/valmont-industries-inc-embedded-systems-engineering-intern-4977afa451ca",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4484603279/",
+      "url": "https://trueinterview.io/jobs/zebra-technologies-2027-summer-internship-us-ai-50b454113add",
       "postedAt": "2026-11-02T23:28:00.000Z",
       "updatedAt": "2026-11-02T23:28:00.000Z"
     },
@@ -68696,7 +68774,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "IT & Support",
       "role": "Security Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -116383,31 +116461,6 @@
       "updatedAt": "2026-10-05T16:37:49.000Z"
     },
     {
-      "id": "39690116-e578-4686-8e83-aeb0fdd82e82",
-      "company": "Tensorwave",
-      "title": "Security Engineer Intern",
-      "locations": [
-        "Las Vegas, Nevada"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.ashbyhq.com/tensorwave/8ec8b715-f9ad-48a7-869e-ed9d455119a5/application",
-      "url": "https://trueinterview.io/jobs/tensorwave-security-engineer-intern-39690116e578",
-      "postedAt": "2026-10-05T16:36:49.000Z",
-      "updatedAt": "2026-10-05T16:36:49.000Z"
-    },
-    {
       "id": "ec0227f5-8ba4-4abb-814d-96597d6340b3",
       "company": "Tensorwave",
       "title": "Software Engineering Intern",
@@ -117997,33 +118050,6 @@
       "updatedAt": "2026-10-01T16:30:00.000Z"
     },
     {
-      "id": "3aebdea2-1212-49be-a089-9a5f44c90c23",
-      "company": "Ubisoft",
-      "title": "Reporting Data Analyst Assistant – Internship (6-month) January 2027 (W/M/NB)",
-      "locations": [
-        "Paris, IDF, France"
-      ],
-      "cities": [
-        "Paris"
-      ],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.smartrecruiters.com/Ubisoft2/744000152982859-reporting-data-analyst-assistant-internship-6-month-january-2027-w-m-nb-?oga=true",
-      "url": "https://trueinterview.io/jobs/ubisoft-reporting-data-analyst-assistant-internship-6-month-january-3aebdea21212",
-      "postedAt": "2026-10-01T16:01:04.000Z",
-      "updatedAt": "2026-10-01T16:01:04.000Z"
-    },
-    {
       "id": "bd0250ed-c5c4-4780-9216-915bb84d1cc5",
       "company": "Fortune Brands Innovations",
       "title": "Product Manager Intern",
@@ -119013,265 +119039,6 @@
       "url": "https://trueinterview.io/jobs/muon-space-gnc-hardware-engineering-intern-summer-2027-e884cee89cbd",
       "postedAt": "2026-09-30T00:44:50.000Z",
       "updatedAt": "2026-09-30T00:44:50.000Z"
-    },
-    {
-      "id": "8a16510c-bd9b-4922-a72e-27c96b04c516",
-      "company": "Amazon",
-      "title": "2027 Applied Science Internship - United States - Master's Student Science Recruiting",
-      "locations": [
-        "Seattle, Washington, USA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10564586/2027-applied-science-internship-united-states-master-s-student-science-recruiting",
-      "url": "https://trueinterview.io/jobs/amazon-2027-applied-science-internship-united-states-master-s-8a16510cbd9b",
-      "postedAt": "2026-09-30T00:00:00.000Z",
-      "updatedAt": "2026-09-30T00:00:00.000Z"
-    },
-    {
-      "id": "09d3fd89-8543-415d-a17e-b0432e8e81ea",
-      "company": "Amazon",
-      "title": "2027 Applied Science Internship - United States, Undergrad Student Science Recruiting, Frontier AI & Robotics",
-      "locations": [
-        "San Francisco, California, USA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10564599/2027-applied-science-internship-united-states-undergrad-student-science-recruiting-frontier-ai-robotics",
-      "url": "https://trueinterview.io/jobs/amazon-2027-applied-science-internship-united-states-undergrad-09d3fd898543",
-      "postedAt": "2026-09-30T00:00:00.000Z",
-      "updatedAt": "2026-09-30T00:00:00.000Z"
-    },
-    {
-      "id": "de6796b4-a268-45d2-b7e1-8224d1dc663c",
-      "company": "Amazon",
-      "title": "Software Development Engineer Intern, AWS Database - 2027 (US)",
-      "locations": [
-        "Seattle, Washington, USA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10565667/software-development-engineer-intern-aws-database-2027-us",
-      "url": "https://trueinterview.io/jobs/amazon-software-development-engineer-intern-aws-database-2027-us-de6796b4a268",
-      "postedAt": "2026-09-30T00:00:00.000Z",
-      "updatedAt": "2026-09-30T00:00:00.000Z"
-    },
-    {
-      "id": "e94c8dff-3512-46bb-abdf-d4e4f75863ab",
-      "company": "Intel",
-      "title": "AI SOC Power Delivery Pathfinding PhD Intern",
-      "locations": [
-        "US, Oregon, Hillsboro, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/AI-SOC-Power-Delivery-Pathfinding-PhD-Intern_JR0287538",
-      "url": "https://trueinterview.io/jobs/intel-ai-soc-power-delivery-pathfinding-phd-intern-e94c8dff3512",
-      "postedAt": "2026-09-30T00:00:00.000Z",
-      "updatedAt": "2026-09-30T00:00:00.000Z"
-    },
-    {
-      "id": "fda4111d-c802-478a-9862-3e355e4ca648",
-      "company": "Keysight",
-      "title": "Custom Solutions Engineering Internship",
-      "locations": [
-        "Santa Clara, California, United States",
-        "San Diego, California, United States"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://jobs.keysight.com/external/jobs/54611?lang=en-us",
-      "url": "https://trueinterview.io/jobs/keysight-custom-solutions-engineering-internship-fda4111dc802",
-      "postedAt": "2026-09-30T00:00:00.000Z",
-      "updatedAt": "2026-09-30T00:00:00.000Z"
-    },
-    {
-      "id": "aa114280-053e-44b8-ba07-f23a3e4ade14",
-      "company": "Keysight",
-      "title": "R&D Electrical Engineering, Intern",
-      "locations": [
-        "Colorado Springs, Colorado, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://jobs.keysight.com/external/jobs/54664?lang=en-us",
-      "url": "https://trueinterview.io/jobs/keysight-r-and-d-electrical-engineering-intern-aa114280053e",
-      "postedAt": "2026-09-30T00:00:00.000Z",
-      "updatedAt": "2026-09-30T00:00:00.000Z"
-    },
-    {
-      "id": "d592a8c5-d409-4b15-9f72-709416054fb8",
-      "company": "Keysight",
-      "title": "RF IC Designer Intern",
-      "locations": [
-        "Santa Rosa, California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://jobs.keysight.com/external/jobs/54210?lang=en-us",
-      "url": "https://trueinterview.io/jobs/keysight-rf-ic-designer-intern-d592a8c5d409",
-      "postedAt": "2026-09-30T00:00:00.000Z",
-      "updatedAt": "2026-09-30T00:00:00.000Z"
-    },
-    {
-      "id": "1716f5a5-0a0b-4e5a-929b-bfe6a218e5fd",
-      "company": "KLA",
-      "title": "Mechatronics Engineering Internship",
-      "locations": [
-        "Milpitas, CA, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Mechatronics-Engineering-Internship_2641518-1",
-      "url": "https://trueinterview.io/jobs/kla-mechatronics-engineering-internship-1716f5a50a0b",
-      "postedAt": "2026-09-30T00:00:00.000Z",
-      "updatedAt": "2026-09-30T00:00:00.000Z"
-    },
-    {
-      "id": "5a3cc313-1c40-40db-878d-82b4d984d088",
-      "company": "KLA",
-      "title": "Mechatronics/Systems Engineering Internship",
-      "locations": [
-        "Milpitas, CA, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Mechatronics-Systems-Engineering-Internship_2641532-1",
-      "url": "https://trueinterview.io/jobs/kla-mechatronics-systems-engineering-internship-5a3cc3131c40",
-      "postedAt": "2026-09-30T00:00:00.000Z",
-      "updatedAt": "2026-09-30T00:00:00.000Z"
-    },
-    {
-      "id": "e7e7827e-c9d1-440b-a640-75774ad1263f",
-      "company": "KLA",
-      "title": "Optical Engineer Intern",
-      "locations": [
-        "Milpitas, CA, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://kla.wd1.myworkdayjobs.com/Search/job/Milpitas-CA/Optical-Engineer-Intern_2641712-1",
-      "url": "https://trueinterview.io/jobs/kla-optical-engineer-intern-e7e7827ec9d1",
-      "postedAt": "2026-09-30T00:00:00.000Z",
-      "updatedAt": "2026-09-30T00:00:00.000Z"
     }
   ]
 }
