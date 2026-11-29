@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-29T10:09:33.853Z",
-  "count": 4602,
+  "listingsChangedAt": "2026-11-29T11:09:00.666Z",
+  "count": 4603,
   "listings": [
     {
       "id": "e652c946-f6fa-4e6a-a55e-f95e1b831668",
@@ -71045,6 +71045,31 @@
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
     {
+      "id": "78ee118d-d9f8-432a-a03b-b861d8d81012",
+      "company": "BC Public Service",
+      "title": "PS INT PRO - Public Service Intern - Programming and Database",
+      "locations": [
+        "Victoria, Canada"
+      ],
+      "cities": [],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://bcpublicservice.hua.hrsmart.com/hr/ats/Posting/view/126647",
+      "url": "https://trueinterview.io/jobs/bc-public-service-ps-int-pro-public-service-intern-programming-78ee118dd9f8",
+      "postedAt": "2026-11-02T06:00:00.000Z",
+      "updatedAt": "2026-11-02T06:00:00.000Z"
+    },
+    {
       "id": "34464394-96cc-4022-8844-ed360bdb66eb",
       "company": "colortech inc",
       "title": "Quality Engineering Coop",
@@ -71198,27 +71223,30 @@
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
     {
-      "id": "70e29999-7900-4a90-884f-29253af8f04b",
-      "company": "Forvia",
-      "title": "HR Data Analyst intern",
+      "id": "8c0f73b2-ca69-484e-953e-407dd83099a4",
+      "company": "GE Aerospace",
+      "title": "Artificial Intelligence Intern",
       "locations": [
-        "Nanterre, France"
+        "Abu Dhabi, UAE",
+        "Remote"
       ],
-      "cities": [],
+      "cities": [
+        "Abu Dhabi"
+      ],
       "countries": [
-        "France"
+        "United Arab Emirates"
       ],
-      "remote": "onsite",
+      "remote": "remote",
       "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
+      "family": "Software",
+      "role": "Machine Learning Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
       "source": "indeed",
-      "applyUrl": "https://jobs.faurecia.com/careers/job/563087417782454",
-      "url": "https://trueinterview.io/jobs/forvia-hr-data-analyst-intern-70e299997900",
+      "applyUrl": "https://careers.geaerospace.com/global/en/job/R5042294/Artificial-Intelligence-Intern",
+      "url": "https://trueinterview.io/jobs/ge-aerospace-artificial-intelligence-intern-8c0f73b2ca69",
       "postedAt": "2026-11-02T06:00:00.000Z",
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
@@ -71287,7 +71315,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -71556,6 +71584,33 @@
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
     {
+      "id": "8d668ebf-2583-4b23-afdf-05b863ea74c3",
+      "company": "Singtel",
+      "title": "AI Product Enablement and Operations Intern",
+      "locations": [
+        "Singapore, Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://groupcareers.singtel.com/job/AI-Product-Enablement-and-Operations-Intern-Sing/1369793866/",
+      "url": "https://trueinterview.io/jobs/singtel-ai-product-enablement-and-operations-intern-8d668ebf2583",
+      "postedAt": "2026-11-02T06:00:00.000Z",
+      "updatedAt": "2026-11-02T06:00:00.000Z"
+    },
+    {
       "id": "2985cd32-75be-47f3-9da3-09b86a12cdd4",
       "company": "Singtel",
       "title": "AI Product Manager & Builder Intern",
@@ -71706,31 +71761,6 @@
       "source": "indeed",
       "applyUrl": "https://veoliauki.wd3.myworkdayjobs.com/VeoliaIrelandCareers/job/Blanchardstown/Energy-Engineer-Intern_JR33810",
       "url": "https://trueinterview.io/jobs/veolia-energy-engineer-intern-cf541c8b7b2e",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
-      "id": "7e90744a-3524-4746-a05d-643bc8ac6ae1",
-      "company": "Vertex Pharmaceuticals",
-      "title": "Data, Technology and Engineering Industrial Placement Student (12 months)",
-      "locations": [
-        "Paddington, United Kingdom"
-      ],
-      "cities": [],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://vrtx.wd501.myworkdayjobs.com/en-US/vertex_careers/job/Paddington-United-Kingdom/Data--Technology-and-Engineering-Industrial-Placement-Student--12-months-_REQ-30541",
-      "url": "https://trueinterview.io/jobs/vertex-pharmaceuticals-data-technology-and-engineering-industrial-7e90744a3524",
       "postedAt": "2026-11-02T06:00:00.000Z",
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
