@@ -5,7 +5,7 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-29T08:11:26.190Z",
+  "listingsChangedAt": "2026-11-29T09:10:25.655Z",
   "count": 4602,
   "listings": [
     {
@@ -70982,7 +70982,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -71031,9 +71031,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -71144,6 +71144,31 @@
       "source": "indeed",
       "applyUrl": "https://job-boards.greenhouse.io/enterpret/jobs/7723230003",
       "url": "https://trueinterview.io/jobs/enterpret-machine-learning-intern-03b656ea8f22",
+      "postedAt": "2026-11-02T06:00:00.000Z",
+      "updatedAt": "2026-11-02T06:00:00.000Z"
+    },
+    {
+      "id": "2be356dd-1e3c-4637-a04d-a22eaf6d18b3",
+      "company": "Envoy Air",
+      "title": "College Intern - Maintenance Programs",
+      "locations": [
+        "Irving, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://us-envoyair.icims.com/jobs/13091/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/envoy-air-college-intern-maintenance-programs-2be356dd1e3c",
       "postedAt": "2026-11-02T06:00:00.000Z",
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
@@ -71348,31 +71373,6 @@
       "source": "indeed",
       "applyUrl": "https://recrutement.natixis.com/en/job/internship-6-months-data-scientist-f-m",
       "url": "https://trueinterview.io/jobs/natixis-internship-6-months-data-scientist-f-m-194b37a87a7f",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
-      "id": "3ec22e11-b9ad-4260-a07f-ebade9ff6ac0",
-      "company": "Qualcomm",
-      "title": "FY27 Intern - Wireless R&D, Engineering Internship - 6 month, France",
-      "locations": [
-        "Lannion, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://app.eightfold.ai/careers/job/446721911135?domain=qualcomm.com",
-      "url": "https://trueinterview.io/jobs/qualcomm-fy27-intern-wireless-r-and-d-engineering-internship-6-3ec22e11b9ad",
       "postedAt": "2026-11-02T06:00:00.000Z",
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
