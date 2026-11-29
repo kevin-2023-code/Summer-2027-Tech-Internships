@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-29T03:11:23.646Z",
-  "count": 4593,
+  "listingsChangedAt": "2026-11-29T04:11:22.586Z",
+  "count": 4594,
   "listings": [
     {
       "id": "73c171af-cda9-4522-a9cd-c5a7d223edf5",
@@ -965,31 +965,6 @@
       "url": "https://trueinterview.io/jobs/pozzlepiece-inc-q-and-a-beta-tester-app-developer-intern-94b772ab302c",
       "postedAt": "2026-11-27T17:31:00.000Z",
       "updatedAt": "2026-11-27T17:31:00.000Z"
-    },
-    {
-      "id": "cc591242-2c56-4577-8ec7-64645bae9b05",
-      "company": "Propopia",
-      "title": "AI Engineer Intern",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4495818691/",
-      "url": "https://trueinterview.io/jobs/propopia-ai-engineer-intern-cc5912422c56",
-      "postedAt": "2026-11-27T16:58:00.000Z",
-      "updatedAt": "2026-11-27T16:58:00.000Z"
     },
     {
       "id": "edd2bbe7-f821-4592-be43-d8b29a86d0fb",
@@ -6441,33 +6416,6 @@
       "url": "https://trueinterview.io/jobs/aecom-civil-transportation-engineering-intern-co-op-81b1bbbfbc2d",
       "postedAt": "2026-11-24T20:50:44.000Z",
       "updatedAt": "2026-11-24T20:50:44.000Z"
-    },
-    {
-      "id": "9d866885-8b6e-4c1f-b96a-3cacb431ebba",
-      "company": "Apex",
-      "title": "Mechanical Ground Systems Engineering Internship (Summer 2027)",
-      "locations": [
-        "Los Angeles"
-      ],
-      "cities": [
-        "Los Angeles, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/apex-technology-inc/e34724bd-0db2-4433-9352-7ad49d37e627",
-      "url": "https://trueinterview.io/jobs/apex-mechanical-ground-systems-engineering-internship-summer-2027-9d8668858b6e",
-      "postedAt": "2026-11-24T20:43:58.000Z",
-      "updatedAt": "2026-11-24T20:43:58.000Z"
     },
     {
       "id": "86494fce-82d1-4d70-8768-75b91d66f3c1",
@@ -69943,7 +69891,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -69977,6 +69925,60 @@
       "url": "https://trueinterview.io/jobs/axelera-ai-hardware-lab-engineer-intern-81fb9d1de0ca",
       "postedAt": "2026-11-02T16:14:59.000Z",
       "updatedAt": "2026-11-02T16:14:59.000Z"
+    },
+    {
+      "id": "2bec1757-828c-4d19-8f27-d991038ea262",
+      "company": "Apple",
+      "title": "AI Research Intern - Foundation Models & Multimodal Intelligence",
+      "locations": [
+        "Zurich, Zurich, Switzerland",
+        "Zürich, Switzerland"
+      ],
+      "cities": [
+        "Zurich"
+      ],
+      "countries": [
+        "Switzerland"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://jobs.apple.com/en-us/details/200692868",
+      "url": "https://trueinterview.io/jobs/apple-ai-research-intern-foundation-models-and-multimodal-2bec1757828c",
+      "postedAt": "2026-11-02T10:50:03.000Z",
+      "updatedAt": "2026-11-02T16:13:00.000Z"
+    },
+    {
+      "id": "ad26344d-3bde-4083-ae7b-97d0d7f58693",
+      "company": "Trace3",
+      "title": "Workplace AI Intern",
+      "locations": [
+        "Grand Rapids, MI",
+        "Detroit, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://job-boards.greenhouse.io/trace3/jobs/8274799",
+      "url": "https://trueinterview.io/jobs/trace3-workplace-ai-intern-ad26344d3bde",
+      "postedAt": "2026-11-02T16:11:00.000Z",
+      "updatedAt": "2026-11-02T16:11:00.000Z"
     },
     {
       "id": "e688e2ba-9a3b-4657-be67-f3fb5d7a79f5",
@@ -70016,8 +70018,8 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -70045,7 +70047,7 @@
       "remote": "onsite",
       "category": "Data & AI",
       "family": "Data & AI",
-      "role": "Machine Learning Engineer",
+      "role": "Research Scientist",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -70055,6 +70057,33 @@
       "url": "https://trueinterview.io/jobs/apple-internship-machine-learning-research-recurrent-models-3e4d74e1c30f",
       "postedAt": "2026-11-02T10:17:42.000Z",
       "updatedAt": "2026-11-02T16:03:00.000Z"
+    },
+    {
+      "id": "ef10f8a1-1353-4aea-a706-dc1c5f67513a",
+      "company": "Cadence",
+      "title": "Software Intern",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4414494769/",
+      "url": "https://trueinterview.io/jobs/cadence-software-intern-ef10f8a11353",
+      "postedAt": "2026-11-02T15:56:00.000Z",
+      "updatedAt": "2026-11-02T15:56:00.000Z"
     },
     {
       "id": "1ae24068-3148-4f96-8ad3-baf3ed4de829",
@@ -70119,7 +70148,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
