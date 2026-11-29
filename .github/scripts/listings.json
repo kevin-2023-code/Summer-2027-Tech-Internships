@@ -5,9 +5,61 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-29T00:25:29.066Z",
-  "count": 4594,
+  "listingsChangedAt": "2026-11-29T01:10:26.571Z",
+  "count": 4592,
   "listings": [
+    {
+      "id": "73c171af-cda9-4522-a9cd-c5a7d223edf5",
+      "company": "Soch, Inc",
+      "title": "Angular Developer - Intern",
+      "locations": [
+        "Richmond, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496045758/",
+      "url": "https://trueinterview.io/jobs/soch-inc-angular-developer-intern-73c171afcda9",
+      "postedAt": "2026-11-29T00:38:00.000Z",
+      "updatedAt": "2026-11-29T00:38:00.000Z"
+    },
+    {
+      "id": "28c616c2-6509-43ad-93db-52b5f0958598",
+      "company": "Tesla",
+      "title": "Internship, Engineering Automation Software Engineer, Vehicle Engineering (Winter/Spring 2027)",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496061183/",
+      "url": "https://trueinterview.io/jobs/tesla-internship-engineering-automation-software-engineer-vehicle-28c616c26509",
+      "postedAt": "2026-11-29T00:28:00.000Z",
+      "updatedAt": "2026-11-29T00:28:00.000Z"
+    },
     {
       "id": "001d2ef0-95c1-42ad-b0c3-06abf53215c8",
       "company": "Vortexion Labs",
@@ -20767,56 +20819,6 @@
       "url": "https://trueinterview.io/jobs/prologis-ai-and-automation-it-intern-91b4799dfe58",
       "postedAt": "2026-11-17T16:55:00.000Z",
       "updatedAt": "2026-11-17T16:55:00.000Z"
-    },
-    {
-      "id": "19d0e9a0-cca9-422f-ad27-0e0162671a3e",
-      "company": "Birdseye Security Solutions",
-      "title": "Intern Computer Vision (Dallas)",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490479102/",
-      "url": "https://trueinterview.io/jobs/birdseye-security-solutions-intern-computer-vision-dallas-19d0e9a0cca9",
-      "postedAt": "2026-11-17T16:45:00.000Z",
-      "updatedAt": "2026-11-17T16:45:00.000Z"
-    },
-    {
-      "id": "9c33a3fe-15b5-452e-a0d0-cd4883a05a4f",
-      "company": "InterDigital, Inc.",
-      "title": "PhD Research Intern, AI Lab",
-      "locations": [
-        "Los Altos, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491591328/",
-      "url": "https://trueinterview.io/jobs/interdigital-inc-phd-research-intern-ai-lab-9c33a3fe15b5",
-      "postedAt": "2026-11-17T16:44:00.000Z",
-      "updatedAt": "2026-11-17T16:44:00.000Z"
     },
     {
       "id": "cce6ce7f-c693-48b5-b60b-f7072ba6542e",
@@ -68841,6 +68843,33 @@
       "updatedAt": "2026-11-02T20:46:00.000Z"
     },
     {
+      "id": "003f487c-e354-4aae-9beb-97f2c939ae9d",
+      "company": "DivCore Capital",
+      "title": "AI Intern",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4426140202/",
+      "url": "https://trueinterview.io/jobs/divcore-capital-ai-intern-003f487ce354",
+      "postedAt": "2026-11-02T20:45:00.000Z",
+      "updatedAt": "2026-11-02T20:45:00.000Z"
+    },
+    {
       "id": "30743f30-ada5-4071-b66a-a9574d8c5ec6",
       "company": "Avista",
       "title": "Enterprise Technology Intern (Computer Science, Cybersecurity, Information Systems/MIS, Data Analytics/Data Science Majors)",
@@ -68853,7 +68882,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "IT & Support",
       "role": "Security Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -68864,6 +68893,59 @@
       "url": "https://trueinterview.io/jobs/avista-enterprise-technology-intern-computer-science-cybersecurity-30743f30ada5",
       "postedAt": "2026-11-02T20:37:00.000Z",
       "updatedAt": "2026-11-02T20:37:00.000Z"
+    },
+    {
+      "id": "88b6b9d9-0066-4cd9-a40d-7abfbc23a29c",
+      "company": "Varda Space Industries",
+      "title": "Flight Software Internship - Spring 2027",
+      "locations": [
+        "El Segundo, CA",
+        "El Segundo, California, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://job-boards.greenhouse.io/vardaspace/jobs/7824815003",
+      "url": "https://trueinterview.io/jobs/varda-space-industries-flight-software-internship-spring-2027-88b6b9d90066",
+      "postedAt": "2026-11-02T20:26:00.000Z",
+      "updatedAt": "2026-11-02T20:26:00.000Z"
+    },
+    {
+      "id": "fe2d2b46-b9fd-48e2-ae53-44970f19be6f",
+      "company": "BBVA",
+      "title": "2027 GTB Advisory Data and AI Summer Internship",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4485772562/",
+      "url": "https://trueinterview.io/jobs/bbva-2027-gtb-advisory-data-and-ai-summer-internship-fe2d2b46b9fd",
+      "postedAt": "2026-11-02T20:25:00.000Z",
+      "updatedAt": "2026-11-02T20:25:00.000Z"
     },
     {
       "id": "0176f815-0393-48f2-8584-1e625876947f",
@@ -68877,9 +68959,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -115240,31 +115322,6 @@
       "updatedAt": "2026-10-06T19:39:10.000Z"
     },
     {
-      "id": "3bd299fd-9fc8-453f-8675-1968bef23c74",
-      "company": "Tensorwave",
-      "title": "Data Hall Design Intern",
-      "locations": [
-        "Las Vegas, Nevada"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.ashbyhq.com/tensorwave/689a09a9-bb1f-453b-ad4e-4bceb470ccdd/application",
-      "url": "https://trueinterview.io/jobs/tensorwave-data-hall-design-intern-3bd299fd9fc8",
-      "postedAt": "2026-10-06T18:26:18.000Z",
-      "updatedAt": "2026-10-06T18:26:18.000Z"
-    },
-    {
       "id": "08562cd6-d049-46ba-af31-7b5978f908b7",
       "company": "Xsolla",
       "title": "AI-First Engineering Intern",
@@ -116411,31 +116468,6 @@
       "updatedAt": "2026-10-05T16:40:25.000Z"
     },
     {
-      "id": "3c72e024-8ee3-4559-87a1-c483f4c767d5",
-      "company": "Tensorwave",
-      "title": "Design Intern",
-      "locations": [
-        "Las Vegas, Nevada"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.ashbyhq.com/tensorwave/9c76395d-b5fe-4a9e-ba59-820b3e9278c0/application",
-      "url": "https://trueinterview.io/jobs/tensorwave-design-intern-3c72e0248ee3",
-      "postedAt": "2026-10-05T16:38:31.000Z",
-      "updatedAt": "2026-10-05T16:38:31.000Z"
-    },
-    {
       "id": "4362df05-75d3-4217-8e58-0b94957f1286",
       "company": "Tensorwave",
       "title": "IT Service Desk Intern",
@@ -117448,30 +117480,6 @@
       "url": "https://trueinterview.io/jobs/city-of-new-york-design-engineer-intern-a3e3727b655a",
       "postedAt": "2026-10-02T11:34:06.000Z",
       "updatedAt": "2026-10-02T11:34:06.000Z"
-    },
-    {
-      "id": "3e0cae81-bfe1-4d54-af4c-f25d90dc073f",
-      "company": "Amazon",
-      "title": "Data Center Technician - 2027 Internship",
-      "locations": [
-        "ES, Huesca",
-        "ES, Zaragoza"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10567770/data-center-technician-2027-internship",
-      "url": "https://trueinterview.io/jobs/amazon-data-center-technician-2027-internship-3e0cae81bfe1",
-      "postedAt": "2026-10-02T07:00:00.000Z",
-      "updatedAt": "2026-10-02T07:00:00.000Z"
     },
     {
       "id": "1c59e65e-0882-4fb3-ac0c-d3333e43a09b",
@@ -118985,60 +118993,6 @@
       "url": "https://trueinterview.io/jobs/wellmark-blue-cross-and-blue-shield-software-engineer-internship-b7557d25be50",
       "postedAt": "2026-09-30T13:06:28.000Z",
       "updatedAt": "2026-09-30T13:06:28.000Z"
-    },
-    {
-      "id": "93a1ecf8-c031-4f51-8499-07fcb0f0360d",
-      "company": "Muon Space",
-      "title": "GNC Software Engineering Intern (Summer 2027)",
-      "locations": [
-        "Mountain View, CA"
-      ],
-      "cities": [
-        "Mountain View, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/muonspace/jobs/5252680007",
-      "url": "https://trueinterview.io/jobs/muon-space-gnc-software-engineering-intern-summer-2027-93a1ecf8c031",
-      "postedAt": "2026-09-30T00:47:29.000Z",
-      "updatedAt": "2026-09-30T00:47:29.000Z"
-    },
-    {
-      "id": "e884cee8-9cbd-4086-b0d9-e6d10f692382",
-      "company": "Muon Space",
-      "title": "GNC Hardware Engineering Intern (Summer 2027)",
-      "locations": [
-        "Mountain View, CA"
-      ],
-      "cities": [
-        "Mountain View, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/muonspace/jobs/5252677007",
-      "url": "https://trueinterview.io/jobs/muon-space-gnc-hardware-engineering-intern-summer-2027-e884cee89cbd",
-      "postedAt": "2026-09-30T00:44:50.000Z",
-      "updatedAt": "2026-09-30T00:44:50.000Z"
     }
   ]
 }
