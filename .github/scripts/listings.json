@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-29T14:09:16.503Z",
-  "count": 4605,
+  "listingsChangedAt": "2026-11-29T15:08:44.388Z",
+  "count": 4613,
   "listings": [
     {
       "id": "ccd95fdb-43db-4be1-8523-93e468c0833e",
@@ -71978,7 +71978,7 @@
       "remote": "onsite",
       "category": "Data & AI",
       "family": "Data & AI",
-      "role": "Data Engineer",
+      "role": "Data Analyst",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -72017,33 +72017,6 @@
       "updatedAt": "2026-11-02T05:14:38.000Z"
     },
     {
-      "id": "8926cb45-5e2c-46d9-9f06-6e720bee2d52",
-      "company": "Shopee",
-      "title": "Business Data Analyst Intern - Commercial Management, Business Development (Spring 2027)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4432237112/",
-      "url": "https://trueinterview.io/jobs/shopee-business-data-analyst-intern-commercial-management-business-8926cb455e2c",
-      "postedAt": "2026-11-02T02:34:00.000Z",
-      "updatedAt": "2026-11-02T02:34:00.000Z"
-    },
-    {
       "id": "6cd70c0f-b692-4f06-9516-bd45cc43f3db",
       "company": "Shopee",
       "title": "IT Compliance & Cybersecurity Intern, Financial Service (Fall 2026/ Spring 2027)",
@@ -72058,7 +72031,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "IT & Support",
       "role": "Security Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -72098,6 +72071,31 @@
       "updatedAt": "2026-11-02T02:34:00.000Z"
     },
     {
+      "id": "74281d30-675d-46ba-8ca3-e704fd2808b8",
+      "company": "Apple",
+      "title": "Generative AI Research Intern - Image-to-Video Diffusion",
+      "locations": [
+        "Beijing, Beijing, China"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://jobs.apple.com/en-us/details/200691801",
+      "url": "https://trueinterview.io/jobs/apple-generative-ai-research-intern-image-to-video-diffusion-74281d30675d",
+      "postedAt": "2026-11-02T02:15:53.000Z",
+      "updatedAt": "2026-11-02T02:15:53.000Z"
+    },
+    {
       "id": "31c620f9-0f72-42ac-a63a-59cbaea21727",
       "company": "SOCOTEC Group",
       "title": "CFD Engineer Intern",
@@ -72111,7 +72109,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -72151,6 +72149,58 @@
       "updatedAt": "2026-11-02T00:23:00.000Z"
     },
     {
+      "id": "630911b9-4da8-412c-ae28-ca2966d81f62",
+      "company": "7-Eleven",
+      "title": "Development Analyst Intern",
+      "locations": [
+        "Irving, Texas, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Development-Analyst-Intern_R26_6319",
+      "url": "https://trueinterview.io/jobs/7-eleven-development-analyst-intern-630911b94da8",
+      "postedAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "87deb66a-fe92-43bc-9352-e35111a196bf",
+      "company": "Applied Materials",
+      "title": "Summer 2027 Data Intelligence/Technical Program Management Intern- Master's (Santa Clara, CA)",
+      "locations": [
+        "Santa Clara, California, United States"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Intelligence-Technical-Program-Management-Intern--Master-s--Santa-Clara--CA-_R2627705",
+      "url": "https://trueinterview.io/jobs/applied-materials-summer-2027-data-intelligence-technical-program-87deb66afe92",
+      "postedAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
       "id": "d598f40c-2cd7-4006-ac55-0fa98ea3dd32",
       "company": "Bank of America",
       "title": "Global Quantitative Research Summer Associate Program - 2027",
@@ -72167,7 +72217,7 @@
       "category": "Quantitative Finance",
       "family": "Quantitative Finance",
       "role": "Quantitative Researcher",
-      "seniority": "junior",
+      "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -72192,7 +72242,7 @@
       "category": "Data & AI",
       "family": "Data & AI",
       "role": "Data Analyst",
-      "seniority": "new-grad",
+      "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -72218,8 +72268,8 @@
       "remote": "onsite",
       "category": "Quantitative Finance",
       "family": "Quantitative Finance",
-      "role": "Quantitative Developer",
-      "seniority": "junior",
+      "role": "Quantitative Researcher",
+      "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -72280,11 +72330,38 @@
       "updatedAt": "2026-11-02T00:00:00.000Z"
     },
     {
-      "id": "6a856c55-91cc-4ab8-9462-a0c2a4c5f48f",
-      "company": "General Dynamics Information Technology",
-      "title": "Intern - Technical Writer / Data Analytics Analyst",
+      "id": "38d87753-46c4-41e1-9a20-1dffdf11fa7c",
+      "company": "Federal Reserve System",
+      "title": "2027 Summer Internship Program - Supervision & Regulation (Analytics, Innovation and Modeling)",
       "locations": [
-        "Bossier City, Louisiana, United States"
+        "Atlanta, Georgia, United States"
+      ],
+      "cities": [
+        "Atlanta, GA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://rb.wd5.myworkdayjobs.com/FRS/job/Atlanta-GA/XMLNAME-2027-Summer-Internship-Program---Supervision---Regulation--Analytics--Innovation-and-Modeling-_R-0000033861",
+      "url": "https://trueinterview.io/jobs/federal-reserve-system-2027-summer-internship-program-supervision-38d8775346c4",
+      "postedAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "26600c1f-bfc3-408b-b00d-4e4e895b83e3",
+      "company": "Freeport McMoRan",
+      "title": "2027 Summer Internship - Human Resources - HR Analytics - Virtual",
+      "locations": [
+        "Phoenix, Arizona, United States"
       ],
       "cities": [],
       "countries": [
@@ -72299,8 +72376,33 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "career-sites",
-      "applyUrl": "https://gdit.wd5.myworkdayjobs.com/GDIT_EarlyTalent/job/USA-LA-Bossier-City/Intern---Technical-Writer---Data-Analytics-Analyst_RQ231236",
-      "url": "https://trueinterview.io/jobs/general-dynamics-information-technology-intern-technical-writer-6a856c5591cc",
+      "applyUrl": "https://jobs.fcx.com/job/Phoenix-2027-Summer-Internship-Human-Resources-HR-Analytics-Virtual-AZ-85040/1446877400/",
+      "url": "https://trueinterview.io/jobs/freeport-mcmoran-2027-summer-internship-human-resources-hr-26600c1fbfc3",
+      "postedAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "10c53a44-c276-43fa-9f3a-9fa6cf58bff4",
+      "company": "Grant Thornton",
+      "title": "Audit IT Assurance Intern - Summer 2027",
+      "locations": [
+        "Tulsa, OK, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://ehzq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/GrantThorntonIrelandExperiencedHires/job/116239",
+      "url": "https://trueinterview.io/jobs/grant-thornton-audit-it-assurance-intern-summer-2027-10c53a44c276",
       "postedAt": "2026-11-02T00:00:00.000Z",
       "updatedAt": "2026-11-02T00:00:00.000Z"
     },
@@ -72355,6 +72457,31 @@
       "updatedAt": "2026-11-02T00:00:00.000Z"
     },
     {
+      "id": "31a481bf-fe6c-49df-9677-0bf008d34b66",
+      "company": "Nexteer Automotive Corporation",
+      "title": "2027 Quality Summer Internship",
+      "locations": [
+        "Pontiac, Michigan, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://jobs.nexteer.com/job/Auburn-Hills-2027-Quality-Summer-Internship-MI-48321/1446999700/",
+      "url": "https://trueinterview.io/jobs/nexteer-automotive-corporation-2027-quality-summer-internship-31a481bffe6c",
+      "postedAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
       "id": "0959a49c-c778-4002-b806-53715d03360c",
       "company": "Northrop Grumman",
       "title": "2027 Software Engineering Intern - Colorado Springs",
@@ -72366,9 +72493,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -72401,6 +72528,114 @@
       "source": "career-sites",
       "applyUrl": "https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Sales-Administration-Data-Analyst-Greenhouse-Gas-TX-76205-7864/1453564433/",
       "url": "https://trueinterview.io/jobs/paccar-2027-summer-internship-sales-administration-data-analyst-a721cbf38231",
+      "postedAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "7103326c-ed83-4a5c-b293-d4736d537bb4",
+      "company": "PACCAR",
+      "title": "2027 Summer Internship: Warranty Business",
+      "locations": [
+        "Denton, Texas, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://jobs.paccar.com/job/Denton-2027-Summer-Internship-Warranty-Business-TX-76205-7864/1453566133/",
+      "url": "https://trueinterview.io/jobs/paccar-2027-summer-internship-warranty-business-7103326ced83",
+      "postedAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "b531486c-602a-4b07-a514-4dbc5cf3b970",
+      "company": "PwC",
+      "title": "Tax Innovation Delivery Experience (TIDE) - Software Engineering - Intern - Summer 2027",
+      "locations": [
+        "Washington, District of Columbia, United States",
+        "Chicago, Illinois, United States",
+        "Rosemont, Illinois, United States",
+        "New York, New York, United States",
+        "Dallas, Texas, United States"
+      ],
+      "cities": [
+        "Washington, DC",
+        "Chicago, IL",
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://pwc.wd3.myworkdayjobs.com/NonPublic_Postings/job/IL-Rosemont/Tax-Innovation-Delivery-Experience--TIDE----Software-Engineering---Intern---Summer-2027_756410WD-1",
+      "url": "https://trueinterview.io/jobs/pwc-tax-innovation-delivery-experience-tide-software-engineering-b531486c602a",
+      "postedAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "a8ff15c0-1fcb-4b00-b022-5cdc72220f4a",
+      "company": "Reinsurance Group of America, Incorporated",
+      "title": "Summer Intern - Claims",
+      "locations": [
+        "Chesterfield, Missouri, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://rgare.wd1.myworkdayjobs.com/Careers/job/United-States-Chesterfield-MO-RGA-HQ/Summer-Intern---Claims_J28706",
+      "url": "https://trueinterview.io/jobs/reinsurance-group-of-america-incorporated-summer-intern-claims-a8ff15c01fcb",
+      "postedAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "53dcfc47-d433-4e8c-816b-9fc6cba30eaf",
+      "company": "RTX",
+      "title": "PW1100G-JM Program Fleet Intern (Summer 2027)",
+      "locations": [
+        "East Hartford, Connecticut, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-OBG--400-Main-St--BLDG-OBG/PW1100G-JM-Program-Fleet-Intern--Summer-2027-_01878283",
+      "url": "https://trueinterview.io/jobs/rtx-pw1100g-jm-program-fleet-intern-summer-2027-53dcfc47d433",
       "postedAt": "2026-11-02T00:00:00.000Z",
       "updatedAt": "2026-11-02T00:00:00.000Z"
     },
@@ -72477,6 +72712,31 @@
       "source": "career-sites",
       "applyUrl": "https://snc.wd1.myworkdayjobs.com/SNC_External_Career_Site/job/Sparks-NV/Data-Science-Intern--Summer-2027-_R0031257",
       "url": "https://trueinterview.io/jobs/sierra-nevada-corporation-data-science-intern-summer-2027-f0cdc42877f4",
+      "postedAt": "2026-11-02T00:00:00.000Z",
+      "updatedAt": "2026-11-02T00:00:00.000Z"
+    },
+    {
+      "id": "67122378-9564-46e6-8f16-ba9448b14d33",
+      "company": "Signet Jewelers",
+      "title": "Data Analytics Intern",
+      "locations": [
+        "Akron, Ohio, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Data-Analytics-Intern_REQ_84318-1",
+      "url": "https://trueinterview.io/jobs/signet-jewelers-data-analytics-intern-671223789564",
       "postedAt": "2026-11-02T00:00:00.000Z",
       "updatedAt": "2026-11-02T00:00:00.000Z"
     },
@@ -115830,31 +116090,6 @@
       "updatedAt": "2026-10-06T20:16:58.000Z"
     },
     {
-      "id": "79967dd1-df30-444a-8a07-fe753ec454ff",
-      "company": "Knowbe4",
-      "title": "Associate Product Manager Intern (Hybrid)",
-      "locations": [
-        "Clearwater, Florida"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/knowbe4/jobs/8871835002",
-      "url": "https://trueinterview.io/jobs/knowbe4-associate-product-manager-intern-hybrid-79967dd1df30",
-      "postedAt": "2026-10-06T19:51:21.000Z",
-      "updatedAt": "2026-10-06T19:51:21.000Z"
-    },
-    {
       "id": "f262f177-876d-4d1b-98aa-2c1c60468da9",
       "company": "Wsp",
       "title": "Transmission Engineering Co-op - Spring/Summer 2027",
@@ -119286,31 +119521,6 @@
       "url": "https://trueinterview.io/jobs/oliver-agency-communication-design-internship-8eea28503447",
       "postedAt": "2026-09-30T16:07:24.000Z",
       "updatedAt": "2026-09-30T16:07:24.000Z"
-    },
-    {
-      "id": "00ed6d20-86b3-490b-be03-37cefb342e56",
-      "company": "INFICON",
-      "title": "Industrial Engineering Co-Op/Intern",
-      "locations": [
-        "East Syracuse, New York, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/INFICON2/744000152696493-industrial-engineering-co-op-intern",
-      "url": "https://trueinterview.io/jobs/inficon-industrial-engineering-co-op-intern-00ed6d2086b3",
-      "postedAt": "2026-09-30T14:10:11.000Z",
-      "updatedAt": "2026-09-30T14:10:11.000Z"
     }
   ]
 }
