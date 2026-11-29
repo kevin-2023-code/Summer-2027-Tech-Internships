@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-29T11:09:00.666Z",
-  "count": 4603,
+  "listingsChangedAt": "2026-11-29T12:13:22.149Z",
+  "count": 4601,
   "listings": [
     {
       "id": "e652c946-f6fa-4e6a-a55e-f95e1b831668",
@@ -71070,6 +71070,33 @@
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
     {
+      "id": "9b0641c8-c47d-4e4c-93e8-49ec5bdc748f",
+      "company": "BXP",
+      "title": "IT Services Co-Op",
+      "locations": [
+        "Boston, MA"
+      ],
+      "cities": [
+        "Boston, MA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://edxn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/job/26177",
+      "url": "https://trueinterview.io/jobs/bxp-it-services-co-op-9b0641c8c47d",
+      "postedAt": "2026-11-02T06:00:00.000Z",
+      "updatedAt": "2026-11-02T06:00:00.000Z"
+    },
+    {
       "id": "34464394-96cc-4022-8844-ed360bdb66eb",
       "company": "colortech inc",
       "title": "Quality Engineering Coop",
@@ -71156,9 +71183,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Hardware & Engineering",
       "family": "Hardware & Engineering",
-      "role": "Other",
+      "role": "Hardware Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -71399,6 +71426,56 @@
       "source": "indeed",
       "applyUrl": "https://careers.itw.com/us/en/job/ITWITWUSJR10942EXTERNALENUS/Process-Engineering-Co-Op",
       "url": "https://trueinterview.io/jobs/itw-performance-polymers-process-engineering-co-op-df946a49191e",
+      "postedAt": "2026-11-02T06:00:00.000Z",
+      "updatedAt": "2026-11-02T06:00:00.000Z"
+    },
+    {
+      "id": "9329b4bc-821b-4a65-91dc-94a70c55404e",
+      "company": "JMP Statistical Discovery",
+      "title": "JMP 2027 Summer Internship; DevOps R&D",
+      "locations": [
+        "Cary, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jmp-sas.icims.com/jobs/44417/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/jmp-statistical-discovery-jmp-2027-summer-internship-devops-r-and-d-9329b4bc821b",
+      "postedAt": "2026-11-02T06:00:00.000Z",
+      "updatedAt": "2026-11-02T06:00:00.000Z"
+    },
+    {
+      "id": "9a17df67-9c88-4ea7-9f2b-5a99f8a481af",
+      "company": "Lockheed Martin",
+      "title": "IT Infrastructure Intern - Summer 2027",
+      "locations": [
+        "King of Prussia, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://lockheedmartin.eightfold.ai/careers/job/996477721195?domain=lockheedmartin.com",
+      "url": "https://trueinterview.io/jobs/lockheed-martin-it-infrastructure-intern-summer-2027-9a17df679c88",
       "postedAt": "2026-11-02T06:00:00.000Z",
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
@@ -71675,10 +71752,10 @@
       "countries": [],
       "remote": "onsite",
       "category": "Product & Design",
-      "family": "Product & Design",
+      "family": "Software",
       "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
+      "seniority": "senior",
+      "level": "experienced",
       "kind": "intern",
       "sponsorship": null,
       "source": "indeed",
@@ -98085,31 +98162,6 @@
       "updatedAt": "2026-10-28T14:57:00.000Z"
     },
     {
-      "id": "357338cc-2d42-4b25-a6e7-b25bfd4e3681",
-      "company": "TalentRise Solutions",
-      "title": "Data Analyst Intern",
-      "locations": [
-        "Waller, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482513764/",
-      "url": "https://trueinterview.io/jobs/talentrise-solutions-data-analyst-intern-357338cc2d42",
-      "postedAt": "2026-10-28T14:54:00.000Z",
-      "updatedAt": "2026-10-28T14:54:00.000Z"
-    },
-    {
       "id": "8d42f80e-a903-4bcb-b093-2751d0f30bf8",
       "company": "Ibotta",
       "title": "Data Engineering Intern",
@@ -108869,31 +108921,6 @@
       "updatedAt": "2026-10-20T00:00:00.000Z"
     },
     {
-      "id": "b4554019-6a70-42f3-a7e1-a7cd46764915",
-      "company": "insomniac-games",
-      "title": "Character TD (Rigging) Intern- Undergraduate",
-      "locations": [
-        "United States, Burbank, CA, USA-CA-Burbank"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/insomniac/jobs/6226243004",
-      "url": "https://trueinterview.io/jobs/insomniac-games-character-td-rigging-intern-undergraduate-b45540196a70",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
       "id": "467e32b3-6e04-4965-959a-43f389630043",
       "company": "insomniac-games",
       "title": "Concept Art Intern- Undergraduate",
@@ -109040,31 +109067,6 @@
       "source": "1point3acres",
       "applyUrl": "https://job-boards.greenhouse.io/insomniac/jobs/6226347004",
       "url": "https://trueinterview.io/jobs/insomniac-games-publishing-project-management-intern-undergraduate-f02873b13a4c",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "7b85afa0-9ac1-4256-9b03-35b3dfb43e0a",
-      "company": "insomniac-games",
-      "title": "Story Intern - Undergraduate",
-      "locations": [
-        "United States, Burbank, CA, USA-CA-Burbank"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/insomniac/jobs/6227611004",
-      "url": "https://trueinterview.io/jobs/insomniac-games-story-intern-undergraduate-7b85afa09ac1",
       "postedAt": "2026-10-20T00:00:00.000Z",
       "updatedAt": "2026-10-20T00:00:00.000Z"
     },
@@ -118173,34 +118175,6 @@
       "updatedAt": "2026-10-01T20:48:30.000Z"
     },
     {
-      "id": "693922dc-4e2c-40bd-863a-1e869127c991",
-      "company": "Gas South",
-      "title": "Spring Junior Analyst Co-Op",
-      "locations": [
-        "Atlanta, Georgia",
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/gassouth/jobs/8247655",
-      "url": "https://trueinterview.io/jobs/gas-south-spring-junior-analyst-co-op-693922dc4e2c",
-      "postedAt": "2026-10-01T20:31:13.000Z",
-      "updatedAt": "2026-10-01T20:31:13.000Z"
-    },
-    {
       "id": "7ab58b06-5bcc-4d0e-af79-be9ca91e8058",
       "company": "Gas South",
       "title": "Software Engineering Intern",
@@ -118304,33 +118278,6 @@
       "url": "https://trueinterview.io/jobs/datacor-summer-2027-ai-engineer-intern-0b0fa42f20f5",
       "postedAt": "2026-10-01T18:12:42.000Z",
       "updatedAt": "2026-10-01T18:12:42.000Z"
-    },
-    {
-      "id": "69ea6da1-71d3-43cc-b74a-de1633e31d86",
-      "company": "Exegy",
-      "title": "Software Automation Developer Intern",
-      "locations": [
-        "Montreal"
-      ],
-      "cities": [
-        "Montreal, QC"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.ashbyhq.com/exegy/1dfd3209-2714-4ccd-8fb9-779765151897/application",
-      "url": "https://trueinterview.io/jobs/exegy-software-automation-developer-intern-69ea6da171d3",
-      "postedAt": "2026-10-01T18:09:43.000Z",
-      "updatedAt": "2026-10-01T18:09:43.000Z"
     },
     {
       "id": "05974d86-8d20-4a00-9a8b-9c57a61317db",
