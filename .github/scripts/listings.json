@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-29T05:09:50.382Z",
-  "count": 4595,
+  "listingsChangedAt": "2026-11-29T06:15:13.164Z",
+  "count": 4600,
   "listings": [
+    {
+      "id": "faf72290-9616-4f9e-8fe8-909420734d2f",
+      "company": "TaskVerse",
+      "title": "Software Engineering Intern",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496053816/",
+      "url": "https://trueinterview.io/jobs/taskverse-software-engineering-intern-faf722909616",
+      "postedAt": "2026-11-29T04:13:00.000Z",
+      "updatedAt": "2026-11-29T04:13:00.000Z"
+    },
     {
       "id": "73c171af-cda9-4522-a9cd-c5a7d223edf5",
       "company": "Soch, Inc",
@@ -6416,6 +6441,33 @@
       "url": "https://trueinterview.io/jobs/aecom-civil-transportation-engineering-intern-co-op-81b1bbbfbc2d",
       "postedAt": "2026-11-24T20:50:44.000Z",
       "updatedAt": "2026-11-24T20:50:44.000Z"
+    },
+    {
+      "id": "9d866885-8b6e-4c1f-b96a-3cacb431ebba",
+      "company": "Apex",
+      "title": "Mechanical Ground Systems Engineering Internship (Summer 2027)",
+      "locations": [
+        "Los Angeles"
+      ],
+      "cities": [
+        "Los Angeles, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.ashbyhq.com/apex-technology-inc/e34724bd-0db2-4433-9352-7ad49d37e627",
+      "url": "https://trueinterview.io/jobs/apex-mechanical-ground-systems-engineering-internship-summer-2027-9d8668858b6e",
+      "postedAt": "2026-11-24T20:43:58.000Z",
+      "updatedAt": "2026-11-24T20:43:58.000Z"
     },
     {
       "id": "86494fce-82d1-4d70-8768-75b91d66f3c1",
@@ -70383,7 +70435,7 @@
       "remote": "onsite",
       "category": "Software",
       "family": "Software",
-      "role": "Software Engineer",
+      "role": "Frontend Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -70393,6 +70445,31 @@
       "url": "https://trueinterview.io/jobs/finbox-intern-software-engineer-3c60cfc0a1d6",
       "postedAt": "2026-11-02T12:56:55.000Z",
       "updatedAt": "2026-11-02T12:56:55.000Z"
+    },
+    {
+      "id": "eb6929b7-d316-411f-8f5c-11e890886d57",
+      "company": "ParetoHealth",
+      "title": "Analytics Summer Intern",
+      "locations": [
+        "Philadelphia, Pennsylvania, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://job-boards.greenhouse.io/paretocaptiveservicesllc/jobs/4725326006",
+      "url": "https://trueinterview.io/jobs/paretohealth-analytics-summer-intern-eb6929b7d316",
+      "postedAt": "2026-11-02T12:56:29.000Z",
+      "updatedAt": "2026-11-02T12:56:29.000Z"
     },
     {
       "id": "32229bb2-62d2-4bea-8d55-44176ea28e76",
@@ -70411,7 +70488,7 @@
       "remote": "onsite",
       "category": "Data & AI",
       "family": "Data & AI",
-      "role": "Data Analyst",
+      "role": "Data Scientist",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -70489,7 +70566,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -70500,6 +70577,56 @@
       "url": "https://trueinterview.io/jobs/qualcomm-fy27-intern-msip-digital-design-verification-engineering-baa4285d3385",
       "postedAt": "2026-11-02T12:18:00.000Z",
       "updatedAt": "2026-11-02T12:18:00.000Z"
+    },
+    {
+      "id": "b18c47d4-88b2-4ea4-8a75-271d6d17142c",
+      "company": "Rockland Trust",
+      "title": "Corporate Security Intern",
+      "locations": [
+        "Rockland, Massachusetts, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://eehb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3041",
+      "url": "https://trueinterview.io/jobs/rockland-trust-corporate-security-intern-b18c47d488b2",
+      "postedAt": "2026-11-02T12:06:30.000Z",
+      "updatedAt": "2026-11-02T12:06:30.000Z"
+    },
+    {
+      "id": "a35980db-b4ab-48d3-b91b-01f74be395eb",
+      "company": "Alaska Airlines",
+      "title": "Intern - Software Delivery Platform (Summer 2027)",
+      "locations": [
+        "SeaTac, WA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Platform Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://corporatejobs-alaskaair.icims.com/jobs/21508/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/alaska-airlines-intern-software-delivery-platform-summer-2027-a35980dbb4ab",
+      "postedAt": "2026-11-02T11:52:00.000Z",
+      "updatedAt": "2026-11-02T11:52:00.000Z"
     },
     {
       "id": "0a661aca-7d5e-4d7b-8e68-316acd90960d",
@@ -70527,6 +70654,31 @@
       "updatedAt": "2026-11-02T11:52:00.000Z"
     },
     {
+      "id": "a219302e-bfe0-42a2-bdf7-8ef0354ce44b",
+      "company": "Persona AI",
+      "title": "Robotics Software Internship, Manipulation",
+      "locations": [
+        "Houston, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4459438504/",
+      "url": "https://trueinterview.io/jobs/persona-ai-robotics-software-internship-manipulation-a219302ebfe0",
+      "postedAt": "2026-11-02T11:50:00.000Z",
+      "updatedAt": "2026-11-02T11:50:00.000Z"
+    },
+    {
       "id": "f44b7f49-da30-4a66-8e43-0c9531eb68cf",
       "company": "Belvedere Trading, LLC",
       "title": "Quantitative Trading Intern - Winter Quarter 2027",
@@ -70543,7 +70695,7 @@
       "remote": "onsite",
       "category": "Quantitative Finance",
       "family": "Quantitative Finance",
-      "role": "Quantitative Developer",
+      "role": "Quantitative Trader",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -70622,7 +70774,7 @@
       "category": "Software",
       "family": "Software",
       "role": "Software Engineer",
-      "seniority": "new-grad",
+      "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -70646,9 +70798,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -117994,35 +118146,6 @@
       "url": "https://trueinterview.io/jobs/gas-south-software-engineering-intern-7ab58b065bcc",
       "postedAt": "2026-10-01T20:30:28.000Z",
       "updatedAt": "2026-10-01T20:30:28.000Z"
-    },
-    {
-      "id": "52213e72-7b88-4716-a920-7a1d80a597bf",
-      "company": "Coveo",
-      "title": "Corporate Business Intelligence Intern, Winter 2027",
-      "locations": [
-        "Quebec City (Province of Quebec, Canada)",
-        "Montreal",
-        "Montréal"
-      ],
-      "cities": [
-        "Montreal, QC"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://www.coveo.com/en/company/careers/open-positions?gh_jid=8861001002",
-      "url": "https://trueinterview.io/jobs/coveo-corporate-business-intelligence-intern-winter-2027-52213e727b88",
-      "postedAt": "2026-10-01T20:20:55.000Z",
-      "updatedAt": "2026-10-01T20:20:55.000Z"
     },
     {
       "id": "8d1df299-ac06-4992-a0b9-e767ea283a13",
