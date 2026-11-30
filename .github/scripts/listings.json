@@ -5,9 +5,59 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-30T21:09:24.959Z",
-  "count": 4655,
+  "listingsChangedAt": "2026-11-30T22:10:53.921Z",
+  "count": 4659,
   "listings": [
+    {
+      "id": "bfc2613d-30c4-4a3c-9880-d40dcba7f63c",
+      "company": "Nabors Industries",
+      "title": "Intern - IT Cybersecurity",
+      "locations": [
+        "Houston, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "IT & Support",
+      "role": "Security Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4490152224/",
+      "url": "https://trueinterview.io/jobs/nabors-industries-intern-it-cybersecurity-bfc2613d30c4",
+      "postedAt": "2026-11-30T21:11:00.000Z",
+      "updatedAt": "2026-11-30T21:11:00.000Z"
+    },
+    {
+      "id": "953113da-e3f3-4d2b-b7de-05d618cebda1",
+      "company": "Philo Homes",
+      "title": "Machine Learning Student Intern",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496218484/",
+      "url": "https://trueinterview.io/jobs/philo-homes-machine-learning-student-intern-953113dae3f3",
+      "postedAt": "2026-11-30T20:53:00.000Z",
+      "updatedAt": "2026-11-30T20:53:00.000Z"
+    },
     {
       "id": "1febeb38-af11-42dc-92f2-39a5e74723f7",
       "company": "Mariner Finance",
@@ -32,6 +82,31 @@
       "url": "https://trueinterview.io/jobs/mariner-finance-net-developer-intern-1febeb38af11",
       "postedAt": "2026-11-30T00:00:00.000Z",
       "updatedAt": "2026-11-30T20:25:54.000Z"
+    },
+    {
+      "id": "470378ec-0174-4368-939c-7c390451c913",
+      "company": "MarshBerry",
+      "title": "Data Analyst Intern - Summer 2027",
+      "locations": [
+        "Woodmere, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496385556/",
+      "url": "https://trueinterview.io/jobs/marshberry-data-analyst-intern-summer-2027-470378ec0174",
+      "postedAt": "2026-11-30T20:02:00.000Z",
+      "updatedAt": "2026-11-30T20:02:00.000Z"
     },
     {
       "id": "b1d72a40-2310-495f-bbf7-23515f1a4801",
@@ -159,6 +234,31 @@
       "updatedAt": "2026-11-30T19:06:00.000Z"
     },
     {
+      "id": "e72e56bf-bb04-4774-8e2c-168a74a4563a",
+      "company": "Conning",
+      "title": "Investment Data Analyst Intern (Summer 2027)",
+      "locations": [
+        "Hartford, CT"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496391386/",
+      "url": "https://trueinterview.io/jobs/conning-investment-data-analyst-intern-summer-2027-e72e56bfbb04",
+      "postedAt": "2026-11-30T19:02:00.000Z",
+      "updatedAt": "2026-11-30T19:02:00.000Z"
+    },
+    {
       "id": "b383035e-7c0f-44b7-9ab4-0eabaa57c626",
       "company": "Gusto",
       "title": "Software Engineer Internship (Summer 2027)",
@@ -213,6 +313,29 @@
       "url": "https://trueinterview.io/jobs/waymo-2027-summer-intern-phd-research-multimodal-llm-13dfbfeee130",
       "postedAt": "2026-11-30T18:04:33.000Z",
       "updatedAt": "2026-11-30T18:04:33.000Z"
+    },
+    {
+      "id": "c5fa1e18-76ce-4c50-a6e0-b70e2e2a2ea9",
+      "company": "Sereact Gmbh",
+      "title": "R&D Intern – Humanoid Robotics & Physical AI",
+      "locations": [
+        "Stuttgart Schockenriedstr. 17"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.ashbyhq.com/sereact/66e3b240-9f1d-4ab1-8911-297df65cb5b8",
+      "url": "https://trueinterview.io/jobs/sereact-gmbh-r-and-d-intern-humanoid-robotics-and-physical-ai-c5fa1e1876ce",
+      "postedAt": "2026-11-30T17:57:56.000Z",
+      "updatedAt": "2026-11-30T17:57:56.000Z"
     },
     {
       "id": "b153d09d-5823-4d0d-999f-ef0ac3371864",
@@ -1478,6 +1601,33 @@
       "source": "career-sites",
       "applyUrl": "https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/SeaWorld-Orlando/Summer-Internship---IT-Technician_JR136863",
       "url": "https://trueinterview.io/jobs/united-parks-and-resorts-summer-internship-it-technician-3612bfd65291",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "updatedAt": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "id": "e3ecd5f1-9137-4e3d-8807-8c2f4d408e24",
+      "company": "Wsp",
+      "title": "Intern, Geotechnical Engineering",
+      "locations": [
+        "Vancouver, BC, Canada"
+      ],
+      "cities": [
+        "Vancouver, BC"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/98673",
+      "url": "https://trueinterview.io/jobs/wsp-intern-geotechnical-engineering-e3ecd5f19137",
       "postedAt": "2026-11-30T00:00:00.000Z",
       "updatedAt": "2026-11-30T00:00:00.000Z"
     },
@@ -15494,31 +15644,6 @@
       "source": "indeed",
       "applyUrl": "https://gipi.wd3.myworkdayjobs.com/en-US/Careers/job/Markham-ON/Risk-Analyst-Intern_R10380",
       "url": "https://trueinterview.io/jobs/green-infrastructure-partners-risk-analyst-intern-82a7e39623e5",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "73ca2965-0bac-48a7-a9ab-7347ce2c29a2",
-      "company": "Greenheck Group",
-      "title": "Data Analyst Co-op",
-      "locations": [
-        "Schofield, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://greenheckgroup.wd5.myworkdayjobs.com/External/job/Schofield-WI/Data-Analyst-Co-op_JR104734-1",
-      "url": "https://trueinterview.io/jobs/greenheck-group-data-analyst-co-op-73ca29650bac",
       "postedAt": "2026-11-20T06:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
@@ -48850,31 +48975,6 @@
       "url": "https://trueinterview.io/jobs/susquehanna-international-group-quantitative-research-internship-26f785b02cc9",
       "postedAt": "2026-11-09T09:31:00.000Z",
       "updatedAt": "2026-11-09T09:31:00.000Z"
-    },
-    {
-      "id": "ae788f60-27cc-4f42-bccb-a5d751b9eae2",
-      "company": "National Grid",
-      "title": "Summer 2027 Internship Program: Machine Learning Engineering - Brooklyn, NY",
-      "locations": [
-        "Brooklyn, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487133305/",
-      "url": "https://trueinterview.io/jobs/national-grid-summer-2027-internship-program-machine-learning-ae788f6027cc",
-      "postedAt": "2026-11-09T07:41:00.000Z",
-      "updatedAt": "2026-11-09T07:41:00.000Z"
     },
     {
       "id": "2e92a598-783d-4848-b304-ad094b1efc4a",
@@ -83073,6 +83173,33 @@
       "updatedAt": "2026-10-30T05:00:00.000Z"
     },
     {
+      "id": "d335d641-955a-4c21-a8d7-36d648966ee4",
+      "company": "Qualcomm",
+      "title": "FY27 Intern - Camera Systems Internship - Canada (16 months)",
+      "locations": [
+        "Vancouver, Canada"
+      ],
+      "cities": [
+        "Vancouver, BC"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://app.eightfold.ai/careers/job/446721876037?domain=qualcomm.com",
+      "url": "https://trueinterview.io/jobs/qualcomm-fy27-intern-camera-systems-internship-canada-16-months-d335d641955a",
+      "postedAt": "2026-10-30T05:00:00.000Z",
+      "updatedAt": "2026-10-30T05:00:00.000Z"
+    },
+    {
       "id": "6c43decc-9855-47d4-932e-78b76db3d3f0",
       "company": "Roche",
       "title": "Internship in Near Patient Care R&D (Rotkreuz, 12 months)",
@@ -115206,33 +115333,6 @@
       "source": "1point3acres",
       "applyUrl": "https://wing.com/careers/8872473002?gh_jid=8872473002",
       "url": "https://trueinterview.io/jobs/wing-aerodynamics-engineering-intern-summer-2027-4afa4f98e4a9",
-      "postedAt": "2026-10-14T00:00:00.000Z",
-      "updatedAt": "2026-10-14T00:00:00.000Z"
-    },
-    {
-      "id": "be5d9a8e-e78b-4372-b24f-930cebd410a1",
-      "company": "wing",
-      "title": "Data Infra Software Engineering Intern, Summer 2027",
-      "locations": [
-        "Palo Alto, California"
-      ],
-      "cities": [
-        "Palo Alto, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://wing.com/careers/8872471002?gh_jid=8872471002",
-      "url": "https://trueinterview.io/jobs/wing-data-infra-software-engineering-intern-summer-2027-be5d9a8ee78b",
       "postedAt": "2026-10-14T00:00:00.000Z",
       "updatedAt": "2026-10-14T00:00:00.000Z"
     },
