@@ -5,9 +5,61 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-30T11:10:05.277Z",
-  "count": 4630,
+  "listingsChangedAt": "2026-11-30T12:13:46.674Z",
+  "count": 4632,
   "listings": [
+    {
+      "id": "ee0df87b-c4cc-4063-aac4-c0cd9626af3c",
+      "company": "Unlok",
+      "title": "Software Engineering Intern (AI & FinTech)",
+      "locations": [
+        "New York, United States"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495933606/",
+      "url": "https://trueinterview.io/jobs/unlok-software-engineering-intern-ai-and-fintech-ee0df87bc4cc",
+      "postedAt": "2026-11-30T11:34:00.000Z",
+      "updatedAt": "2026-11-30T11:34:00.000Z"
+    },
+    {
+      "id": "8dd39bdf-e1f1-4f6c-ae05-ac58ced3f275",
+      "company": "Nucor Corporation",
+      "title": "Software Engineer Intern",
+      "locations": [
+        "Rock Hill, SC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495938051/",
+      "url": "https://trueinterview.io/jobs/nucor-corporation-software-engineer-intern-8dd39bdfe1f1",
+      "postedAt": "2026-11-30T10:48:00.000Z",
+      "updatedAt": "2026-11-30T10:48:00.000Z"
+    },
     {
       "id": "02d8cb2f-c6d3-4d46-9355-c6e71cf78761",
       "company": "Legalyti",
@@ -10075,31 +10127,6 @@
       "source": "indeed",
       "applyUrl": "https://iata.csod.com/ux/ats/careersite/1/home/requisition/3850?c=iata",
       "url": "https://trueinterview.io/jobs/international-air-transport-association-iata-intern-power-bi-17e722793798",
-      "postedAt": "2026-11-23T06:00:00.000Z",
-      "updatedAt": "2026-11-23T06:00:00.000Z"
-    },
-    {
-      "id": "c83f9b47-3b6d-43b5-9ae7-84e92357c1fd",
-      "company": "Jabil",
-      "title": "IT Programmer Analyst Intern",
-      "locations": [
-        "Florence, KY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Florence-KY/IT-Programmer-Analyst-Intern_J2472386",
-      "url": "https://trueinterview.io/jobs/jabil-it-programmer-analyst-intern-c83f9b473b6d",
       "postedAt": "2026-11-23T06:00:00.000Z",
       "updatedAt": "2026-11-23T06:00:00.000Z"
     },
@@ -81177,7 +81204,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -81202,7 +81229,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -81213,31 +81240,6 @@
       "url": "https://trueinterview.io/jobs/mallard-manufacturing-engineering-intern-summer-2027-44c32ebaf820",
       "postedAt": "2026-10-30T05:54:00.000Z",
       "updatedAt": "2026-10-30T05:54:00.000Z"
-    },
-    {
-      "id": "db04ca3c-7b3b-476a-baaf-796c7050a91f",
-      "company": "BAE Systems, Inc.",
-      "title": "Industrial Engineering Intern III (Summer 2027) - Greenlawn, NY",
-      "locations": [
-        "Greenlawn, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483427102/",
-      "url": "https://trueinterview.io/jobs/bae-systems-inc-industrial-engineering-intern-iii-summer-2027-db04ca3c7b3b",
-      "postedAt": "2026-10-30T05:53:00.000Z",
-      "updatedAt": "2026-10-30T05:53:00.000Z"
     },
     {
       "id": "9da2b27c-1d5e-4ec0-89a4-3400d469cc0d",
@@ -81263,31 +81265,6 @@
       "url": "https://trueinterview.io/jobs/bae-systems-inc-manufacturing-engineering-intern-iii-summer-2027-9da2b27c1d5e",
       "postedAt": "2026-10-30T05:53:00.000Z",
       "updatedAt": "2026-10-30T05:53:00.000Z"
-    },
-    {
-      "id": "1f7c13bc-025c-4844-abc2-238998f05ef2",
-      "company": "Hewlett Packard Enterprise",
-      "title": "Data Analyst - Internship",
-      "locations": [
-        "Tlajomulco de Zúñiga, Jalisco, Mexico"
-      ],
-      "cities": [],
-      "countries": [
-        "Mexico"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485298658/",
-      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-data-analyst-internship-1f7c13bc025c",
-      "postedAt": "2026-10-30T05:49:00.000Z",
-      "updatedAt": "2026-10-30T05:49:00.000Z"
     },
     {
       "id": "79978bed-7a41-4cce-8c96-78e512935130",
@@ -81329,7 +81306,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -81340,6 +81317,56 @@
       "url": "https://trueinterview.io/jobs/axoraq-engineering-internship-eef19c78b2d0",
       "postedAt": "2026-10-30T05:45:00.000Z",
       "updatedAt": "2026-10-30T05:45:00.000Z"
+    },
+    {
+      "id": "a5126d1d-45a9-4db7-90ba-b72fd9602196",
+      "company": "Lam Research",
+      "title": "Business Function Intern 1 (IT/Data Analytics/Business Analytics/Computer Science)",
+      "locations": [
+        "Penang, Malaysia"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4466198234/",
+      "url": "https://trueinterview.io/jobs/lam-research-business-function-intern-1-it-data-analytics-business-a5126d1d45a9",
+      "postedAt": "2026-10-29T09:35:00.000Z",
+      "updatedAt": "2026-10-30T05:41:00.000Z"
+    },
+    {
+      "id": "a3a7a81e-f5ab-4686-8d51-e8cb0ad96822",
+      "company": "BioSpace",
+      "title": "2027 Summer Intern IT, Digital Enablement & Information Security",
+      "locations": [
+        "Tarrytown, NY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4485284958/",
+      "url": "https://trueinterview.io/jobs/biospace-2027-summer-intern-it-digital-enablement-and-information-a3a7a81ef5ab",
+      "postedAt": "2026-10-30T05:39:00.000Z",
+      "updatedAt": "2026-10-30T05:39:00.000Z"
     },
     {
       "id": "30984b02-c6a0-44b6-ba3d-88de0b261a10",
@@ -81367,6 +81394,31 @@
       "updatedAt": "2026-10-30T05:38:00.000Z"
     },
     {
+      "id": "654f536d-63ea-4fe0-a58a-d0821915bcea",
+      "company": "BioSpace",
+      "title": "2027 Summer Intern Data Analytics, Dashboards & Business Process Automation",
+      "locations": [
+        "Tarrytown, NY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4485302495/",
+      "url": "https://trueinterview.io/jobs/biospace-2027-summer-intern-data-analytics-dashboards-and-business-654f536d63ea",
+      "postedAt": "2026-10-30T05:36:00.000Z",
+      "updatedAt": "2026-10-30T05:36:00.000Z"
+    },
+    {
       "id": "81c8c8d2-5267-4e97-825e-a85a3825f3ed",
       "company": "Affiliated Engineers, Inc.",
       "title": "Technology Services Engineer Intern",
@@ -81379,7 +81431,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -81404,7 +81456,7 @@
       ],
       "remote": "hybrid",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -81504,7 +81556,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -81582,9 +81634,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -81839,9 +81891,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
