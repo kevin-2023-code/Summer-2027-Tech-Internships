@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-30T12:13:46.674Z",
+  "listingsChangedAt": "2026-11-30T13:11:28.900Z",
   "count": 4632,
   "listings": [
+    {
+      "id": "6738ae98-8a0f-4aa6-a73a-d3a900cd3f3b",
+      "company": "BrilliaCore",
+      "title": "Programmer Analyst Intern",
+      "locations": [
+        "Waller County, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495925706/",
+      "url": "https://trueinterview.io/jobs/brilliacore-programmer-analyst-intern-6738ae988a0f",
+      "postedAt": "2026-11-30T12:22:00.000Z",
+      "updatedAt": "2026-11-30T12:22:00.000Z"
+    },
     {
       "id": "ee0df87b-c4cc-4063-aac4-c0cd9626af3c",
       "company": "Unlok",
@@ -81953,29 +81978,30 @@
       "updatedAt": "2026-10-30T05:00:00.000Z"
     },
     {
-      "id": "15a25775-83b5-4fc4-af29-bbfa84f3a174",
-      "company": "NetApp",
-      "title": "Solutions Engineering Intern - Iberia",
+      "id": "10e22c6b-9d26-47b4-af8a-432be7681e52",
+      "company": "Lila Sciences",
+      "title": "Co-Op, Bayesian Methods for Complex Decision Making",
       "locations": [
-        "Madrid, Spain"
+        "Cambridge, MA",
+        "San Francisco, CA"
       ],
       "cities": [
-        "Madrid"
+        "San Francisco, CA"
       ],
       "countries": [
-        "Spain"
+        "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
       "source": "indeed",
-      "applyUrl": "https://careers.netapp.com/job/madrid/solutions-engineering-intern-iberia/27600/102639938160",
-      "url": "https://trueinterview.io/jobs/netapp-solutions-engineering-intern-iberia-15a2577583b5",
+      "applyUrl": "https://grnh.se/9qibk8dj9us",
+      "url": "https://trueinterview.io/jobs/lila-sciences-co-op-bayesian-methods-for-complex-decision-making-10e22c6b9d26",
       "postedAt": "2026-10-30T05:00:00.000Z",
       "updatedAt": "2026-10-30T05:00:00.000Z"
     },
@@ -116451,30 +116477,6 @@
       "url": "https://trueinterview.io/jobs/wsp-traffic-engineering-co-op-spring-summer-2027-7fef70961ec8",
       "postedAt": "2026-10-09T00:00:00.000Z",
       "updatedAt": "2026-10-09T00:00:00.000Z"
-    },
-    {
-      "id": "d2faedc0-48cc-42cb-972f-3ecdab5a63b9",
-      "company": "Guidepoint Security",
-      "title": "GPSU Cybersecurity Intern - Application Security",
-      "locations": [
-        "Remote",
-        "GuidePoint University (GPSU)"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://boards.greenhouse.io/guidepointsecurity/jobs/6212490004?gh_jid=6212490004",
-      "url": "https://trueinterview.io/jobs/guidepoint-security-gpsu-cybersecurity-intern-application-security-d2faedc048cc",
-      "postedAt": "2026-10-08T23:01:35.000Z",
-      "updatedAt": "2026-10-08T23:01:35.000Z"
     },
     {
       "id": "81cc8281-1eec-4f5c-89ac-2f15a258a60b",
