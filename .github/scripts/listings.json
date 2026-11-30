@@ -5,9 +5,86 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-30T07:14:26.709Z",
-  "count": 4625,
+  "listingsChangedAt": "2026-11-30T08:15:58.517Z",
+  "count": 4631,
   "listings": [
+    {
+      "id": "d1622544-1716-40d1-ab3b-b6d0ebe4908a",
+      "company": "Cyto",
+      "title": "Software Engineer Intern",
+      "locations": [
+        "Miami-Fort Lauderdale Area"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496302907/",
+      "url": "https://trueinterview.io/jobs/cyto-software-engineer-intern-d16225441716",
+      "postedAt": "2026-11-30T07:09:00.000Z",
+      "updatedAt": "2026-11-30T07:09:00.000Z"
+    },
+    {
+      "id": "b18b77ea-6a17-4972-a077-c0070b92f0b3",
+      "company": "Archer",
+      "title": "Software Engineering Intern",
+      "locations": [
+        "Atlanta, GA"
+      ],
+      "cities": [
+        "Atlanta, GA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495912207/",
+      "url": "https://trueinterview.io/jobs/archer-software-engineering-intern-b18b77ea6a17",
+      "postedAt": "2026-11-30T07:03:00.000Z",
+      "updatedAt": "2026-11-30T07:03:00.000Z"
+    },
+    {
+      "id": "452e2789-8186-4653-8bff-13a6cea2fd7f",
+      "company": "SAP Taulia",
+      "title": "AI Implementation Support Intern",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494512393/",
+      "url": "https://trueinterview.io/jobs/sap-taulia-ai-implementation-support-intern-452e27898186",
+      "postedAt": "2026-11-30T06:26:00.000Z",
+      "updatedAt": "2026-11-30T06:26:00.000Z"
+    },
     {
       "id": "217ca98d-00f4-4e84-b3e6-050eaa2974b9",
       "company": "DeployUp",
@@ -79850,9 +79927,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -79876,7 +79953,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -79939,6 +80016,31 @@
       "updatedAt": "2026-10-30T09:30:00.000Z"
     },
     {
+      "id": "825b7bd7-a375-4dc4-8819-d3d6b4acfb9c",
+      "company": "Jewelers Mutual Group",
+      "title": "Analytics Intern - Summer 2027",
+      "locations": [
+        "Neenah, WI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4468656622/",
+      "url": "https://trueinterview.io/jobs/jewelers-mutual-group-analytics-intern-summer-2027-825b7bd7a375",
+      "postedAt": "2026-10-30T09:30:00.000Z",
+      "updatedAt": "2026-10-30T09:30:00.000Z"
+    },
+    {
       "id": "0f47735d-9dbb-434b-848c-0082d0042dad",
       "company": "Dauch",
       "title": "Mechanical Engineering Intern",
@@ -79960,6 +80062,31 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4467558819/",
       "url": "https://trueinterview.io/jobs/dauch-mechanical-engineering-intern-0f47735d9dbb",
+      "postedAt": "2026-10-30T09:29:00.000Z",
+      "updatedAt": "2026-10-30T09:29:00.000Z"
+    },
+    {
+      "id": "582ae055-2e68-49e9-a31b-e5b9443eedb9",
+      "company": "Dauch",
+      "title": "Mechatronics Intern",
+      "locations": [
+        "Ridgway, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4467556832/",
+      "url": "https://trueinterview.io/jobs/dauch-mechatronics-intern-582ae0552e68",
       "postedAt": "2026-10-30T09:29:00.000Z",
       "updatedAt": "2026-10-30T09:29:00.000Z"
     },
@@ -79989,6 +80116,31 @@
       "updatedAt": "2026-10-30T09:28:00.000Z"
     },
     {
+      "id": "7f788d3c-0476-45ac-9582-e6f1f1ecb9b9",
+      "company": "Blue Cross Blue Shield of Michigan",
+      "title": "2027 Summer Intern - Service Analytics & Insights",
+      "locations": [
+        "Detroit, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4476237301/",
+      "url": "https://trueinterview.io/jobs/blue-cross-blue-shield-of-michigan-2027-summer-intern-service-7f788d3c0476",
+      "postedAt": "2026-10-30T09:24:00.000Z",
+      "updatedAt": "2026-10-30T09:24:00.000Z"
+    },
+    {
       "id": "80ca425d-6808-4606-9490-58c9e98d2fbe",
       "company": "TTM Technologies",
       "title": "RF/Microwave Engineering Intern",
@@ -80001,7 +80153,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -80030,7 +80182,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -80043,32 +80195,28 @@
       "updatedAt": "2026-10-30T09:18:00.000Z"
     },
     {
-      "id": "dc35ab19-925f-4f2a-a04c-9be5d3f567d8",
-      "company": "Pentair",
-      "title": "Product Management Leadership Development Internship Program - Summer 2027",
+      "id": "fd6fd11a-5f23-4da7-97c5-52030f80580f",
+      "company": "The Toro Company",
+      "title": "ISC Analytics Intern - The Toro Company",
       "locations": [
-        "Golden Valley, MN",
-        "New Brighton, MN",
-        "Brookfield, WI",
-        "North Aurora, IL",
-        "Delavan, WI"
+        "Hennepin County, MN"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4448309485/",
-      "url": "https://trueinterview.io/jobs/pentair-product-management-leadership-development-internship-dc35ab19925f",
-      "postedAt": "2026-10-29T09:25:00.000Z",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4468822768/",
+      "url": "https://trueinterview.io/jobs/the-toro-company-isc-analytics-intern-the-toro-company-fd6fd11a5f23",
+      "postedAt": "2026-10-30T09:17:00.000Z",
       "updatedAt": "2026-10-30T09:17:00.000Z"
     },
     {
@@ -80084,7 +80232,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -80109,7 +80257,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -80184,7 +80332,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Embedded Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -80195,6 +80343,31 @@
       "url": "https://trueinterview.io/jobs/wd-intern-firmware-engineering-d3f21ef470d8",
       "postedAt": "2026-10-30T09:13:00.000Z",
       "updatedAt": "2026-10-30T09:16:00.000Z"
+    },
+    {
+      "id": "417d8311-08ec-42f1-ac46-456000d68de6",
+      "company": "Xtalks",
+      "title": "Information Technology Intern, Artificial Intelligence",
+      "locations": [
+        "Bloomington, IN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4484817937/",
+      "url": "https://trueinterview.io/jobs/xtalks-information-technology-intern-artificial-intelligence-417d831108ec",
+      "postedAt": "2026-10-30T09:13:00.000Z",
+      "updatedAt": "2026-10-30T09:13:00.000Z"
     },
     {
       "id": "18c134c0-b6b8-4515-9718-8e2d074dd07b",
@@ -80208,9 +80381,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -80218,33 +80391,6 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4467999687/",
       "url": "https://trueinterview.io/jobs/cnh-quality-engineer-intern-18c134c0b6b8",
-      "postedAt": "2026-10-30T09:12:00.000Z",
-      "updatedAt": "2026-10-30T09:12:00.000Z"
-    },
-    {
-      "id": "d4c667d0-3f1c-4b2f-ad77-4cf491e6667f",
-      "company": "Red Hat",
-      "title": "Deal Architect Intern",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4467844126/",
-      "url": "https://trueinterview.io/jobs/red-hat-deal-architect-intern-d4c667d03f1c",
       "postedAt": "2026-10-30T09:12:00.000Z",
       "updatedAt": "2026-10-30T09:12:00.000Z"
     },
@@ -80261,7 +80407,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Hardware & Engineering",
+      "family": "Data & AI",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -80285,9 +80431,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Hardware & Engineering",
-      "role": "Other",
+      "role": "Embedded Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -80311,7 +80457,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Site Reliability Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -80361,7 +80507,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Site Reliability Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -80420,6 +80566,33 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4477432530/",
       "url": "https://trueinterview.io/jobs/federal-express-corporation-summer-2027-internship-revenue-17b7525bb1c4",
+      "postedAt": "2026-10-30T09:05:00.000Z",
+      "updatedAt": "2026-10-30T09:05:00.000Z"
+    },
+    {
+      "id": "5dad501d-35e2-45ff-9d72-88f8aa65e391",
+      "company": "Micron Technology",
+      "title": "Intern - HVM PEE Photo (AI)",
+      "locations": [
+        "Singapore, Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4475959099/",
+      "url": "https://trueinterview.io/jobs/micron-technology-intern-hvm-pee-photo-ai-5dad501d35e2",
       "postedAt": "2026-10-30T09:05:00.000Z",
       "updatedAt": "2026-10-30T09:05:00.000Z"
     },
@@ -116215,32 +116388,6 @@
       "url": "https://trueinterview.io/jobs/guidepoint-security-gpsu-cybersecurity-intern-application-security-d2faedc048cc",
       "postedAt": "2026-10-08T23:01:35.000Z",
       "updatedAt": "2026-10-08T23:01:35.000Z"
-    },
-    {
-      "id": "c2182ed3-5505-4334-b810-e8264a89c458",
-      "company": "Orennia",
-      "title": "Transmission Intern",
-      "locations": [
-        "Calgary Headquarters",
-        "Calgary Headquarters"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://boards.greenhouse.io/orennia/jobs/5448157008?gh_jid=5448157008",
-      "url": "https://trueinterview.io/jobs/orennia-transmission-intern-c2182ed35505",
-      "postedAt": "2026-10-08T21:38:50.000Z",
-      "updatedAt": "2026-10-08T21:38:50.000Z"
     },
     {
       "id": "81cc8281-1eec-4f5c-89ac-2f15a258a60b",
