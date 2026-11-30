@@ -5,9 +5,59 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-30T23:09:46.938Z",
-  "count": 4660,
+  "listingsChangedAt": "2026-11-30T23:57:26.595Z",
+  "count": 4657,
   "listings": [
+    {
+      "id": "48bdd7e9-60b7-4313-8ebd-ebddc2aea6b7",
+      "company": "Marketeq Digital Solutions",
+      "title": "AI Frontend Engineer Intern (U.S.A Only)",
+      "locations": [
+        "Miami, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Frontend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496542571/",
+      "url": "https://trueinterview.io/jobs/marketeq-digital-solutions-ai-frontend-engineer-intern-u-s-a-only-48bdd7e960b7",
+      "postedAt": "2026-11-30T23:30:00.000Z",
+      "updatedAt": "2026-11-30T23:30:00.000Z"
+    },
+    {
+      "id": "501bc6d1-dc80-4160-a37d-6fbb5b6cf99e",
+      "company": "SAP",
+      "title": "SAP Labs iXp Intern - Junior Developer",
+      "locations": [
+        "Brno, South Moravia, Czechia"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494575527/",
+      "url": "https://trueinterview.io/jobs/sap-labs-ixp-intern-junior-developer-501bc6d1dc80",
+      "postedAt": "2026-11-30T23:02:00.000Z",
+      "updatedAt": "2026-11-30T23:02:00.000Z"
+    },
     {
       "id": "bfc2613d-30c4-4a3c-9880-d40dcba7f63c",
       "company": "Nabors Industries",
@@ -207,6 +257,31 @@
       "url": "https://trueinterview.io/jobs/yazaki-north-america-intern-software-engineer-ei-software-1d81879e8d08",
       "postedAt": "2026-11-30T19:25:00.000Z",
       "updatedAt": "2026-11-30T19:25:00.000Z"
+    },
+    {
+      "id": "d811785a-b16f-4fe7-ab22-25de9a6a6034",
+      "company": "SAP IT Business Systeme",
+      "title": "SAP Labs iXp Intern - Junior Developer",
+      "locations": [
+        "Brno-střed, Jihomoravský kraj, Czechia"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164384199-sap-labs-ixp-intern-junior-developer",
+      "url": "https://trueinterview.io/jobs/sap-it-business-systeme-sap-labs-ixp-intern-junior-developer-d811785ab16f",
+      "postedAt": "2026-11-30T19:23:18.000Z",
+      "updatedAt": "2026-11-30T19:23:18.000Z"
     },
     {
       "id": "5814ff53-95f1-4428-a192-4ae54637fd05",
@@ -1178,6 +1253,31 @@
       "updatedAt": "2026-11-30T06:00:00.000Z"
     },
     {
+      "id": "ff69375c-0b6b-4038-9e5a-e4677abba133",
+      "company": "Leidos",
+      "title": "IT COOP/Disaster Recovery Specialist",
+      "locations": [
+        "Odenton, MD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "senior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.leidos.com/jobs/18526223-it-coop-slash-disaster-recovery-specialist?tm_job=R-00197776&tm_event=view&tm_company=2502",
+      "url": "https://trueinterview.io/jobs/leidos-it-coop-disaster-recovery-specialist-ff69375c0b6b",
+      "postedAt": "2026-11-30T06:00:00.000Z",
+      "updatedAt": "2026-11-30T06:00:00.000Z"
+    },
+    {
       "id": "4667b650-674a-4e45-af18-017fa2a9318e",
       "company": "Lenovo",
       "title": "AI & Digital Technology Intern",
@@ -1199,6 +1299,31 @@
       "source": "indeed",
       "applyUrl": "https://jobs.lenovo.com/en_US/careers/JobDetail/LPS-Evergreen-AI-Digital-Technology-Intern/84526",
       "url": "https://trueinterview.io/jobs/lenovo-ai-and-digital-technology-intern-4667b650674a",
+      "postedAt": "2026-11-30T06:00:00.000Z",
+      "updatedAt": "2026-11-30T06:00:00.000Z"
+    },
+    {
+      "id": "a864febc-53a8-42c4-8e2e-e71aaf08012e",
+      "company": "Rochester Regional Health",
+      "title": "RIT Co-op: Web Applications",
+      "locations": [
+        "Rochester, NY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333",
+      "url": "https://trueinterview.io/jobs/rochester-regional-health-rit-co-op-web-applications-a864febc53a8",
       "postedAt": "2026-11-30T06:00:00.000Z",
       "updatedAt": "2026-11-30T06:00:00.000Z"
     },
@@ -14945,6 +15070,31 @@
       "url": "https://trueinterview.io/jobs/food-lion-fall-devops-engineering-co-op-df3bd024e7f1",
       "postedAt": "2026-11-20T13:53:13.000Z",
       "updatedAt": "2026-11-20T13:53:13.000Z"
+    },
+    {
+      "id": "365dfcfe-507e-4cc2-b074-1c0aebfdc57d",
+      "company": "Aon3d Careers",
+      "title": "Software Developer Intern",
+      "locations": [
+        "Montréal, Quebec, Canada"
+      ],
+      "cities": [],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://job-boards.greenhouse.io/aon3d/jobs/4504702009",
+      "url": "https://trueinterview.io/jobs/aon3d-careers-software-developer-intern-365dfcfe507e",
+      "postedAt": "2026-11-20T13:30:07.000Z",
+      "updatedAt": "2026-11-20T13:30:07.000Z"
     },
     {
       "id": "93c028f1-59e0-42be-857e-7e41dee71562",
@@ -106354,33 +106504,6 @@
       "updatedAt": "2026-10-27T05:00:00.000Z"
     },
     {
-      "id": "db008136-1660-40e3-a63c-07a7fffabe78",
-      "company": "Cea - Commissariat à l'Energie Atomique",
-      "title": "Internship - Experimentally Grounded Fault Modeling for Pre-Silicon Security Verification-Grenoble-H/F",
-      "locations": [
-        "Grenoble, France"
-      ],
-      "cities": [
-        "Grenoble"
-      ],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.emploi.cea.fr/offre-de-emploi/emploi-internship-experimentally-grounded-fault-modeling-for-pre-silicon-security-verification-grenoble-h-f_42332.aspx",
-      "url": "https://trueinterview.io/jobs/cea-commissariat-a-l-energie-atomique-internship-experimentally-db0081361660",
-      "postedAt": "2026-10-27T05:00:00.000Z",
-      "updatedAt": "2026-10-27T05:00:00.000Z"
-    },
-    {
       "id": "e229f20a-705b-47c6-a06a-2ed301e54f16",
       "company": "Ciena",
       "title": "Electronic Reliability Engineer Co-op (Winter 2027)",
@@ -106683,31 +106806,6 @@
       "updatedAt": "2026-10-27T05:00:00.000Z"
     },
     {
-      "id": "fa69dd36-d3ec-4f5a-a7ec-393437a23db6",
-      "company": "Holcim",
-      "title": "R&D Engineer Intern - Ecopact 2.0/Biochar",
-      "locations": [
-        "Saint-Quentin-Fallavier, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.holcimgroup.com/job/Saint-Quentin-Fallavier-R&D-Engineer-Intern-Ecopact-2_0Biochar-38291/1375971257/",
-      "url": "https://trueinterview.io/jobs/holcim-r-and-d-engineer-intern-ecopact-2-0-biochar-fa69dd36d3ec",
-      "postedAt": "2026-10-27T05:00:00.000Z",
-      "updatedAt": "2026-10-27T05:00:00.000Z"
-    },
-    {
       "id": "6714a10e-83e8-4a67-af9e-b00a2c5e53a8",
       "company": "JPMorganChase",
       "title": "2027 Machine Learning Center of Excellence - Time Series and Reinforcement Learning (TSRL) - Summer Associate",
@@ -106925,33 +107023,6 @@
       "updatedAt": "2026-10-27T05:00:00.000Z"
     },
     {
-      "id": "4c0a4b82-9e15-4cdd-94a1-e4a7a3c646ac",
-      "company": "Parsons",
-      "title": "Civil Engineer Diploma Intern (UAE National)",
-      "locations": [
-        "Dubai, UAE"
-      ],
-      "cities": [
-        "Dubai"
-      ],
-      "countries": [
-        "United Arab Emirates"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.parsons.com/jobs/civil-engineer-diploma-intern-uae-national-r-187770-jobs--internship-program--",
-      "url": "https://trueinterview.io/jobs/parsons-civil-engineer-diploma-intern-uae-national-4c0a4b829e15",
-      "postedAt": "2026-10-27T05:00:00.000Z",
-      "updatedAt": "2026-10-27T05:00:00.000Z"
-    },
-    {
       "id": "b800a051-718e-4522-9ec5-927fb82f3026",
       "company": "Peraton",
       "title": "Spring & Summer 2027 Cybersecurity Engineer Co-op",
@@ -107024,31 +107095,6 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/d4uvfeju4us",
       "url": "https://trueinterview.io/jobs/protagonist-software-engineering-intern-67bf9a8f8db5",
-      "postedAt": "2026-10-27T05:00:00.000Z",
-      "updatedAt": "2026-10-27T05:00:00.000Z"
-    },
-    {
-      "id": "ff495b7a-ad0e-45e8-b8bf-9f43d45cb09e",
-      "company": "Roche",
-      "title": "Internship - Software and Data Engineer (for 12 months in Rotkreuz)",
-      "locations": [
-        "Zug, Switzerland"
-      ],
-      "cities": [],
-      "countries": [
-        "Switzerland"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.roche.com/de/de/job/202610-127501",
-      "url": "https://trueinterview.io/jobs/roche-internship-software-and-data-engineer-for-12-months-ff495b7aad0e",
       "postedAt": "2026-10-27T05:00:00.000Z",
       "updatedAt": "2026-10-27T05:00:00.000Z"
     },
@@ -107234,31 +107280,6 @@
       "updatedAt": "2026-10-27T05:00:00.000Z"
     },
     {
-      "id": "feb68436-238d-4138-895c-359908d8ba3c",
-      "company": "Teradata",
-      "title": "Intern Engineering",
-      "locations": [
-        "India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.teradata.com/jobs/220809/intern-engineering?sid=602",
-      "url": "https://trueinterview.io/jobs/teradata-intern-engineering-feb68436238d",
-      "postedAt": "2026-10-27T05:00:00.000Z",
-      "updatedAt": "2026-10-27T05:00:00.000Z"
-    },
-    {
       "id": "bae8a28c-69d4-4701-b9ef-836f33194f25",
       "company": "The Social Hub",
       "title": "Product Management Intern",
@@ -107386,31 +107407,6 @@
       "updatedAt": "2026-10-27T05:00:00.000Z"
     },
     {
-      "id": "f455dc05-fab0-4b69-b1bf-611cd818391e",
-      "company": "Visa",
-      "title": "Software Engineer, Intern - Foster City 2027",
-      "locations": [
-        "Foster City, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://visa.wd5.myworkdayjobs.com/Visa_Early_Careers/job/US---Foster-City-CA/Software-Engineer--Intern---Foster-City-2027_REF089875W",
-      "url": "https://trueinterview.io/jobs/visa-software-engineer-intern-foster-city-2027-f455dc05fab0",
-      "postedAt": "2026-10-27T05:00:00.000Z",
-      "updatedAt": "2026-10-27T05:00:00.000Z"
-    },
-    {
       "id": "9ee5cbf6-4700-4ff7-9237-d9d1a22357d8",
       "company": "WALLBOX",
       "title": "Software Engineer Intern",
@@ -107434,60 +107430,6 @@
       "source": "indeed",
       "applyUrl": "https://wallbox.bamboohr.com/careers/293?postedDate=2026-10-27",
       "url": "https://trueinterview.io/jobs/wallbox-software-engineer-intern-9ee5cbf64700",
-      "postedAt": "2026-10-27T05:00:00.000Z",
-      "updatedAt": "2026-10-27T05:00:00.000Z"
-    },
-    {
-      "id": "dc87e2b9-0f1a-4bda-a4a0-6a75749dc59c",
-      "company": "Wood",
-      "title": "Process Engineer - Internship",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/33119",
-      "url": "https://trueinterview.io/jobs/wood-process-engineer-internship-dc87e2b90f1a",
-      "postedAt": "2026-10-27T05:00:00.000Z",
-      "updatedAt": "2026-10-27T05:00:00.000Z"
-    },
-    {
-      "id": "fc8bc52a-95a6-4d30-9789-f5760c434bfd",
-      "company": "Wood",
-      "title": "Technical Safety Engineer - Internship",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/33117",
-      "url": "https://trueinterview.io/jobs/wood-technical-safety-engineer-internship-fc8bc52a95a6",
       "postedAt": "2026-10-27T05:00:00.000Z",
       "updatedAt": "2026-10-27T05:00:00.000Z"
     },
@@ -109136,32 +109078,6 @@
       "url": "https://trueinterview.io/jobs/figure-developer-productivity-intern-winter-2027-268f6f6efc78",
       "postedAt": "2026-10-24T00:00:00.000Z",
       "updatedAt": "2026-10-24T00:00:18.000Z"
-    },
-    {
-      "id": "85c843af-1e68-409a-8f94-e7008d0daaaf",
-      "company": "epicgames",
-      "title": "Tools Programmer Intern (Graphics)",
-      "locations": [
-        "Cary,North Carolina,United States, Cary",
-        "Cary,North Carolina,United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://epicgames.com/careers/jobs/6232770004?gh_jid=6232770004",
-      "url": "https://trueinterview.io/jobs/epicgames-tools-programmer-intern-graphics-85c843af1e68",
-      "postedAt": "2026-10-24T00:00:00.000Z",
-      "updatedAt": "2026-10-24T00:00:00.000Z"
     },
     {
       "id": "4a3fa2f5-fee9-48ac-a445-8558bcbfafcc",
