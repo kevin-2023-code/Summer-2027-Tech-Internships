@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-30T22:10:53.921Z",
-  "count": 4659,
+  "listingsChangedAt": "2026-11-30T23:09:46.938Z",
+  "count": 4660,
   "listings": [
     {
       "id": "bfc2613d-30c4-4a3c-9880-d40dcba7f63c",
@@ -286,6 +286,29 @@
       "url": "https://trueinterview.io/jobs/gusto-software-engineer-internship-summer-2027-b383035e7c0f",
       "postedAt": "2026-11-30T18:17:11.000Z",
       "updatedAt": "2026-11-30T18:17:11.000Z"
+    },
+    {
+      "id": "208ee19e-ff26-4e7c-a4bf-50cb57da608c",
+      "company": "Coco",
+      "title": "ML Engineer Internship",
+      "locations": [
+        "LA"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a",
+      "url": "https://trueinterview.io/jobs/coco-ml-engineer-internship-208ee19eff26",
+      "postedAt": "2026-11-30T18:12:45.000Z",
+      "updatedAt": "2026-11-30T18:12:45.000Z"
     },
     {
       "id": "13dfbfee-e130-4e85-8622-206477bf4517",
@@ -1049,6 +1072,31 @@
       "source": "indeed",
       "applyUrl": "https://www.mycareersfuture.gov.sg/job/7a4399b28f43a4f93b8d610d3a5cedfc",
       "url": "https://trueinterview.io/jobs/akro-ai-pte-ltd-ai-engineer-intern-1badfb3cbf06",
+      "postedAt": "2026-11-30T06:00:00.000Z",
+      "updatedAt": "2026-11-30T06:00:00.000Z"
+    },
+    {
+      "id": "83ec1297-f793-4b0e-859e-83d8c3212269",
+      "company": "Allianz",
+      "title": "Intern, Equity AP - Limited to 6 months",
+      "locations": [
+        "Hong Kong"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Quantitative Finance",
+      "family": "Quantitative Finance",
+      "role": "Quantitative Researcher",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.allianz.com/global/en/job/110941",
+      "url": "https://trueinterview.io/jobs/allianz-intern-equity-ap-limited-to-6-months-83ec1297f793",
       "postedAt": "2026-11-30T06:00:00.000Z",
       "updatedAt": "2026-11-30T06:00:00.000Z"
     },
@@ -120601,34 +120649,6 @@
       "url": "https://trueinterview.io/jobs/texas-instruments-quality-engineering-intern-m-f-d-3b44322c6ef2",
       "postedAt": "2026-10-02T00:00:00.000Z",
       "updatedAt": "2026-10-02T00:00:00.000Z"
-    },
-    {
-      "id": "8b057672-1c9e-49ec-8363-f8d47c26afcf",
-      "company": "Dlr Group",
-      "title": "Civil Engineering Intern | Summer 2027",
-      "locations": [
-        "Omaha, Nebraska, United States",
-        "Omaha",
-        "Orlando, Florida, United States",
-        "Orlando"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/dlrgroup/jobs/5441842008",
-      "url": "https://trueinterview.io/jobs/dlr-group-civil-engineering-intern-summer-2027-8b0576721c9e",
-      "postedAt": "2026-10-01T23:02:38.000Z",
-      "updatedAt": "2026-10-01T23:02:38.000Z"
     }
   ]
 }
