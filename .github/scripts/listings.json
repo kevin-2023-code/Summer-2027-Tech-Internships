@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-30T08:15:58.517Z",
-  "count": 4631,
+  "listingsChangedAt": "2026-11-30T09:14:02.978Z",
+  "count": 4630,
   "listings": [
     {
       "id": "d1622544-1716-40d1-ab3b-b6d0ebe4908a",
@@ -80608,9 +80608,9 @@
         "Singapore"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -80674,6 +80674,33 @@
       "updatedAt": "2026-10-30T08:30:00.000Z"
     },
     {
+      "id": "da18b8c9-7bb3-4240-9a8c-2d13fc9c0c1e",
+      "company": "Boehringer Ingelheim",
+      "title": "Data Excellence (DxE) Intern",
+      "locations": [
+        "Singapore, Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4485311300/",
+      "url": "https://trueinterview.io/jobs/boehringer-ingelheim-data-excellence-dxe-intern-da18b8c97bb3",
+      "postedAt": "2026-10-30T08:29:00.000Z",
+      "updatedAt": "2026-10-30T08:29:00.000Z"
+    },
+    {
       "id": "867662c8-2b4d-417b-8e0c-51743eb615c6",
       "company": "Dell Technologies",
       "title": "ISG Product Management Graduate Internship",
@@ -80722,6 +80749,31 @@
       "url": "https://trueinterview.io/jobs/kimi-moonshot-ai-visual-content-designer-intern-7fd5477de9b3",
       "postedAt": "2026-10-30T08:17:00.000Z",
       "updatedAt": "2026-10-30T08:17:00.000Z"
+    },
+    {
+      "id": "1dd8db05-0dcc-46dd-bb60-64b291775c48",
+      "company": "Carrier",
+      "title": "Lab Assistant Engineering - Co-Op",
+      "locations": [
+        "Fort Wayne, IN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4483416832/",
+      "url": "https://trueinterview.io/jobs/carrier-lab-assistant-engineering-co-op-1dd8db050dcc",
+      "postedAt": "2026-10-30T08:13:00.000Z",
+      "updatedAt": "2026-10-30T08:13:00.000Z"
     },
     {
       "id": "9607260a-ab5f-4037-b214-b04802366cc9",
@@ -114410,33 +114462,6 @@
       "updatedAt": "2026-10-13T10:16:20.000Z"
     },
     {
-      "id": "c52c2010-8d95-4072-9b07-88fa2a65fcb0",
-      "company": "1password",
-      "title": "Data Intern  - Product Analytics - Winter 2027",
-      "locations": [
-        "Remote (United States",
-        "Canada)"
-      ],
-      "cities": [],
-      "countries": [
-        "United States",
-        "Canada"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.ashbyhq.com/1password/412c1aac-13ce-4cc9-9c81-90a9a7a2ee48/application",
-      "url": "https://trueinterview.io/jobs/1password-data-intern-product-analytics-winter-2027-c52c20108d95",
-      "postedAt": "2026-10-13T00:00:00.000Z",
-      "updatedAt": "2026-10-13T00:00:00.000Z"
-    },
-    {
       "id": "a5581158-3c09-4708-801c-ef64ef4becdd",
       "company": "Amazon",
       "title": "ASIC Engineer Intern, Summer 2027",
@@ -119400,32 +119425,6 @@
       "updatedAt": "2026-10-02T19:15:20.000Z"
     },
     {
-      "id": "c45d28fc-e2be-4175-8a59-1c338b3e96de",
-      "company": "Natera",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "US Remote",
-        "US - CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/natera/jobs/6188497004",
-      "url": "https://trueinterview.io/jobs/natera-software-engineering-intern-c45d28fce2be",
-      "postedAt": "2026-10-02T19:12:01.000Z",
-      "updatedAt": "2026-10-02T19:12:01.000Z"
-    },
-    {
       "id": "3bd6714f-44db-43f4-850f-6beaa0cfc6ed",
       "company": "Mastercontrol",
       "title": "AI Engineering Intern",
@@ -119780,33 +119779,6 @@
       "url": "https://trueinterview.io/jobs/dlr-group-civil-engineering-intern-summer-2027-8b0576721c9e",
       "postedAt": "2026-10-01T23:02:38.000Z",
       "updatedAt": "2026-10-01T23:02:38.000Z"
-    },
-    {
-      "id": "c4875a70-5656-444e-9db0-d537d124a375",
-      "company": "Intuit",
-      "title": "Summer 2027: Business Data Analyst Intern, Strategy & Planning",
-      "locations": [
-        "Mountain View, California"
-      ],
-      "cities": [
-        "Mountain View, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://jobs.intuit.com/job/mountain-view/summer-2027-business-data-analyst-intern-strategy-and-planning/27595/101410847360",
-      "url": "https://trueinterview.io/jobs/intuit-summer-2027-business-data-analyst-intern-strategy-c4875a705656",
-      "postedAt": "2026-10-01T21:03:40.000Z",
-      "updatedAt": "2026-10-01T21:03:40.000Z"
     },
     {
       "id": "e7ef1680-6f96-4a32-8af4-15f6252656ae",
