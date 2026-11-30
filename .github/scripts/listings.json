@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-30T09:14:02.978Z",
-  "count": 4630,
+  "listingsChangedAt": "2026-11-30T10:11:39.219Z",
+  "count": 4623,
   "listings": [
     {
       "id": "d1622544-1716-40d1-ab3b-b6d0ebe4908a",
@@ -11246,83 +11246,6 @@
       "url": "https://trueinterview.io/jobs/althais-antler-p27-software-development-and-machine-learning-e93d395d86f4",
       "postedAt": "2026-11-21T14:40:00.000Z",
       "updatedAt": "2026-11-21T14:40:00.000Z"
-    },
-    {
-      "id": "899811d9-26c9-41e4-875a-5a314617b3aa",
-      "company": "Micron Technology",
-      "title": "Intern - Firmware and Product Test Engineer",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492889641/",
-      "url": "https://trueinterview.io/jobs/micron-technology-intern-firmware-and-product-test-engineer-899811d926c9",
-      "postedAt": "2026-11-21T13:37:00.000Z",
-      "updatedAt": "2026-11-21T13:37:00.000Z"
-    },
-    {
-      "id": "b43ecb85-3d51-46dd-811d-c16a4cf7f28e",
-      "company": "Teledyne Brown Engineering",
-      "title": "EADSIM Software Engineering Intern (Summer 2027) with Security Clearance",
-      "locations": [
-        "Huntsville, AL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491994945/",
-      "url": "https://trueinterview.io/jobs/teledyne-brown-engineering-eadsim-software-engineering-intern-b43ecb853d51",
-      "postedAt": "2026-11-21T13:21:00.000Z",
-      "updatedAt": "2026-11-21T13:21:00.000Z"
-    },
-    {
-      "id": "793b7d2c-b701-497b-9dda-0e1da0da90fe",
-      "company": "Teradata",
-      "title": "Product Manager Intern - Agentic Developer Platform",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492852537/",
-      "url": "https://trueinterview.io/jobs/teradata-product-manager-intern-agentic-developer-platform-793b7d2cb701",
-      "postedAt": "2026-11-21T13:21:00.000Z",
-      "updatedAt": "2026-11-21T13:21:00.000Z"
     },
     {
       "id": "b07b3f0a-e25d-4af6-86d3-41b431075756",
@@ -47788,76 +47711,6 @@
       "updatedAt": "2026-11-09T09:31:00.000Z"
     },
     {
-      "id": "7ed981cc-1799-4317-ba63-ba02cfcb6379",
-      "company": "Crowe",
-      "title": "Machine Learning Intern",
-      "locations": [
-        "Miami, FL",
-        "Boca Raton, FL",
-        "The Woodlands, TX",
-        "Houston, TX",
-        "Plano, TX",
-        "Tampa, FL",
-        "Dallas, TX",
-        "Austin, TX",
-        "Tallahassee, FL",
-        "Louisville, KY",
-        "Lexington, KY",
-        "Oakbrook Terrace, IL",
-        "Columbus, OH",
-        "Denver, CO",
-        "Cleveland, OH",
-        "Grand Rapids, MI",
-        "Springfield, IL",
-        "Chicago, IL",
-        "Indianapolis, IN",
-        "Washington, DC",
-        "Nashville, TN",
-        "Fort Wayne, IN",
-        "South Bend, IN",
-        "Knoxville, TN",
-        "Burlington, VT",
-        "Charlotte, NC",
-        "Hartford, CT",
-        "Sacramento, CA",
-        "Boston, MA",
-        "Los Angeles, CA",
-        "Livingston, NJ",
-        "San Jose, CA",
-        "San Francisco, CA",
-        "New York, NY",
-        "Sarasota, FL",
-        "Costa Mesa, CA"
-      ],
-      "cities": [
-        "Austin, TX",
-        "Denver, CO",
-        "Chicago, IL",
-        "Washington, DC",
-        "Boston, MA",
-        "Los Angeles, CA",
-        "San Jose, CA",
-        "San Francisco, CA",
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4454870348/",
-      "url": "https://trueinterview.io/jobs/crowe-machine-learning-intern-7ed981cc1799",
-      "postedAt": "2026-11-08T09:08:00.000Z",
-      "updatedAt": "2026-11-09T09:03:00.000Z"
-    },
-    {
       "id": "ae788f60-27cc-4f42-bccb-a5d751b9eae2",
       "company": "National Grid",
       "title": "Summer 2027 Internship Program: Machine Learning Engineering - Brooklyn, NY",
@@ -48940,31 +48793,6 @@
       "updatedAt": "2026-11-08T11:39:00.000Z"
     },
     {
-      "id": "f6772722-e966-47d0-a496-4d19c439d312",
-      "company": "New York Power Authority",
-      "title": "AI Engineer Intern",
-      "locations": [
-        "White Plains, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488774438/",
-      "url": "https://trueinterview.io/jobs/new-york-power-authority-ai-engineer-intern-f6772722e966",
-      "postedAt": "2026-11-08T11:30:00.000Z",
-      "updatedAt": "2026-11-08T11:30:00.000Z"
-    },
-    {
       "id": "8615be8a-c6bb-4d60-81a4-adb408042568",
       "company": "IMC Trading",
       "title": "Quantitative Research Intern (BS/MS) - Summer 2027",
@@ -49141,33 +48969,6 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4454314689/",
       "url": "https://trueinterview.io/jobs/crowe-ai-engineering-intern-33aee3f048a7",
-      "postedAt": "2026-11-08T09:08:00.000Z",
-      "updatedAt": "2026-11-08T09:08:00.000Z"
-    },
-    {
-      "id": "cb1d3e80-a8d8-4dd6-a2ca-4724f788ca35",
-      "company": "Crowe",
-      "title": "Data Analytics Developer Intern",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4454814310/",
-      "url": "https://trueinterview.io/jobs/crowe-data-analytics-developer-intern-cb1d3e80a8d8",
       "postedAt": "2026-11-08T09:08:00.000Z",
       "updatedAt": "2026-11-08T09:08:00.000Z"
     },
@@ -80837,9 +80638,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Data & AI",
       "family": "Software",
-      "role": "Other",
+      "role": "AI Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -80849,6 +80650,31 @@
       "url": "https://trueinterview.io/jobs/rysein-summer-2027-intern-forward-deployed-engineer-global-public-2bf82ea745f7",
       "postedAt": "2026-10-30T06:46:00.000Z",
       "updatedAt": "2026-10-30T06:46:00.000Z"
+    },
+    {
+      "id": "f5562a26-ec60-40fe-a692-e9d4ee98fb4f",
+      "company": "Archer",
+      "title": "2027 Focused Analytics Solutions Team (FAST) Intern Associate Program - Analytics Solutions",
+      "locations": [
+        "Columbus, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4484809997/",
+      "url": "https://trueinterview.io/jobs/archer-2027-focused-analytics-solutions-team-fast-intern-associate-f5562a26ec60",
+      "postedAt": "2026-10-30T06:44:00.000Z",
+      "updatedAt": "2026-10-30T06:44:00.000Z"
     },
     {
       "id": "16d2e0c7-329a-4786-ad3c-923163e9f4c1",
@@ -118538,31 +118364,6 @@
       "updatedAt": "2026-10-05T22:19:32.000Z"
     },
     {
-      "id": "c8cd32f0-cd7f-4b90-adb0-8b89f681bb04",
-      "company": "Woolpert",
-      "title": "Aviation Civil Internship - Utah (Summer 2027)",
-      "locations": [
-        "Salt Lake City, UT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/woolpert/jobs/4428513009",
-      "url": "https://trueinterview.io/jobs/woolpert-aviation-civil-internship-utah-summer-2027-c8cd32f0cd7f",
-      "postedAt": "2026-10-05T19:59:14.000Z",
-      "updatedAt": "2026-10-05T19:59:14.000Z"
-    },
-    {
       "id": "92eb7c7a-d5e6-4745-a463-efc581891b28",
       "company": "Freeform",
       "title": "Additive Engineering Intern (Spring 2027)",
@@ -119906,29 +119707,6 @@
       "url": "https://trueinterview.io/jobs/fortune-brands-innovations-product-manager-intern-bd0250edc5c4",
       "postedAt": "2026-10-01T14:41:13.000Z",
       "updatedAt": "2026-10-01T14:41:13.000Z"
-    },
-    {
-      "id": "45c5c5be-b785-4fa5-b3b0-29a9b1ec1e0b",
-      "company": "HackerRank",
-      "title": "Software Development Engineer Intern",
-      "locations": [
-        "Onsite in Bangalore"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/hackerrank/jobs/8229735",
-      "url": "https://trueinterview.io/jobs/hackerrank-software-development-engineer-intern-45c5c5beb785",
-      "postedAt": "2026-10-01T09:54:08.000Z",
-      "updatedAt": "2026-10-01T09:54:08.000Z"
     }
   ]
 }
