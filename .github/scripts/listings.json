@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-30T02:14:18.739Z",
-  "count": 4624,
+  "listingsChangedAt": "2026-11-30T03:13:20.657Z",
+  "count": 4626,
   "listings": [
     {
       "id": "4dcb1216-117c-47e3-894e-9fe6966e2fd0",
@@ -77921,31 +77921,6 @@
       "updatedAt": "2026-10-30T18:22:49.000Z"
     },
     {
-      "id": "a83a5fdc-d237-4b65-8207-ac16b04eda82",
-      "company": "Bosch",
-      "title": "Quality Engineering Intern / Co-op - Spring 2027",
-      "locations": [
-        "Florence, Kentucky, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000158818709-quality-engineering-intern-co-op-spring-2027",
-      "url": "https://trueinterview.io/jobs/bosch-quality-engineering-intern-co-op-spring-2027-a83a5fdcd237",
-      "postedAt": "2026-10-30T18:16:50.000Z",
-      "updatedAt": "2026-10-30T18:16:50.000Z"
-    },
-    {
       "id": "7345330a-22a4-4c97-bc09-0d817df969af",
       "company": "Electronic Arts (EA)",
       "title": "Quality Designer Co-op (Summer 2027)",
@@ -77959,9 +77934,9 @@
         "Canada"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -77986,9 +77961,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -78013,7 +77988,7 @@
       "remote": "onsite",
       "category": "Data & AI",
       "family": "Data & AI",
-      "role": "Machine Learning Engineer",
+      "role": "Research Scientist",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -78112,7 +78087,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "IT & Support",
       "role": "Security Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -78164,11 +78139,11 @@
         "Portugal"
       ],
       "remote": "onsite",
-      "category": "Software",
+      "category": "Data & AI",
       "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
+      "role": "AI Engineer",
+      "seniority": "junior",
+      "level": "experienced",
       "kind": "intern",
       "sponsorship": null,
       "source": "ats-boards",
@@ -78190,7 +78165,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -78241,9 +78216,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -78292,9 +78267,9 @@
         "Switzerland"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -78321,7 +78296,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -78359,6 +78334,85 @@
       "url": "https://trueinterview.io/jobs/innovent-technologies-pakistan-operations-support-intern-it-d12cc35b1bf7",
       "postedAt": "2026-10-30T14:35:11.000Z",
       "updatedAt": "2026-10-30T14:35:11.000Z"
+    },
+    {
+      "id": "9e0a2e3f-a4eb-460d-a01f-72a08fe1fc07",
+      "company": "Oceaneering",
+      "title": "Azure AKS DevOps Intern",
+      "locations": [
+        "Houston, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "IT & Support",
+      "role": "DevOps Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4477433425/",
+      "url": "https://trueinterview.io/jobs/oceaneering-azure-aks-devops-intern-9e0a2e3fa4eb",
+      "postedAt": "2026-10-30T14:23:00.000Z",
+      "updatedAt": "2026-10-30T14:23:00.000Z"
+    },
+    {
+      "id": "14fd2362-0c1b-4025-bc26-b7d2bdfbab54",
+      "company": "PA Consulting",
+      "title": "Consulting Internship - AI in Consumer & Manufacturing",
+      "locations": [
+        "Utrecht, Netherlands"
+      ],
+      "cities": [
+        "Utrecht"
+      ],
+      "countries": [
+        "Netherlands"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/PAConsulting/744000158753574-consulting-internship-ai-in-consumer-manufacturing",
+      "url": "https://trueinterview.io/jobs/pa-consulting-consulting-internship-ai-in-consumer-14fd23620c1b",
+      "postedAt": "2026-10-30T14:18:33.000Z",
+      "updatedAt": "2026-10-30T14:18:33.000Z"
+    },
+    {
+      "id": "727850f5-720c-4e8b-b687-a33c5e6b192d",
+      "company": "Gcm Grosvenor",
+      "title": "2027 IT Operations Summer Intern",
+      "locations": [
+        "Chicago, Illinois, United States"
+      ],
+      "cities": [
+        "Chicago, IL"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://job-boards.greenhouse.io/gcmgrosvenor/jobs/8035967003",
+      "url": "https://trueinterview.io/jobs/gcm-grosvenor-2027-it-operations-summer-intern-727850f5720c",
+      "postedAt": "2026-10-30T14:13:24.000Z",
+      "updatedAt": "2026-10-30T14:13:24.000Z"
     },
     {
       "id": "6b01f696-9595-4501-a4bc-d60643d8b994",
