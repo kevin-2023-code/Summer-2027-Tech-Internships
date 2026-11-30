@@ -5,9 +5,87 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-30T10:11:39.219Z",
-  "count": 4623,
+  "listingsChangedAt": "2026-11-30T11:10:05.277Z",
+  "count": 4630,
   "listings": [
+    {
+      "id": "02d8cb2f-c6d3-4d46-9355-c6e71cf78761",
+      "company": "Legalyti",
+      "title": "AI & Software Engineering Intern",
+      "locations": [
+        "Pleasanton, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495917724/",
+      "url": "https://trueinterview.io/jobs/legalyti-ai-and-software-engineering-intern-02d8cb2fc6d3",
+      "postedAt": "2026-11-30T09:10:00.000Z",
+      "updatedAt": "2026-11-30T09:10:00.000Z"
+    },
+    {
+      "id": "7bf6b4b1-163f-4f26-b3f1-6c59e4428871",
+      "company": "ByteDance",
+      "title": "GenAI Solution Architect - BytePlus - Project Intern (TikTok Shop Supply Chain and Logistics) - 2027 Start",
+      "locations": [
+        "Sydney, New South Wales, Australia"
+      ],
+      "cities": [
+        "Sydney"
+      ],
+      "countries": [
+        "United Kingdom",
+        "Australia"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "senior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495903594/",
+      "url": "https://trueinterview.io/jobs/bytedance-genai-solution-architect-byteplus-project-intern-tiktok-7bf6b4b1163f",
+      "postedAt": "2026-11-30T09:06:00.000Z",
+      "updatedAt": "2026-11-30T09:06:00.000Z"
+    },
+    {
+      "id": "4a5912db-2021-4b91-bc9b-edcfb8248bd9",
+      "company": "Egis Group",
+      "title": "Mechanical Engineer Intern - Saudi National",
+      "locations": [
+        "Riyadh, Riyadh Province, Saudi Arabia"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/EgisGroup/744000164237249-mechanical-engineer-intern-saudi-national",
+      "url": "https://trueinterview.io/jobs/egis-group-mechanical-engineer-intern-saudi-national-4a5912db2021",
+      "postedAt": "2026-11-30T07:47:31.000Z",
+      "updatedAt": "2026-11-30T07:47:31.000Z"
+    },
     {
       "id": "d1622544-1716-40d1-ab3b-b6d0ebe4908a",
       "company": "Cyto",
@@ -186,6 +264,33 @@
       "url": "https://trueinterview.io/jobs/vislab-an-ambarella-inc-company-software-architecture-engineer-8309a8bba11e",
       "postedAt": "2026-11-30T03:02:00.000Z",
       "updatedAt": "2026-11-30T03:02:00.000Z"
+    },
+    {
+      "id": "10f6e69b-b335-4ac2-9af7-9732771bdc6c",
+      "company": "Agoda",
+      "title": "[Tech Cooperative Internship 2027] Software Engineer in Back End intern (6 months)",
+      "locations": [
+        "Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://job-boards.greenhouse.io/agoda/jobs/8416604",
+      "url": "https://trueinterview.io/jobs/agoda-tech-cooperative-internship-2027-software-engineer-in-back-10f6e69bb335",
+      "postedAt": "2026-11-30T02:56:36.000Z",
+      "updatedAt": "2026-11-30T02:56:36.000Z"
     },
     {
       "id": "4dcb1216-117c-47e3-894e-9fe6966e2fd0",
@@ -11246,6 +11351,83 @@
       "url": "https://trueinterview.io/jobs/althais-antler-p27-software-development-and-machine-learning-e93d395d86f4",
       "postedAt": "2026-11-21T14:40:00.000Z",
       "updatedAt": "2026-11-21T14:40:00.000Z"
+    },
+    {
+      "id": "899811d9-26c9-41e4-875a-5a314617b3aa",
+      "company": "Micron Technology",
+      "title": "Intern - Firmware and Product Test Engineer",
+      "locations": [
+        "Singapore, Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4492889641/",
+      "url": "https://trueinterview.io/jobs/micron-technology-intern-firmware-and-product-test-engineer-899811d926c9",
+      "postedAt": "2026-11-21T13:37:00.000Z",
+      "updatedAt": "2026-11-21T13:37:00.000Z"
+    },
+    {
+      "id": "b43ecb85-3d51-46dd-811d-c16a4cf7f28e",
+      "company": "Teledyne Brown Engineering",
+      "title": "EADSIM Software Engineering Intern (Summer 2027) with Security Clearance",
+      "locations": [
+        "Huntsville, AL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4491994945/",
+      "url": "https://trueinterview.io/jobs/teledyne-brown-engineering-eadsim-software-engineering-intern-b43ecb853d51",
+      "postedAt": "2026-11-21T13:21:00.000Z",
+      "updatedAt": "2026-11-21T13:21:00.000Z"
+    },
+    {
+      "id": "793b7d2c-b701-497b-9dda-0e1da0da90fe",
+      "company": "Teradata",
+      "title": "Product Manager Intern - Agentic Developer Platform",
+      "locations": [
+        "San Diego, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4492852537/",
+      "url": "https://trueinterview.io/jobs/teradata-product-manager-intern-agentic-developer-platform-793b7d2cb701",
+      "postedAt": "2026-11-21T13:21:00.000Z",
+      "updatedAt": "2026-11-21T13:21:00.000Z"
     },
     {
       "id": "b07b3f0a-e25d-4af6-86d3-41b431075756",
@@ -80729,6 +80911,33 @@
       "updatedAt": "2026-10-30T06:43:00.000Z"
     },
     {
+      "id": "bd3e0a34-d36e-40e7-844e-7ba4e7eaa923",
+      "company": "Archer",
+      "title": "CEGIU Demo Data Strategy Intern - OVIP",
+      "locations": [
+        "Redwood City, CA"
+      ],
+      "cities": [
+        "Redwood City, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4484833050/",
+      "url": "https://trueinterview.io/jobs/archer-cegiu-demo-data-strategy-intern-ovip-bd3e0a34d36e",
+      "postedAt": "2026-10-30T06:42:00.000Z",
+      "updatedAt": "2026-10-30T06:42:00.000Z"
+    },
+    {
       "id": "7cc77704-9d90-4b96-adc0-aad39c47b08c",
       "company": "Stratolaunch",
       "title": "Manufacturing (Electrical) Engineering Intern Summer 2027",
@@ -80741,7 +80950,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Data & AI",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -80766,7 +80975,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -80844,7 +81053,7 @@
       "category": "Other",
       "family": "Hardware & Engineering",
       "role": "Other",
-      "seniority": "new-grad",
+      "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -80880,31 +81089,6 @@
       "updatedAt": "2026-10-30T06:06:00.000Z"
     },
     {
-      "id": "a2b8c77a-7731-45d7-86e2-91911b7efd1a",
-      "company": "BioSpace",
-      "title": "2027 Summer Intern Quality Assurance Compliance & Quality Systems (IOPS)",
-      "locations": [
-        "Rensselaer, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485309025/",
-      "url": "https://trueinterview.io/jobs/biospace-2027-summer-intern-quality-assurance-compliance-a2b8c77a7731",
-      "postedAt": "2026-10-30T06:06:00.000Z",
-      "updatedAt": "2026-10-30T06:06:00.000Z"
-    },
-    {
       "id": "1ab5628a-d5f6-4e6b-8cae-8dbd68239a98",
       "company": "OMCO",
       "title": "Engineering Intern – Summer 2027",
@@ -80918,7 +81102,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -80942,9 +81126,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Hardware & Engineering",
       "family": "Hardware & Engineering",
-      "role": "Other",
+      "role": "Hardware Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
