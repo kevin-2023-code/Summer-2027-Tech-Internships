@@ -5,7 +5,7 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-30T04:13:11.949Z",
+  "listingsChangedAt": "2026-11-30T05:12:02.068Z",
   "count": 4627,
   "listings": [
     {
@@ -78743,29 +78743,31 @@
       "updatedAt": "2026-10-30T11:36:00.000Z"
     },
     {
-      "id": "995b6d61-a155-43cf-84b9-31ea944fbc1d",
-      "company": "Granite Construction",
-      "title": "Field Engineer Intern - Tunnel",
+      "id": "18cd6591-3c7a-4302-a3b9-c07d6f3d56de",
+      "company": "Moody's Corporation",
+      "title": "Data Visualization & Brand Design Summer Intern",
       "locations": [
-        "Ohio, OH"
+        "New York, NY"
       ],
-      "cities": [],
+      "cities": [
+        "New York, NY"
+      ],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Product & Design",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4467598580/",
-      "url": "https://trueinterview.io/jobs/granite-construction-field-engineer-intern-tunnel-995b6d61a155",
-      "postedAt": "2026-10-30T11:20:00.000Z",
-      "updatedAt": "2026-10-30T11:20:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4477626386/",
+      "url": "https://trueinterview.io/jobs/moody-s-corporation-data-visualization-and-brand-design-summer-18cd65913c7a",
+      "postedAt": "2026-10-30T11:23:00.000Z",
+      "updatedAt": "2026-10-30T11:23:00.000Z"
     },
     {
       "id": "acd6399f-de8a-47f6-b884-c8bca3ab7476",
@@ -78791,31 +78793,6 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4483445130/",
       "url": "https://trueinterview.io/jobs/marvell-technology-hardware-engineer-intern-bachelor-s-degree-acd6399fde8a",
-      "postedAt": "2026-10-30T11:20:00.000Z",
-      "updatedAt": "2026-10-30T11:20:00.000Z"
-    },
-    {
-      "id": "f8de7caa-062d-4320-8d67-0a5dca902dbc",
-      "company": "Traylor Bros., Inc.",
-      "title": "Field Engineer Intern (Company Wide)",
-      "locations": [
-        "Washougal, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4468865557/",
-      "url": "https://trueinterview.io/jobs/traylor-bros-inc-field-engineer-intern-company-wide-f8de7caa062d",
       "postedAt": "2026-10-30T11:20:00.000Z",
       "updatedAt": "2026-10-30T11:20:00.000Z"
     },
@@ -78857,7 +78834,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -78920,6 +78897,31 @@
       "updatedAt": "2026-10-30T11:15:00.000Z"
     },
     {
+      "id": "954532d5-a0d0-4d9b-8074-ae6442824fb8",
+      "company": "GlobalFoundries",
+      "title": "AI Software Intern (Summer 2027)",
+      "locations": [
+        "Santa Clara, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4481146890/",
+      "url": "https://trueinterview.io/jobs/globalfoundries-ai-software-intern-summer-2027-954532d5a0d0",
+      "postedAt": "2026-10-30T11:11:00.000Z",
+      "updatedAt": "2026-10-30T11:11:00.000Z"
+    },
+    {
       "id": "f1806375-3bbd-491f-9e15-d9f128338b14",
       "company": "GlobalFoundries",
       "title": "Failure Analysis Engineering Intern (Summer 2027)",
@@ -78932,7 +78934,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -78982,7 +78984,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
