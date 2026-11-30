@@ -5,9 +5,35 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-30T14:11:37.087Z",
-  "count": 4632,
+  "listingsChangedAt": "2026-11-30T15:10:46.345Z",
+  "count": 4638,
   "listings": [
+    {
+      "id": "6d88ed1a-e815-41a4-89e2-8c0688c8476b",
+      "company": "Bayesian Technologies",
+      "title": "Software Engineering Intern - Backend",
+      "locations": [
+        "Remote, India",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [
+        "India"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Backend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://in.indeed.com/viewjob?jk=67dfc7b256fbf145",
+      "url": "https://trueinterview.io/jobs/bayesian-technologies-software-engineering-intern-backend-6d88ed1ae815",
+      "postedAt": "2026-11-30T12:54:02.000Z",
+      "updatedAt": "2026-11-30T12:54:02.000Z"
+    },
     {
       "id": "f4abc8ed-8bcd-4174-b32b-94841e6876ec",
       "company": "ByteDance",
@@ -113,6 +139,29 @@
       "updatedAt": "2026-11-30T11:34:00.000Z"
     },
     {
+      "id": "957ebb22-a361-4d29-8f37-55f9b84b1090",
+      "company": "IDT Corporation",
+      "title": "Intern Manual QA Engineer",
+      "locations": [
+        "Minsk"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.lever.co/idt/d2abaad1-34ad-41f3-a58b-92992aaaa3d8",
+      "url": "https://trueinterview.io/jobs/idt-corporation-intern-manual-qa-engineer-957ebb22a361",
+      "postedAt": "2026-11-30T10:50:51.000Z",
+      "updatedAt": "2026-11-30T10:50:51.000Z"
+    },
+    {
       "id": "8dd39bdf-e1f1-4f6c-ae05-ac58ced3f275",
       "company": "Nucor Corporation",
       "title": "Software Engineer Intern",
@@ -137,6 +186,29 @@
       "url": "https://trueinterview.io/jobs/nucor-corporation-software-engineer-intern-8dd39bdfe1f1",
       "postedAt": "2026-11-30T10:48:00.000Z",
       "updatedAt": "2026-11-30T10:48:00.000Z"
+    },
+    {
+      "id": "5c2ea20e-de19-48cb-8555-f5b3b048ad6b",
+      "company": "IDT Corporation",
+      "title": "Intern Full-Stack QA Engineer (Java)",
+      "locations": [
+        "Minsk"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.lever.co/idt/5cfbf0b4-23fa-45bd-aede-a0bc66085d56",
+      "url": "https://trueinterview.io/jobs/idt-corporation-intern-full-stack-qa-engineer-java-5c2ea20ede19",
+      "postedAt": "2026-11-30T10:45:34.000Z",
+      "updatedAt": "2026-11-30T10:45:34.000Z"
     },
     {
       "id": "b0d4f5d5-1870-4631-a8af-f36e91d9845c",
@@ -523,6 +595,149 @@
       "url": "https://trueinterview.io/jobs/zone-gaming-software-engineer-intern-4dcb1216117c",
       "postedAt": "2026-11-30T01:31:00.000Z",
       "updatedAt": "2026-11-30T01:31:00.000Z"
+    },
+    {
+      "id": "42312e5e-6163-4458-ace1-1f48bd894bd6",
+      "company": "BMO",
+      "title": "Data Analyst Intern, Summer 2027 (Co-op/Internship) - 4 months",
+      "locations": [
+        "Toronto, ON, CAN"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://bmo.wd3.myworkdayjobs.com/privileged/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707",
+      "url": "https://trueinterview.io/jobs/bmo-data-analyst-intern-summer-2027-co-op-internship-4-months-42312e5e6163",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "updatedAt": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "id": "7d36071b-1944-4f24-b3b8-d7ae197fb2c7",
+      "company": "BMO",
+      "title": "Data Scientist Intern, Summer 2027 (Co-op/Internship) - 4 months",
+      "locations": [
+        "Toronto, ON, CAN"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://bmo.wd3.myworkdayjobs.com/privileged/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703",
+      "url": "https://trueinterview.io/jobs/bmo-data-scientist-intern-summer-2027-co-op-internship-4-months-7d36071b1944",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "updatedAt": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "id": "8e7efa3b-68c3-4500-9d4b-3d5cc1c89989",
+      "company": "BMO",
+      "title": "Regulatory Data Analyst - Summer 2027 (Co-op/Internship) - 10 Weeks",
+      "locations": [
+        "Chicago, IL, USA"
+      ],
+      "cities": [
+        "Chicago, IL"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://bmo.wd3.myworkdayjobs.com/privileged/job/Chicago-IL-USA/Regulatory-Data-Analyst---Summer-2027--Co-op-Internship----10-Weeks_R260032860",
+      "url": "https://trueinterview.io/jobs/bmo-regulatory-data-analyst-summer-2027-co-op-internship-10-weeks-8e7efa3b68c3",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "updatedAt": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "id": "cc06e2b5-f008-4ea2-bd45-c0fc0ca1f9c2",
+      "company": "Capital One",
+      "title": "Current Master's - Data Science Internship - Summer 2027",
+      "locations": [
+        "McLean, VA",
+        "Cambridge, MA",
+        "Chicago, IL",
+        "Richmond, VA",
+        "Plano, TX",
+        "San Francisco, CA",
+        "San Jose, CA",
+        "New York, NY"
+      ],
+      "cities": [
+        "Chicago, IL",
+        "San Francisco, CA",
+        "San Jose, CA",
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://capitalone.wd12.myworkdayjobs.com/capital_one/job/McLean-VA/Current-Master-s---Data-Science-Internship---Summer-2027_R244285-1",
+      "url": "https://trueinterview.io/jobs/capital-one-current-master-s-data-science-internship-summer-2027-cc06e2b5f008",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "updatedAt": "2026-11-30T00:00:00.000Z"
+    },
+    {
+      "id": "3612bfd6-5291-4af5-9f60-aad6e7b198c0",
+      "company": "United Parks & Resorts",
+      "title": "Summer Internship - IT Technician",
+      "locations": [
+        "SeaWorld Orlando, United States of America"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://seaworldentertainment.wd1.myworkdayjobs.com/SEA/job/SeaWorld-Orlando/Summer-Internship---IT-Technician_JR136863",
+      "url": "https://trueinterview.io/jobs/united-parks-and-resorts-summer-internship-it-technician-3612bfd65291",
+      "postedAt": "2026-11-30T00:00:00.000Z",
+      "updatedAt": "2026-11-30T00:00:00.000Z"
     },
     {
       "id": "2b96e7b4-1105-4cff-baa3-358c0e7bd4e1",
@@ -913,31 +1128,6 @@
       "url": "https://trueinterview.io/jobs/crosslinked-ai-formulation-researcher-co-op-spring-summer-2027-ccd95fdb43db",
       "postedAt": "2026-11-29T12:24:00.000Z",
       "updatedAt": "2026-11-29T12:24:00.000Z"
-    },
-    {
-      "id": "5108773d-06c3-4143-9480-824039b73957",
-      "company": "Ank Digital Media",
-      "title": "Full Stack Developer Intern",
-      "locations": [
-        "India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://in.indeed.com/viewjob?jk=ab25d7b28ae7c123",
-      "url": "https://trueinterview.io/jobs/ank-digital-media-full-stack-developer-intern-5108773d06c3",
-      "postedAt": "2026-11-29T12:15:32.000Z",
-      "updatedAt": "2026-11-29T12:15:32.000Z"
     },
     {
       "id": "8cf74b79-02b5-4e83-a610-effbf95c0e4b",
@@ -119925,31 +120115,6 @@
       "url": "https://trueinterview.io/jobs/varda-space-industries-aerodynamics-and-analysis-engineering-05974d868d20",
       "postedAt": "2026-10-01T16:30:00.000Z",
       "updatedAt": "2026-10-01T16:30:00.000Z"
-    },
-    {
-      "id": "bd0250ed-c5c4-4780-9216-915bb84d1cc5",
-      "company": "Fortune Brands Innovations",
-      "title": "Product Manager Intern",
-      "locations": [
-        "Deerfield, ILLINOIS, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/FortuneBrands/744000152963619-product-manager-intern",
-      "url": "https://trueinterview.io/jobs/fortune-brands-innovations-product-manager-intern-bd0250edc5c4",
-      "postedAt": "2026-10-01T14:41:13.000Z",
-      "updatedAt": "2026-10-01T14:41:13.000Z"
     }
   ]
 }
