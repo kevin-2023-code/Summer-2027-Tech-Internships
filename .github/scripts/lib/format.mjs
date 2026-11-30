@@ -37,6 +37,27 @@ export function safeUrl(value) {
   }
 }
 
+/**
+ * A page on trueinterview.io tagged as a visit from this repository, so an
+ * arrival here can be told from one that came from a search engine. Existing
+ * query parameters and any fragment are kept; a URL that is not on the site,
+ * or a missing campaign, comes back untouched.
+ */
+export function siteUrl(value, campaign) {
+  if (!campaign || typeof value !== 'string') return value;
+  let url;
+  try {
+    url = new URL(value);
+  } catch {
+    return value;
+  }
+  if (url.hostname !== 'trueinterview.io') return value;
+  url.searchParams.set('utm_source', 'github');
+  url.searchParams.set('utm_medium', 'repo');
+  url.searchParams.set('utm_campaign', campaign);
+  return url.toString();
+}
+
 const DAY_MS = 86_400_000;
 
 /** Whole days between `iso` and `now`, or null when there is no usable date. */

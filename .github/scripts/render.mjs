@@ -103,7 +103,7 @@ async function main() {
   const listed = direct.filter(inListedField);
   const { home, elsewhere } = splitByRegion(listed, config.homeCountries);
 
-  const shared = { now, noun: config.noun, product: config.product ?? '' };
+  const shared = { now, noun: config.noun, product: config.product ?? '', campaign: config.utmCampaign };
   const homeName = config.files.home;
   const globalName = config.files.global;
 
