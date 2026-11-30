@@ -1,6 +1,6 @@
 # Summer 2027 Tech Internships
 
-Use this list to find **tech internships** in software engineering, data science, AI/ML, quant, hardware and product. It is rebuilt every hour from the [TrueInterview](https://trueinterview.io) job catalog, and every Apply button goes straight to the employer's own posting. Off-season internships are listed too — the term is in each title, where the employer put it.
+Use this list to find **tech internships** in software engineering, data science, AI/ML, quant, hardware and product. It is rebuilt every hour from the [TrueInterview](https://trueinterview.io?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) job catalog, and every Apply button goes straight to the employer's own posting. Off-season internships are listed too — the term is in each title, where the employer put it.
 
 🙏 **Found a role that is missing, closed or wrong? [Open an issue](../../issues/new/choose)** — the [contribution guide](./CONTRIBUTING.md) explains how the list is built.
 

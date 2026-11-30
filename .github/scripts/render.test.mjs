@@ -9,7 +9,7 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 
-import { ageLabel, asksAdvancedDegree, escapeHtml, flagsOf, locationLabel, markers, safeUrl } from './lib/format.mjs';
+import { ageLabel, asksAdvancedDegree, escapeHtml, flagsOf, locationLabel, markers, safeUrl, siteUrl } from './lib/format.mjs';
 import {
   AGGREGATOR_HOSTS,
   anchorOf,
@@ -390,6 +390,24 @@ describe('the table', () => {
     );
     // Exactly two links per row: the title is not one of them.
     assert.equal(table.match(/<a href=/g).length, 2);
+  });
+
+  it('tags the site icon with the campaign and leaves the employer button alone', () => {
+    const tag = 'utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships';
+    const table = renderTable([job({ applyUrl: 'https://jobs.example.com/1?a=1&b=2' })], NOW, 'summer-2027-tech-internships');
+    assert.ok(table.includes(`<a href="https://trueinterview.io/jobs/1?${tag.replaceAll('&', '&amp;')}">`));
+    assert.ok(table.includes('<a href="https://jobs.example.com/1?a=1&amp;b=2">'));
+    assert.ok(!renderTable([job()], NOW).includes('utm_'));
+  });
+
+  it('siteUrl keeps existing parameters and the fragment, and only touches the site', () => {
+    assert.equal(
+      siteUrl('https://trueinterview.io/jobs/1?ref=a#x', 'summer-2027-tech-internships'),
+      'https://trueinterview.io/jobs/1?ref=a&utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships#x',
+    );
+    assert.equal(siteUrl('https://jobs.example.com/1', 'summer-2027-tech-internships'), 'https://jobs.example.com/1');
+    assert.equal(siteUrl('https://trueinterview.io/jobs/1', undefined), 'https://trueinterview.io/jobs/1');
+    assert.equal(siteUrl('not a url', 'summer-2027-tech-internships'), 'not a url');
   });
 
   it('renders an unlinkable URL as nothing rather than a dead link', () => {

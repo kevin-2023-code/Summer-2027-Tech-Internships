@@ -1,6 +1,6 @@
 # Summer 2027 Tech Internships — Outside the US & Canada
 
-**Tech internships** outside the United States and Canada, in software engineering, data science, AI/ML, quant, hardware and product. Rebuilt every hour from the [TrueInterview](https://trueinterview.io) job catalog, and every Apply button goes straight to the employer's own posting.
+**Tech internships** outside the United States and Canada, in software engineering, data science, AI/ML, quant, hardware and product. Rebuilt every hour from the [TrueInterview](https://trueinterview.io?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) job catalog, and every Apply button goes straight to the employer's own posting.
 
 🙏 **Found a role that is missing, closed or wrong? [Open an issue](../../issues/new/choose)** — the [contribution guide](./CONTRIBUTING.md) explains how the list is built.
 

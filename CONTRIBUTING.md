@@ -1,7 +1,7 @@
 # Contributing
 
 This list is **generated**. Once an hour a workflow reads the public
-[TrueInterview jobs API](https://trueinterview.io/developers/api), writes
+[TrueInterview jobs API](https://trueinterview.io/developers/api?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships), writes
 [`listings.json`](./.github/scripts/listings.json) and re-renders the two READMEs. Nobody types a
 row into a table, so there is no "add a job" pull request to make — a hand-edited row is
 overwritten by the next run.

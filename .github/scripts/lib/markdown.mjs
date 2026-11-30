@@ -8,7 +8,7 @@
 //
 // Pure: nothing here reads a file, a clock or the network. `now` travels in.
 
-import { ageInDays, ageLabel, escapeHtml, FLAGS, flagsOf, locationLabel, markers, safeUrl } from './format.mjs';
+import { ageInDays, ageLabel, escapeHtml, FLAGS, flagsOf, locationLabel, markers, safeUrl, siteUrl } from './format.mjs';
 import { anchorOf, groupByCategory, sortForDisplay, withinDays } from './select.mjs';
 
 export const BLOCK_START = '<!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->';
@@ -43,9 +43,9 @@ const count = (n) => n.toLocaleString('en-US');
  * be scored against a CV and tracked. A URL that is not http(s) renders as
  * nothing at all rather than as a dead or dangerous link.
  */
-function applicationCell(job) {
+function applicationCell(job, campaign) {
   const apply = safeUrl(job.applyUrl);
-  const page = safeUrl(job.url);
+  const page = siteUrl(safeUrl(job.url), campaign);
   const parts = [];
   if (apply) {
     parts.push(`<a href="${escapeHtml(apply)}"><img src="${APPLY_BUTTON}" alt="Apply" width="70"></a>`);
@@ -57,25 +57,25 @@ function applicationCell(job) {
 }
 
 /** One row, on one line. `↳` repeats the company above it. */
-function row(job, now, previousCompany) {
+function row(job, now, previousCompany, campaign) {
   const name = job.companyLabel || job.company || '';
   const company = name && name === previousCompany ? '↳' : `<strong>${escapeHtml(name || '—')}</strong>`;
   const mark = markers(job);
   const role = `${escapeHtml(job.title || 'Untitled role')}${mark ? ` ${mark}` : ''}`;
   return (
     `<tr><td>${company}</td><td>${role}</td><td>${locationLabel(job)}</td>` +
-    `<td>${applicationCell(job)}</td><td>${ageLabel(ageInDays(job.updatedAt, now))}</td></tr>`
+    `<td>${applicationCell(job, campaign)}</td><td>${ageLabel(ageInDays(job.updatedAt, now))}</td></tr>`
   );
 }
 
 /** One table, in the order given. Empty in means empty out — never a table
  *  with only a header. */
-export function renderTable(jobs, now) {
+export function renderTable(jobs, now, campaign) {
   if (!jobs.length) return '';
   const rows = [];
   let previousCompany = null;
   for (const job of jobs) {
-    rows.push(row(job, now, previousCompany));
+    rows.push(row(job, now, previousCompany, campaign));
     previousCompany = job.companyLabel || job.company || '';
   }
   return [
@@ -110,8 +110,9 @@ function renderLegend(jobs) {
  *   * `product`    — the one product line, as Markdown.
  *   * `pointers`   — the "looking for something else" lines, as Markdown.
  *   * `scopeNote`  — which regions this file covers, as a sentence.
+ *   * `campaign`   — the utm_campaign that tags links to the site.
  */
-export function renderListings({ jobs, now, days, noun, backToTop, product, pointers = [], scopeNote = '' }) {
+export function renderListings({ jobs, now, days, noun, backToTop, product, pointers = [], scopeNote = '', campaign }) {
   const shown = jobs.filter((job) => withinDays(job, days, now));
   const buckets = groupByCategory(shown).map((bucket) => ({ ...bucket, jobs: sortForDisplay(bucket.jobs) }));
   const total = buckets.reduce((sum, bucket) => sum + bucket.jobs.length, 0);
@@ -149,7 +150,7 @@ export function renderListings({ jobs, now, days, noun, backToTop, product, poin
       '',
       `[Back to top](#${backToTop})`,
       '',
-      renderTable(bucket.jobs, now),
+      renderTable(bucket.jobs, now, campaign),
       '',
     );
   }

@@ -1,4 +1,5 @@
 {
+  "utmCampaign": "summer-2027-tech-internships",
   "listName": "Internship Opportunities",
   "noun": "internships",
   "query": {
@@ -12,7 +13,7 @@
   ],
   "homeLabel": "the United States & Canada",
   "maxAgeDays": 60,
-  "product": "<img src=\"assets/ti.svg\" alt=\"TrueInterview\" width=\"18\"> **The small icon beside each Apply button** opens the same role on [TrueInterview](https://trueinterview.io/applications/jobs), where you can score it against your résumé, track the application and get new matches by email.",
+  "product": "<img src=\"assets/ti.svg\" alt=\"TrueInterview\" width=\"18\"> **The small icon beside each Apply button** opens the same role on [TrueInterview](https://trueinterview.io/applications/jobs?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships), where you can score it against your résumé, track the application and get new matches by email.",
   "pointers": [
     "🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)",
     "📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)",
