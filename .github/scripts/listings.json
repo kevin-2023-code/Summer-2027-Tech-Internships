@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-30T18:12:32.594Z",
-  "count": 4639,
+  "listingsChangedAt": "2026-11-30T19:09:08.135Z",
+  "count": 4644,
   "listings": [
     {
       "id": "455dc827-c495-4eaa-8b31-42df5dcc78f8",
@@ -597,6 +597,31 @@
       "updatedAt": "2026-11-30T06:26:00.000Z"
     },
     {
+      "id": "fc56cdd7-b4a9-4a61-874f-edc87e43f247",
+      "company": "Air Liquide",
+      "title": "Business Analyst Data - Internship",
+      "locations": [
+        "Paterna, Spain"
+      ],
+      "cities": [],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://airliquidehr.wd3.myworkdayjobs.com/AirLiquideExternalCareer/job/Spain-Paterna/Business-Analyst-Data---Internship_R10106159",
+      "url": "https://trueinterview.io/jobs/air-liquide-business-analyst-data-internship-fc56cdd7b4a9",
+      "postedAt": "2026-11-30T06:00:00.000Z",
+      "updatedAt": "2026-11-30T06:00:00.000Z"
+    },
+    {
       "id": "1badfb3c-bf06-4c38-8744-fd17a1da6343",
       "company": "AKRO AI PTE. LTD.",
       "title": "AI Engineer (Intern)",
@@ -695,6 +720,31 @@
       "source": "indeed",
       "applyUrl": "https://careers.glovoapp.com/job/tech-internship-program-they-she-he-in-barcelona-spain-jid-744000164188729/",
       "url": "https://trueinterview.io/jobs/glovo-tech-internship-program-they-she-he-db51d75dd6ac",
+      "postedAt": "2026-11-30T06:00:00.000Z",
+      "updatedAt": "2026-11-30T06:00:00.000Z"
+    },
+    {
+      "id": "4667b650-674a-4e45-af18-017fa2a9318e",
+      "company": "Lenovo",
+      "title": "AI & Digital Technology Intern",
+      "locations": [
+        "Hong Kong"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.lenovo.com/en_US/careers/JobDetail/LPS-Evergreen-AI-Digital-Technology-Intern/84526",
+      "url": "https://trueinterview.io/jobs/lenovo-ai-and-digital-technology-intern-4667b650674a",
       "postedAt": "2026-11-30T06:00:00.000Z",
       "updatedAt": "2026-11-30T06:00:00.000Z"
     },
@@ -21008,31 +21058,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.alexion.com/job/barcelona/ai-agentic-workflow-and-cms-automation-intern/43991/103479542080",
       "url": "https://trueinterview.io/jobs/alexion-pharmaceuticals-ai-agentic-workflow-and-cms-automation-c16d3d86a83a",
-      "postedAt": "2026-11-18T06:00:00.000Z",
-      "updatedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
-      "id": "be1b9dbf-a0e6-447f-8daa-d75610cd8815",
-      "company": "Applied Materials",
-      "title": "2027 Spring System Data Scientist /Analyst Co-op, MS or Phd - Gloucester, MA",
-      "locations": [
-        "Gloucester, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Hardware & Engineering",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.appliedmaterials.com/careers/job/790319181817",
-      "url": "https://trueinterview.io/jobs/applied-materials-2027-spring-system-data-scientist-analyst-co-op-be1b9dbfa0e6",
       "postedAt": "2026-11-18T06:00:00.000Z",
       "updatedAt": "2026-11-18T06:00:00.000Z"
     },
@@ -77759,6 +77784,33 @@
       "updatedAt": "2026-10-31T05:00:00.000Z"
     },
     {
+      "id": "1f46ea66-93f1-4b05-9276-1e3098014406",
+      "company": "Teck Resources Limited",
+      "title": "Cloud Platform Developer Co-op",
+      "locations": [
+        "Vancouver, Canada"
+      ],
+      "cities": [
+        "Vancouver, BC"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Platform Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.teck.com/job/Vancouver-Cloud-Platform-Developer-Co-op-Brit/1446600200/?feedId=223000",
+      "url": "https://trueinterview.io/jobs/teck-resources-limited-cloud-platform-developer-co-op-1f46ea6693f1",
+      "postedAt": "2026-10-31T05:00:00.000Z",
+      "updatedAt": "2026-10-31T05:00:00.000Z"
+    },
+    {
       "id": "1d748393-8f68-4eb1-b932-9346b7ca12e9",
       "company": "GenPark",
       "title": "Frontend Developer Intern",
@@ -82301,6 +82353,31 @@
       "updatedAt": "2026-10-30T05:00:00.000Z"
     },
     {
+      "id": "a141ab68-9dd7-43ce-b130-e16c95bdf89f",
+      "company": "Badger Liquor",
+      "title": "Systems Development Intern",
+      "locations": [
+        "Fond du Lac, WI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://secure7.saashr.com/ta/6176785.careers?ShowJob=654773392",
+      "url": "https://trueinterview.io/jobs/badger-liquor-systems-development-intern-a141ab689dd7",
+      "postedAt": "2026-10-30T05:00:00.000Z",
+      "updatedAt": "2026-10-30T05:00:00.000Z"
+    },
+    {
       "id": "2dc0ffa0-b55f-4782-aabd-d4fe19351aa6",
       "company": "Carnegie Mellon University",
       "title": "Agentic Development Intern",
@@ -82323,6 +82400,34 @@
       "applyUrl": "https://cmu.wd115.myworkdayjobs.com/en-US/CMU/job/Pittsburgh-PA/Agentic-Development-Intern_2025292",
       "url": "https://trueinterview.io/jobs/carnegie-mellon-university-agentic-development-intern-2dc0ffa0b55f",
       "postedAt": "2026-10-30T05:00:00.000Z",
+      "updatedAt": "2026-10-30T05:00:00.000Z"
+    },
+    {
+      "id": "a9749d87-8a64-4019-955c-cdea388e4b2d",
+      "company": "CIBC",
+      "title": "Project Analyst Co-op- Winter 2027",
+      "locations": [
+        "Toronto, Ontario, Canada",
+        "Toronto, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://cibc.wd3.myworkdayjobs.com/campus/job/Toronto-ON/Product-Analyst-Co-op--Winter-2027_2622544",
+      "url": "https://trueinterview.io/jobs/cibc-project-analyst-co-op-winter-2027-a9749d878a64",
+      "postedAt": "2026-10-30T00:00:00.000Z",
       "updatedAt": "2026-10-30T05:00:00.000Z"
     },
     {
@@ -82362,7 +82467,7 @@
       "remote": "onsite",
       "category": "Data & AI",
       "family": "Data & AI",
-      "role": "Data Scientist",
+      "role": "Machine Learning Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -82504,6 +82609,31 @@
       "updatedAt": "2026-10-30T05:00:00.000Z"
     },
     {
+      "id": "a20059f5-69be-4591-a0ed-002b8b2ef8aa",
+      "company": "KoiReader Technologies, Inc.",
+      "title": "Robotics Intern",
+      "locations": [
+        "Dallas, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.gusto.com/postings/koireader-technologies-inc-robotics-intern-434ee92c-3df8-414b-90e1-fb419ba33427",
+      "url": "https://trueinterview.io/jobs/koireader-technologies-inc-robotics-intern-a20059f569be",
+      "postedAt": "2026-10-30T05:00:00.000Z",
+      "updatedAt": "2026-10-30T05:00:00.000Z"
+    },
+    {
       "id": "10e22c6b-9d26-47b4-af8a-432be7681e52",
       "company": "Lila Sciences",
       "title": "Co-Op, Bayesian Methods for Complex Decision Making",
@@ -82528,6 +82658,33 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/9qibk8dj9us",
       "url": "https://trueinterview.io/jobs/lila-sciences-co-op-bayesian-methods-for-complex-decision-making-10e22c6b9d26",
+      "postedAt": "2026-10-30T05:00:00.000Z",
+      "updatedAt": "2026-10-30T05:00:00.000Z"
+    },
+    {
+      "id": "9abef435-3c3e-43f0-9ef2-1510d2c3f7d0",
+      "company": "NetApp",
+      "title": "Professional Services & End User Services Intern",
+      "locations": [
+        "Madrid, Spain"
+      ],
+      "cities": [
+        "Madrid"
+      ],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.netapp.com/job/madrid/professional-services-and-end-user-services-intern/27600/102639938288",
+      "url": "https://trueinterview.io/jobs/netapp-professional-services-and-end-user-services-intern-9abef4353c3e",
       "postedAt": "2026-10-30T05:00:00.000Z",
       "updatedAt": "2026-10-30T05:00:00.000Z"
     },
@@ -82677,7 +82834,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Embedded Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -82738,6 +82895,31 @@
       "source": "indeed",
       "applyUrl": "https://tp.wd107.myworkdayjobs.com/en-US/TP-ICAP/job/Paris/Off-Cycle-Internship---Big-Data-Analyst---LCM-Paris--March-2027-start_R5991",
       "url": "https://trueinterview.io/jobs/tp-icap-off-cycle-internship-big-data-analyst-lcm-paris-march-2027-81cebbc79a96",
+      "postedAt": "2026-10-30T05:00:00.000Z",
+      "updatedAt": "2026-10-30T05:00:00.000Z"
+    },
+    {
+      "id": "adac1d3b-214d-4042-a20c-f640a992a846",
+      "company": "VENERABLE",
+      "title": "IT Internship - Summer 2027",
+      "locations": [
+        "West Chester, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://venerable.wd5.myworkdayjobs.com/en-US/venerablecareers/job/PA-West-Chester---Dunwoody-Dr/IT-Internship---Summer-2027_REQ778",
+      "url": "https://trueinterview.io/jobs/venerable-it-internship-summer-2027-adac1d3b214d",
       "postedAt": "2026-10-30T05:00:00.000Z",
       "updatedAt": "2026-10-30T05:00:00.000Z"
     },
@@ -120071,57 +120253,6 @@
       "url": "https://trueinterview.io/jobs/dlr-group-civil-engineering-intern-summer-2027-8b0576721c9e",
       "postedAt": "2026-10-01T23:02:38.000Z",
       "updatedAt": "2026-10-01T23:02:38.000Z"
-    },
-    {
-      "id": "9bc56dbc-0b14-4dee-b0fb-fbbf42b026cf",
-      "company": "Mach Industries",
-      "title": "Summer 2027 Engineering Internship, Manufacturing",
-      "locations": [
-        "Huntington Beach, California, United States",
-        "Victorville, California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/machindustries/jobs/4429928009",
-      "url": "https://trueinterview.io/jobs/mach-industries-summer-2027-engineering-internship-manufacturing-9bc56dbc0b14",
-      "postedAt": "2026-10-01T18:27:46.000Z",
-      "updatedAt": "2026-10-01T18:27:46.000Z"
-    },
-    {
-      "id": "0b0fa42f-20f5-4b0e-9d17-712b6373f9d9",
-      "company": "Datacor",
-      "title": "Summer 2027 AI Engineer Intern",
-      "locations": [
-        "Remote, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/datacor/jobs/5242412007",
-      "url": "https://trueinterview.io/jobs/datacor-summer-2027-ai-engineer-intern-0b0fa42f20f5",
-      "postedAt": "2026-10-01T18:12:42.000Z",
-      "updatedAt": "2026-10-01T18:12:42.000Z"
     }
   ]
 }
