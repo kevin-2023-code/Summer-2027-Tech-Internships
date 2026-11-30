@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-30T03:13:20.657Z",
-  "count": 4626,
+  "listingsChangedAt": "2026-11-30T04:13:11.949Z",
+  "count": 4627,
   "listings": [
+    {
+      "id": "8309a8bb-a11e-403e-afef-a3979eba7f51",
+      "company": "VisLab (an Ambarella Inc. company)",
+      "title": "Software Architecture Engineer Intern",
+      "locations": [
+        "Headquarters, KY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496305476/",
+      "url": "https://trueinterview.io/jobs/vislab-an-ambarella-inc-company-software-architecture-engineer-8309a8bba11e",
+      "postedAt": "2026-11-30T03:02:00.000Z",
+      "updatedAt": "2026-11-30T03:02:00.000Z"
+    },
     {
       "id": "4dcb1216-117c-47e3-894e-9fe6966e2fd0",
       "company": "Zone Gaming",
@@ -78452,9 +78477,9 @@
         "Other"
       ],
       "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -78577,9 +78602,9 @@
       "cities": [],
       "countries": [],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Hardware & Engineering",
       "family": "Hardware & Engineering",
-      "role": "Other",
+      "role": "Hardware Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -78628,7 +78653,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -78637,6 +78662,33 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4477462898/",
       "url": "https://trueinterview.io/jobs/general-motors-2027-summer-intern-fleet-reliability-and-test-9e53c91ec23a",
+      "postedAt": "2026-10-30T11:43:00.000Z",
+      "updatedAt": "2026-10-30T11:43:00.000Z"
+    },
+    {
+      "id": "8e8c1548-bba0-47ff-900e-db631a9132bf",
+      "company": "Vertex Pharmaceuticals",
+      "title": "Spring 2027 Co-op, People Research and Analytics, Human Resources",
+      "locations": [
+        "Boston, MA"
+      ],
+      "cities": [
+        "Boston, MA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4475990442/",
+      "url": "https://trueinterview.io/jobs/vertex-pharmaceuticals-spring-2027-co-op-people-research-8e8c1548bba0",
       "postedAt": "2026-10-30T11:43:00.000Z",
       "updatedAt": "2026-10-30T11:43:00.000Z"
     },
@@ -78678,7 +78730,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -117161,34 +117213,6 @@
       "url": "https://trueinterview.io/jobs/wsp-data-center-electrical-engineering-intern-summer-2027-6351e9201045",
       "postedAt": "2026-10-07T00:00:00.000Z",
       "updatedAt": "2026-10-07T00:00:00.000Z"
-    },
-    {
-      "id": "ae3e2722-b175-4503-9cde-825c3ce2b23a",
-      "company": "Figure",
-      "title": "Security Engineer Intern [Winter 2027]",
-      "locations": [
-        "San Jose, CA",
-        "HQ"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/figureai/jobs/4719593006",
-      "url": "https://trueinterview.io/jobs/figure-security-engineer-intern-winter-2027-ae3e2722b175",
-      "postedAt": "2026-10-06T22:56:35.000Z",
-      "updatedAt": "2026-10-06T22:56:35.000Z"
     },
     {
       "id": "fd958407-a60f-48b5-9f10-a9e2f2e44c50",
