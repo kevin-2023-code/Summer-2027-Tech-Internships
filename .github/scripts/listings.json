@@ -5,9 +5,61 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-11-30T13:11:28.900Z",
+  "listingsChangedAt": "2026-11-30T14:11:37.087Z",
   "count": 4632,
   "listings": [
+    {
+      "id": "f4abc8ed-8bcd-4174-b32b-94841e6876ec",
+      "company": "ByteDance",
+      "title": "AI Product Manager Project Intern (AI Data & Safety) - 2026 Start (BS/MS)",
+      "locations": [
+        "Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Data & AI",
+      "role": "Product Manager",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496353185/",
+      "url": "https://trueinterview.io/jobs/bytedance-ai-product-manager-project-intern-ai-data-and-safety-2026-f4abc8ed8bcd",
+      "postedAt": "2026-11-30T12:51:00.000Z",
+      "updatedAt": "2026-11-30T12:51:00.000Z"
+    },
+    {
+      "id": "5ea4320f-3a74-454c-82aa-e31c7b7fa060",
+      "company": "Bosch",
+      "title": "Extracurricular Internship: Embedded Data Engineer Intern – AI & Computer Vision (f/m/div.)",
+      "locations": [
+        "Ovar, Portugal"
+      ],
+      "cities": [],
+      "countries": [
+        "Portugal"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000164291879-extracurricular-internship-embedded-data-engineer-intern-ai-computer-vision-f-m-div-",
+      "url": "https://trueinterview.io/jobs/bosch-extracurricular-internship-embedded-data-engineer-intern-ai-5ea4320f3a74",
+      "postedAt": "2026-11-30T12:41:29.000Z",
+      "updatedAt": "2026-11-30T12:41:29.000Z"
+    },
     {
       "id": "6738ae98-8a0f-4aa6-a73a-d3a900cd3f3b",
       "company": "BrilliaCore",
@@ -65,7 +117,8 @@
       "company": "Nucor Corporation",
       "title": "Software Engineer Intern",
       "locations": [
-        "Rock Hill, SC"
+        "Rock Hill, SC",
+        "Rock Hill, United States"
       ],
       "cities": [],
       "countries": [
@@ -80,10 +133,62 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4495938051/",
+      "applyUrl": "https://career4.successfactors.com/career?career_ns=job_listing&company=nucorcorpo&rcm_site_locale=en_US&career_job_req_id=158335",
       "url": "https://trueinterview.io/jobs/nucor-corporation-software-engineer-intern-8dd39bdfe1f1",
       "postedAt": "2026-11-30T10:48:00.000Z",
       "updatedAt": "2026-11-30T10:48:00.000Z"
+    },
+    {
+      "id": "b0d4f5d5-1870-4631-a8af-f36e91d9845c",
+      "company": "Applus",
+      "title": "Internship PWT Sustainability Engineer",
+      "locations": [
+        "Santa Oliva, Spain"
+      ],
+      "cities": [],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.smartrecruiters.com/ApplusIDIADA1/744000164262613-internship-pwt-sustainability-engineer",
+      "url": "https://trueinterview.io/jobs/applus-internship-pwt-sustainability-engineer-b0d4f5d51870",
+      "postedAt": "2026-11-30T10:08:45.000Z",
+      "updatedAt": "2026-11-30T10:08:45.000Z"
+    },
+    {
+      "id": "70941319-b181-4f5a-9b77-13220f87abc8",
+      "company": "Qube Research & Technologies",
+      "title": "2027 – Placement Year Internship, Networks Site Reliability Engineer",
+      "locations": [
+        "London"
+      ],
+      "cities": [
+        "London"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Site Reliability Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002",
+      "url": "https://trueinterview.io/jobs/qube-research-and-technologies-2027-placement-year-internship-70941319b181",
+      "postedAt": "2026-11-30T09:50:59.000Z",
+      "updatedAt": "2026-11-30T09:50:59.000Z"
     },
     {
       "id": "02d8cb2f-c6d3-4d46-9355-c6e71cf78761",
@@ -137,6 +242,31 @@
       "url": "https://trueinterview.io/jobs/bytedance-genai-solution-architect-byteplus-project-intern-tiktok-7bf6b4b1163f",
       "postedAt": "2026-11-30T09:06:00.000Z",
       "updatedAt": "2026-11-30T09:06:00.000Z"
+    },
+    {
+      "id": "bacd18ae-45b6-4817-9115-c36d3bb09269",
+      "company": "Bosch",
+      "title": "Extracurricular Internship: Embedded Firmware Support & GUI Developer (f/m/div.)",
+      "locations": [
+        "Ovar, Portugal"
+      ],
+      "cities": [],
+      "countries": [
+        "Portugal"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000164239489-extracurricular-internship-embedded-firmware-support-gui-developer-f-m-div-",
+      "url": "https://trueinterview.io/jobs/bosch-extracurricular-internship-embedded-firmware-support-and-gui-bacd18ae45b6",
+      "postedAt": "2026-11-30T08:03:16.000Z",
+      "updatedAt": "2026-11-30T08:03:16.000Z"
     },
     {
       "id": "4a5912db-2021-4b91-bc9b-edcfb8248bd9",
@@ -443,6 +573,33 @@
       "url": "https://trueinterview.io/jobs/taskverse-ml-engineer-intern-83b647a7e030",
       "postedAt": "2026-11-29T22:16:00.000Z",
       "updatedAt": "2026-11-29T22:16:00.000Z"
+    },
+    {
+      "id": "89997d7d-f343-4ed7-bb38-0e3bf126ea52",
+      "company": "Delivery Hero",
+      "title": "Tech Internship Program (They/She/He)",
+      "locations": [
+        "Barcelona, Spain"
+      ],
+      "cities": [
+        "Barcelona"
+      ],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Backend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.smartrecruiters.com/DeliveryHero/744000164188738-tech-internship-program-they-she-he-",
+      "url": "https://trueinterview.io/jobs/delivery-hero-tech-internship-program-they-she-he-89997d7df343",
+      "postedAt": "2026-11-29T21:55:13.000Z",
+      "updatedAt": "2026-11-29T21:55:13.000Z"
     },
     {
       "id": "6f05c5c7-38da-4426-b55c-b717753fe06c",
@@ -18377,81 +18534,6 @@
       "updatedAt": "2026-11-19T00:00:00.000Z"
     },
     {
-      "id": "af711d28-f709-430a-b8cd-7253eb77e5a4",
-      "company": "Sherwin-Williams",
-      "title": "2027 Spring Engineering Co-Op - Fernley, NV",
-      "locations": [
-        "Fernley, NV, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2624843",
-      "url": "https://trueinterview.io/jobs/sherwin-williams-2027-spring-engineering-co-op-fernley-nv-af711d28f709",
-      "postedAt": "2026-11-19T00:00:00.000Z",
-      "updatedAt": "2026-11-19T00:00:00.000Z"
-    },
-    {
-      "id": "98f69f84-12d6-4d43-ac11-811d3378c4b7",
-      "company": "Sherwin-Williams",
-      "title": "2027 Spring Engineering Co-Op - Greensboro, NC",
-      "locations": [
-        "Greensboro, NC, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2624848",
-      "url": "https://trueinterview.io/jobs/sherwin-williams-2027-spring-engineering-co-op-greensboro-nc-98f69f8412d6",
-      "postedAt": "2026-11-19T00:00:00.000Z",
-      "updatedAt": "2026-11-19T00:00:00.000Z"
-    },
-    {
-      "id": "6badddc6-65c7-4877-bb03-da915511377b",
-      "company": "Sherwin-Williams",
-      "title": "2027 Spring Engineering Co-Op - Holland, MI",
-      "locations": [
-        "Holland, MI, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://ejhp.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/2624788",
-      "url": "https://trueinterview.io/jobs/sherwin-williams-2027-spring-engineering-co-op-holland-mi-6badddc665c7",
-      "postedAt": "2026-11-19T00:00:00.000Z",
-      "updatedAt": "2026-11-19T00:00:00.000Z"
-    },
-    {
       "id": "5f572481-44c9-451b-94c0-829de461c627",
       "company": "Texas Instruments",
       "title": "Compute In-Memory System Engineer Intern",
@@ -23955,33 +24037,6 @@
       "updatedAt": "2026-11-17T01:08:00.000Z"
     },
     {
-      "id": "f001d58a-5edc-4669-94c0-f96428759a59",
-      "company": "Clo Virtual Fashion",
-      "title": "Software Engineer Intern",
-      "locations": [
-        "Seoul"
-      ],
-      "cities": [
-        "Seoul"
-      ],
-      "countries": [
-        "South Korea"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/clovirtualfashion/f5646a27-cca4-4205-88e9-8a563af5a0ff",
-      "url": "https://trueinterview.io/jobs/clo-virtual-fashion-software-engineer-intern-f001d58a5edc",
-      "postedAt": "2026-11-17T00:03:14.000Z",
-      "updatedAt": "2026-11-17T00:03:14.000Z"
-    },
-    {
       "id": "cc29ec22-1907-4080-8e78-3ec127768738",
       "company": "BHE (Berkshire Hathaway Energy)",
       "title": "Intern - Engineering",
@@ -24374,31 +24429,6 @@
       "url": "https://trueinterview.io/jobs/seagate-technology-engineering-data-analyst-intern-539bd651f444",
       "postedAt": "2026-11-16T22:32:18.000Z",
       "updatedAt": "2026-11-16T22:32:18.000Z"
-    },
-    {
-      "id": "85415a01-30e4-41f8-ad3a-d4fe52e6d770",
-      "company": "Cintas",
-      "title": "IT Intern - SAP OTC",
-      "locations": [
-        "Ohio, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://career4.successfactors.com/career?career_ns=job_listing&company=cintasP2&rcm_site_locale=en_US&career_job_req_id=240102",
-      "url": "https://trueinterview.io/jobs/cintas-it-intern-sap-otc-85415a0130e4",
-      "postedAt": "2026-11-16T22:18:42.000Z",
-      "updatedAt": "2026-11-16T22:18:42.000Z"
     },
     {
       "id": "64aebc63-e0b3-48a8-89f3-5b8a6ff347c0",
@@ -81800,6 +81830,31 @@
       "updatedAt": "2026-10-30T05:00:00.000Z"
     },
     {
+      "id": "2dc0ffa0-b55f-4782-aabd-d4fe19351aa6",
+      "company": "Carnegie Mellon University",
+      "title": "Agentic Development Intern",
+      "locations": [
+        "Pittsburgh, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://cmu.wd115.myworkdayjobs.com/en-US/CMU/job/Pittsburgh-PA/Agentic-Development-Intern_2025292",
+      "url": "https://trueinterview.io/jobs/carnegie-mellon-university-agentic-development-intern-2dc0ffa0b55f",
+      "postedAt": "2026-10-30T05:00:00.000Z",
+      "updatedAt": "2026-10-30T05:00:00.000Z"
+    },
+    {
       "id": "13e70f2c-e6d3-419b-a9a6-b0c78bb43038",
       "company": "Dassault Systèmes",
       "title": "Intern (m/f/d) AI Development Engineer",
@@ -115985,31 +116040,6 @@
       "updatedAt": "2026-10-09T16:51:20.000Z"
     },
     {
-      "id": "da422d16-9e80-40f7-a7b9-f2cac5f86cf7",
-      "company": "Nbcuniversal",
-      "title": "Feature Modeling Intern, DreamWorks Animation, Spring 2027",
-      "locations": [
-        "Glendale, CALIFORNIA, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.smartrecruiters.com/NBCUniversal3/744000154731334-feature-modeling-intern-dreamworks-animation-spring-2027?oga=true",
-      "url": "https://trueinterview.io/jobs/nbcuniversal-feature-modeling-intern-dreamworks-animation-spring-da422d169e80",
-      "postedAt": "2026-10-09T16:20:18.000Z",
-      "updatedAt": "2026-10-09T16:20:18.000Z"
-    },
-    {
       "id": "137029e1-7012-488f-9e07-f94364fff786",
       "company": "mantis-innovation",
       "title": "Mechanical Engineer Intern / Co-Op for SUMMER 2027",
@@ -119245,31 +119275,6 @@
       "url": "https://trueinterview.io/jobs/wsp-mechanical-engineering-co-op-spring-summer-2027-451cce514866",
       "postedAt": "2026-10-05T00:00:00.000Z",
       "updatedAt": "2026-10-05T00:00:00.000Z"
-    },
-    {
-      "id": "d9f6f3d9-39b1-49ab-9193-f3204926df5d",
-      "company": "Taboola",
-      "title": "Software Engineer Intern",
-      "locations": [
-        "Tel Aviv, Israel"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://www.taboola.com/careers/job/8229871?gh_jid=8229871",
-      "url": "https://trueinterview.io/jobs/taboola-software-engineer-intern-d9f6f3d939b1",
-      "postedAt": "2026-10-04T20:14:19.000Z",
-      "updatedAt": "2026-10-04T20:14:19.000Z"
     },
     {
       "id": "f61c2172-a042-43ad-a414-d68f9ec03a19",
