@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-01T03:16:14.718Z",
-  "count": 4662,
+  "listingsChangedAt": "2026-12-01T04:14:58.654Z",
+  "count": 4669,
   "listings": [
     {
       "id": "38291361-3919-4890-8d94-7ff868c3f83c",
@@ -1818,6 +1818,32 @@
       "updatedAt": "2026-11-30T06:00:00.000Z"
     },
     {
+      "id": "27012361-4e24-4541-98ec-fc6ba12b7cae",
+      "company": "Aires",
+      "title": "Winter/Spring 2027 Application Support IT Co-op",
+      "locations": [
+        "Pittsburgh, PA",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.dayforcehcm.com/en-US/aires/CANDIDATEPORTAL/jobs/3011",
+      "url": "https://trueinterview.io/jobs/aires-winter-spring-2027-application-support-it-co-op-270123614e24",
+      "postedAt": "2026-11-30T06:00:00.000Z",
+      "updatedAt": "2026-11-30T06:00:00.000Z"
+    },
+    {
       "id": "1badfb3c-bf06-4c38-8744-fd17a1da6343",
       "company": "AKRO AI PTE. LTD.",
       "title": "AI Engineer (Intern)",
@@ -1991,6 +2017,29 @@
       "source": "indeed",
       "applyUrl": "https://jobs.lenovo.com/en_US/careers/JobDetail/LPS-Evergreen-AI-Digital-Technology-Intern/84526",
       "url": "https://trueinterview.io/jobs/lenovo-ai-and-digital-technology-intern-4667b650674a",
+      "postedAt": "2026-11-30T06:00:00.000Z",
+      "updatedAt": "2026-11-30T06:00:00.000Z"
+    },
+    {
+      "id": "c0e24b95-e265-4b0d-8059-e4d35edf21fc",
+      "company": "NVIDIA",
+      "title": "Software Engineer Intern - Test Infrastructure",
+      "locations": [
+        "Würselen, Deutschland"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593",
+      "url": "https://trueinterview.io/jobs/nvidia-software-engineer-intern-test-infrastructure-c0e24b95e265",
       "postedAt": "2026-11-30T06:00:00.000Z",
       "updatedAt": "2026-11-30T06:00:00.000Z"
     },
@@ -36125,58 +36174,6 @@
       "updatedAt": "2026-11-13T00:25:00.000Z"
     },
     {
-      "id": "2a7f7f87-6764-43ba-8926-26521f66a3bb",
-      "company": "Tesla",
-      "title": "Internship, Software Engineer, SI Reinforcement Learning (Summer 2027)",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "cities": [
-        "Palo Alto, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490545485/",
-      "url": "https://trueinterview.io/jobs/tesla-internship-software-engineer-si-reinforcement-learning-summer-2a7f7f876764",
-      "postedAt": "2026-11-13T00:23:00.000Z",
-      "updatedAt": "2026-11-13T00:23:00.000Z"
-    },
-    {
-      "id": "40dad874-ef0d-4307-a344-be84d4013731",
-      "company": "E2 Consulting Engineers, LP",
-      "title": "Data Analyst Intern",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490551094/",
-      "url": "https://trueinterview.io/jobs/e2-consulting-engineers-lp-data-analyst-intern-40dad874ef0d",
-      "postedAt": "2026-11-13T00:21:00.000Z",
-      "updatedAt": "2026-11-13T00:21:00.000Z"
-    },
-    {
       "id": "697349cd-cf38-47c6-8e5a-0ab1871f5584",
       "company": "Allen Control Systems",
       "title": "Android Developer Intern, 2027",
@@ -42531,31 +42528,6 @@
       "updatedAt": "2026-11-11T14:50:00.000Z"
     },
     {
-      "id": "c9b918a6-9840-48c6-8dca-96f216f7865e",
-      "company": "Vontier",
-      "title": "Engineering Intern - Software Quality Assurance Engineering (Summer 2027)",
-      "locations": [
-        "Greensboro, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482035296/",
-      "url": "https://trueinterview.io/jobs/vontier-engineering-intern-software-quality-assurance-engineering-c9b918a69840",
-      "postedAt": "2026-11-11T14:50:00.000Z",
-      "updatedAt": "2026-11-11T14:50:00.000Z"
-    },
-    {
       "id": "d41c70a7-7a59-4c98-a405-920788e2d578",
       "company": "Honeywell Technologies",
       "title": "Spring 2027 Software Engineering Co-op",
@@ -43918,6 +43890,31 @@
       "applyUrl": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013238",
       "url": "https://trueinterview.io/jobs/emerson-rf-engineering-co-op-jul-dec-2027-b3ec45e282bb",
       "postedAt": "2026-11-11T00:00:00.000Z",
+      "updatedAt": "2026-11-11T06:00:00.000Z"
+    },
+    {
+      "id": "0754af6f-0662-408d-903a-b19993b37ff5",
+      "company": "Encore Global",
+      "title": "IT Application Development Intern – Summer 2027",
+      "locations": [
+        "Schiller Park, IL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.encoreglobal.com/job/-/-/6228/103160646880",
+      "url": "https://trueinterview.io/jobs/encore-global-it-application-development-intern-summer-2027-0754af6f0662",
+      "postedAt": "2026-11-11T06:00:00.000Z",
       "updatedAt": "2026-11-11T06:00:00.000Z"
     },
     {
@@ -81237,56 +81234,6 @@
       "updatedAt": "2026-10-30T10:12:00.000Z"
     },
     {
-      "id": "7d3db895-3bb6-4f95-9c18-440d3a3aa28f",
-      "company": "Aptiv",
-      "title": "Linux Software Development Intern (Hybrid - San Antonio, TX)",
-      "locations": [
-        "California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4477652428/",
-      "url": "https://trueinterview.io/jobs/aptiv-linux-software-development-intern-hybrid-san-antonio-tx-7d3db8953bb6",
-      "postedAt": "2026-10-30T10:11:00.000Z",
-      "updatedAt": "2026-10-30T10:11:00.000Z"
-    },
-    {
-      "id": "5d350076-a1b5-4a8b-b607-c77d6d380e71",
-      "company": "Bosch",
-      "title": "[BD] Software Developer Intern (Backend/ JavaScript / APIs / CI/CD )",
-      "locations": [
-        "Ho Chi Minh, Vietnam"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000158706539--bd-software-developer-intern-backend-javascript-apis-ci-cd-",
-      "url": "https://trueinterview.io/jobs/bosch-bd-software-developer-intern-backend-javascript-apis-ci-cd-5d350076a1b5",
-      "postedAt": "2026-10-30T10:10:46.000Z",
-      "updatedAt": "2026-10-30T10:10:46.000Z"
-    },
-    {
       "id": "4c243ccc-1127-4dcb-b6ab-c21935c375fc",
       "company": "HDR",
       "title": "Substation Electrical Engineering Intern - Controls",
@@ -84545,9 +84492,9 @@
         "Other"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -84594,7 +84541,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Data & AI",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -84657,6 +84604,31 @@
       "updatedAt": "2026-10-30T01:45:00.000Z"
     },
     {
+      "id": "f4bf64a1-b1ea-4242-827a-78a4744a981f",
+      "company": "Premium Graduate Placements (PGP Australia)",
+      "title": "Software & Web Development Internship (Vocational Placement)",
+      "locations": [
+        "Australia"
+      ],
+      "cities": [],
+      "countries": [
+        "Australia"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4485278584/",
+      "url": "https://trueinterview.io/jobs/premium-graduate-placements-pgp-australia-software-and-web-f4bf64a1b1ea",
+      "postedAt": "2026-10-30T01:45:00.000Z",
+      "updatedAt": "2026-10-30T01:45:00.000Z"
+    },
+    {
       "id": "a720ed38-3601-4518-9e01-7b756a02d75d",
       "company": "Independence Blue Cross",
       "title": "Summer Intern: Platform Service Engineering",
@@ -84668,9 +84640,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -107071,6 +107043,31 @@
       "updatedAt": "2026-10-27T05:00:00.000Z"
     },
     {
+      "id": "6db42e44-b2c1-4884-b886-37593e6110e9",
+      "company": "Commonwealth Fusion Systems",
+      "title": "Intern - Scientific Software Engineer - Summer 2027",
+      "locations": [
+        "Devens, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.lever.co/cfsenergy/912d6878-25dd-4bdc-8df8-8f7002999619",
+      "url": "https://trueinterview.io/jobs/commonwealth-fusion-systems-intern-scientific-software-engineer-6db42e44b2c1",
+      "postedAt": "2026-10-27T05:00:00.000Z",
+      "updatedAt": "2026-10-27T05:00:00.000Z"
+    },
+    {
       "id": "db84990f-ae3e-44ee-b0eb-0574b20dad11",
       "company": "Electronic Arts",
       "title": "Software Engineer Intern",
@@ -107540,6 +107537,32 @@
       "updatedAt": "2026-10-27T05:00:00.000Z"
     },
     {
+      "id": "67bf9a8f-8db5-401f-ade7-ff98445f0f2e",
+      "company": "Protagonist",
+      "title": "Software Engineering Intern",
+      "locations": [
+        "Silver Spring, MD",
+        "Arlington, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/d4uvfeju4us",
+      "url": "https://trueinterview.io/jobs/protagonist-software-engineering-intern-67bf9a8f8db5",
+      "postedAt": "2026-10-27T05:00:00.000Z",
+      "updatedAt": "2026-10-27T05:00:00.000Z"
+    },
+    {
       "id": "ff495b7a-ad0e-45e8-b8bf-9f43d45cb09e",
       "company": "Roche",
       "title": "Internship - Software and Data Engineer (for 12 months in Rotkreuz)",
@@ -107638,6 +107661,34 @@
       "source": "indeed",
       "applyUrl": "https://jobs.siemens.com/externaljobs/JobDetail/525233",
       "url": "https://trueinterview.io/jobs/siemens-building-automation-design-engineer-internship-8ec3599678eb",
+      "postedAt": "2026-10-27T05:00:00.000Z",
+      "updatedAt": "2026-10-27T05:00:00.000Z"
+    },
+    {
+      "id": "8223650e-61e5-4498-887f-30bef3c2eb0e",
+      "company": "Siemens",
+      "title": "Software Engineering Internship",
+      "locations": [
+        "Buffalo Grove, IL",
+        "Chicago, IL"
+      ],
+      "cities": [
+        "Chicago, IL"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.siemens.com/externaljobs/JobDetail/527337",
+      "url": "https://trueinterview.io/jobs/siemens-software-engineering-internship-8223650e61e5",
       "postedAt": "2026-10-27T05:00:00.000Z",
       "updatedAt": "2026-10-27T05:00:00.000Z"
     },
@@ -107791,6 +107842,31 @@
       "source": "indeed",
       "applyUrl": "https://join.disneycareers.com/global/en/job/TWNTWDUS10163862EXTERNALENGLOBAL/Enterprise-Technology-Data-Software-Engineering-Intern-Summer-2027",
       "url": "https://trueinterview.io/jobs/the-walt-disney-company-enterprise-technology-and-data-software-ae8b78ddc2c5",
+      "postedAt": "2026-10-27T05:00:00.000Z",
+      "updatedAt": "2026-10-27T05:00:00.000Z"
+    },
+    {
+      "id": "7110df1c-55a5-4f13-aea1-8725c02dd1c1",
+      "company": "Viasat",
+      "title": "Pointing and Tracking Engineer Intern",
+      "locations": [
+        "Duluth, GA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.viasat.com/jobs/6752?lang=en-us",
+      "url": "https://trueinterview.io/jobs/viasat-pointing-and-tracking-engineer-intern-7110df1c55a5",
       "postedAt": "2026-10-27T05:00:00.000Z",
       "updatedAt": "2026-10-27T05:00:00.000Z"
     },
@@ -112157,6 +112233,131 @@
       "url": "https://trueinterview.io/jobs/bosch-internship-in-electrical-engineering-29916e1bd937",
       "postedAt": "2026-10-20T11:18:38.000Z",
       "updatedAt": "2026-10-20T11:18:38.000Z"
+    },
+    {
+      "id": "5b5b5636-f402-4d5f-8f0f-cad29c764155",
+      "company": "SAP IT Business Systeme",
+      "title": "Demo Solution Engineer Intern",
+      "locations": [
+        "Gliwice, Poland"
+      ],
+      "cities": [],
+      "countries": [
+        "Poland"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000156523820-demo-solution-engineer-intern",
+      "url": "https://trueinterview.io/jobs/sap-it-business-systeme-demo-solution-engineer-intern-5b5b5636f402",
+      "postedAt": "2026-10-20T10:46:32.000Z",
+      "updatedAt": "2026-10-20T10:46:32.000Z"
+    },
+    {
+      "id": "4245bb33-e482-4289-8975-cc6ab6a9dd5d",
+      "company": "Bosch",
+      "title": "Extracurricular Internship: AI-Assisted Software Engineering Intern (f/m/div.)",
+      "locations": [
+        "Ovar, Portugal"
+      ],
+      "cities": [],
+      "countries": [
+        "Portugal"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000156523049-extracurricular-internship-ai-assisted-software-engineering-intern-f-m-div-",
+      "url": "https://trueinterview.io/jobs/bosch-extracurricular-internship-ai-assisted-software-engineering-4245bb33e482",
+      "postedAt": "2026-10-20T10:35:47.000Z",
+      "updatedAt": "2026-10-20T10:35:47.000Z"
+    },
+    {
+      "id": "6491ed30-6ea6-4186-983f-4cf01e087652",
+      "company": "Optiver",
+      "title": "Expressions of Interest - Quantitative Research Internship, Bachelor or Master (Summer 2028 - Shanghai)",
+      "locations": [
+        "Shanghai, China"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Quantitative Finance",
+      "family": "Quantitative Finance",
+      "role": "Quantitative Researcher",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://www.optiver.com/join-us/jobs/8901997002/?gh_jid=8901997002",
+      "url": "https://trueinterview.io/jobs/optiver-expressions-of-interest-quantitative-research-internship-6491ed306ea6",
+      "postedAt": "2026-10-20T10:11:50.000Z",
+      "updatedAt": "2026-10-20T10:11:50.000Z"
+    },
+    {
+      "id": "ff2cce83-8146-443e-a1b7-985a53608eab",
+      "company": "Optiver",
+      "title": "Expressions of Interest - Quantitative Research Internship, PhD (Summer 2028 -Shanghai)",
+      "locations": [
+        "Shanghai, China"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Quantitative Finance",
+      "family": "Quantitative Finance",
+      "role": "Quantitative Researcher",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://www.optiver.com/join-us/jobs/8901902002/?gh_jid=8901902002",
+      "url": "https://trueinterview.io/jobs/optiver-expressions-of-interest-quantitative-research-internship-ff2cce838146",
+      "postedAt": "2026-10-20T10:09:46.000Z",
+      "updatedAt": "2026-10-20T10:09:46.000Z"
+    },
+    {
+      "id": "96e9c24b-8afc-424a-b19a-72028142bd38",
+      "company": "Sentient Digital, Inc.",
+      "title": "Software Engineer Intern (Summer 2027)",
+      "locations": [
+        "Brunswick, ME"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://secure.entertimeonline.com/ta/SESSDI.careers?ShowJob=537260590",
+      "url": "https://trueinterview.io/jobs/sentient-digital-inc-software-engineer-intern-summer-2027-96e9c24b8afc",
+      "postedAt": "2026-10-20T05:00:00.000Z",
+      "updatedAt": "2026-10-20T05:00:00.000Z"
     },
     {
       "id": "0f703659-e67b-43e7-b14a-c3b8879e9705",
@@ -118696,31 +118897,6 @@
       "source": "bigtech-careers",
       "applyUrl": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/25013674",
       "url": "https://trueinterview.io/jobs/texas-instruments-process-development-engineer-intern-dlp-4a96a216d1a8",
-      "postedAt": "2026-10-07T00:00:00.000Z",
-      "updatedAt": "2026-10-07T00:00:00.000Z"
-    },
-    {
-      "id": "6351e920-1045-45ad-a3e1-3c53a865074b",
-      "company": "Wsp",
-      "title": "Data Center Electrical Engineering Intern - Summer 2027",
-      "locations": [
-        "Herndon, VA, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97071",
-      "url": "https://trueinterview.io/jobs/wsp-data-center-electrical-engineering-intern-summer-2027-6351e9201045",
       "postedAt": "2026-10-07T00:00:00.000Z",
       "updatedAt": "2026-10-07T00:00:00.000Z"
     },
