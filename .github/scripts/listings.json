@@ -5,9 +5,107 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-01T17:12:04.460Z",
-  "count": 4702,
+  "listingsChangedAt": "2026-12-01T18:15:28.966Z",
+  "count": 4708,
   "listings": [
+    {
+      "id": "7edd5d61-8bed-4668-bc74-052d3f386704",
+      "company": "KLA",
+      "title": "Research Scientist Intern",
+      "locations": [
+        "Milpitas, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494876574/",
+      "url": "https://trueinterview.io/jobs/kla-research-scientist-intern-7edd5d618bed",
+      "postedAt": "2026-12-01T17:15:00.000Z",
+      "updatedAt": "2026-12-01T17:15:00.000Z"
+    },
+    {
+      "id": "f24a5164-37a5-4a35-8316-0959376ca8b0",
+      "company": "West Bend Insurance Company",
+      "title": "Summer 2027 Intern - IT Software Engineer",
+      "locations": [
+        "West Bend, WI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496639240/",
+      "url": "https://trueinterview.io/jobs/west-bend-insurance-company-summer-2027-intern-it-software-engineer-f24a516437a5",
+      "postedAt": "2026-12-01T16:58:00.000Z",
+      "updatedAt": "2026-12-01T16:58:00.000Z"
+    },
+    {
+      "id": "c57a915d-27bf-4222-9f6a-f2b1ec1b5069",
+      "company": "ASML",
+      "title": "Internship - CS HMI NPI Data Analyst Intern - Hsinchu",
+      "locations": [
+        "Hsinchu Metropolitan Area"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4481533475/",
+      "url": "https://trueinterview.io/jobs/asml-internship-cs-hmi-npi-data-analyst-intern-hsinchu-c57a915d27bf",
+      "postedAt": "2026-12-01T16:57:00.000Z",
+      "updatedAt": "2026-12-01T16:57:00.000Z"
+    },
+    {
+      "id": "ad6a02c8-92f3-4ce2-83fa-9edcac9f2966",
+      "company": "First Bank & Trust",
+      "title": "Data Analyst Intern",
+      "locations": [
+        "Brookings, SD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4493252426/",
+      "url": "https://trueinterview.io/jobs/first-bank-and-trust-data-analyst-intern-ad6a02c892f3",
+      "postedAt": "2026-12-01T16:30:00.000Z",
+      "updatedAt": "2026-12-01T16:30:00.000Z"
+    },
     {
       "id": "a4972457-56aa-4ab4-83b8-3e9421e1a3bc",
       "company": "Applus",
@@ -129,7 +227,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4496603846/",
+      "applyUrl": "https://job-boards.greenhouse.io/bandwidth/jobs/8432223",
       "url": "https://trueinterview.io/jobs/bandwidth-inc-data-platform-engineer-intern-summer-2027-d8da44182674",
       "postedAt": "2026-12-01T14:16:00.000Z",
       "updatedAt": "2026-12-01T14:16:00.000Z"
@@ -374,6 +472,31 @@
       "updatedAt": "2026-12-01T11:30:00.000Z"
     },
     {
+      "id": "c0e537bb-737b-496d-974d-0a02fae49e1a",
+      "company": "SAP IT Business Systeme",
+      "title": "Internship – AI Automation Developer F/M",
+      "locations": [
+        "Levallois-Perret, France"
+      ],
+      "cities": [],
+      "countries": [
+        "France"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164533662-internship-ai-automation-developer-f-m",
+      "url": "https://trueinterview.io/jobs/sap-it-business-systeme-internship-ai-automation-developer-f-m-c0e537bb737b",
+      "postedAt": "2026-12-01T11:29:51.000Z",
+      "updatedAt": "2026-12-01T11:29:51.000Z"
+    },
+    {
       "id": "1d7f2fb1-c2d6-44da-b748-130e8da13c4a",
       "company": "Intel",
       "title": "Compiler Engineer Graduate Intern",
@@ -582,6 +705,31 @@
       "updatedAt": "2026-12-01T07:09:00.000Z"
     },
     {
+      "id": "d1db1d95-8dbf-4c43-a64b-ee9c60132c24",
+      "company": "Airbus",
+      "title": "DISCOVER I 2027-2028 A330 Chief Engineer Office internship",
+      "locations": [
+        "Getafe, Spain"
+      ],
+      "cities": [],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Getafe/DISCOVER-I-2027-2028-A330-Chief-Engineer-Office-internship_JR10457897",
+      "url": "https://trueinterview.io/jobs/airbus-discover-i-2027-2028-a330-chief-engineer-office-internship-d1db1d958dbf",
+      "postedAt": "2026-12-01T06:00:00.000Z",
+      "updatedAt": "2026-12-01T06:00:00.000Z"
+    },
+    {
       "id": "4392472b-a6dc-43ea-acd1-f355ee9b2338",
       "company": "Fox Corporation",
       "title": "Intern- Video Engineer",
@@ -628,6 +776,33 @@
       "source": "indeed",
       "applyUrl": "https://fox.wd1.myworkdayjobs.com/en-US/Domestic/job/IND-KA-Bengaluru/Intern--Video-Engineering_R50034403",
       "url": "https://trueinterview.io/jobs/fox-corporation-intern-video-engineering-1d01187b95ed",
+      "postedAt": "2026-12-01T06:00:00.000Z",
+      "updatedAt": "2026-12-01T06:00:00.000Z"
+    },
+    {
+      "id": "378d519a-c924-4f15-82a9-e7adef9e0f13",
+      "company": "ICEYE",
+      "title": "Engineering Intern - HAPS",
+      "locations": [
+        "Valencia, Spain"
+      ],
+      "cities": [
+        "Valencia"
+      ],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.ashbyhq.com/iceye/f3bec424-a9e4-47b9-8377-e1c1ff80aa61",
+      "url": "https://trueinterview.io/jobs/iceye-engineering-intern-haps-378d519ac924",
       "postedAt": "2026-12-01T06:00:00.000Z",
       "updatedAt": "2026-12-01T06:00:00.000Z"
     },
@@ -121702,29 +121877,6 @@
       "url": "https://trueinterview.io/jobs/xai-spring-2027-software-engineering-internship-co-op-2be3375e2540",
       "postedAt": "2026-10-02T19:15:20.000Z",
       "updatedAt": "2026-10-02T19:15:20.000Z"
-    },
-    {
-      "id": "3bd6714f-44db-43f4-850f-6beaa0cfc6ed",
-      "company": "Mastercontrol",
-      "title": "AI Engineering Intern",
-      "locations": [
-        "Hybrid"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "hybrid",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://www.mastercontrol.com/careers/job-listings/role/?role=4738478005&gh_jid=4738478005",
-      "url": "https://trueinterview.io/jobs/mastercontrol-ai-engineering-intern-3bd6714f44db",
-      "postedAt": "2026-10-02T17:31:47.000Z",
-      "updatedAt": "2026-10-02T17:31:47.000Z"
     }
   ]
 }
