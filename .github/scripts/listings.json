@@ -5,7 +5,7 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-01T10:13:25.482Z",
+  "listingsChangedAt": "2026-12-01T11:12:47.547Z",
   "count": 4671,
   "listings": [
     {
@@ -8960,6 +8960,31 @@
       "source": "indeed",
       "applyUrl": "https://jobs.keysight.com/jobs/56610/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
       "url": "https://trueinterview.io/jobs/keysight-technologies-software-engineering-intern-computer-science-25e58bf905b8",
+      "postedAt": "2026-11-25T06:00:00.000Z",
+      "updatedAt": "2026-11-25T06:00:00.000Z"
+    },
+    {
+      "id": "d723a40b-f3df-463d-b0d4-d4951319dbc9",
+      "company": "Lonza",
+      "title": "Internship EMR 80-100% (m/f/d)",
+      "locations": [
+        "Visp, Switzerland"
+      ],
+      "cities": [],
+      "countries": [
+        "Switzerland"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.lonza.com/jobs/R81183",
+      "url": "https://trueinterview.io/jobs/lonza-internship-emr-80-100-m-f-d-d723a40bf3df",
       "postedAt": "2026-11-25T06:00:00.000Z",
       "updatedAt": "2026-11-25T06:00:00.000Z"
     },
@@ -22346,31 +22371,6 @@
       "url": "https://trueinterview.io/jobs/mom-s-meals-software-quality-assurance-qa-intern-6d0a0f2b33cd",
       "postedAt": "2026-11-18T14:57:10.000Z",
       "updatedAt": "2026-11-18T14:57:10.000Z"
-    },
-    {
-      "id": "b4ebd8cd-b69a-456f-8008-7d88fe7c43a9",
-      "company": "Mom's Meals",
-      "title": "Data Analytics Intern",
-      "locations": [
-        "Ankeny, IA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/momsmeals/9cc07826-a8bc-4ad4-a570-b54eabc95774",
-      "url": "https://trueinterview.io/jobs/mom-s-meals-data-analytics-intern-b4ebd8cdb69a",
-      "postedAt": "2026-11-18T14:51:21.000Z",
-      "updatedAt": "2026-11-18T14:51:21.000Z"
     },
     {
       "id": "3bd71828-2bd1-48f7-8163-ae5ac01d96f1",
@@ -54599,6 +54599,31 @@
       "updatedAt": "2026-11-06T16:03:00.000Z"
     },
     {
+      "id": "82c2d6d1-68c3-4099-ba02-6ae2657d0d6f",
+      "company": "Voloridge Investment Management, LLC",
+      "title": "Quantitative Developer Intern 2027",
+      "locations": [
+        "Jupiter, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Quantitative Finance",
+      "family": "Quantitative Finance",
+      "role": "Quantitative Developer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4486237746/",
+      "url": "https://trueinterview.io/jobs/voloridge-investment-management-llc-quantitative-developer-intern-82c2d6d168c3",
+      "postedAt": "2026-11-06T15:56:00.000Z",
+      "updatedAt": "2026-11-06T15:56:00.000Z"
+    },
+    {
       "id": "c88a2fce-0168-4116-a093-3d13a6f43394",
       "company": "Safran Defense & Space, Inc.",
       "title": "Software Engineering Internship",
@@ -82375,6 +82400,81 @@
       "updatedAt": "2026-10-30T09:13:00.000Z"
     },
     {
+      "id": "18c134c0-b6b8-4515-9718-8e2d074dd07b",
+      "company": "CNH",
+      "title": "Quality Engineer Intern",
+      "locations": [
+        "Benson, MN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4467999687/",
+      "url": "https://trueinterview.io/jobs/cnh-quality-engineer-intern-18c134c0b6b8",
+      "postedAt": "2026-10-30T09:12:00.000Z",
+      "updatedAt": "2026-10-30T09:12:00.000Z"
+    },
+    {
+      "id": "16281530-f425-4f40-9553-2bd756749fed",
+      "company": "WD",
+      "title": "Intern - Manufacturing Engineer",
+      "locations": [
+        "Kuching, Sarawak, Malaysia"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4446286215/",
+      "url": "https://trueinterview.io/jobs/wd-intern-manufacturing-engineer-16281530f425",
+      "postedAt": "2026-10-30T09:12:00.000Z",
+      "updatedAt": "2026-10-30T09:12:00.000Z"
+    },
+    {
+      "id": "4934f001-ee42-4040-890d-c5175ab2edd2",
+      "company": "CNH",
+      "title": "Electrical Engineering Intern",
+      "locations": [
+        "Sioux Falls, SD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4468330183/",
+      "url": "https://trueinterview.io/jobs/cnh-electrical-engineering-intern-4934f001ee42",
+      "postedAt": "2026-10-30T09:11:00.000Z",
+      "updatedAt": "2026-10-30T09:11:00.000Z"
+    },
+    {
       "id": "c1ce7697-2314-4f72-b2f0-186720b3bb3d",
       "company": "CNH",
       "title": "Off Site Validation Test Engineer Intern - Crop Harvesting Mt. Joy Location",
@@ -87360,7 +87460,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -87369,33 +87469,6 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4459044486/",
       "url": "https://trueinterview.io/jobs/brunswick-corporation-mercury-marine-foundry-engineering-co-op-9fd36b19817e",
-      "postedAt": "2026-10-29T19:04:00.000Z",
-      "updatedAt": "2026-10-29T19:04:00.000Z"
-    },
-    {
-      "id": "17814726-9fa6-40db-a60e-659e2a646d3f",
-      "company": "RK Industries",
-      "title": "Project Engineer Intern- Summer 2027",
-      "locations": [
-        "Denver, CO"
-      ],
-      "cities": [
-        "Denver, CO"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4465937278/",
-      "url": "https://trueinterview.io/jobs/rk-industries-project-engineer-intern-summer-2027-178147269fa6",
       "postedAt": "2026-10-29T19:04:00.000Z",
       "updatedAt": "2026-10-29T19:04:00.000Z"
     },
@@ -87414,7 +87487,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -87438,9 +87511,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -87490,9 +87563,9 @@
         "Ireland"
       ],
       "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -87527,11 +87600,11 @@
       "updatedAt": "2026-10-29T19:01:00.000Z"
     },
     {
-      "id": "177ec1c6-3f67-4bf1-be01-4f039b17aedc",
-      "company": "Colliers Engineering & Design",
-      "title": "Civil Engineering Intern - Highway Design",
+      "id": "244376ba-1efe-41c1-82d7-ce04c120ce2e",
+      "company": "GAF",
+      "title": "Maintenance Engineer Co-Op",
       "locations": [
-        "Albany, NY"
+        "Ennis, TX"
       ],
       "cities": [],
       "countries": [
@@ -87546,37 +87619,9 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475979335/",
-      "url": "https://trueinterview.io/jobs/colliers-engineering-and-design-civil-engineering-intern-highway-177ec1c63f67",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4474490758/",
+      "url": "https://trueinterview.io/jobs/gaf-maintenance-engineer-co-op-244376ba1efe",
       "postedAt": "2026-10-29T18:59:00.000Z",
-      "updatedAt": "2026-10-29T18:59:00.000Z"
-    },
-    {
-      "id": "dda6aa5b-9502-435d-b5a7-534cfe7ba230",
-      "company": "Swinerton",
-      "title": "Project Engineer Intern",
-      "locations": [
-        "Jersey City, NJ",
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4465904136/",
-      "url": "https://trueinterview.io/jobs/swinerton-project-engineer-intern-dda6aa5b9502",
-      "postedAt": "2026-10-29T15:12:00.000Z",
       "updatedAt": "2026-10-29T18:59:00.000Z"
     },
     {
@@ -87592,7 +87637,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -87617,7 +87662,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Embedded Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -118577,61 +118622,6 @@
       "url": "https://trueinterview.io/jobs/meta-security-engineer-posture-management-intern-summer-2027-8fff58fda4dc",
       "postedAt": "2026-10-07T19:21:10.000Z",
       "updatedAt": "2026-10-07T19:21:10.000Z"
-    },
-    {
-      "id": "081feb0a-245b-47ae-9757-05cac95cba21",
-      "company": "Meta",
-      "title": "Product Security Engineer, Intern (Summer 2027)",
-      "locations": [
-        "Menlo Park, CA, United States",
-        "New York, NY, United States"
-      ],
-      "cities": [
-        "Menlo Park, CA",
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.metacareers.com/profile/job_details/2535222523640873/",
-      "url": "https://trueinterview.io/jobs/meta-product-security-engineer-intern-summer-2027-081feb0a245b",
-      "postedAt": "2026-10-07T17:54:39.000Z",
-      "updatedAt": "2026-10-07T17:54:39.000Z"
-    },
-    {
-      "id": "643505b9-152d-447c-bd9f-23528b4fe9ef",
-      "company": "Loenbro",
-      "title": "Project Engineer Intern",
-      "locations": [
-        "Centennial, CO",
-        "Fort Collins, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/loenbro/jobs/4433425009",
-      "url": "https://trueinterview.io/jobs/loenbro-project-engineer-intern-643505b9152d",
-      "postedAt": "2026-10-07T17:00:35.000Z",
-      "updatedAt": "2026-10-07T17:00:35.000Z"
     },
     {
       "id": "255d546c-bcbf-4d3a-b18e-ce56cc9c24f3",
