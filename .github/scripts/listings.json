@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-01T09:15:13.848Z",
-  "count": 4676,
+  "listingsChangedAt": "2026-12-01T10:13:25.482Z",
+  "count": 4671,
   "listings": [
     {
       "id": "38291361-3919-4890-8d94-7ff868c3f83c",
@@ -2302,6 +2302,33 @@
       "updatedAt": "2026-11-30T06:00:00.000Z"
     },
     {
+      "id": "7eef59f7-27f7-4eeb-9627-ff855f9c4d54",
+      "company": "General Intuition & Medal",
+      "title": "Research Intern – Long-Context Policies and World Models",
+      "locations": [
+        "Paris, France"
+      ],
+      "cities": [
+        "Paris"
+      ],
+      "countries": [
+        "France"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.ashbyhq.com/generalintuition-medal/c26ea771-15e1-46bb-89a3-e83e9f090eec",
+      "url": "https://trueinterview.io/jobs/general-intuition-and-medal-research-intern-long-context-policies-7eef59f727f7",
+      "postedAt": "2026-11-30T06:00:00.000Z",
+      "updatedAt": "2026-11-30T06:00:00.000Z"
+    },
+    {
       "id": "db51d75d-d6ac-4799-8369-b796c1f8d063",
       "company": "Glovo",
       "title": "Tech Internship Program (They/She/He)",
@@ -2548,31 +2575,6 @@
       "source": "indeed",
       "applyUrl": "https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Co-op---Robot-Perception_R8113-1",
       "url": "https://trueinterview.io/jobs/symbotic-co-op-robot-perception-fdaef6e9b95f",
-      "postedAt": "2026-11-30T06:00:00.000Z",
-      "updatedAt": "2026-11-30T06:00:00.000Z"
-    },
-    {
-      "id": "7a49cd4e-9e22-4408-8b54-3e88ff5d9795",
-      "company": "Technip Energies",
-      "title": "Internship - Development of Digital Tools for Safety and Industrial Environmental Engineering – F/M",
-      "locations": [
-        "Villeurbanne, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://hcxg.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/16579",
-      "url": "https://trueinterview.io/jobs/technip-energies-internship-development-of-digital-tools-for-safety-7a49cd4e9e22",
       "postedAt": "2026-11-30T06:00:00.000Z",
       "updatedAt": "2026-11-30T06:00:00.000Z"
     },
@@ -10224,6 +10226,33 @@
       "updatedAt": "2026-11-24T09:52:16.000Z"
     },
     {
+      "id": "32ad920f-8770-4f1d-9d53-3f97e0a0ca78",
+      "company": "Woven By Toyota",
+      "title": "Junior ML Platform Engineer, AD (Internship)",
+      "locations": [
+        "Tokyo"
+      ],
+      "cities": [
+        "Tokyo"
+      ],
+      "countries": [
+        "Japan"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.lever.co/woven-by-toyota/0246a3d2-2a48-4bcd-9726-876322867986",
+      "url": "https://trueinterview.io/jobs/woven-by-toyota-junior-ml-platform-engineer-ad-internship-32ad920f8770",
+      "postedAt": "2026-11-24T06:42:36.000Z",
+      "updatedAt": "2026-11-24T06:42:36.000Z"
+    },
+    {
       "id": "2a0a5a80-5b9d-461a-876d-2417ddb0fc66",
       "company": "Bosch",
       "title": "【VM/EQM1-JP】Internship at the Vehicle Motion Engineering Quality Management",
@@ -11153,6 +11182,33 @@
       "updatedAt": "2026-11-24T06:00:00.000Z"
     },
     {
+      "id": "2a5a2c79-3374-4802-a16f-a8c07660685b",
+      "company": "Woven By Toyota",
+      "title": "Applied Machine Learning Engineer (Internship)",
+      "locations": [
+        "Tokyo"
+      ],
+      "cities": [
+        "Tokyo"
+      ],
+      "countries": [
+        "Japan"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.lever.co/woven-by-toyota/32514b0d-47b7-45d8-b62a-3910e7bd22f1",
+      "url": "https://trueinterview.io/jobs/woven-by-toyota-applied-machine-learning-engineer-internship-2a5a2c793374",
+      "postedAt": "2026-11-24T05:52:25.000Z",
+      "updatedAt": "2026-11-24T05:52:25.000Z"
+    },
+    {
       "id": "aa8716f2-bdde-41d5-b23c-fd71b8ab0fa3",
       "company": "Veolia",
       "title": "Project Engineering Intern",
@@ -11791,33 +11847,6 @@
       "url": "https://trueinterview.io/jobs/contoro-inc-robotics-software-engineer-intern-autonomy-automation-e4ee83b30b53",
       "postedAt": "2026-11-23T22:22:43.000Z",
       "updatedAt": "2026-11-23T22:22:43.000Z"
-    },
-    {
-      "id": "e1f3f67a-9ddf-4578-b3e7-442445b1e179",
-      "company": "NURO",
-      "title": "Technical Program Manager, Systems Intern",
-      "locations": [
-        "Mountain View, California (HQ)"
-      ],
-      "cities": [
-        "Mountain View, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://nuro.ai/careersitem?gh_jid=8412577",
-      "url": "https://trueinterview.io/jobs/nuro-technical-program-manager-systems-intern-e1f3f67a9ddf",
-      "postedAt": "2026-11-23T21:50:12.000Z",
-      "updatedAt": "2026-11-23T21:50:12.000Z"
     },
     {
       "id": "da5c92e3-7582-4015-acdc-9cad2d5a6393",
@@ -54570,31 +54599,6 @@
       "updatedAt": "2026-11-06T16:03:00.000Z"
     },
     {
-      "id": "82c2d6d1-68c3-4099-ba02-6ae2657d0d6f",
-      "company": "Voloridge Investment Management, LLC",
-      "title": "Quantitative Developer Intern 2027",
-      "locations": [
-        "Jupiter, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Developer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486237746/",
-      "url": "https://trueinterview.io/jobs/voloridge-investment-management-llc-quantitative-developer-intern-82c2d6d168c3",
-      "postedAt": "2026-11-06T15:56:00.000Z",
-      "updatedAt": "2026-11-06T15:56:00.000Z"
-    },
-    {
       "id": "c88a2fce-0168-4116-a093-3d13a6f43394",
       "company": "Safran Defense & Space, Inc.",
       "title": "Software Engineering Internship",
@@ -76743,34 +76747,6 @@
       "updatedAt": "2026-11-01T05:00:00.000Z"
     },
     {
-      "id": "b9164cd5-3baf-4b71-9a78-7d9afdcb88e6",
-      "company": "Zuru Group",
-      "title": "UX/UI Design Intern",
-      "locations": [
-        "Auckland",
-        "New Zealand"
-      ],
-      "cities": [
-        "Auckland"
-      ],
-      "countries": [
-        "New Zealand"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/zuru/9cf1ee54-c4e1-4a3e-8ae5-4594a9e86d7d",
-      "url": "https://trueinterview.io/jobs/zuru-group-ux-ui-design-intern-b9164cd53baf",
-      "postedAt": "2026-11-01T01:01:19.000Z",
-      "updatedAt": "2026-11-01T01:01:19.000Z"
-    },
-    {
       "id": "3c550206-5662-4352-be73-d94c9dccdb00",
       "company": "Arango",
       "title": "Software Engineer Intern - Arango Cookbooks",
@@ -82399,81 +82375,6 @@
       "updatedAt": "2026-10-30T09:13:00.000Z"
     },
     {
-      "id": "18c134c0-b6b8-4515-9718-8e2d074dd07b",
-      "company": "CNH",
-      "title": "Quality Engineer Intern",
-      "locations": [
-        "Benson, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4467999687/",
-      "url": "https://trueinterview.io/jobs/cnh-quality-engineer-intern-18c134c0b6b8",
-      "postedAt": "2026-10-30T09:12:00.000Z",
-      "updatedAt": "2026-10-30T09:12:00.000Z"
-    },
-    {
-      "id": "16281530-f425-4f40-9553-2bd756749fed",
-      "company": "WD",
-      "title": "Intern - Manufacturing Engineer",
-      "locations": [
-        "Kuching, Sarawak, Malaysia"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4446286215/",
-      "url": "https://trueinterview.io/jobs/wd-intern-manufacturing-engineer-16281530f425",
-      "postedAt": "2026-10-30T09:12:00.000Z",
-      "updatedAt": "2026-10-30T09:12:00.000Z"
-    },
-    {
-      "id": "4934f001-ee42-4040-890d-c5175ab2edd2",
-      "company": "CNH",
-      "title": "Electrical Engineering Intern",
-      "locations": [
-        "Sioux Falls, SD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4468330183/",
-      "url": "https://trueinterview.io/jobs/cnh-electrical-engineering-intern-4934f001ee42",
-      "postedAt": "2026-10-30T09:11:00.000Z",
-      "updatedAt": "2026-10-30T09:11:00.000Z"
-    },
-    {
       "id": "c1ce7697-2314-4f72-b2f0-186720b3bb3d",
       "company": "CNH",
       "title": "Off Site Validation Test Engineer Intern - Crop Harvesting Mt. Joy Location",
@@ -87281,9 +87182,9 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
-      "seniority": "intern",
+      "seniority": "new-grad",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -87292,31 +87193,6 @@
       "url": "https://trueinterview.io/jobs/diversified-automation-inc-controls-engineering-co-op-9dc2d5103a6e",
       "postedAt": "2026-10-29T05:00:00.000Z",
       "updatedAt": "2026-10-29T19:45:06.000Z"
-    },
-    {
-      "id": "eccca0dd-1e6f-4199-84fc-ce6cd6c39e2b",
-      "company": "FortisBC",
-      "title": "Engineering Co-op, System Integrity",
-      "locations": [
-        "Surrey, British Columbia, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475720493/",
-      "url": "https://trueinterview.io/jobs/fortisbc-engineering-co-op-system-integrity-eccca0dd1e6f",
-      "postedAt": "2026-10-29T19:45:00.000Z",
-      "updatedAt": "2026-10-29T19:45:00.000Z"
     },
     {
       "id": "26c5da57-03d4-4e0e-bba6-d33948f639a5",
@@ -87344,29 +87220,29 @@
       "updatedAt": "2026-10-29T19:43:00.000Z"
     },
     {
-      "id": "cc7235e1-cd36-4f41-94a8-fb6a4a73a93f",
-      "company": "Brunswick Corporation",
-      "title": "Merucry Marine: Product Management Intern – Parts & Accessories",
+      "id": "a6432486-b0ac-4a39-b03f-c05c0764d51c",
+      "company": "Bombardier",
+      "title": "Intern, Supply Chain (Data Insights and Profitability), (Winter 2027)",
       "locations": [
-        "Fond du Lac, WI"
+        "Dorval, Quebec, Canada"
       ],
       "cities": [],
       "countries": [
-        "United States"
+        "Canada"
       ],
       "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4459022934/",
-      "url": "https://trueinterview.io/jobs/brunswick-corporation-merucry-marine-product-management-intern-cc7235e1cd36",
-      "postedAt": "2026-10-29T19:39:00.000Z",
-      "updatedAt": "2026-10-29T19:39:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4477432801/",
+      "url": "https://trueinterview.io/jobs/bombardier-intern-supply-chain-data-insights-and-profitability-a6432486b0ac",
+      "postedAt": "2026-10-29T19:38:00.000Z",
+      "updatedAt": "2026-10-29T19:38:00.000Z"
     },
     {
       "id": "42d975d7-3521-4b1f-9c9d-5372549e9faf",
