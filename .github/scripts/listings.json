@@ -5,9 +5,61 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-01T11:12:47.547Z",
-  "count": 4671,
+  "listingsChangedAt": "2026-12-01T12:18:39.381Z",
+  "count": 4674,
   "listings": [
+    {
+      "id": "3b67790b-85a7-40e7-be43-353485c9a75f",
+      "company": "Intuitive",
+      "title": "AI/ML Engineer Intern",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4486444041/",
+      "url": "https://trueinterview.io/jobs/intuitive-ai-ml-engineer-intern-3b67790b85a7",
+      "postedAt": "2026-12-01T11:30:00.000Z",
+      "updatedAt": "2026-12-01T11:30:00.000Z"
+    },
+    {
+      "id": "9390a422-dec6-48ed-a64b-f4dac14dd653",
+      "company": "Egis Group",
+      "title": "Internship / AI & Automation Engineer – Innovation F/M",
+      "locations": [
+        "Guyancourt, Île-de-France, France"
+      ],
+      "cities": [],
+      "countries": [
+        "France"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/EgisGroup/744000164501230-internship-ai-automation-engineer-innovation-f-m",
+      "url": "https://trueinterview.io/jobs/egis-group-internship-ai-and-automation-engineer-innovation-f-m-9390a422dec6",
+      "postedAt": "2026-12-01T08:46:42.000Z",
+      "updatedAt": "2026-12-01T08:46:42.000Z"
+    },
     {
       "id": "38291361-3919-4890-8d94-7ff868c3f83c",
       "company": "Uber Freight",
@@ -48918,31 +48970,6 @@
       "updatedAt": "2026-11-09T20:05:00.000Z"
     },
     {
-      "id": "81fb63c6-0952-41e0-b440-1d93cefdab58",
-      "company": "Duolingo",
-      "title": "Product Designer, Thrive Intern",
-      "locations": [
-        "Pittsburgh, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://careers.duolingo.com/jobs/8933791002?gh_jid=8933791002",
-      "url": "https://trueinterview.io/jobs/duolingo-product-designer-thrive-intern-81fb63c60952",
-      "postedAt": "2026-11-09T20:00:05.000Z",
-      "updatedAt": "2026-11-09T20:00:05.000Z"
-    },
-    {
       "id": "d1f14ca1-c40d-4708-be25-641e84a18673",
       "company": "Skydio",
       "title": "Systems Engineering Intern - Summer 2027",
@@ -87725,6 +87752,31 @@
       "updatedAt": "2026-10-29T18:48:00.000Z"
     },
     {
+      "id": "34e8d4b8-cf22-41a3-834c-5574279d12ec",
+      "company": "Nassau Financial Group",
+      "title": "Intern - AI Center of Excellence",
+      "locations": [
+        "Hartford, CT"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4475496521/",
+      "url": "https://trueinterview.io/jobs/nassau-financial-group-intern-ai-center-of-excellence-34e8d4b8cf22",
+      "postedAt": "2026-10-29T18:44:00.000Z",
+      "updatedAt": "2026-10-29T18:44:00.000Z"
+    },
+    {
       "id": "2326a4c1-36ab-41a5-8420-edb6dfe9dea2",
       "company": "Paylocity",
       "title": "Machine Learning Engineer Intern",
@@ -87761,9 +87813,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -87812,7 +87864,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -87862,7 +87914,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -87887,9 +87939,9 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
-      "seniority": "intern",
+      "seniority": "new-grad",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -87912,7 +87964,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -87938,7 +87990,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -87963,7 +88015,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -87988,7 +88040,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Product & Design",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -88013,7 +88065,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -88063,7 +88115,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -88074,6 +88126,32 @@
       "url": "https://trueinterview.io/jobs/tampa-electric-spring-2027-student-internship-engineer-big-bend-7a0bdace9ef1",
       "postedAt": "2026-10-29T18:40:00.000Z",
       "updatedAt": "2026-10-29T18:40:00.000Z"
+    },
+    {
+      "id": "f5ebd829-9bdd-4898-b75c-8053e3b99334",
+      "company": "Apple",
+      "title": "Manufacturing Quality Assurance Intern",
+      "locations": [
+        "Shenzhen, Guangdong, China",
+        "Shanghai, Shanghai, China"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://jobs.apple.com/en-us/details/200690946",
+      "url": "https://trueinterview.io/jobs/apple-manufacturing-quality-assurance-intern-f5ebd8299bdd",
+      "postedAt": "2026-10-29T18:28:07.000Z",
+      "updatedAt": "2026-10-29T18:28:07.000Z"
     },
     {
       "id": "90dbbfb7-6825-404f-897f-35174fbe599b",
@@ -118624,6 +118702,61 @@
       "updatedAt": "2026-10-07T19:21:10.000Z"
     },
     {
+      "id": "081feb0a-245b-47ae-9757-05cac95cba21",
+      "company": "Meta",
+      "title": "Product Security Engineer, Intern (Summer 2027)",
+      "locations": [
+        "Menlo Park, CA, United States",
+        "New York, NY, United States"
+      ],
+      "cities": [
+        "Menlo Park, CA",
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "bigtech-careers",
+      "applyUrl": "https://www.metacareers.com/profile/job_details/2535222523640873/",
+      "url": "https://trueinterview.io/jobs/meta-product-security-engineer-intern-summer-2027-081feb0a245b",
+      "postedAt": "2026-10-07T17:54:39.000Z",
+      "updatedAt": "2026-10-07T17:54:39.000Z"
+    },
+    {
+      "id": "643505b9-152d-447c-bd9f-23528b4fe9ef",
+      "company": "Loenbro",
+      "title": "Project Engineer Intern",
+      "locations": [
+        "Centennial, CO",
+        "Fort Collins, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://job-boards.greenhouse.io/loenbro/jobs/4433425009",
+      "url": "https://trueinterview.io/jobs/loenbro-project-engineer-intern-643505b9152d",
+      "postedAt": "2026-10-07T17:00:35.000Z",
+      "updatedAt": "2026-10-07T17:00:35.000Z"
+    },
+    {
       "id": "255d546c-bcbf-4d3a-b18e-ce56cc9c24f3",
       "company": "Loenbro",
       "title": "Project Engineer Intern - Travel",
@@ -120756,34 +120889,6 @@
       "updatedAt": "2026-10-04T00:00:00.000Z"
     },
     {
-      "id": "772fb6c9-4378-40ed-907a-2fde9eec2a8f",
-      "company": "Muon Space",
-      "title": "Environmental Test Engineering Intern (Summer 2027)",
-      "locations": [
-        "San Jose, CA",
-        "Muon San Jose"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/muonspace/jobs/5256286007",
-      "url": "https://trueinterview.io/jobs/muon-space-environmental-test-engineering-intern-summer-2027-772fb6c94378",
-      "postedAt": "2026-10-03T00:13:28.000Z",
-      "updatedAt": "2026-10-03T00:13:28.000Z"
-    },
-    {
       "id": "d062b6fb-a456-436d-9f05-a3aa846e516f",
       "company": "Muon Space",
       "title": "Industrial Engineering Intern (Summer 2027)",
@@ -120913,31 +121018,6 @@
       "url": "https://trueinterview.io/jobs/bedrock-robotics-2027-internship-behavior-ml-engineer-learned-5e2e266663ef",
       "postedAt": "2026-10-02T16:34:38.000Z",
       "updatedAt": "2026-10-02T16:34:38.000Z"
-    },
-    {
-      "id": "a3e3727b-655a-432d-8231-e1717accfc0c",
-      "company": "City of New York",
-      "title": "DESIGN ENGINEER INTERN",
-      "locations": [
-        "Queens, New York, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/CityOfNewYork/3743990015853286-design-engineer-intern",
-      "url": "https://trueinterview.io/jobs/city-of-new-york-design-engineer-intern-a3e3727b655a",
-      "postedAt": "2026-10-02T11:34:06.000Z",
-      "updatedAt": "2026-10-02T11:34:06.000Z"
     }
   ]
 }
