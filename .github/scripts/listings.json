@@ -5,35 +5,60 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-02T04:15:03.153Z",
-  "count": 4753,
+  "listingsChangedAt": "2026-12-02T05:13:29.993Z",
+  "count": 4755,
   "listings": [
     {
-      "id": "33bec770-2a41-4593-95a3-cd8f9f991d09",
-      "company": "Tesla",
-      "title": "Internship, Technical Program Manager, Cell Manufacturing (Winter/Spring 2027)",
+      "id": "9f942a6c-dc04-474d-87fa-18dcb1e66cde",
+      "company": "calicolabs",
+      "title": "Intern, Machine Learning for Molecule Design (MS or PhD)",
       "locations": [
-        "Fremont, CA"
+        "South San Francisco, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://www.calicolabs.com/careers/?gh_jid=8967962002",
+      "url": "https://trueinterview.io/jobs/calicolabs-intern-machine-learning-for-molecule-design-ms-or-phd-9f942a6cdc04",
+      "postedAt": "2026-12-02T03:29:19.000Z",
+      "updatedAt": "2026-12-02T03:29:19.000Z"
+    },
+    {
+      "id": "8b2cb02c-9168-4a3d-9a5f-e8c3506a5a32",
+      "company": "Tesla",
+      "title": "Internship, Embedded Software Engineer, High Voltage Systems (Winter/Spring 2027)",
+      "locations": [
+        "Palo Alto, CA"
       ],
       "cities": [
-        "Fremont, CA"
+        "Palo Alto, CA"
       ],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4497259413/",
-      "url": "https://trueinterview.io/jobs/tesla-internship-technical-program-manager-cell-manufacturing-33bec7702a41",
-      "postedAt": "2026-12-02T01:56:00.000Z",
-      "updatedAt": "2026-12-02T01:56:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4497259429/",
+      "url": "https://trueinterview.io/jobs/tesla-internship-embedded-software-engineer-high-voltage-systems-8b2cb02c9168",
+      "postedAt": "2026-12-02T03:15:00.000Z",
+      "updatedAt": "2026-12-02T03:15:00.000Z"
     },
     {
       "id": "832e8944-d8be-4062-b5b4-7dd05ce5f1c9",
@@ -691,6 +716,31 @@
       "url": "https://trueinterview.io/jobs/centene-corporation-2027-firewall-security-engineer-intern-2a469dc6529f",
       "postedAt": "2026-12-01T23:11:00.000Z",
       "updatedAt": "2026-12-01T23:11:00.000Z"
+    },
+    {
+      "id": "8fcaf098-69cb-4ff9-b5d7-9c1a50945e8f",
+      "company": "Re:build Manufacturing",
+      "title": "Mechanical Engineering Co-op (Summer-Fall 2027)",
+      "locations": [
+        "Rochester, NY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4759158005",
+      "url": "https://trueinterview.io/jobs/re-build-manufacturing-mechanical-engineering-co-op-summer-fall-8fcaf09869cb",
+      "postedAt": "2026-12-01T23:03:30.000Z",
+      "updatedAt": "2026-12-01T23:03:30.000Z"
     },
     {
       "id": "d54f6465-9eaf-4c26-a6ea-081dddbf98a0",
@@ -2248,6 +2298,33 @@
       "updatedAt": "2026-12-01T07:09:00.000Z"
     },
     {
+      "id": "ab4c000d-fe98-4d9f-9965-e50eae67c18a",
+      "company": "Woven By Toyota",
+      "title": "AI / ML Engineer, Digital Twin Platform (Internship)",
+      "locations": [
+        "Tokyo"
+      ],
+      "cities": [
+        "Tokyo"
+      ],
+      "countries": [
+        "Japan"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.lever.co/woven-by-toyota/e56cc0db-ba40-4899-b618-fc17fb82f4b8",
+      "url": "https://trueinterview.io/jobs/woven-by-toyota-ai-ml-engineer-digital-twin-platform-internship-ab4c000dfe98",
+      "postedAt": "2026-12-01T06:45:19.000Z",
+      "updatedAt": "2026-12-01T06:45:19.000Z"
+    },
+    {
       "id": "d1db1d95-8dbf-4c43-a64b-ee9c60132c24",
       "company": "Airbus",
       "title": "DISCOVER I 2027-2028 A330 Chief Engineer Office internship",
@@ -2344,6 +2421,33 @@
       "source": "indeed",
       "applyUrl": "https://fox.wd1.myworkdayjobs.com/en-US/Domestic/job/IND-KA-Bengaluru/Intern--Video-Engineering_R50034403",
       "url": "https://trueinterview.io/jobs/fox-corporation-intern-video-engineering-1d01187b95ed",
+      "postedAt": "2026-12-01T06:00:00.000Z",
+      "updatedAt": "2026-12-01T06:00:00.000Z"
+    },
+    {
+      "id": "1e1ff4bd-32c0-49bc-867c-8d20505b4986",
+      "company": "PwC",
+      "title": "Risk Services - Risk AI Services Off-Cycle Internship (Jul - Dec 27)",
+      "locations": [
+        "Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Risk-Services---Risk-AI-Services-Off-Cycle-Internship--Jul---Dec-27-_777042WD",
+      "url": "https://trueinterview.io/jobs/pwc-risk-services-risk-ai-services-off-cycle-internship-jul-dec-27-1e1ff4bd32c0",
       "postedAt": "2026-12-01T06:00:00.000Z",
       "updatedAt": "2026-12-01T06:00:00.000Z"
     },
@@ -13101,6 +13205,33 @@
       "url": "https://trueinterview.io/jobs/bosch-vm-eqm1-jp-internship-at-the-vehicle-motion-engineering-2a0a5a805b9d",
       "postedAt": "2026-11-24T06:25:18.000Z",
       "updatedAt": "2026-11-24T06:25:18.000Z"
+    },
+    {
+      "id": "5e7707cd-3b5f-42f3-ab61-deb75fb7b15f",
+      "company": "Woven By Toyota",
+      "title": "Machine Learning Engineer, Perception (Internship)",
+      "locations": [
+        "Tokyo"
+      ],
+      "cities": [
+        "Tokyo"
+      ],
+      "countries": [
+        "Japan"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.lever.co/woven-by-toyota/7314e017-bebe-4b96-b809-c6bf69a87fdb",
+      "url": "https://trueinterview.io/jobs/woven-by-toyota-machine-learning-engineer-perception-internship-5e7707cd3b5f",
+      "postedAt": "2026-11-24T06:23:28.000Z",
+      "updatedAt": "2026-11-24T06:23:28.000Z"
     },
     {
       "id": "6d943dc8-18e2-44aa-8127-4f29987a9475",
@@ -116703,31 +116834,6 @@
       "updatedAt": "2026-10-17T07:00:00.000Z"
     },
     {
-      "id": "8a02d296-3d28-4471-97c7-f8489f93f21c",
-      "company": "cesiumastro",
-      "title": "Summer 2027 - Flight Dynamics Internship",
-      "locations": [
-        "Huntsville, AL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.lever.co/CesiumAstro/385a6217-7931-4bb4-861a-1e5651e3a998/apply",
-      "url": "https://trueinterview.io/jobs/cesiumastro-summer-2027-flight-dynamics-internship-8a02d2963d28",
-      "postedAt": "2026-10-17T00:00:00.000Z",
-      "updatedAt": "2026-10-17T00:00:00.000Z"
-    },
-    {
       "id": "de1f39eb-e441-458c-bd42-e59ee9ede29b",
       "company": "together-ai",
       "title": "Research Intern, Frontier Speculative Decoding (Winter 2027)",
@@ -119792,34 +119898,6 @@
       "updatedAt": "2026-10-09T16:51:20.000Z"
     },
     {
-      "id": "137029e1-7012-488f-9e07-f94364fff786",
-      "company": "mantis-innovation",
-      "title": "Mechanical Engineer Intern / Co-Op for SUMMER 2027",
-      "locations": [
-        "Alpharetta, GA",
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/mantisinnovation/27751362-d901-4fb7-aada-2fd2577443cb",
-      "url": "https://trueinterview.io/jobs/mantis-innovation-mechanical-engineer-intern-co-op-for-summer-2027-137029e17012",
-      "postedAt": "2026-10-09T15:05:43.000Z",
-      "updatedAt": "2026-10-09T15:05:43.000Z"
-    },
-    {
       "id": "c81dfae3-755b-4bdc-a1a6-af78f7c5598b",
       "company": "Rivian and Volkswagen Group Technologies",
       "title": "Hardware Thermal Simulation Engineering Intern at UIUC Research Park (January-August 2027)",
@@ -120284,34 +120362,6 @@
       "url": "https://trueinterview.io/jobs/sharkninja-summer-2027-mechanical-engineering-intern-shark-may-81cc82811eec",
       "postedAt": "2026-10-08T20:37:26.000Z",
       "updatedAt": "2026-10-08T20:37:26.000Z"
-    },
-    {
-      "id": "051e98ac-8a27-4e2a-8c15-90b6b6a9d8d7",
-      "company": "mantis-innovation",
-      "title": "Mechanical Engineer Intern / Co-Op for SPRING 2027",
-      "locations": [
-        "Alpharetta, GA",
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/mantisinnovation/6e728d77-5b2f-4f75-ba71-7c93dc410a1c",
-      "url": "https://trueinterview.io/jobs/mantis-innovation-mechanical-engineer-intern-co-op-for-spring-2027-051e98ac8a27",
-      "postedAt": "2026-10-08T20:36:49.000Z",
-      "updatedAt": "2026-10-08T20:36:49.000Z"
     },
     {
       "id": "935688b0-f781-499a-8e88-febbc1eb4841",
