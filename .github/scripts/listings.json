@@ -5,9 +5,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-02T09:14:30.376Z",
-  "count": 4776,
+  "listingsChangedAt": "2026-12-02T11:13:46.240Z",
+  "count": 4773,
   "listings": [
+    {
+      "id": "5650f158-b00c-497e-afdf-3e27f8fb6ffd",
+      "company": "Tencent",
+      "title": "Research Engineer Intern",
+      "locations": [
+        "Singapore, Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495173289/",
+      "url": "https://trueinterview.io/jobs/tencent-research-engineer-intern-5650f158b00c",
+      "postedAt": "2026-12-02T09:00:00.000Z",
+      "updatedAt": "2026-12-02T09:00:00.000Z"
+    },
     {
       "id": "4dc5fbab-de35-4549-a813-c8622e4b4d4f",
       "company": "CustomerInsights.AI",
@@ -32,6 +59,31 @@
       "url": "https://trueinterview.io/jobs/customerinsights-ai-forward-deployed-engineer-internship-4dc5fbabde35",
       "postedAt": "2026-12-02T08:13:00.000Z",
       "updatedAt": "2026-12-02T08:13:00.000Z"
+    },
+    {
+      "id": "e0aa22a0-4f7b-4644-afec-e3671afa4b82",
+      "company": "Bosch",
+      "title": "Data Engineer Intern",
+      "locations": [
+        "Šimanovci, Vojvodina, Serbia"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000164734959-data-engineer-intern-",
+      "url": "https://trueinterview.io/jobs/bosch-data-engineer-intern-e0aa22a04f7b",
+      "postedAt": "2026-12-02T07:47:56.000Z",
+      "updatedAt": "2026-12-02T07:47:56.000Z"
     },
     {
       "id": "c2ce59c5-d398-4fd8-8d04-a0f03f99632f",
@@ -218,54 +270,27 @@
       "updatedAt": "2026-12-02T06:17:00.000Z"
     },
     {
-      "id": "0f3cb6df-da29-489d-8f23-ee8ee32d2dee",
-      "company": "Bose Corporation",
-      "title": "Supply Chain & Data Analytics - Analyst Co-op",
+      "id": "3ef5e2f6-1759-4c11-97e9-a44c5b5bb128",
+      "company": "BioSpace",
+      "title": "Summer Intern – GxP AI Compliance & Documentation",
       "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4495144405/",
-      "url": "https://trueinterview.io/jobs/bose-corporation-supply-chain-and-data-analytics-analyst-co-op-0f3cb6dfda29",
-      "postedAt": "2026-12-02T05:59:00.000Z",
-      "updatedAt": "2026-12-02T05:59:00.000Z"
-    },
-    {
-      "id": "db25ea20-c2df-4b29-87b9-a59206c7d889",
-      "company": "Calico Life Sciences",
-      "title": "Intern, Machine Learning and Genomics (MS or PhD)",
-      "locations": [
-        "South San Francisco, CA"
+        "Bridgewater, NJ"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Data & AI",
+      "category": "Other",
       "family": "Data & AI",
-      "role": "Machine Learning Engineer",
+      "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4497285810/",
-      "url": "https://trueinterview.io/jobs/calico-life-sciences-intern-machine-learning-and-genomics-ms-or-phd-db25ea20c2df",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4497281996/",
+      "url": "https://trueinterview.io/jobs/biospace-summer-intern-gxp-ai-compliance-and-documentation-3ef5e2f61759",
       "postedAt": "2026-12-02T05:59:00.000Z",
       "updatedAt": "2026-12-02T05:59:00.000Z"
     },
@@ -346,6 +371,31 @@
       "url": "https://trueinterview.io/jobs/tensordyne-system-software-embedded-intern-summer-2027-cbae129fd65d",
       "postedAt": "2026-12-01T22:37:38.000Z",
       "updatedAt": "2026-12-02T05:21:00.000Z"
+    },
+    {
+      "id": "67becb17-789e-4284-b3bd-a997155b4771",
+      "company": "Bosch",
+      "title": "[Internship] IT Operations & Low-code Developer Intern",
+      "locations": [
+        "Thành phố Hồ Chí Minh, Vietnam"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "IT & Support",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000164721839--internship-it-operations-low-code-developer-intern",
+      "url": "https://trueinterview.io/jobs/bosch-internship-it-operations-and-low-code-developer-intern-67becb17789e",
+      "postedAt": "2026-12-02T04:50:40.000Z",
+      "updatedAt": "2026-12-02T04:50:40.000Z"
     },
     {
       "id": "307e8a6e-df81-46bd-a2f9-baf8e568968b",
@@ -16997,32 +17047,6 @@
       "updatedAt": "2026-11-22T11:35:00.000Z"
     },
     {
-      "id": "bb2497c6-fbcd-4a64-b080-169d0b87e490",
-      "company": "Neros Technologies",
-      "title": "Firmware/Embedded Software Engineer Intern - Summer 2027",
-      "locations": [
-        "Torrance, California, United States",
-        "Torrance, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5278981007",
-      "url": "https://trueinterview.io/jobs/neros-technologies-firmware-embedded-software-engineer-intern-bb2497c6fbcd",
-      "postedAt": "2026-11-22T01:46:05.000Z",
-      "updatedAt": "2026-11-22T06:00:00.000Z"
-    },
-    {
       "id": "1b4e4d3c-8bbd-4ec0-987d-cc0a9da79087",
       "company": "Tesla",
       "title": "Internship, Mobile Application Software Engineer, Energy Engineering (Winter/Spring 2027)",
@@ -17154,31 +17178,6 @@
       "url": "https://trueinterview.io/jobs/evoc-labs-full-stack-developer-internship-3bed34f221c5",
       "postedAt": "2026-11-22T00:00:00.000Z",
       "updatedAt": "2026-11-22T00:00:00.000Z"
-    },
-    {
-      "id": "7bda377d-a2c2-4a21-901f-cbb1364f9b02",
-      "company": "Neros Technologies",
-      "title": "Electrical Engineering Intern - Summer 2027",
-      "locations": [
-        "Torrance, California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/nerostechnologies/jobs/5273149007",
-      "url": "https://trueinterview.io/jobs/neros-technologies-electrical-engineering-intern-summer-2027-7bda377da2c2",
-      "postedAt": "2026-11-21T22:38:17.000Z",
-      "updatedAt": "2026-11-21T22:38:17.000Z"
     },
     {
       "id": "7e736614-867a-49d2-945c-a9c769d7abab",
@@ -92566,52 +92565,31 @@
       "updatedAt": "2026-10-29T16:43:00.000Z"
     },
     {
-      "id": "1c8a2970-aae7-42e0-92ba-2f9860bd287a",
-      "company": "Vulcan Materials Company",
-      "title": "2027 Summer Internship-Cybersecurity",
+      "id": "04669b4c-0ae0-485b-9917-b610b1c16fba",
+      "company": "Burns & McDonnell",
+      "title": "Environmental Scientist Intern - Environmental Services, Environmental Studies (Austin)",
       "locations": [
-        "Birmingham, AL"
+        "Austin, TX"
       ],
-      "cities": [],
+      "cities": [
+        "Austin, TX"
+      ],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475473333/",
-      "url": "https://trueinterview.io/jobs/vulcan-materials-company-2027-summer-internship-cybersecurity-1c8a2970aae7",
-      "postedAt": "2026-10-29T16:34:00.000Z",
-      "updatedAt": "2026-10-29T16:34:00.000Z"
-    },
-    {
-      "id": "1f2429d6-ae5b-435a-9f3f-fefbb6eb7604",
-      "company": "Southeast Toyota Distributors, LLC",
-      "title": "Customer Experience Data Analyst Intern",
-      "locations": [
-        "Miami-Fort Lauderdale Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484970988/",
-      "url": "https://trueinterview.io/jobs/southeast-toyota-distributors-llc-customer-experience-data-analyst-1f2429d6ae5b",
-      "postedAt": "2026-10-29T16:31:00.000Z",
-      "updatedAt": "2026-10-29T16:31:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4475731412/",
+      "url": "https://trueinterview.io/jobs/burns-and-mcdonnell-environmental-scientist-intern-environmental-04669b4c0ae0",
+      "postedAt": "2026-10-29T16:26:00.000Z",
+      "updatedAt": "2026-10-29T16:26:00.000Z"
     },
     {
       "id": "7bc609a6-fe62-4fa6-afd0-10182baacde6",
@@ -92626,7 +92604,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -92694,31 +92672,6 @@
       "updatedAt": "2026-10-29T16:20:54.000Z"
     },
     {
-      "id": "b4573445-ec49-412f-a0e7-e425bdc78f48",
-      "company": "PIMCO",
-      "title": "2027 Summer Intern – PhD Quant Research Analyst, Client Solutions & Analytics, US",
-      "locations": [
-        "Newport Beach, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Researcher",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4460276955/",
-      "url": "https://trueinterview.io/jobs/pimco-2027-summer-intern-phd-quant-research-analyst-client-b4573445ec49",
-      "postedAt": "2026-10-29T16:18:00.000Z",
-      "updatedAt": "2026-10-29T16:18:00.000Z"
-    },
-    {
       "id": "a76629c8-a792-4128-b7b0-e83a7f985400",
       "company": "WhiteWater",
       "title": "Data Science Intern - Summer 2027",
@@ -92735,7 +92688,7 @@
       "category": "Data & AI",
       "family": "Data & AI",
       "role": "Data Scientist",
-      "seniority": "intern",
+      "seniority": "new-grad",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -92773,31 +92726,6 @@
       "applyUrl": "https://www.linkedin.com/jobs/view/4484719571/",
       "url": "https://trueinterview.io/jobs/jacobs-electrical-engineering-intern-summer-2027-2c284afe4bd0",
       "postedAt": "2026-10-28T19:17:00.000Z",
-      "updatedAt": "2026-10-29T16:11:00.000Z"
-    },
-    {
-      "id": "91eb6e2b-c461-452c-a2b7-44d85c42cfff",
-      "company": "Microsoft",
-      "title": "Research Intern - Machine Learning and Optimization - Redmond",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484975613/",
-      "url": "https://trueinterview.io/jobs/microsoft-research-intern-machine-learning-and-optimization-redmond-91eb6e2bc461",
-      "postedAt": "2026-10-29T16:11:00.000Z",
       "updatedAt": "2026-10-29T16:11:00.000Z"
     },
     {
@@ -92840,7 +92768,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -92865,7 +92793,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -92876,6 +92804,31 @@
       "url": "https://trueinterview.io/jobs/jacobs-water-engineering-intern-summer-2027-3e3552c099ab",
       "postedAt": "2026-10-29T16:01:16.000Z",
       "updatedAt": "2026-10-29T16:01:16.000Z"
+    },
+    {
+      "id": "f62ed672-e1a0-46cb-9e77-10d587ccce08",
+      "company": "Skyworks Solutions, Inc.",
+      "title": "Manufacturing Digital Transformation & AI Summer Intern (May-Aug '27)",
+      "locations": [
+        "Thousand Oaks, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4484974589/",
+      "url": "https://trueinterview.io/jobs/skyworks-solutions-inc-manufacturing-digital-transformation-and-ai-f62ed672e1a0",
+      "postedAt": "2026-10-29T16:00:00.000Z",
+      "updatedAt": "2026-10-29T16:00:00.000Z"
     },
     {
       "id": "0a45a4ab-1bda-4d66-aa16-6174996f1785",
@@ -92890,7 +92843,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -92967,7 +92920,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -108548,31 +108501,6 @@
       "url": "https://trueinterview.io/jobs/imc-trading-deep-learning-research-intern-2027-sydney-067ac0a84816",
       "postedAt": "2026-10-28T10:41:00.000Z",
       "updatedAt": "2026-10-28T10:41:00.000Z"
-    },
-    {
-      "id": "8c44b704-b7db-4468-875c-35a1e305ca98",
-      "company": "Bosch",
-      "title": "[SX/BSV-VN] Embedded Test Engineer Intern",
-      "locations": [
-        "Ha Noi, Vietnam"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000158244934--sx-bsv-vn-embedded-test-engineer-intern",
-      "url": "https://trueinterview.io/jobs/bosch-sx-bsv-vn-embedded-test-engineer-intern-8c44b704b7db",
-      "postedAt": "2026-10-28T09:47:44.000Z",
-      "updatedAt": "2026-10-28T09:47:44.000Z"
     },
     {
       "id": "23f431b0-c541-4713-9ca0-51905839a65a",
