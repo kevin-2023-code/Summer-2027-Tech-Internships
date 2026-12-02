@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-02T22:12:14.771Z",
-  "count": 4810,
+  "listingsChangedAt": "2026-12-02T23:11:55.362Z",
+  "count": 4812,
   "listings": [
     {
       "id": "c690411f-a215-491b-82d5-50ba2f086b06",
@@ -116,6 +116,31 @@
       "updatedAt": "2026-12-02T19:07:21.000Z"
     },
     {
+      "id": "fad03569-874f-412a-8ac6-a1eb4d4f57ee",
+      "company": "Diamond Foundry",
+      "title": "Front End Engineering Team Intern",
+      "locations": [
+        "Bay Area, California"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.lever.co/diamondfoundry/dbc873fa-215c-4eaf-b571-49eb34f47a85",
+      "url": "https://trueinterview.io/jobs/diamond-foundry-front-end-engineering-team-intern-fad03569874f",
+      "postedAt": "2026-12-02T19:04:40.000Z",
+      "updatedAt": "2026-12-02T19:04:40.000Z"
+    },
+    {
       "id": "0843e90f-afc9-453c-8515-43df589c02af",
       "company": "Tactile Medical",
       "title": "Product Engineer Intern",
@@ -145,7 +170,8 @@
       "company": "AbbVie",
       "title": "2027 Biologics Analytical R&D Intern - Data Science (AI/ML) Applications",
       "locations": [
-        "North Chicago, IL"
+        "North Chicago, IL",
+        "North Chicago, Illinois, United States"
       ],
       "cities": [],
       "countries": [
@@ -160,7 +186,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4496936613/",
+      "applyUrl": "https://jobs.smartrecruiters.com/AbbVie/3743990017189496-2027-biologics-analytical-r-d-intern-data-science-ai-ml-applications",
       "url": "https://trueinterview.io/jobs/abbvie-2027-biologics-analytical-r-and-d-intern-data-science-ai-ml-c17d5f0bde48",
       "postedAt": "2026-12-02T18:03:00.000Z",
       "updatedAt": "2026-12-02T18:03:00.000Z"
@@ -193,6 +219,31 @@
       "url": "https://trueinterview.io/jobs/pennylane-sas-software-engineering-internship-ci-ai-security-41abd3843faa",
       "postedAt": "2026-12-02T17:55:15.000Z",
       "updatedAt": "2026-12-02T17:55:15.000Z"
+    },
+    {
+      "id": "8e210c45-0dcc-4e5e-ba0c-d41f02588358",
+      "company": "Veolia",
+      "title": "Project Engineering Co-op",
+      "locations": [
+        "Oakville, Ontario, Canada"
+      ],
+      "cities": [],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164854277-project-engineering-co-op",
+      "url": "https://trueinterview.io/jobs/veolia-project-engineering-co-op-8e210c450dcc",
+      "postedAt": "2026-12-02T17:47:17.000Z",
+      "updatedAt": "2026-12-02T17:47:17.000Z"
     },
     {
       "id": "f9c2cc19-a63a-41d9-994b-a2deef3aa94f",
@@ -12814,6 +12865,31 @@
       "url": "https://trueinterview.io/jobs/ixl-learning-software-engineer-intern-fcb81f49853e",
       "postedAt": "2026-11-25T21:16:45.000Z",
       "updatedAt": "2026-11-25T21:16:45.000Z"
+    },
+    {
+      "id": "7173ab66-5a30-4eb4-a419-0a9071679e52",
+      "company": "Diamond Foundry",
+      "title": "Device Engineering Intern",
+      "locations": [
+        "Bay Area, California"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.lever.co/diamondfoundry/b1099358-52d2-42e6-b49b-b55f84a1cf8a",
+      "url": "https://trueinterview.io/jobs/diamond-foundry-device-engineering-intern-7173ab665a30",
+      "postedAt": "2026-11-25T21:01:49.000Z",
+      "updatedAt": "2026-11-25T21:01:49.000Z"
     },
     {
       "id": "cb61bfc7-4532-4721-b229-e332783e30e3",
@@ -118241,33 +118317,6 @@
       "url": "https://trueinterview.io/jobs/qorvo-data-engineering-intern-01db267ec9b1",
       "postedAt": "2026-10-17T07:00:00.000Z",
       "updatedAt": "2026-10-17T07:00:00.000Z"
-    },
-    {
-      "id": "de1f39eb-e441-458c-bd42-e59ee9ede29b",
-      "company": "together-ai",
-      "title": "Research Intern, Frontier Speculative Decoding (Winter 2027)",
-      "locations": [
-        "San Francisco"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/togetherai/jobs/5267197007",
-      "url": "https://trueinterview.io/jobs/together-ai-research-intern-frontier-speculative-decoding-winter-de1f39ebe441",
-      "postedAt": "2026-10-17T00:00:00.000Z",
-      "updatedAt": "2026-10-17T00:00:00.000Z"
     },
     {
       "id": "8e3f1bc8-96b4-4246-b45a-12ff78775e9b",
