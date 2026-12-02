@@ -5,9 +5,61 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-01T23:11:33.978Z",
-  "count": 4724,
+  "listingsChangedAt": "2026-12-02T00:28:59.169Z",
+  "count": 4731,
   "listings": [
+    {
+      "id": "2a469dc6-529f-4cd1-be6d-6303814834dd",
+      "company": "Centene Corporation",
+      "title": "2027 Firewall Security Engineer Intern (Undergraduate)",
+      "locations": [
+        "Missouri, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4497228749/",
+      "url": "https://trueinterview.io/jobs/centene-corporation-2027-firewall-security-engineer-intern-2a469dc6529f",
+      "postedAt": "2026-12-01T23:11:00.000Z",
+      "updatedAt": "2026-12-01T23:11:00.000Z"
+    },
+    {
+      "id": "cbae129f-d65d-465b-8bd4-89ba42f57976",
+      "company": "Tensordyne",
+      "title": "System Software / Embedded Intern, Summer 2027",
+      "locations": [
+        "Sunnyvale"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://job-boards.greenhouse.io/tensordyne/jobs/8967812002",
+      "url": "https://trueinterview.io/jobs/tensordyne-system-software-embedded-intern-summer-2027-cbae129fd65d",
+      "postedAt": "2026-12-01T22:37:38.000Z",
+      "updatedAt": "2026-12-01T22:37:38.000Z"
+    },
     {
       "id": "e357e161-12a1-40b2-af29-58c838402bd8",
       "company": "ASML",
@@ -314,6 +366,64 @@
       "updatedAt": "2026-12-01T19:37:00.000Z"
     },
     {
+      "id": "78abaa65-7384-4850-9bc4-4b53df02d418",
+      "company": "Moloco",
+      "title": "Machine Learning Engineer Intern (2027 Summer U.S.)",
+      "locations": [
+        "Menlo Park, California, United States",
+        "Seattle, Washington, United States"
+      ],
+      "cities": [
+        "Menlo Park, CA",
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://job-boards.greenhouse.io/moloco/jobs/8220103003",
+      "url": "https://trueinterview.io/jobs/moloco-machine-learning-engineer-intern-2027-summer-u-s-78abaa657384",
+      "postedAt": "2026-12-01T19:35:28.000Z",
+      "updatedAt": "2026-12-01T19:35:28.000Z"
+    },
+    {
+      "id": "cde8df05-11e8-4b63-961f-fe277b47721a",
+      "company": "Moloco",
+      "title": "Software Engineer Intern (2027 Summer U.S.)",
+      "locations": [
+        "Menlo Park, California, United States",
+        "Seattle, Washington, United States"
+      ],
+      "cities": [
+        "Menlo Park, CA",
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://job-boards.greenhouse.io/moloco/jobs/8220100003",
+      "url": "https://trueinterview.io/jobs/moloco-software-engineer-intern-2027-summer-u-s-cde8df0511e8",
+      "postedAt": "2026-12-01T19:35:16.000Z",
+      "updatedAt": "2026-12-01T19:35:16.000Z"
+    },
+    {
       "id": "9ff4afb7-2331-4ca9-99af-8fe57750d9d3",
       "company": "QTS Data Centers",
       "title": "Summer 2027 Internship: Software Engineering & DevOps",
@@ -462,6 +572,87 @@
       "url": "https://trueinterview.io/jobs/federal-home-loan-bank-of-indianapolis-fhlbi-analytics-engineer-569f292aae4d",
       "postedAt": "2026-12-01T18:05:00.000Z",
       "updatedAt": "2026-12-01T18:05:00.000Z"
+    },
+    {
+      "id": "6f4e3d35-1a95-458a-a63a-bbcc70e6f8b3",
+      "company": "Engelhart",
+      "title": "Data Engineer Intern (sandwich placement year)",
+      "locations": [
+        "London, United Kingdom"
+      ],
+      "cities": [
+        "London"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://job-boards.greenhouse.io/engelhart/jobs/8430171",
+      "url": "https://trueinterview.io/jobs/engelhart-data-engineer-intern-sandwich-placement-year-6f4e3d351a95",
+      "postedAt": "2026-12-01T17:43:42.000Z",
+      "updatedAt": "2026-12-01T17:43:42.000Z"
+    },
+    {
+      "id": "9fa37737-5f80-42bb-9d87-aa5f5af3a6a9",
+      "company": "Engelhart",
+      "title": "Application Support Intern (software engineering sandwich placement year)",
+      "locations": [
+        "London, United Kingdom"
+      ],
+      "cities": [
+        "London"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://job-boards.greenhouse.io/engelhart/jobs/8429192",
+      "url": "https://trueinterview.io/jobs/engelhart-application-support-intern-software-engineering-sandwich-9fa377375f80",
+      "postedAt": "2026-12-01T17:43:16.000Z",
+      "updatedAt": "2026-12-01T17:43:16.000Z"
+    },
+    {
+      "id": "fe5c75ad-0c57-4c46-9ceb-f57be8c14004",
+      "company": "Engelhart",
+      "title": "AI & Agentic Platform Intern (AI & software engineering sandwich placement year)",
+      "locations": [
+        "London, United Kingdom"
+      ],
+      "cities": [
+        "London"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://job-boards.greenhouse.io/engelhart/jobs/8429849",
+      "url": "https://trueinterview.io/jobs/engelhart-ai-and-agentic-platform-intern-ai-and-software-fe5c75ad0c57",
+      "postedAt": "2026-12-01T17:43:03.000Z",
+      "updatedAt": "2026-12-01T17:43:03.000Z"
     },
     {
       "id": "c8561dae-943e-49c0-994b-ddd2e8b7acd2",
@@ -2206,6 +2397,31 @@
       "source": "ats-boards",
       "applyUrl": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020328",
       "url": "https://trueinterview.io/jobs/texas-instruments-machine-learning-research-engineering-intern-edac78cd0add",
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "9a1a60d1-64c0-4a47-a8f2-a3843f78cac1",
+      "company": "Wm",
+      "title": "Engineering / Environmental Intern",
+      "locations": [
+        "Nashville, TN, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/2356282",
+      "url": "https://trueinterview.io/jobs/wm-engineering-environmental-intern-9a1a60d164c0",
       "postedAt": "2026-12-01T00:00:00.000Z",
       "updatedAt": "2026-12-01T00:00:00.000Z"
     },
@@ -21237,6 +21453,31 @@
       "url": "https://trueinterview.io/jobs/genesis-molecular-ai-software-engineer-intern-2027-e84530d3bbb1",
       "postedAt": "2026-11-19T12:19:00.000Z",
       "updatedAt": "2026-11-19T12:19:00.000Z"
+    },
+    {
+      "id": "69dac28b-9bfb-4ebb-a8fa-dbb3d6675283",
+      "company": "Bose Corporation",
+      "title": "Software Engineer Co-op",
+      "locations": [
+        "Framingham, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://careers.bose.com/us/en/job/R29387",
+      "url": "https://trueinterview.io/jobs/bose-corporation-software-engineer-co-op-69dac28b9bfb",
+      "postedAt": "2026-11-19T12:15:00.000Z",
+      "updatedAt": "2026-11-19T12:15:00.000Z"
     },
     {
       "id": "314b16eb-4958-429d-a52c-4e81b426c85b",
@@ -46137,6 +46378,33 @@
       "source": "indeed",
       "applyUrl": "https://careers.lyondellbasell.com/job/Houston-National-Society-of-Black-Engineers-Digital-Technology-Intern-2027-TX-77056/1449913800/",
       "url": "https://trueinterview.io/jobs/lyondellbasell-national-society-of-black-engineers-digital-6fc53db4ffb3",
+      "postedAt": "2026-11-11T06:00:00.000Z",
+      "updatedAt": "2026-11-11T06:00:00.000Z"
+    },
+    {
+      "id": "941bf268-84dc-41d1-8653-e8ec80297875",
+      "company": "Omterra",
+      "title": "Service Engineering Intern",
+      "locations": [
+        "Abu Dhabi, UAE"
+      ],
+      "cities": [
+        "Abu Dhabi"
+      ],
+      "countries": [
+        "United Arab Emirates"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.omterra.com/en_US/CareersMarketplace/FolderDetail/Service-Engineering-Intern/307064",
+      "url": "https://trueinterview.io/jobs/omterra-service-engineering-intern-941bf26884dc",
       "postedAt": "2026-11-11T06:00:00.000Z",
       "updatedAt": "2026-11-11T06:00:00.000Z"
     },
@@ -73453,31 +73721,6 @@
       "url": "https://trueinterview.io/jobs/kratos-defense-and-security-solutions-kratos-space-federal-software-e93405b89b22",
       "postedAt": "2026-11-02T18:19:00.000Z",
       "updatedAt": "2026-11-02T18:19:00.000Z"
-    },
-    {
-      "id": "fa0b94cf-8a19-4e00-86ae-d48cc83226d9",
-      "company": "KEEN Footwear",
-      "title": "Analytics Engineer Intern",
-      "locations": [
-        "Portland, Oregon, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://www.keenfootwear.com/careers-list.html?4748305005&gh_jid=4748305005",
-      "url": "https://trueinterview.io/jobs/keen-footwear-analytics-engineer-intern-fa0b94cf8a19",
-      "postedAt": "2026-11-02T18:18:24.000Z",
-      "updatedAt": "2026-11-02T18:18:24.000Z"
     },
     {
       "id": "bb979d41-b4d1-4683-9bf3-e90d3a6121f5",
@@ -115949,33 +116192,6 @@
       "updatedAt": "2026-10-17T00:00:00.000Z"
     },
     {
-      "id": "744f12e2-4478-470d-8218-64173887b01c",
-      "company": "weiss-asset-management",
-      "title": "Summer 2028 Internship Interest Form",
-      "locations": [
-        "Boston, Massachusetts, United States"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Quantitative Finance",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/weissassetmanagement/jobs/8894673002",
-      "url": "https://trueinterview.io/jobs/weiss-asset-management-summer-2028-internship-interest-form-744f12e24478",
-      "postedAt": "2026-10-17T00:00:00.000Z",
-      "updatedAt": "2026-10-17T00:00:00.000Z"
-    },
-    {
       "id": "8e3f1bc8-96b4-4246-b45a-12ff78775e9b",
       "company": "tkda",
       "title": "2027 Summer Intern - Civil Engineering, Transportation (Rail)",
@@ -122248,34 +122464,6 @@
       "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-vlsi-design-verification-internship-6beef90dfb19",
       "postedAt": "2026-10-04T00:00:00.000Z",
       "updatedAt": "2026-10-04T00:00:00.000Z"
-    },
-    {
-      "id": "d062b6fb-a456-436d-9f05-a3aa846e516f",
-      "company": "Muon Space",
-      "title": "Industrial Engineering Intern (Summer 2027)",
-      "locations": [
-        "San Jose, CA",
-        "Muon San Jose"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/muonspace/jobs/5256284007",
-      "url": "https://trueinterview.io/jobs/muon-space-industrial-engineering-intern-summer-2027-d062b6fba456",
-      "postedAt": "2026-10-03T00:09:20.000Z",
-      "updatedAt": "2026-10-03T00:09:20.000Z"
     }
   ]
 }
