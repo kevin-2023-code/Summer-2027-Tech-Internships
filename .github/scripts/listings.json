@@ -5,9 +5,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-02T11:13:46.240Z",
-  "count": 4773,
+  "listingsChangedAt": "2026-12-02T12:18:19.271Z",
+  "count": 4774,
   "listings": [
+    {
+      "id": "7db62c87-4726-45f4-9b9b-309a6e688296",
+      "company": "Rilla",
+      "title": "Product Designer, Internship",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4456066513/",
+      "url": "https://trueinterview.io/jobs/rilla-product-designer-internship-7db62c874726",
+      "postedAt": "2026-12-02T11:13:00.000Z",
+      "updatedAt": "2026-12-02T11:13:00.000Z"
+    },
     {
       "id": "5650f158-b00c-497e-afdf-3e27f8fb6ffd",
       "company": "Tencent",
@@ -92947,7 +92974,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -92958,31 +92985,6 @@
       "url": "https://trueinterview.io/jobs/base-power-power-systems-engineering-intern-693533d54906",
       "postedAt": "2026-10-29T15:44:33.000Z",
       "updatedAt": "2026-10-29T15:44:33.000Z"
-    },
-    {
-      "id": "af5971a6-34d9-4051-8511-f4b82138ca5b",
-      "company": "MKS Inc.",
-      "title": "2027 Spring Optical Engineering Intern (R20149)",
-      "locations": [
-        "Rochester, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4466851193/",
-      "url": "https://trueinterview.io/jobs/mks-inc-2027-spring-optical-engineering-intern-r20149-af5971a634d9",
-      "postedAt": "2026-10-29T15:43:00.000Z",
-      "updatedAt": "2026-10-29T15:43:00.000Z"
     },
     {
       "id": "2f3fdcd2-3ce0-409f-ad57-ce0b2b5c3bcd",
@@ -92997,7 +92999,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "QA Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -93062,6 +93064,33 @@
       "updatedAt": "2026-10-29T15:40:00.000Z"
     },
     {
+      "id": "9368af35-28d9-4594-a2c6-216f2404eb82",
+      "company": "JR Automation",
+      "title": "Research Intern, Hardware Implementation and Validation (Energy Storage and Power Electronics)",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4484975488/",
+      "url": "https://trueinterview.io/jobs/jr-automation-research-intern-hardware-implementation-9368af3528d9",
+      "postedAt": "2026-10-29T15:38:00.000Z",
+      "updatedAt": "2026-10-29T15:38:00.000Z"
+    },
+    {
       "id": "1b3749c7-ffd2-4c00-9f82-7c32efaf71b4",
       "company": "JR Automation",
       "title": "Controls Engineering Internship/Co-op",
@@ -93076,7 +93105,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -93101,7 +93130,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -93124,7 +93153,7 @@
       "countries": [],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -93201,7 +93230,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
