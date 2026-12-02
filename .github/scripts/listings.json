@@ -5,9 +5,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-02T03:15:00.232Z",
-  "count": 4752,
+  "listingsChangedAt": "2026-12-02T04:15:03.153Z",
+  "count": 4753,
   "listings": [
+    {
+      "id": "33bec770-2a41-4593-95a3-cd8f9f991d09",
+      "company": "Tesla",
+      "title": "Internship, Technical Program Manager, Cell Manufacturing (Winter/Spring 2027)",
+      "locations": [
+        "Fremont, CA"
+      ],
+      "cities": [
+        "Fremont, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4497259413/",
+      "url": "https://trueinterview.io/jobs/tesla-internship-technical-program-manager-cell-manufacturing-33bec7702a41",
+      "postedAt": "2026-12-02T01:56:00.000Z",
+      "updatedAt": "2026-12-02T01:56:00.000Z"
+    },
     {
       "id": "832e8944-d8be-4062-b5b4-7dd05ce5f1c9",
       "company": "Intuitive",
@@ -850,6 +877,31 @@
       "updatedAt": "2026-12-01T21:02:00.000Z"
     },
     {
+      "id": "972b540b-3a05-4fff-bed6-844c6da35daa",
+      "company": "Formlabs",
+      "title": "Business Systems Engineer Intern (Summer 2027)",
+      "locations": [
+        "Somerville, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Backend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896",
+      "url": "https://trueinterview.io/jobs/formlabs-business-systems-engineer-intern-summer-2027-972b540b3a05",
+      "postedAt": "2026-12-01T20:59:42.000Z",
+      "updatedAt": "2026-12-01T20:59:42.000Z"
+    },
+    {
       "id": "de8c7864-e166-4576-bb9a-1b2f01071bed",
       "company": "Digital Factory, Inc.",
       "title": "Data Scientist - Internship",
@@ -1507,7 +1559,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Product & Design",
+      "family": "Software",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -1516,31 +1568,6 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4496761586/",
       "url": "https://trueinterview.io/jobs/microsoft-ux-engineer-intern-opportunities-for-university-students-9874f1a094a4",
-      "postedAt": "2026-12-01T16:15:00.000Z",
-      "updatedAt": "2026-12-01T16:15:00.000Z"
-    },
-    {
-      "id": "1cdfef6b-db4b-4f96-a736-34b392fd98d8",
-      "company": "Microsoft",
-      "title": "UX Research: Intern Opportunities for University Students",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4496762569/",
-      "url": "https://trueinterview.io/jobs/microsoft-ux-research-intern-opportunities-for-university-students-1cdfef6bdb4b",
       "postedAt": "2026-12-01T16:15:00.000Z",
       "updatedAt": "2026-12-01T16:15:00.000Z"
     },
@@ -1570,6 +1597,31 @@
       "updatedAt": "2026-12-01T15:46:32.000Z"
     },
     {
+      "id": "71e2a802-b1c1-4b27-b988-54b46d4adf48",
+      "company": "Sharkninja",
+      "title": "Applied AI & Analytics Intern",
+      "locations": [
+        "Needham, MA, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730382006",
+      "url": "https://trueinterview.io/jobs/sharkninja-applied-ai-and-analytics-intern-71e2a802b1c1",
+      "postedAt": "2026-12-01T15:42:49.000Z",
+      "updatedAt": "2026-12-01T15:42:49.000Z"
+    },
+    {
       "id": "98429437-e80c-41b8-946b-e93513547397",
       "company": "WG Business Enterprises, LLC",
       "title": "Front-End Web Development & Graphic Design Intern",
@@ -1582,7 +1634,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Product & Design",
+      "family": "Software",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -1593,6 +1645,31 @@
       "url": "https://trueinterview.io/jobs/wg-business-enterprises-llc-front-end-web-development-and-graphic-98429437e80c",
       "postedAt": "2026-12-01T15:36:00.000Z",
       "updatedAt": "2026-12-01T15:36:00.000Z"
+    },
+    {
+      "id": "a28dc48b-4abc-4a6a-b337-35d56cf9905d",
+      "company": "SAP IT Business Systeme",
+      "title": "SAP iXP Business Network Intern – Solution Support Associate",
+      "locations": [
+        "Sofia, Bulgaria"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164587249-sap-ixp-business-network-intern-solution-support-associate",
+      "url": "https://trueinterview.io/jobs/sap-it-business-systeme-sap-ixp-business-network-intern-solution-a28dc48b4abc",
+      "postedAt": "2026-12-01T15:33:14.000Z",
+      "updatedAt": "2026-12-01T15:33:14.000Z"
     },
     {
       "id": "1b10b596-67c2-4cd4-a230-a679d6443452",
@@ -1636,7 +1713,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -1710,9 +1787,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -1952,7 +2029,7 @@
       "category": "Data & AI",
       "family": "Data & AI",
       "role": "AI Engineer",
-      "seniority": "intern",
+      "seniority": "new-grad",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -75221,31 +75298,6 @@
       "updatedAt": "2026-11-02T14:20:06.000Z"
     },
     {
-      "id": "fa29ba41-2c31-4e7d-8f9d-0f68a3e116f3",
-      "company": "Re:build Manufacturing",
-      "title": "Summer Intern Mechanical Engineer",
-      "locations": [
-        "Wilmington, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4748466005",
-      "url": "https://trueinterview.io/jobs/re-build-manufacturing-summer-intern-mechanical-engineer-fa29ba412c31",
-      "postedAt": "2026-11-02T13:54:42.000Z",
-      "updatedAt": "2026-11-02T13:54:42.000Z"
-    },
-    {
       "id": "98200126-8e47-4663-bd69-6824cb9d6088",
       "company": "AXA",
       "title": "Summer 2027 - Operations Metrics and Reporting Intern",
@@ -113598,33 +113650,6 @@
       "url": "https://trueinterview.io/jobs/brelle-engineering-internship-co-op-ed1d1232ca2a",
       "postedAt": "2026-10-21T23:17:57.000Z",
       "updatedAt": "2026-10-21T23:17:57.000Z"
-    },
-    {
-      "id": "ae3eedb0-1284-4623-b219-7a14264d1853",
-      "company": "Behaviour Interactive",
-      "title": "Product Graphic Designer - Internship Winter 2027 | Designer Graphique Produit – Stage Hiver 2027",
-      "locations": [
-        "Montreal, QC"
-      ],
-      "cities": [
-        "Montreal, QC"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/bhvr/3b2070c4-972a-485b-a2ee-f7f6cff3c116",
-      "url": "https://trueinterview.io/jobs/behaviour-interactive-product-graphic-designer-internship-winter-ae3eedb01284",
-      "postedAt": "2026-10-21T19:42:56.000Z",
-      "updatedAt": "2026-10-21T19:42:56.000Z"
     },
     {
       "id": "ac824665-2cbc-44d9-98e2-e2b284c51efd",
