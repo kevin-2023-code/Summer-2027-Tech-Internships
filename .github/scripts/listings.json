@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-02T06:20:56.548Z",
-  "count": 4760,
+  "listingsChangedAt": "2026-12-02T07:18:45.548Z",
+  "count": 4763,
   "listings": [
     {
       "id": "307e8a6e-df81-46bd-a2f9-baf8e568968b",
@@ -751,6 +751,32 @@
       "url": "https://trueinterview.io/jobs/by-light-professional-it-services-ai-intern-ed190b1f5882",
       "postedAt": "2026-12-02T00:07:00.000Z",
       "updatedAt": "2026-12-02T00:07:00.000Z"
+    },
+    {
+      "id": "44632d96-9fbe-4cd8-8f99-bd0f66d0955d",
+      "company": "Autodesk",
+      "title": "Intern, Software QA Engineer",
+      "locations": [
+        "Cracow, Małopolskie, Poland"
+      ],
+      "cities": [],
+      "countries": [
+        "United States",
+        "Poland"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4483688013/",
+      "url": "https://trueinterview.io/jobs/autodesk-intern-software-qa-engineer-44632d969fbe",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "updatedAt": "2026-12-02T00:00:00.000Z"
     },
     {
       "id": "0361b8cd-06e7-40c7-a3d4-344264b31bec",
@@ -5456,6 +5482,31 @@
       "updatedAt": "2026-11-30T06:00:00.000Z"
     },
     {
+      "id": "9132753e-a606-453e-979d-336e85dbcc67",
+      "company": "Keysight Technologies",
+      "title": "Signal Monitoring & Signal Intelligence Internship",
+      "locations": [
+        "Santa Rosa, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.keysight.com/jobs/59379/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/keysight-technologies-signal-monitoring-and-signal-intelligence-9132753ea606",
+      "postedAt": "2026-11-30T06:00:00.000Z",
+      "updatedAt": "2026-11-30T06:00:00.000Z"
+    },
+    {
       "id": "ff69375c-0b6b-4038-9e5a-e4677abba133",
       "company": "Leidos",
       "title": "IT COOP/Disaster Recovery Specialist",
@@ -5517,9 +5568,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -5575,6 +5626,31 @@
       "source": "indeed",
       "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593",
       "url": "https://trueinterview.io/jobs/nvidia-software-engineer-intern-test-infrastructure-c0e24b95e265",
+      "postedAt": "2026-11-30T06:00:00.000Z",
+      "updatedAt": "2026-11-30T06:00:00.000Z"
+    },
+    {
+      "id": "9daa45a8-e834-4796-b7a2-1ffc3e067cdf",
+      "company": "PACCAR",
+      "title": "Summer Internship 2027 - Advanced Controls Automated Vehicle Diagnostics Intern 1",
+      "locations": [
+        "Mount Vernon, WA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.paccar.com/job/Mount-Vernon-Summer-Internship-2027-Advanced-Controls-Automated-Vehicle-Diagnostics-Intern-1-WA-98273-9671/1461903933/",
+      "url": "https://trueinterview.io/jobs/paccar-summer-internship-2027-advanced-controls-automated-vehicle-9daa45a8e834",
       "postedAt": "2026-11-30T06:00:00.000Z",
       "updatedAt": "2026-11-30T06:00:00.000Z"
     },
@@ -5743,7 +5819,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -19242,31 +19318,6 @@
       "url": "https://trueinterview.io/jobs/food-lion-fall-devops-engineering-co-op-df3bd024e7f1",
       "postedAt": "2026-11-20T13:53:13.000Z",
       "updatedAt": "2026-11-20T13:53:13.000Z"
-    },
-    {
-      "id": "365dfcfe-507e-4cc2-b074-1c0aebfdc57d",
-      "company": "Aon3d Careers",
-      "title": "Software Developer Intern",
-      "locations": [
-        "Montréal, Quebec, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/aon3d/jobs/4504702009",
-      "url": "https://trueinterview.io/jobs/aon3d-careers-software-developer-intern-365dfcfe507e",
-      "postedAt": "2026-11-20T13:30:07.000Z",
-      "updatedAt": "2026-11-20T13:30:07.000Z"
     },
     {
       "id": "93c028f1-59e0-42be-857e-7e41dee71562",
@@ -47408,7 +47459,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -56992,9 +57043,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -91394,7 +91445,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -91419,7 +91470,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -91444,7 +91495,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -91485,6 +91536,32 @@
       "updatedAt": "2026-10-29T17:37:00.000Z"
     },
     {
+      "id": "8bdcaae3-5d79-45e2-a83c-f00871411ca1",
+      "company": "Roche",
+      "title": "Internship - AI Metadata Augmentation",
+      "locations": [
+        "Kaiseraugst, Aargau, Switzerland",
+        "Kaiseraugst, Switzerland"
+      ],
+      "cities": [],
+      "countries": [
+        "Switzerland"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://careers.roche.com/de/de/job/202609-123518",
+      "url": "https://trueinterview.io/jobs/roche-internship-ai-metadata-augmentation-8bdcaae35d79",
+      "postedAt": "2026-10-29T17:34:00.000Z",
+      "updatedAt": "2026-10-29T17:34:00.000Z"
+    },
+    {
       "id": "b43c0905-8188-4190-b3fa-146823f4593b",
       "company": "Roche",
       "title": "Internship: Generative AI Designer (as of January 2027 for 12 months in Rotkreuz)",
@@ -91498,7 +91575,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Product & Design",
+      "family": "Software",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -91523,7 +91600,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -91577,7 +91654,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Embedded Engineer",
       "seniority": "intern",
       "level": "newgrad",
