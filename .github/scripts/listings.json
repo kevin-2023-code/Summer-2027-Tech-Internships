@@ -5,9 +5,90 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-02T05:13:29.993Z",
-  "count": 4755,
+  "listingsChangedAt": "2026-12-02T06:20:56.548Z",
+  "count": 4760,
   "listings": [
+    {
+      "id": "307e8a6e-df81-46bd-a2f9-baf8e568968b",
+      "company": "Pace",
+      "title": "Forward Deployed Engineer, Intern",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495127847/",
+      "url": "https://trueinterview.io/jobs/pace-forward-deployed-engineer-intern-307e8a6edf81",
+      "postedAt": "2026-12-02T04:37:00.000Z",
+      "updatedAt": "2026-12-02T04:37:00.000Z"
+    },
+    {
+      "id": "61b26576-7151-4e45-a053-c547d21934d4",
+      "company": "Pace",
+      "title": "Member of Technical Staff, Intern",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495131455/",
+      "url": "https://trueinterview.io/jobs/pace-member-of-technical-staff-intern-61b265767151",
+      "postedAt": "2026-12-02T04:35:00.000Z",
+      "updatedAt": "2026-12-02T04:35:00.000Z"
+    },
+    {
+      "id": "76050833-16e6-45ff-abfe-d5eb550598f2",
+      "company": "SambaNova",
+      "title": "Cloud Platform Engineer Intern (San Jose)",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Platform Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494696935/",
+      "url": "https://trueinterview.io/jobs/sambanova-cloud-platform-engineer-intern-san-jose-7605083316e6",
+      "postedAt": "2026-12-02T04:34:00.000Z",
+      "updatedAt": "2026-12-02T04:34:00.000Z"
+    },
     {
       "id": "9f942a6c-dc04-474d-87fa-18dcb1e66cde",
       "company": "calicolabs",
@@ -460,6 +541,60 @@
       "updatedAt": "2026-12-02T00:19:00.000Z"
     },
     {
+      "id": "21093997-5e7e-4bab-9a99-42bee362e910",
+      "company": "Intuitive Surgical",
+      "title": "Manufacturing & Label Engineering Intern",
+      "locations": [
+        "Sunnyvale, California, United States"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/Intuitive/744000164669499-manufacturing-label-engineering-intern",
+      "url": "https://trueinterview.io/jobs/intuitive-surgical-manufacturing-and-label-engineering-intern-210939975e7e",
+      "postedAt": "2026-12-02T00:18:05.000Z",
+      "updatedAt": "2026-12-02T00:18:05.000Z"
+    },
+    {
+      "id": "ed6bce1d-6a0a-4198-b25c-d4bd278e4a0d",
+      "company": "Intuitive Surgical",
+      "title": "Data Science & Analytics Engineering Intern",
+      "locations": [
+        "Sunnyvale, California, United States"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/Intuitive/744000164668224-data-science-analytics-engineering-intern",
+      "url": "https://trueinterview.io/jobs/intuitive-surgical-data-science-and-analytics-engineering-intern-ed6bce1d6a0a",
+      "postedAt": "2026-12-02T00:16:22.000Z",
+      "updatedAt": "2026-12-02T00:16:22.000Z"
+    },
+    {
       "id": "a624ad0a-a435-4cd1-833b-77d5b0815186",
       "company": "Marketeq Digital Solutions",
       "title": "AI Product Engineer Intern (U.S.A Only)",
@@ -510,6 +645,87 @@
       "url": "https://trueinterview.io/jobs/proofpoint-software-engineering-intern-agentic-security-ba609f6e1fe8",
       "postedAt": "2026-12-02T00:15:00.000Z",
       "updatedAt": "2026-12-02T00:15:00.000Z"
+    },
+    {
+      "id": "35988d86-60f6-4558-895d-2c4280ca55b8",
+      "company": "Intuitive Surgical",
+      "title": "AI Solutions Engineering Intern, Global Operations",
+      "locations": [
+        "Sunnyvale, California, United States"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/Intuitive/744000164668000-ai-solutions-engineering-intern-global-operations",
+      "url": "https://trueinterview.io/jobs/intuitive-surgical-ai-solutions-engineering-intern-global-35988d8660f6",
+      "postedAt": "2026-12-02T00:14:48.000Z",
+      "updatedAt": "2026-12-02T00:14:48.000Z"
+    },
+    {
+      "id": "85e6f2ab-7049-48dc-a985-23d19f1dbb34",
+      "company": "Intuitive Surgical",
+      "title": "Software Engineering Intern",
+      "locations": [
+        "Sunnyvale, California, United States"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/Intuitive/744000164668929-software-engineering-intern",
+      "url": "https://trueinterview.io/jobs/intuitive-surgical-software-engineering-intern-85e6f2ab7049",
+      "postedAt": "2026-12-02T00:12:51.000Z",
+      "updatedAt": "2026-12-02T00:12:51.000Z"
+    },
+    {
+      "id": "23e7b457-8e62-4841-94e1-435521612c38",
+      "company": "Intuitive Surgical",
+      "title": "Embedded Software Engineering Intern",
+      "locations": [
+        "Sunnyvale, California, United States"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/Intuitive/744000164668489-embedded-software-engineering-intern",
+      "url": "https://trueinterview.io/jobs/intuitive-surgical-embedded-software-engineering-intern-23e7b4578e62",
+      "postedAt": "2026-12-02T00:09:04.000Z",
+      "updatedAt": "2026-12-02T00:09:04.000Z"
     },
     {
       "id": "ed190b1f-5882-4a5a-acc4-a8a43f87f8ab",
@@ -2325,56 +2541,6 @@
       "updatedAt": "2026-12-01T06:45:19.000Z"
     },
     {
-      "id": "d1db1d95-8dbf-4c43-a64b-ee9c60132c24",
-      "company": "Airbus",
-      "title": "DISCOVER I 2027-2028 A330 Chief Engineer Office internship",
-      "locations": [
-        "Getafe, Spain"
-      ],
-      "cities": [],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Getafe/DISCOVER-I-2027-2028-A330-Chief-Engineer-Office-internship_JR10457897",
-      "url": "https://trueinterview.io/jobs/airbus-discover-i-2027-2028-a330-chief-engineer-office-internship-d1db1d958dbf",
-      "postedAt": "2026-12-01T06:00:00.000Z",
-      "updatedAt": "2026-12-01T06:00:00.000Z"
-    },
-    {
-      "id": "f68e950a-9753-421d-8471-8452b207ee5f",
-      "company": "BNY",
-      "title": "2027 BNY Summer Internship Program - Product Management - Hong Kong",
-      "locations": [
-        "Hong Kong"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/requisitions/preview/84560",
-      "url": "https://trueinterview.io/jobs/bny-2027-bny-summer-internship-program-product-management-hong-kong-f68e950a9753",
-      "postedAt": "2026-12-01T06:00:00.000Z",
-      "updatedAt": "2026-12-01T06:00:00.000Z"
-    },
-    {
       "id": "4392472b-a6dc-43ea-acd1-f355ee9b2338",
       "company": "Fox Corporation",
       "title": "Intern- Video Engineer",
@@ -3084,9 +3250,9 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
-      "seniority": "intern",
+      "seniority": "new-grad",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -3236,7 +3402,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -3270,31 +3436,6 @@
       "source": "career-sites",
       "applyUrl": "https://seh.wd503.myworkdayjobs.com/SoutheastHealth/job/SE-Health-Hospital/Technical-Support-Analyst-Intern_JR15770",
       "url": "https://trueinterview.io/jobs/southeast-health-technical-support-analyst-intern-a64b2a31faff",
-      "postedAt": "2026-12-01T00:00:00.000Z",
-      "updatedAt": "2026-12-01T00:00:00.000Z"
-    },
-    {
-      "id": "9a1a60d1-64c0-4a47-a8f2-a3843f78cac1",
-      "company": "Wm",
-      "title": "Engineering / Environmental Intern",
-      "locations": [
-        "Nashville, TN, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://emcm.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_4001/job/2356282",
-      "url": "https://trueinterview.io/jobs/wm-engineering-environmental-intern-9a1a60d164c0",
       "postedAt": "2026-12-01T00:00:00.000Z",
       "updatedAt": "2026-12-01T00:00:00.000Z"
     },
@@ -3418,7 +3559,7 @@
       "category": "Data & AI",
       "family": "Data & AI",
       "role": "AI Engineer",
-      "seniority": "intern",
+      "seniority": "new-grad",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -5265,6 +5406,31 @@
       "updatedAt": "2026-11-30T06:00:00.000Z"
     },
     {
+      "id": "5a296b25-80d4-4cc7-99a7-0c16c79d4e2e",
+      "company": "GUARANTEE TRUST LIFE INS",
+      "title": "Application Development Intern",
+      "locations": [
+        "Glenview, IL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/1517039479C3CC9D72BB87CCA7387549/jobs/186681",
+      "url": "https://trueinterview.io/jobs/guarantee-trust-life-ins-application-development-intern-5a296b2580d4",
+      "postedAt": "2026-11-30T06:00:00.000Z",
+      "updatedAt": "2026-11-30T06:00:00.000Z"
+    },
+    {
       "id": "82909e21-e568-4db4-b704-d83153f6c19f",
       "company": "Intel Corporation",
       "title": "Industrial/Manufacturing Engineering Intern",
@@ -5586,6 +5752,31 @@
       "source": "indeed",
       "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/B9B76F0F5687564F77A0D23AABC0F928/jobs/124335",
       "url": "https://trueinterview.io/jobs/the-hunton-group-building-automation-system-graphics-engineer-b4dcc05c20db",
+      "postedAt": "2026-11-30T06:00:00.000Z",
+      "updatedAt": "2026-11-30T06:00:00.000Z"
+    },
+    {
+      "id": "273c90bc-abe9-40bc-b150-06d3702426de",
+      "company": "Toyota Research Institute",
+      "title": "Robotics Intern, Mobile Manipulation",
+      "locations": [
+        "Los Altos, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72",
+      "url": "https://trueinterview.io/jobs/toyota-research-institute-robotics-intern-mobile-manipulation-273c90bcabe9",
       "postedAt": "2026-11-30T06:00:00.000Z",
       "updatedAt": "2026-11-30T06:00:00.000Z"
     },
@@ -26854,33 +27045,6 @@
       "updatedAt": "2026-11-17T17:01:37.000Z"
     },
     {
-      "id": "da8ce6f6-4130-4545-82ca-3fb553f80f7d",
-      "company": "Intuitive Surgical",
-      "title": "Clinical Development Engineering Intern",
-      "locations": [
-        "Sunnyvale, California, United States"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/Intuitive/744000162128885-clinical-development-engineering-intern",
-      "url": "https://trueinterview.io/jobs/intuitive-surgical-clinical-development-engineering-intern-da8ce6f64130",
-      "postedAt": "2026-11-17T16:58:51.000Z",
-      "updatedAt": "2026-11-17T16:58:51.000Z"
-    },
-    {
       "id": "91b4799d-fe58-44bf-95ff-f464d267c49e",
       "company": "Prologis",
       "title": "AI and Automation (IT) Intern",
@@ -37391,33 +37555,6 @@
       "url": "https://trueinterview.io/jobs/dematic-software-analytics-co-op-6234b9d67531",
       "postedAt": "2026-11-13T14:59:00.000Z",
       "updatedAt": "2026-11-13T14:59:00.000Z"
-    },
-    {
-      "id": "41b9e1e1-4807-4756-a7b9-5edba4cdf8ab",
-      "company": "Tencent",
-      "title": "Data Engineer Intern",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490728308/",
-      "url": "https://trueinterview.io/jobs/tencent-data-engineer-intern-41b9e1e14807",
-      "postedAt": "2026-11-13T14:47:00.000Z",
-      "updatedAt": "2026-11-13T14:47:00.000Z"
     },
     {
       "id": "d8301399-440c-4c92-a0a5-199ded45040f",
