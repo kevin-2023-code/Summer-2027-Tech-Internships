@@ -5,9 +5,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-02T01:22:19.518Z",
+  "listingsChangedAt": "2026-12-02T03:15:00.232Z",
   "count": 4752,
   "listings": [
+    {
+      "id": "832e8944-d8be-4062-b5b4-7dd05ce5f1c9",
+      "company": "Intuitive",
+      "title": "Embedded Software Engineering Intern",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4497256920/",
+      "url": "https://trueinterview.io/jobs/intuitive-embedded-software-engineering-intern-832e8944d8be",
+      "postedAt": "2026-12-02T01:22:00.000Z",
+      "updatedAt": "2026-12-02T01:22:00.000Z"
+    },
     {
       "id": "78abaa65-7384-4850-9bc4-4b53df02d418",
       "company": "Moloco",
@@ -940,9 +967,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -954,6 +981,33 @@
       "updatedAt": "2026-12-01T20:15:17.000Z"
     },
     {
+      "id": "ba338e6e-8a6f-4443-aa84-253a06a9b118",
+      "company": "Cohere",
+      "title": "Research Internship (Winter 2027)",
+      "locations": [
+        "London, England, United Kingdom"
+      ],
+      "cities": [
+        "London"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4407962781/",
+      "url": "https://trueinterview.io/jobs/cohere-research-internship-winter-2027-ba338e6e8a6f",
+      "postedAt": "2026-12-01T20:14:00.000Z",
+      "updatedAt": "2026-12-01T20:14:00.000Z"
+    },
+    {
       "id": "cbcaa8c9-ee18-4e11-8b59-025adce511ad",
       "company": "Enact Mortgage Insurance",
       "title": "Software Engineering Intern",
@@ -963,9 +1017,9 @@
       "cities": [],
       "countries": [],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -990,7 +1044,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -1039,9 +1093,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -1064,9 +1118,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -1089,9 +1143,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -1101,6 +1155,37 @@
       "url": "https://trueinterview.io/jobs/qts-data-centers-summer-2027-internship-software-engineering-9ff4afb72331",
       "postedAt": "2026-12-01T19:22:00.000Z",
       "updatedAt": "2026-12-01T19:22:00.000Z"
+    },
+    {
+      "id": "6b8b01ab-c0b1-4b8f-9af2-d2f7a75d82b1",
+      "company": "Wayve",
+      "title": "Intern, Spatial AI",
+      "locations": [
+        "Vancouver, Canada",
+        "Sunnyvale, California USA",
+        "Sunnyvale, CA"
+      ],
+      "cities": [
+        "Vancouver, BC",
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "Canada",
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d",
+      "url": "https://trueinterview.io/jobs/wayve-intern-spatial-ai-6b8b01abc0b1",
+      "postedAt": "2026-12-01T14:20:57.000Z",
+      "updatedAt": "2026-12-01T19:05:00.000Z"
     },
     {
       "id": "2b7fbfc0-e589-48bb-82bf-23db739f2dc3",
@@ -1128,31 +1213,6 @@
       "updatedAt": "2026-12-01T18:50:00.000Z"
     },
     {
-      "id": "0d5048e9-6743-4228-ba5a-083e07c7cb14",
-      "company": "Veolia",
-      "title": "Process Engineering Co-op",
-      "locations": [
-        "Oakville, Ontario, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000164629149-process-engineering-co-op",
-      "url": "https://trueinterview.io/jobs/veolia-process-engineering-co-op-0d5048e96743",
-      "postedAt": "2026-12-01T18:24:43.000Z",
-      "updatedAt": "2026-12-01T18:24:43.000Z"
-    },
-    {
       "id": "09628c19-41cf-4b51-b4ac-0e989fcde5af",
       "company": "Zipline",
       "title": "Embedded Software Engineering Intern (Summer 2027)",
@@ -1164,9 +1224,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -1190,10 +1250,10 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
+      "seniority": "junior",
+      "level": "experienced",
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
@@ -1269,7 +1329,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "IT & Support",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -1309,6 +1369,34 @@
       "updatedAt": "2026-12-01T17:43:03.000Z"
     },
     {
+      "id": "53483af1-8150-46b2-93c4-fd827ffb5f72",
+      "company": "Rivian and Volkswagen Group Technologies",
+      "title": "Technical Program Management Intern (Summer 2027)",
+      "locations": [
+        "Palo Alto, California",
+        "Irvine, California"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.ashbyhq.com/rivianvw.tech/7dabfc30-b9b7-4227-a6f8-38f169f599aa",
+      "url": "https://trueinterview.io/jobs/rivian-and-volkswagen-group-technologies-technical-program-53483af18150",
+      "postedAt": "2026-12-01T17:39:28.000Z",
+      "updatedAt": "2026-12-01T17:39:28.000Z"
+    },
+    {
       "id": "c8561dae-943e-49c0-994b-ddd2e8b7acd2",
       "company": "LBL Strategies LLC",
       "title": "Backend Developer Intern",
@@ -1345,9 +1433,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -1356,31 +1444,6 @@
       "applyUrl": "https://www.amentumcareers.com/jobs/dod-skillbridge-intern-software-engineering-houston-texas-united-states",
       "url": "https://trueinterview.io/jobs/amentum-dod-skillbridge-intern-software-engineering-fff0ef9d3582",
       "postedAt": "2026-12-01T06:00:00.000Z",
-      "updatedAt": "2026-12-01T17:15:00.000Z"
-    },
-    {
-      "id": "7edd5d61-8bed-4668-bc74-052d3f386704",
-      "company": "KLA",
-      "title": "Research Scientist Intern",
-      "locations": [
-        "Milpitas, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4494876574/",
-      "url": "https://trueinterview.io/jobs/kla-research-scientist-intern-7edd5d618bed",
-      "postedAt": "2026-12-01T17:15:00.000Z",
       "updatedAt": "2026-12-01T17:15:00.000Z"
     },
     {
@@ -1421,8 +1484,8 @@
       "category": "Data & AI",
       "family": "Data & AI",
       "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
+      "seniority": "junior",
+      "level": "experienced",
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
@@ -1430,31 +1493,6 @@
       "url": "https://trueinterview.io/jobs/asml-internship-cs-hmi-npi-data-analyst-intern-hsinchu-c57a915d27bf",
       "postedAt": "2026-12-01T16:57:00.000Z",
       "updatedAt": "2026-12-01T16:57:00.000Z"
-    },
-    {
-      "id": "ad6a02c8-92f3-4ce2-83fa-9edcac9f2966",
-      "company": "First Bank & Trust",
-      "title": "Data Analyst Intern",
-      "locations": [
-        "Brookings, SD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4493252426/",
-      "url": "https://trueinterview.io/jobs/first-bank-and-trust-data-analyst-intern-ad6a02c892f3",
-      "postedAt": "2026-12-01T16:30:00.000Z",
-      "updatedAt": "2026-12-01T16:30:00.000Z"
     },
     {
       "id": "9874f1a0-94a4-4800-af76-eca746980de9",
@@ -2874,6 +2912,31 @@
       "source": "ats-boards",
       "applyUrl": "https://elcn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/113565",
       "url": "https://trueinterview.io/jobs/exp-land-development-engineering-student-co-op-16-months-ed1b3a01279d",
+      "postedAt": "2026-12-01T00:00:00.000Z",
+      "updatedAt": "2026-12-01T00:00:00.000Z"
+    },
+    {
+      "id": "d9695774-635e-43e9-ba9f-8cce3b6286ce",
+      "company": "Ford Motor Company",
+      "title": "Manufacturing Engineering Intern",
+      "locations": [
+        "Oakville, ON, Canada"
+      ],
+      "cities": [],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://efds.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/74353",
+      "url": "https://trueinterview.io/jobs/ford-motor-company-manufacturing-engineering-intern-d9695774635e",
       "postedAt": "2026-12-01T00:00:00.000Z",
       "updatedAt": "2026-12-01T00:00:00.000Z"
     },
@@ -51952,31 +52015,6 @@
       "updatedAt": "2026-11-09T16:02:00.000Z"
     },
     {
-      "id": "855106a9-5d6e-4601-9ef1-17f3efb8c0f9",
-      "company": "Scout Motors",
-      "title": "Intern, IT",
-      "locations": [
-        "Charlotte, North Carolina, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/scoutmotors/jobs/5287122007",
-      "url": "https://trueinterview.io/jobs/scout-motors-intern-it-855106a95d6e",
-      "postedAt": "2026-11-09T15:50:40.000Z",
-      "updatedAt": "2026-11-09T15:50:40.000Z"
-    },
-    {
       "id": "068fd314-17f2-4b26-948f-49b736be1c87",
       "company": "Enova",
       "title": "Analytics Internship Summer 2027 (Hybrid)",
@@ -56594,6 +56632,33 @@
       "url": "https://trueinterview.io/jobs/mistral-ai-ai-scientist-intern-internship-masters-or-phd-bf8b36526ece",
       "postedAt": "2026-11-06T17:49:16.000Z",
       "updatedAt": "2026-11-06T17:49:16.000Z"
+    },
+    {
+      "id": "1e3696d3-a46c-4da6-8c89-cd04f9241939",
+      "company": "Shield AI",
+      "title": "2027 Summer Intern - Hardware Test, Software Engineering #6342",
+      "locations": [
+        "Seattle, WA, US"
+      ],
+      "cities": [
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.ashbyhq.com/shield/35c4e10c-ec77-46dd-b587-e847c9618a29",
+      "url": "https://trueinterview.io/jobs/shield-ai-2027-summer-intern-hardware-test-software-engineering-1e3696d3a46c",
+      "postedAt": "2026-11-06T17:47:27.000Z",
+      "updatedAt": "2026-11-06T17:47:27.000Z"
     },
     {
       "id": "2e784e31-fd4e-42ad-94cf-15caa95e7d17",
@@ -75594,34 +75659,6 @@
       "updatedAt": "2026-11-02T11:50:00.000Z"
     },
     {
-      "id": "f44b7f49-da30-4a66-8e43-0c9531eb68cf",
-      "company": "Belvedere Trading, LLC",
-      "title": "Quantitative Trading Intern - Winter Quarter 2027",
-      "locations": [
-        "Chicago, IL",
-        "Chicago, Illinois"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Trader",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://jobs.lever.co/belvederetrading/8f06f221-8777-4a4d-b035-40882db5f4a0",
-      "url": "https://trueinterview.io/jobs/belvedere-trading-llc-quantitative-trading-intern-winter-quarter-f44b7f49da30",
-      "postedAt": "2026-11-02T11:47:00.000Z",
-      "updatedAt": "2026-11-02T11:47:00.000Z"
-    },
-    {
       "id": "d710b258-9bb5-4ae5-80b4-506439b93629",
       "company": "Google",
       "title": "Business Program Manager MBA Intern, 2027",
@@ -78185,34 +78222,6 @@
       "url": "https://trueinterview.io/jobs/booz-allen-hamilton-university-2027-summer-games-data-scientist-378802e3ffe4",
       "postedAt": "2026-11-01T12:19:00.000Z",
       "updatedAt": "2026-11-01T12:19:00.000Z"
-    },
-    {
-      "id": "5325663f-0f3c-45dd-a6dd-a8910f8e9bda",
-      "company": "Belvedere Trading, LLC",
-      "title": "Quantitative Trading Intern - Summer 2027",
-      "locations": [
-        "Chicago, IL",
-        "Chicago, Illinois"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Trader",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://jobs.lever.co/belvederetrading/cbde47db-c60b-4339-a8f4-a8e4f30505ab",
-      "url": "https://trueinterview.io/jobs/belvedere-trading-llc-quantitative-trading-intern-summer-2027-5325663f0f3c",
-      "postedAt": "2026-11-01T12:16:00.000Z",
-      "updatedAt": "2026-11-01T12:16:00.000Z"
     },
     {
       "id": "1fb4eb9f-0e50-4c37-97a8-6263549f90c4",
@@ -113746,31 +113755,6 @@
       "updatedAt": "2026-10-21T17:37:16.000Z"
     },
     {
-      "id": "fe9eca70-5141-427a-bc8b-b2922897dca4",
-      "company": "Quantinuum",
-      "title": "Mechanical/Process Engineering Intern - 1087",
-      "locations": [
-        "US Broomfield, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.eu.lever.co/quantinuum/8f05efc9-1bea-4bc0-87a3-c77485d7068e",
-      "url": "https://trueinterview.io/jobs/quantinuum-mechanical-process-engineering-intern-1087-fe9eca705141",
-      "postedAt": "2026-10-21T17:24:07.000Z",
-      "updatedAt": "2026-10-21T17:24:07.000Z"
-    },
-    {
       "id": "d200f49d-1b2b-4e70-bdda-2feea67b815c",
       "company": "Toshiba Global Commerce Solutions - External",
       "title": "QA Automation Intern",
@@ -118215,6 +118199,33 @@
       "url": "https://trueinterview.io/jobs/wsp-plumbing-engineering-intern-summer-2027-40d6a38fa3fa",
       "postedAt": "2026-10-14T00:00:00.000Z",
       "updatedAt": "2026-10-14T00:00:00.000Z"
+    },
+    {
+      "id": "2020bc6d-666c-4771-a6e8-31b9ebd0bd75",
+      "company": "Shield AI",
+      "title": "2027 Summer Intern - Hardware Test, Mechanical Engineering - 6426",
+      "locations": [
+        "Seattle, WA, US"
+      ],
+      "cities": [
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.ashbyhq.com/shield/ae99a34d-b5cc-44de-88ce-2aebe6874d0b",
+      "url": "https://trueinterview.io/jobs/shield-ai-2027-summer-intern-hardware-test-mechanical-engineering-2020bc6d666c",
+      "postedAt": "2026-10-13T21:22:36.000Z",
+      "updatedAt": "2026-10-13T21:22:36.000Z"
     },
     {
       "id": "76ca107c-1e69-4dbe-8e23-4383250770db",
