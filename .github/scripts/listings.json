@@ -5,18 +5,68 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-02T23:11:55.362Z",
-  "count": 4812,
+  "listingsChangedAt": "2026-12-03T01:24:17.020Z",
+  "count": 4818,
   "listings": [
     {
-      "id": "c690411f-a215-491b-82d5-50ba2f086b06",
-      "company": "Takeda",
-      "title": "2027 Summer Internship Program: Quantitative DMPK & Machine Learning Intern",
+      "id": "476d7806-40ab-4f1e-89af-97b0dcf49c83",
+      "company": "The Aerospace Corporation",
+      "title": "2027 Cloud Solutions Engineer / Site Reliability Undergrad Intern",
       "locations": [
-        "Boston, MA"
+        "Colorado Springs, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Site Reliability Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495418908/",
+      "url": "https://trueinterview.io/jobs/the-aerospace-corporation-2027-cloud-solutions-engineer-site-476d780640ab",
+      "postedAt": "2026-12-03T00:17:00.000Z",
+      "updatedAt": "2026-12-03T00:17:00.000Z"
+    },
+    {
+      "id": "e9faf95d-e803-447c-b799-8142912c65d2",
+      "company": "Bloomberg Industry Group",
+      "title": "Engineering Intern - AI Enablement",
+      "locations": [
+        "Arlington, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4497874255/",
+      "url": "https://trueinterview.io/jobs/bloomberg-industry-group-engineering-intern-ai-enablement-e9faf95de803",
+      "postedAt": "2026-12-03T00:09:00.000Z",
+      "updatedAt": "2026-12-03T00:09:00.000Z"
+    },
+    {
+      "id": "5a9d6c52-3465-42f6-87dc-590541a0a829",
+      "company": "GoFundMe",
+      "title": "Machine Learning Engineer Intern, Summer 2027",
+      "locations": [
+        "San Francisco, CA"
       ],
       "cities": [
-        "Boston, MA"
+        "San Francisco, CA"
       ],
       "countries": [
         "United States"
@@ -30,10 +80,394 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4495407816/",
-      "url": "https://trueinterview.io/jobs/takeda-2027-summer-internship-program-quantitative-dmpk-and-machine-c690411fa215",
-      "postedAt": "2026-12-02T21:03:44.000Z",
-      "updatedAt": "2026-12-02T21:03:44.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4497843996/",
+      "url": "https://trueinterview.io/jobs/gofundme-machine-learning-engineer-intern-summer-2027-5a9d6c523465",
+      "postedAt": "2026-12-03T00:07:00.000Z",
+      "updatedAt": "2026-12-03T00:07:00.000Z"
+    },
+    {
+      "id": "995362b9-2edc-4b6e-80dd-14e2d5de55d3",
+      "company": "SAP IT Business Systeme",
+      "title": "SAP iXp Intern - Sales Performance Management - Information Security Specialist",
+      "locations": [
+        "New York, New York, United States"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000164916069-sap-ixp-intern-sales-performance-management-information-security-specialist",
+      "url": "https://trueinterview.io/jobs/sap-it-business-systeme-sap-ixp-intern-sales-performance-management-995362b92edc",
+      "postedAt": "2026-12-03T00:04:13.000Z",
+      "updatedAt": "2026-12-03T00:04:13.000Z"
+    },
+    {
+      "id": "b6463d07-b55b-422a-8898-dfb4a7510a08",
+      "company": "RWE",
+      "title": "AI Engineer Intern, Summer 2027",
+      "locations": [
+        "Austin, TX"
+      ],
+      "cities": [
+        "Austin, TX"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4497848607/",
+      "url": "https://trueinterview.io/jobs/rwe-ai-engineer-intern-summer-2027-b6463d07b55b",
+      "postedAt": "2026-12-03T00:04:00.000Z",
+      "updatedAt": "2026-12-03T00:04:00.000Z"
+    },
+    {
+      "id": "c3fce1df-5525-4fa7-b665-d8e8fa608049",
+      "company": "Podium",
+      "title": "Software Engineering Intern",
+      "locations": [
+        "Lehi, UT"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495424854/",
+      "url": "https://trueinterview.io/jobs/podium-software-engineering-intern-c3fce1df5525",
+      "postedAt": "2026-12-02T23:59:00.000Z",
+      "updatedAt": "2026-12-02T23:59:00.000Z"
+    },
+    {
+      "id": "75dbc872-9a54-41e3-afbc-9c12fe922dd3",
+      "company": "Rivian and Volkswagen Group Technologies",
+      "title": "Software Engineering Intern - Applications (May/June - December 2027)",
+      "locations": [
+        "Irvine, CA",
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496976670/",
+      "url": "https://trueinterview.io/jobs/rivian-and-volkswagen-group-technologies-software-engineering-75dbc8729a54",
+      "postedAt": "2026-12-02T23:57:00.000Z",
+      "updatedAt": "2026-12-02T23:57:00.000Z"
+    },
+    {
+      "id": "744fc820-1f8f-4a23-85fd-f7e32c822bd9",
+      "company": "KLA",
+      "title": "Computer Vision / Algorithm Engineering Intern",
+      "locations": [
+        "Milpitas, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Hardware & Engineering",
+      "role": "Machine Learning Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495424870/",
+      "url": "https://trueinterview.io/jobs/kla-computer-vision-algorithm-engineering-intern-744fc8201f8f",
+      "postedAt": "2026-12-02T23:56:00.000Z",
+      "updatedAt": "2026-12-02T23:56:00.000Z"
+    },
+    {
+      "id": "e774052f-eebc-4522-b47e-23ffce85239f",
+      "company": "Advanced Energy",
+      "title": "Intern - Firmware Engineer - Spring 2027",
+      "locations": [
+        "Eden Prairie, MN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496983467/",
+      "url": "https://trueinterview.io/jobs/advanced-energy-intern-firmware-engineer-spring-2027-e774052feebc",
+      "postedAt": "2026-12-02T23:49:00.000Z",
+      "updatedAt": "2026-12-02T23:49:00.000Z"
+    },
+    {
+      "id": "2e032d68-6bbf-44e0-9900-be63c137628a",
+      "company": "Arkansas Blue Cross and Blue Shield",
+      "title": "Data Integration Developer Intern",
+      "locations": [
+        "Little Rock, AR"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4497840144/",
+      "url": "https://trueinterview.io/jobs/arkansas-blue-cross-and-blue-shield-data-integration-developer-2e032d686bbf",
+      "postedAt": "2026-12-02T23:19:00.000Z",
+      "updatedAt": "2026-12-02T23:19:00.000Z"
+    },
+    {
+      "id": "b4aa078d-7221-4b8b-acc5-0ffc4f235022",
+      "company": "Arkansas Blue Cross and Blue Shield",
+      "title": "Enterprise System Team Developer Intern",
+      "locations": [
+        "Little Rock, AR"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4497852024/",
+      "url": "https://trueinterview.io/jobs/arkansas-blue-cross-and-blue-shield-enterprise-system-team-b4aa078d7221",
+      "postedAt": "2026-12-02T23:19:00.000Z",
+      "updatedAt": "2026-12-02T23:19:00.000Z"
+    },
+    {
+      "id": "3279b96f-f57a-4a11-987c-0f19833c2d9c",
+      "company": "KEB America, Inc.",
+      "title": "Software Design Engineer Intern (Onsite: Shakopee, MN)",
+      "locations": [
+        "Shakopee, MN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4497840525/",
+      "url": "https://trueinterview.io/jobs/keb-america-inc-software-design-engineer-intern-onsite-shakopee-mn-3279b96ff57a",
+      "postedAt": "2026-12-02T23:19:00.000Z",
+      "updatedAt": "2026-12-02T23:19:00.000Z"
+    },
+    {
+      "id": "2c93c7bb-ce21-41dc-847f-06e05bfacdd5",
+      "company": "SisSync Marketing",
+      "title": "WordPress Developer Intern",
+      "locations": [
+        "Charleston, SC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496965308/",
+      "url": "https://trueinterview.io/jobs/sissync-marketing-wordpress-developer-intern-2c93c7bbce21",
+      "postedAt": "2026-12-02T23:19:00.000Z",
+      "updatedAt": "2026-12-02T23:19:00.000Z"
+    },
+    {
+      "id": "f7688ab6-20b8-4d8c-a658-0bca8f9ff2b6",
+      "company": "King Technology, Inc.",
+      "title": "AI and Data Analyst Intern",
+      "locations": [
+        "Minnetonka, MN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495420951/",
+      "url": "https://trueinterview.io/jobs/king-technology-inc-ai-and-data-analyst-intern-f7688ab620b8",
+      "postedAt": "2026-12-02T22:56:00.000Z",
+      "updatedAt": "2026-12-02T22:56:00.000Z"
+    },
+    {
+      "id": "514f2ad7-f5b9-47de-8b3e-8d8f46c616d4",
+      "company": "GROB Systems, Inc",
+      "title": "IT Programmer Intern",
+      "locations": [
+        "Bluffton, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496966677/",
+      "url": "https://trueinterview.io/jobs/grob-systems-inc-it-programmer-intern-514f2ad7f5b9",
+      "postedAt": "2026-12-02T22:40:00.000Z",
+      "updatedAt": "2026-12-02T22:40:00.000Z"
+    },
+    {
+      "id": "46190720-bd70-4997-a2e9-7f1d2a936ffb",
+      "company": "Empire State Realty Trust",
+      "title": "Network & Infrastructure Intern",
+      "locations": [
+        "New York, New York, United States"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.lever.co/esrtreit/fd0e14b8-26a3-4bd7-926c-a62f6c6c1340",
+      "url": "https://trueinterview.io/jobs/empire-state-realty-trust-network-and-infrastructure-intern-46190720bd70",
+      "postedAt": "2026-12-02T21:50:37.000Z",
+      "updatedAt": "2026-12-02T21:50:37.000Z"
+    },
+    {
+      "id": "1946b17c-ac1f-4b63-be10-83fe5e02fed1",
+      "company": "Bosch USA",
+      "title": "AI Research Intern",
+      "locations": [
+        "Pittsburgh, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495413614/",
+      "url": "https://trueinterview.io/jobs/bosch-usa-ai-research-intern-1946b17cac1f",
+      "postedAt": "2026-12-02T21:02:00.000Z",
+      "updatedAt": "2026-12-02T21:02:00.000Z"
+    },
+    {
+      "id": "e95de4c7-0463-49da-86a3-bd826e028ee2",
+      "company": "The Hartford",
+      "title": "Intern, Model & AI Risk Management",
+      "locations": [
+        "Hartford, CT"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495106464/",
+      "url": "https://trueinterview.io/jobs/the-hartford-intern-model-and-ai-risk-management-e95de4c70463",
+      "postedAt": "2026-12-02T20:44:00.000Z",
+      "updatedAt": "2026-12-02T20:44:00.000Z"
     },
     {
       "id": "00e4a34c-0679-437d-938f-5789440c08ac",
@@ -87,6 +521,56 @@
       "url": "https://trueinterview.io/jobs/minitab-devops-software-engineering-intern-23cd9f200f3a",
       "postedAt": "2026-12-02T15:12:42.000Z",
       "updatedAt": "2026-12-02T20:20:00.000Z"
+    },
+    {
+      "id": "1521f0c3-0adc-4e59-adef-f69184b59d38",
+      "company": "Spotlight",
+      "title": "Software Development Intern",
+      "locations": [
+        "Kansas City, MO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496954161/",
+      "url": "https://trueinterview.io/jobs/spotlight-software-development-intern-1521f0c30adc",
+      "postedAt": "2026-12-02T20:11:00.000Z",
+      "updatedAt": "2026-12-02T20:11:00.000Z"
+    },
+    {
+      "id": "23448e78-51f3-4e30-9809-a87ac53a4b8e",
+      "company": "First PREMIER Bank/PREMIER Bankcard",
+      "title": "PREMIER Software Development Internship",
+      "locations": [
+        "Sioux Falls, SD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495418121/",
+      "url": "https://trueinterview.io/jobs/first-premier-bank-premier-bankcard-premier-software-development-23448e7851f3",
+      "postedAt": "2026-12-02T19:52:00.000Z",
+      "updatedAt": "2026-12-02T19:52:00.000Z"
     },
     {
       "id": "449e9e37-2f0a-4cd2-b73d-001d1a2b72e5",
@@ -1358,34 +1842,6 @@
       "updatedAt": "2026-12-02T05:59:00.000Z"
     },
     {
-      "id": "cbae129f-d65d-465b-8bd4-89ba42f57976",
-      "company": "Tensordyne",
-      "title": "System Software / Embedded Intern, Summer 2027",
-      "locations": [
-        "Sunnyvale",
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/tensordyne/jobs/8967812002",
-      "url": "https://trueinterview.io/jobs/tensordyne-system-software-embedded-intern-summer-2027-cbae129fd65d",
-      "postedAt": "2026-12-01T22:37:38.000Z",
-      "updatedAt": "2026-12-02T05:21:00.000Z"
-    },
-    {
       "id": "67becb17-789e-4284-b3bd-a997155b4771",
       "company": "Bosch",
       "title": "[Internship] IT Operations & Low-code Developer Intern",
@@ -2410,6 +2866,31 @@
       "source": "ats-boards",
       "applyUrl": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100409",
       "url": "https://trueinterview.io/jobs/wsp-co-op-student-electrical-engineering-summer-2027-4-months-5cfc0b1bf0bc",
+      "postedAt": "2026-12-02T00:00:00.000Z",
+      "updatedAt": "2026-12-02T00:00:00.000Z"
+    },
+    {
+      "id": "b1f7d4c1-92f5-41ab-b112-2abd7bec1339",
+      "company": "Wsp",
+      "title": "Electrical Engineering (Substation) Intern - Spring/Summer 2027",
+      "locations": [
+        "Hailey, ID, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100502",
+      "url": "https://trueinterview.io/jobs/wsp-electrical-engineering-substation-intern-spring-summer-2027-b1f7d4c192f5",
       "postedAt": "2026-12-02T00:00:00.000Z",
       "updatedAt": "2026-12-02T00:00:00.000Z"
     },
@@ -6607,29 +7088,6 @@
       "updatedAt": "2026-11-30T11:34:00.000Z"
     },
     {
-      "id": "957ebb22-a361-4d29-8f37-55f9b84b1090",
-      "company": "IDT Corporation",
-      "title": "Intern Manual QA Engineer",
-      "locations": [
-        "Minsk"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/idt/d2abaad1-34ad-41f3-a58b-92992aaaa3d8",
-      "url": "https://trueinterview.io/jobs/idt-corporation-intern-manual-qa-engineer-957ebb22a361",
-      "postedAt": "2026-11-30T10:50:51.000Z",
-      "updatedAt": "2026-11-30T10:50:51.000Z"
-    },
-    {
       "id": "b0d4f5d5-1870-4631-a8af-f36e91d9845c",
       "company": "Applus",
       "title": "Internship PWT Sustainability Engineer",
@@ -9820,32 +10278,6 @@
       "url": "https://trueinterview.io/jobs/harmattan-ai-drone-system-validation-engineer-intern-0afed8caad37",
       "postedAt": "2026-11-26T16:30:13.000Z",
       "updatedAt": "2026-11-27T14:23:34.000Z"
-    },
-    {
-      "id": "4a013945-c563-40f4-a61a-e848b4d8b389",
-      "company": "TomTom",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "Lodz, Poland",
-        "Łódź, Poland"
-      ],
-      "cities": [],
-      "countries": [
-        "Poland"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.eu.lever.co/tomtom/d99c29a1-1a18-491c-857e-5c79a005c6fb",
-      "url": "https://trueinterview.io/jobs/tomtom-software-engineering-intern-4a013945c563",
-      "postedAt": "2026-11-27T14:16:20.000Z",
-      "updatedAt": "2026-11-27T14:16:20.000Z"
     },
     {
       "id": "917a10a7-54f7-4d72-ab29-1c0c90398377",
@@ -25768,33 +26200,6 @@
       "updatedAt": "2026-11-19T00:00:00.000Z"
     },
     {
-      "id": "bf1f25c2-abc3-4acb-9b99-afb9b7091336",
-      "company": "Texas Instruments",
-      "title": "Systems Engineering Intern - MEMS",
-      "locations": [
-        "Santa Clara, CA, United States"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016340",
-      "url": "https://trueinterview.io/jobs/texas-instruments-systems-engineering-intern-mems-bf1f25c2abc3",
-      "postedAt": "2026-11-19T00:00:00.000Z",
-      "updatedAt": "2026-11-19T00:00:00.000Z"
-    },
-    {
       "id": "7921e5a9-dba4-4c1c-b799-202d6efaa7cc",
       "company": "Texas Instruments",
       "title": "Systems Engineering Intern (GaN)",
@@ -41701,31 +42106,6 @@
       "updatedAt": "2026-11-12T22:43:00.000Z"
     },
     {
-      "id": "76ae0837-5080-4053-8899-e978c57314f6",
-      "company": "Chargepoint",
-      "title": "Power Electronics Engineer Intern",
-      "locations": [
-        "US-CA-Campbell-254"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://www.chargepoint.com/about/opportunities/job/?gh_jid=8928792002",
-      "url": "https://trueinterview.io/jobs/chargepoint-power-electronics-engineer-intern-76ae08375080",
-      "postedAt": "2026-11-12T22:22:36.000Z",
-      "updatedAt": "2026-11-12T22:22:36.000Z"
-    },
-    {
       "id": "6030a66a-779b-4960-aee3-71446bcf82fd",
       "company": "Koniag Cyber",
       "title": "AI Operations Intern",
@@ -50825,31 +51205,6 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4489601749/",
       "url": "https://trueinterview.io/jobs/engradar-manufacturing-software-engineer-intern-05346854b87d",
-      "postedAt": "2026-11-10T17:20:00.000Z",
-      "updatedAt": "2026-11-10T17:20:00.000Z"
-    },
-    {
-      "id": "6c230ac6-42e1-4e8f-81b1-b82ec97ee25a",
-      "company": "Raytheon",
-      "title": "Part time Software Engineer Co-op (Remote)",
-      "locations": [
-        "Aurora, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481593754/",
-      "url": "https://trueinterview.io/jobs/raytheon-part-time-software-engineer-co-op-remote-6c230ac642e1",
       "postedAt": "2026-11-10T17:20:00.000Z",
       "updatedAt": "2026-11-10T17:20:00.000Z"
     },
@@ -67518,34 +67873,6 @@
       "url": "https://trueinterview.io/jobs/astranis-space-technologies-software-engineer-enterprise-systems-ca6e71913a11",
       "postedAt": "2026-11-04T15:57:00.000Z",
       "updatedAt": "2026-11-04T15:57:00.000Z"
-    },
-    {
-      "id": "f3cf3be6-2896-4b31-b5f0-58d99c0a77e9",
-      "company": "IBM",
-      "title": "Power Firmware Developer Intern - Rochester, MN & Austin, TX - 2027",
-      "locations": [
-        "Austin, TX",
-        "Rochester, MN"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Embedded Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4459522852/",
-      "url": "https://trueinterview.io/jobs/ibm-power-firmware-developer-intern-rochester-mn-and-austin-tx-2027-f3cf3be62896",
-      "postedAt": "2026-11-04T15:02:00.000Z",
-      "updatedAt": "2026-11-04T15:54:00.000Z"
     },
     {
       "id": "6e19d5eb-cf12-4900-973d-34cb4a0d0e8b",
@@ -100428,31 +100755,6 @@
       "updatedAt": "2026-10-29T00:27:00.000Z"
     },
     {
-      "id": "eb82c5cc-25fd-436f-b398-c7ae60c5db41",
-      "company": "Florida Atlantic University",
-      "title": "Data Analyst Internship",
-      "locations": [
-        "Boca Raton, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484781097/",
-      "url": "https://trueinterview.io/jobs/florida-atlantic-university-data-analyst-internship-eb82c5cc25fd",
-      "postedAt": "2026-10-29T00:25:00.000Z",
-      "updatedAt": "2026-10-29T00:25:00.000Z"
-    },
-    {
       "id": "76275763-a317-420c-83ed-37a4ca2ab6b4",
       "company": "Systems Planning & Analysis",
       "title": "Data Engineering Intern - Summer 2027",
@@ -110403,34 +110705,6 @@
       "updatedAt": "2026-10-28T00:00:00.000Z"
     },
     {
-      "id": "8f4be915-0296-49c1-8348-cca68d47f7e6",
-      "company": "lydian",
-      "title": "Mechanical Engineer Co-op",
-      "locations": [
-        "Boston",
-        "Boston, MA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.ashbyhq.com/lydian/9a3b543c-cee8-4fd9-b5e5-5d44a6f994ef/application",
-      "url": "https://trueinterview.io/jobs/lydian-mechanical-engineer-co-op-8f4be9150296",
-      "postedAt": "2026-10-28T00:00:00.000Z",
-      "updatedAt": "2026-10-28T00:00:00.000Z"
-    },
-    {
       "id": "98d1c45c-1cb8-4e36-bc0e-add605e2fdd1",
       "company": "Manulife",
       "title": "Operations & Data Analyst Co-op (8 Months)",
@@ -115444,33 +115718,6 @@
       "url": "https://trueinterview.io/jobs/toshiba-global-commerce-solutions-external-qa-automation-intern-d200f49d1b2b",
       "postedAt": "2026-10-21T15:15:58.000Z",
       "updatedAt": "2026-10-21T15:15:58.000Z"
-    },
-    {
-      "id": "a732de87-e2b3-4d9a-aa72-0ae200d68b6f",
-      "company": "Celonis",
-      "title": "AI & Management Consulting Intern (Value Engineering - DACH Market)",
-      "locations": [
-        "Munich, Germany"
-      ],
-      "cities": [
-        "Munich"
-      ],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/7925721003?gh_jid=7925721003",
-      "url": "https://trueinterview.io/jobs/celonis-ai-and-management-consulting-intern-value-engineering-dach-a732de87e2b3",
-      "postedAt": "2026-10-21T14:25:03.000Z",
-      "updatedAt": "2026-10-21T14:25:03.000Z"
     },
     {
       "id": "ca85b5d7-2caf-4aeb-b08c-35405c4d5927",
@@ -121299,35 +121546,6 @@
       "updatedAt": "2026-10-10T00:00:00.000Z"
     },
     {
-      "id": "279ad3c6-b79c-4d38-8d94-a6cc76a411f4",
-      "company": "Veolia",
-      "title": "Field Engineering Intern",
-      "locations": [
-        "Lincoln, Nebraska, United States",
-        "Houston, Texas, United States",
-        "Decatur, Illinois, United States",
-        "Marcus Hook, Pennsylvania, United States",
-        "Mount Vernon, Indiana, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000154779699-field-engineering-intern",
-      "url": "https://trueinterview.io/jobs/veolia-field-engineering-intern-279ad3c6b79c",
-      "postedAt": "2026-10-09T20:43:59.000Z",
-      "updatedAt": "2026-10-09T20:43:59.000Z"
-    },
-    {
       "id": "42f134d3-b731-4333-b576-2190b4459cd4",
       "company": "Olsson",
       "title": "Structural Engineering Internship - Facilities",
@@ -124510,83 +124728,6 @@
       "url": "https://trueinterview.io/jobs/wsp-mechanical-engineering-co-op-spring-summer-2027-451cce514866",
       "postedAt": "2026-10-05T00:00:00.000Z",
       "updatedAt": "2026-10-05T00:00:00.000Z"
-    },
-    {
-      "id": "f61c2172-a042-43ad-a414-d68f9ec03a19",
-      "company": "Hewlett Packard Enterprise",
-      "title": "Electric Hardware Engineering Intern",
-      "locations": [
-        "Chippewa Falls, Wisconsin, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/Electric-Hardware-Engineering-Intern_1213414",
-      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-electric-hardware-engineering-intern-f61c2172a042",
-      "postedAt": "2026-10-04T00:00:00.000Z",
-      "updatedAt": "2026-10-04T00:00:00.000Z"
-    },
-    {
-      "id": "9207b399-d7b2-4b14-9e7e-93ab5326aad6",
-      "company": "Hewlett Packard Enterprise",
-      "title": "Hardware Tools and Libraries Intern",
-      "locations": [
-        "Sunnyvale, California, United States of America"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Sunnyvale-California-United-States-of-America/Hardware-Tools-and-Libraries-Intern_1214085",
-      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-hardware-tools-and-libraries-intern-9207b399d7b2",
-      "postedAt": "2026-10-04T00:00:00.000Z",
-      "updatedAt": "2026-10-04T00:00:00.000Z"
-    },
-    {
-      "id": "6beef90d-fb19-4b77-b7b5-7891435b5a26",
-      "company": "Hewlett Packard Enterprise",
-      "title": "VLSI Design Verification Internship",
-      "locations": [
-        "Chippewa Falls, Wisconsin, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Chippewa-Falls-Wisconsin-United-States-of-America/VLSI-Design-Verification-Internship_1213400",
-      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-vlsi-design-verification-internship-6beef90dfb19",
-      "postedAt": "2026-10-04T00:00:00.000Z",
-      "updatedAt": "2026-10-04T00:00:00.000Z"
     }
   ]
 }
