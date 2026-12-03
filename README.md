@@ -8,11 +8,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 841 internships by category
+### Browse 839 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (407)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (154)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (152)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (3)
 
@@ -618,8 +618,6 @@ _Roles in the United States & Canada. Posted in the last 27 days, each with a di
 <tr><td><strong>Ballotpedia</strong></td><td>GIS Analyst Spring 2027 Internship (Paid/Remote)</td><td>Remote — United States</td><td><a href="https://jobs.workable.com/view/cZZbcdpzJNGSpwX3BWdMpz/gis-analyst-spring-2027-internship-(paid%2Fremote)-in-united-states-at-ballotpedia"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/ballotpedia-gis-analyst-spring-2027-internship-paid-remote-ba938976623d?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=summer-2027-tech-internships"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>27d</td></tr>
 <tr><td><strong>GM Financial</strong></td><td>Intern - Operations Analyst</td><td>Fort Worth, Texas, United States</td><td><a href="https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261259"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/gm-financial-intern-operations-analyst-72a7e120b017?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=summer-2027-tech-internships"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>27d</td></tr>
 <tr><td><strong>Meta</strong></td><td>Research Scientist Intern, AI Maps (PhD) 🔥 🎓</td><td>Seattle, WA</td><td><a href="https://www.metacareers.com/jobs/2439439363131036/"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/meta-research-scientist-intern-ai-maps-phd-8dc68db879a7?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=summer-2027-tech-internships"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>27d</td></tr>
-<tr><td><strong>PayPal</strong></td><td>Data Scientist Intern - Summer 2027 🔥</td><td>San Jose, California, United States</td><td><a href="https://wd1.myworkdaysite.com/recruiting/paypal/jobs/job/San-Jose-California-United-States-of-America/Data-Scientist-Intern---Summer-2027_R0138582"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/paypal-data-scientist-intern-summer-2027-cafba895120e?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=summer-2027-tech-internships"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>27d</td></tr>
-<tr><td>↳</td><td>Machine Learning Engineer PhD Intern - Summer 2027 🔥 🎓</td><td>San Jose, CA</td><td><a href="https://paypal.eightfold.ai/careers/job/274922983152"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/paypal-machine-learning-engineer-phd-intern-summer-2027-7807c2f23e48?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=summer-2027-tech-internships"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>27d</td></tr>
 <tr><td><strong>Red Wing Shoe Company</strong></td><td>Data and Analytics Internship - Summer 2027</td><td>Red Wing, Minnesota, United States</td><td><a href="https://jobs.smartrecruiters.com/RedWingShoeCompany/744000159979648-data-and-analytics-internship-summer-2027"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/red-wing-shoe-company-data-and-analytics-internship-summer-2027-d9b1ff6f08c4?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=summer-2027-tech-internships"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>27d</td></tr>
 </tbody>
 </table>
