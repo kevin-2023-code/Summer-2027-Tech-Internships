@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-05T21:07:36.633Z",
-  "count": 4727,
+  "listingsChangedAt": "2026-12-05T23:08:07.455Z",
+  "count": 4725,
   "listings": [
     {
       "id": "e276713e-534b-46d1-a86c-4cdcc9b40590",
@@ -122296,62 +122296,6 @@
       "url": "https://trueinterview.io/jobs/texas-instruments-process-development-engineer-intern-dlp-4a96a216d1a8",
       "postedAt": "2026-10-07T00:00:00.000Z",
       "updatedAt": "2026-10-07T00:00:00.000Z"
-    },
-    {
-      "id": "fd958407-a60f-48b5-9f10-a9e2f2e44c50",
-      "company": "Sigmacomputing",
-      "title": "Software Engineering Intern (Summer 2027)",
-      "locations": [
-        "New York, NY",
-        "NYC",
-        "San Francisco",
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "New York, NY",
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/sigmacomputing/jobs/8001295003",
-      "url": "https://trueinterview.io/jobs/sigmacomputing-software-engineering-intern-summer-2027-fd958407a60f",
-      "postedAt": "2026-10-06T22:46:41.000Z",
-      "updatedAt": "2026-10-06T22:46:41.000Z"
-    },
-    {
-      "id": "d7db1cf0-a3f6-427a-978c-02647ed5d5a5",
-      "company": "RE/SPEC Inc",
-      "title": "Student Mining Engineering Intern",
-      "locations": [
-        "Lexington, Kentucky, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/RESPECInc/744000153868609-student-mining-engineering-intern",
-      "url": "https://trueinterview.io/jobs/re-spec-inc-student-mining-engineering-intern-d7db1cf0a3f6",
-      "postedAt": "2026-10-06T22:23:39.000Z",
-      "updatedAt": "2026-10-06T22:23:39.000Z"
     }
   ]
 }
