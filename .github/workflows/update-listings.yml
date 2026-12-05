@@ -38,7 +38,13 @@ jobs:
   refresh:
     runs-on: ubuntu-latest
     steps:
+      # The branch's tip when the run STARTS, not the commit it was queued at.
+      # A run queued behind another (the concurrency group above) used to check
+      # out the commit from before that run's refresh, render on top of it, and
+      # then fail its push on a rebase conflict with the commit it never saw.
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
 
       - uses: actions/setup-node@v4
         with:
@@ -68,13 +74,24 @@ jobs:
           git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add -A
           git commit -m "Refresh listings — ${count} roles"
-          # The push can lose a race with a human commit; rebasing onto whatever
-          # landed and retrying is safe because this job's output is derived,
-          # never authored.
+          # The push can lose a race with another commit. This job's output is
+          # derived, never authored, so it is not rebased (two renderings of the
+          # same files conflict line by line): it is rendered again from this
+          # run's read on top of whatever landed.
           for attempt in 1 2 3; do
             if git push; then exit 0; fi
             sleep $((attempt * 5))
-            git pull --rebase --autostash
+            cp .github/scripts/listings.json "$RUNNER_TEMP/listings.json"
+            git fetch origin "$GITHUB_REF_NAME"
+            git reset --hard "origin/$GITHUB_REF_NAME"
+            cp "$RUNNER_TEMP/listings.json" .github/scripts/listings.json
+            node .github/scripts/render.mjs
+            if git diff --quiet; then
+              echo "What landed already holds these roles."
+              exit 0
+            fi
+            git add -A
+            git commit -m "Refresh listings — ${count} roles"
           done
           echo "Could not push after three attempts." >&2
           exit 1
