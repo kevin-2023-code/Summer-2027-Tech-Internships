@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-05T02:12:51.629Z",
-  "count": 4747,
+  "listingsChangedAt": "2026-12-05T03:10:29.967Z",
+  "count": 4745,
   "listings": [
     {
       "id": "e276713e-534b-46d1-a86c-4cdcc9b40590",
@@ -103620,33 +103620,6 @@
       "updatedAt": "2026-10-28T18:19:00.000Z"
     },
     {
-      "id": "5b1ef576-8e8a-4570-a430-e6b466d1c15e",
-      "company": "The Nuclear Company",
-      "title": "Spring 2027 Security Engineer Intern",
-      "locations": [
-        "Washington, DC"
-      ],
-      "cities": [
-        "Washington, DC"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://job-boards.greenhouse.io/thenuclearcompany/jobs/5466153008",
-      "url": "https://trueinterview.io/jobs/the-nuclear-company-spring-2027-security-engineer-intern-5b1ef5768e8a",
-      "postedAt": "2026-10-28T18:19:00.000Z",
-      "updatedAt": "2026-10-28T18:19:00.000Z"
-    },
-    {
       "id": "a0b74143-00d1-4274-9aa9-0ead6d742f6d",
       "company": "National Laboratory of the Rockies",
       "title": "Post-Undergraduate Intern (Year-Round) - Separations Engineering",
@@ -122840,29 +122813,6 @@
       "url": "https://trueinterview.io/jobs/apple-phy-cellular-firmware-engineer-internship-537b9859c6d8",
       "postedAt": "2026-10-06T05:00:00.000Z",
       "updatedAt": "2026-10-06T05:00:00.000Z"
-    },
-    {
-      "id": "6a3f96db-a3e9-49c3-86fa-fccd5653a75d",
-      "company": "Cloudflare",
-      "title": "Software Engineer Intern (2027)",
-      "locations": [
-        "In-Office"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://boards.greenhouse.io/cloudflare/jobs/8245197?gh_jid=8245197",
-      "url": "https://trueinterview.io/jobs/cloudflare-software-engineer-intern-2027-6a3f96dba3e9",
-      "postedAt": "2026-10-06T02:42:06.000Z",
-      "updatedAt": "2026-10-06T02:42:06.000Z"
     }
   ]
 }
