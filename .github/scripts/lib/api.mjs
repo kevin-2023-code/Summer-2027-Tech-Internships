@@ -42,12 +42,18 @@ function worthRetrying(status) {
 }
 
 /** One page of listings, or a thrown error. Never a partial answer. */
-async function fetchPage(base, query, page, fetchImpl) {
+async function fetchPage(base, query, position, fetchImpl) {
   const url = new URL('/api/v1/jobs', base);
   for (const [key, value] of Object.entries(query)) {
     if (value !== undefined && value !== null && value !== '') url.searchParams.set(key, String(value));
   }
-  url.searchParams.set('page', String(page));
+  // A cursor where the API gave one, a page number otherwise. A page number is
+  // an offset the API pays for row by row: past a few thousand rows a read ran
+  // over its timeout and answered 503, which failed most hourly runs in early
+  // December 2026, and the API now refuses a page past its offset cap. The
+  // cursor costs the same at any depth.
+  if (position.cursor) url.searchParams.set('cursor', position.cursor);
+  else url.searchParams.set('page', String(position.page));
   url.searchParams.set('limit', String(PAGE_SIZE));
 
   let lastError;
@@ -94,9 +100,10 @@ export async function fetchAllJobs(query, { base = DEFAULT_API_BASE, fetchImpl =
   const seen = new Set();
   let page = 1;
   let total = null;
+  let cursor = null;
 
   for (; page <= MAX_PAGES; page += 1) {
-    const data = await fetchPage(base, query, page, fetchImpl);
+    const data = await fetchPage(base, query, cursor ? { cursor } : { page }, fetchImpl);
     total = data.page?.total ?? total;
     for (const job of data.jobs) {
       // The catalog is written to while this walks it, so a row can shift
@@ -108,6 +115,8 @@ export async function fetchAllJobs(query, { base = DEFAULT_API_BASE, fetchImpl =
     }
     log(`  page ${page}: ${data.jobs.length} rows (${jobs.length} kept of ${total ?? '?'})`);
     if (!data.page?.hasMore) return { jobs, total: total ?? jobs.length, pages: page };
+    // An API without cursors (an older deploy, a fork) keeps the page walk.
+    cursor = typeof data.page?.nextCursor === 'string' && data.page.nextCursor ? data.page.nextCursor : null;
   }
   throw new Error(`Stopped after ${MAX_PAGES} pages — the API kept reporting more results.`);
 }
