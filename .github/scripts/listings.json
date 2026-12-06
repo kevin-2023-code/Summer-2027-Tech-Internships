@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-06T13:08:25.276Z",
-  "count": 4737,
+  "listingsChangedAt": "2026-12-06T14:08:26.023Z",
+  "count": 4736,
   "listings": [
     {
       "id": "2a8f6a70-ae46-4114-9d06-02150a402091",
@@ -434,9 +434,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -460,7 +460,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -25693,8 +25693,8 @@
       "updatedAt": "2026-11-19T16:53:00.000Z"
     },
     {
-      "id": "2ad61bb5-fabf-4239-b65a-e6f24b2c8386",
-      "company": "Barry's",
+      "id": "8e9181be-e9ad-4da0-a39b-d5dcb78d5b7e",
+      "company": "Barry's Bootcamp",
       "title": "Undergraduate Summer Scholar, Data Analyst - Summer 2027",
       "locations": [
         "New York, NY"
@@ -25713,11 +25713,11 @@
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ats.rippling.com/barrys-careers/jobs/1205224b-cfd0-4b9e-afc1-fc041da94c7f?jobSite=Indeed",
-      "url": "https://trueinterview.io/jobs/barry-s-undergraduate-summer-scholar-data-analyst-summer-2027-2ad61bb5fabf",
-      "postedAt": "2026-11-19T16:21:00.000Z",
-      "updatedAt": "2026-11-19T16:21:00.000Z"
+      "source": "career-sites",
+      "applyUrl": "https://ats.rippling.com/barrys-careers/jobs/1205224b-cfd0-4b9e-afc1-fc041da94c7f",
+      "url": "https://trueinterview.io/jobs/barry-s-bootcamp-undergraduate-summer-scholar-data-analyst-summer-8e9181bee9ad",
+      "postedAt": "2026-11-19T16:19:26.000Z",
+      "updatedAt": "2026-11-19T16:19:26.000Z"
     },
     {
       "id": "f55879f2-a3d9-452f-9de8-b67b65518283",
@@ -39265,31 +39265,6 @@
       "url": "https://trueinterview.io/jobs/tesla-internship-software-engineer-core-si-compiler-and-runtime-47062a3651cc",
       "postedAt": "2026-11-14T01:16:00.000Z",
       "updatedAt": "2026-11-14T01:16:00.000Z"
-    },
-    {
-      "id": "171ee473-bbdd-448b-847b-c8065fbb37c9",
-      "company": "BAE Systems, Inc.",
-      "title": "Programmer Analyst Intern - Summer 2027",
-      "locations": [
-        "Fort Wayne, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489306049/",
-      "url": "https://trueinterview.io/jobs/bae-systems-inc-programmer-analyst-intern-summer-2027-171ee473bbdd",
-      "postedAt": "2026-11-14T00:29:00.000Z",
-      "updatedAt": "2026-11-14T00:29:00.000Z"
     },
     {
       "id": "90685c5d-6f89-4468-ae32-c51fc538c906",
