@@ -5,9 +5,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-06T15:08:02.972Z",
-  "count": 4736,
+  "listingsChangedAt": "2026-12-06T16:09:17.311Z",
+  "count": 4726,
   "listings": [
+    {
+      "id": "2ff0f94a-12d2-445f-a0ae-4b9b5993ca79",
+      "company": "ByteDance",
+      "title": "Data AI Engineer Intern (Global Payment) - 2027 Start",
+      "locations": [
+        "Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4475053591/",
+      "url": "https://trueinterview.io/jobs/bytedance-data-ai-engineer-intern-global-payment-2027-start-2ff0f94a12d2",
+      "postedAt": "2026-12-06T10:13:00.000Z",
+      "updatedAt": "2026-12-06T10:13:00.000Z"
+    },
     {
       "id": "2a8f6a70-ae46-4114-9d06-02150a402091",
       "company": "EngRadar",
@@ -59,6 +86,31 @@
       "url": "https://trueinterview.io/jobs/tesla-next-gen-internship-software-engineer-vehicle-software-summer-5b3fe89406d2",
       "postedAt": "2026-12-06T00:28:00.000Z",
       "updatedAt": "2026-12-06T00:28:00.000Z"
+    },
+    {
+      "id": "0da39bcf-7102-4ba5-a586-3fde0b47b3b7",
+      "company": "Rockwell Automation",
+      "title": "Co-op, Embedded Software Engineer (Jun - Dec 2027)",
+      "locations": [
+        "United States of America Mayfield Heights"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://rockwellautomation.wd1.myworkdayjobs.com/External-Rockwell-Automation-Early-Careers/job/United-States-of-America-Mayfield-Heights/Spring-2027-Co-op--Embedded-Software-Engineer--January-2027---August-2027-_R26-3473",
+      "url": "https://trueinterview.io/jobs/rockwell-automation-co-op-embedded-software-engineer-jun-dec-2027-0da39bcf7102",
+      "postedAt": "2026-12-06T00:00:00.000Z",
+      "updatedAt": "2026-12-06T00:00:00.000Z"
     },
     {
       "id": "49891c75-4a81-4a19-8f0e-2543db273ce5",
@@ -595,7 +647,7 @@
       ],
       "remote": "onsite",
       "category": "Data & AI",
-      "family": "Data & AI",
+      "family": "Software",
       "role": "AI Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -2439,31 +2491,6 @@
       "url": "https://trueinterview.io/jobs/tactile-medical-industrial-engineer-intern-cbc931e4ebc8",
       "postedAt": "2026-12-02T21:03:01.000Z",
       "updatedAt": "2026-12-02T21:03:01.000Z"
-    },
-    {
-      "id": "1946b17c-ac1f-4b63-be10-83fe5e02fed1",
-      "company": "Bosch USA",
-      "title": "AI Research Intern",
-      "locations": [
-        "Pittsburgh, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4495413614/",
-      "url": "https://trueinterview.io/jobs/bosch-usa-ai-research-intern-1946b17cac1f",
-      "postedAt": "2026-12-02T21:02:00.000Z",
-      "updatedAt": "2026-12-02T21:02:00.000Z"
     },
     {
       "id": "e95de4c7-0463-49da-86a3-bd826e028ee2",
@@ -23369,33 +23396,6 @@
       "updatedAt": "2026-11-20T12:48:00.000Z"
     },
     {
-      "id": "2c141b24-669b-4fb0-809d-952dccaee6a1",
-      "company": "Cadence",
-      "title": "Software Engineering Intern - Circuit Simulation infrastructure",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492584298/",
-      "url": "https://trueinterview.io/jobs/cadence-software-engineering-intern-circuit-simulation-2c141b24669b",
-      "postedAt": "2026-11-20T12:38:00.000Z",
-      "updatedAt": "2026-11-20T12:38:00.000Z"
-    },
-    {
       "id": "45917253-dff6-414a-939f-fad66041c502",
       "company": "IBM",
       "title": "Software Developer Intern 2027 - Austin",
@@ -30651,10 +30651,11 @@
       "updatedAt": "2026-11-17T19:50:34.000Z"
     },
     {
-      "id": "b43fe48b-7615-49e3-a64d-96d658055efb",
-      "company": "Bosch USA",
+      "id": "3776cd27-4f36-49fa-bc4f-a78ff68f67be",
+      "company": "Bosch",
       "title": "AI Application Intern (8 months/40 hours per week)",
       "locations": [
+        "Farmington Hills, Michigan, United States",
         "Farmington Hills, MI"
       ],
       "cities": [],
@@ -30669,10 +30670,10 @@
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490470913/",
-      "url": "https://trueinterview.io/jobs/bosch-usa-ai-application-intern-8-months-40-hours-per-week-b43fe48b7615",
-      "postedAt": "2026-11-17T19:47:00.000Z",
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000162076254-ai-application-intern-8-months-40-hours-per-week-",
+      "url": "https://trueinterview.io/jobs/bosch-ai-application-intern-8-months-40-hours-per-week-3776cd274f36",
+      "postedAt": "2026-11-17T13:35:00.000Z",
       "updatedAt": "2026-11-17T19:47:00.000Z"
     },
     {
@@ -32292,31 +32293,6 @@
       "url": "https://trueinterview.io/jobs/bytedance-large-model-algorithm-engineer-intern-data-model-2026-951f6c56d31a",
       "postedAt": "2026-11-17T14:05:00.000Z",
       "updatedAt": "2026-11-17T14:05:00.000Z"
-    },
-    {
-      "id": "3776cd27-4f36-49fa-bc4f-a78ff68f67be",
-      "company": "Bosch",
-      "title": "AI Application Intern (8 months/40 hours per week)",
-      "locations": [
-        "Farmington Hills, Michigan, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000162076254-ai-application-intern-8-months-40-hours-per-week-",
-      "url": "https://trueinterview.io/jobs/bosch-ai-application-intern-8-months-40-hours-per-week-3776cd274f36",
-      "postedAt": "2026-11-17T13:35:00.000Z",
-      "updatedAt": "2026-11-17T13:35:00.000Z"
     },
     {
       "id": "ac805d32-c28d-4539-9f27-a4b55d6f315f",
@@ -43842,6 +43818,34 @@
       "updatedAt": "2026-11-12T18:18:03.000Z"
     },
     {
+      "id": "53b5331e-a577-4cbb-8f60-edc1159c68e1",
+      "company": "Bosch",
+      "title": "AI Research Intern – Time Series Foundation Models",
+      "locations": [
+        "Sunnyvale, California, United States",
+        "Sunnyvale, CA"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000161339309-ai-research-intern-time-series-foundation-models",
+      "url": "https://trueinterview.io/jobs/bosch-ai-research-intern-time-series-foundation-models-53b5331ea577",
+      "postedAt": "2026-11-12T16:12:36.000Z",
+      "updatedAt": "2026-11-12T18:09:00.000Z"
+    },
+    {
       "id": "af8c609f-ff98-43ef-93d1-ee80f6dc49d8",
       "company": "Honeywell Technologies",
       "title": "Spring 2027 Artificial Intelligence/Machine Learning Co-Op",
@@ -44173,33 +44177,6 @@
       "url": "https://trueinterview.io/jobs/sierra-nevada-corporation-software-engineer-i-for-2026-interns-only-aa17f0d7e2eb",
       "postedAt": "2026-11-12T16:19:00.000Z",
       "updatedAt": "2026-11-12T16:19:00.000Z"
-    },
-    {
-      "id": "53b5331e-a577-4cbb-8f60-edc1159c68e1",
-      "company": "Bosch",
-      "title": "AI Research Intern – Time Series Foundation Models",
-      "locations": [
-        "Sunnyvale, California, United States"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000161339309-ai-research-intern-time-series-foundation-models",
-      "url": "https://trueinterview.io/jobs/bosch-ai-research-intern-time-series-foundation-models-53b5331ea577",
-      "postedAt": "2026-11-12T16:12:36.000Z",
-      "updatedAt": "2026-11-12T16:12:36.000Z"
     },
     {
       "id": "2a6cb6b9-a9f6-487b-8fe6-438c8628e33b",
@@ -59226,31 +59203,6 @@
       "updatedAt": "2026-11-06T20:25:25.000Z"
     },
     {
-      "id": "ea51db41-3075-4d49-9c7a-8cd5d5365140",
-      "company": "Bosch USA",
-      "title": "Motorsport Software and Data Analytics Graduate Intern",
-      "locations": [
-        "Farmington Hills, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486262592/",
-      "url": "https://trueinterview.io/jobs/bosch-usa-motorsport-software-and-data-analytics-graduate-intern-ea51db413075",
-      "postedAt": "2026-11-06T20:18:00.000Z",
-      "updatedAt": "2026-11-06T20:18:00.000Z"
-    },
-    {
       "id": "9598752c-ecdb-40d3-b8db-b9041c696f00",
       "company": "Tinder",
       "title": "Data Scientist Intern",
@@ -71460,31 +71412,6 @@
       "updatedAt": "2026-11-04T00:00:00.000Z"
     },
     {
-      "id": "b17838bd-87e3-4ae2-a4a9-ca6ff3748496",
-      "company": "CACI",
-      "title": "Software Engineering Co-op/Intern - Summer 2027",
-      "locations": [
-        "Rochester, New York, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://searchcareers.caci.com/careers/job/1443154261084-software-engineering-co-op-intern-summer-2027-rochester-ny-us",
-      "url": "https://trueinterview.io/jobs/caci-software-engineering-co-op-intern-summer-2027-b17838bd87e3",
-      "postedAt": "2026-11-04T00:00:00.000Z",
-      "updatedAt": "2026-11-04T00:00:00.000Z"
-    },
-    {
       "id": "4db60225-accc-4bcc-8ffa-eb1b5cb4a9d2",
       "company": "Celestica International LP",
       "title": "Student Intern, Buying and Planning Data Analytics",
@@ -72705,33 +72632,6 @@
       "url": "https://trueinterview.io/jobs/kabam-operations-product-manager-co-op-2a2cc2077c2e",
       "postedAt": "2026-11-03T06:00:00.000Z",
       "updatedAt": "2026-11-03T20:00:04.000Z"
-    },
-    {
-      "id": "9f89f1eb-2ec1-44b4-a138-92b0b23ef74c",
-      "company": "Cadence",
-      "title": "Graduate Student Intern - Software Engineering",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4469997257/",
-      "url": "https://trueinterview.io/jobs/cadence-graduate-student-intern-software-engineering-9f89f1eb2ec1",
-      "postedAt": "2026-11-03T19:54:00.000Z",
-      "updatedAt": "2026-11-03T19:54:00.000Z"
     },
     {
       "id": "7cd43ec8-6c7e-49f6-b6c6-705f0883714d",
@@ -73979,31 +73879,6 @@
       "url": "https://trueinterview.io/jobs/rivian-software-engineering-intern-product-lifecycle-management-86d8b6d95e20",
       "postedAt": "2026-11-03T11:21:00.000Z",
       "updatedAt": "2026-11-03T11:21:00.000Z"
-    },
-    {
-      "id": "a8d2223e-db2e-4e69-b7b5-7fccbd773c5c",
-      "company": "CapTech",
-      "title": "Consulting Internship: Software Engineering (Summer 2027)",
-      "locations": [
-        "Richmond, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4478533406/",
-      "url": "https://trueinterview.io/jobs/captech-consulting-internship-software-engineering-summer-2027-a8d2223edb2e",
-      "postedAt": "2026-11-03T11:19:00.000Z",
-      "updatedAt": "2026-11-03T11:19:00.000Z"
     },
     {
       "id": "d84fbe3f-89ca-434b-acf1-967437dca584",
@@ -76900,10 +76775,11 @@
       "updatedAt": "2026-11-02T19:52:28.000Z"
     },
     {
-      "id": "94110176-5b90-486e-8b21-8d44e283ba02",
-      "company": "CapTech",
+      "id": "1ae24068-3148-4f96-8ad3-baf3ed4de829",
+      "company": "CapTech Consulting",
       "title": "Consulting Internship: UX/Product Design (Summer 2027)",
       "locations": [
+        "Richmond, Virginia, United States",
         "Richmond, VA"
       ],
       "cities": [],
@@ -76918,10 +76794,10 @@
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486188717/",
-      "url": "https://trueinterview.io/jobs/captech-consulting-internship-ux-product-design-summer-2027-941101765b90",
-      "postedAt": "2026-11-02T19:32:00.000Z",
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/CapTechConsulting/744000159182656-consulting-internship-ux-product-design-summer-2027-",
+      "url": "https://trueinterview.io/jobs/captech-consulting-consulting-internship-ux-product-design-summer-1ae240683148",
+      "postedAt": "2026-11-02T15:53:10.000Z",
       "updatedAt": "2026-11-02T19:32:00.000Z"
     },
     {
@@ -77803,58 +77679,6 @@
       "url": "https://trueinterview.io/jobs/plexus-corp-intern-software-engineer-summer-2027-49d95df49f67",
       "postedAt": "2026-11-02T16:09:00.000Z",
       "updatedAt": "2026-11-02T16:09:00.000Z"
-    },
-    {
-      "id": "ef10f8a1-1353-4aea-a706-dc1c5f67513a",
-      "company": "Cadence",
-      "title": "Software Intern",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4414494769/",
-      "url": "https://trueinterview.io/jobs/cadence-software-intern-ef10f8a11353",
-      "postedAt": "2026-11-02T15:56:00.000Z",
-      "updatedAt": "2026-11-02T15:56:00.000Z"
-    },
-    {
-      "id": "1ae24068-3148-4f96-8ad3-baf3ed4de829",
-      "company": "CapTech Consulting",
-      "title": "Consulting Internship: UX/Product Design (Summer 2027)",
-      "locations": [
-        "Richmond, Virginia, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/CapTechConsulting/744000159182656-consulting-internship-ux-product-design-summer-2027-",
-      "url": "https://trueinterview.io/jobs/captech-consulting-consulting-internship-ux-product-design-summer-1ae240683148",
-      "postedAt": "2026-11-02T15:53:10.000Z",
-      "updatedAt": "2026-11-02T15:53:10.000Z"
     },
     {
       "id": "d8167563-d684-4548-9384-94012d4c333d",
@@ -103878,33 +103702,6 @@
       "updatedAt": "2026-10-28T18:43:00.000Z"
     },
     {
-      "id": "6438aee9-1a29-4c25-8291-b18093687392",
-      "company": "Cadence",
-      "title": "CST Application Engineer Intern - Silicon",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475126442/",
-      "url": "https://trueinterview.io/jobs/cadence-cst-application-engineer-intern-silicon-6438aee91a29",
-      "postedAt": "2026-10-28T18:43:00.000Z",
-      "updatedAt": "2026-10-28T18:43:00.000Z"
-    },
-    {
       "id": "8cddfcfe-c2c4-4daf-a9f9-8d91c3486903",
       "company": "Cadence",
       "title": "Product Engineering Internship, Electronics Hardware Design (Fall 2026)",
@@ -117228,31 +117025,6 @@
       "updatedAt": "2026-10-20T00:00:00.000Z"
     },
     {
-      "id": "ff13cff2-87b0-4040-82ef-9df4af8b9915",
-      "company": "insomniac-games",
-      "title": "Character Artist Intern- Undergraduate",
-      "locations": [
-        "United States, Burbank, CA, USA-CA-Burbank"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/insomniac/jobs/6226237004",
-      "url": "https://trueinterview.io/jobs/insomniac-games-character-artist-intern-undergraduate-ff13cff287b0",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
       "id": "467e32b3-6e04-4965-959a-43f389630043",
       "company": "insomniac-games",
       "title": "Concept Art Intern- Undergraduate",
@@ -120628,31 +120400,6 @@
       "url": "https://trueinterview.io/jobs/captech-consulting-consulting-internship-data-analysis-data-0c7f6798d605",
       "postedAt": "2026-10-12T13:27:42.000Z",
       "updatedAt": "2026-10-12T13:27:42.000Z"
-    },
-    {
-      "id": "4ab82e7c-9308-46ea-8a63-444975247dd6",
-      "company": "CapTech Consulting",
-      "title": "Consulting Internship: Software Engineering (Summer 2027)",
-      "locations": [
-        "Richmond, Virginia, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/CapTechConsulting/744000155019115-consulting-internship-software-engineering-summer-2027-",
-      "url": "https://trueinterview.io/jobs/captech-consulting-consulting-internship-software-engineering-4ab82e7c9308",
-      "postedAt": "2026-10-12T13:21:47.000Z",
-      "updatedAt": "2026-10-12T13:21:47.000Z"
     },
     {
       "id": "a4d6fa0b-0a83-4616-9b36-8b7ee6e28722",
