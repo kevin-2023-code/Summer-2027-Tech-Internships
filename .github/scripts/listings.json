@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-06T20:08:45.650Z",
-  "count": 4705,
+  "listingsChangedAt": "2026-12-06T21:08:29.637Z",
+  "count": 4700,
   "listings": [
     {
       "id": "b9674a00-8306-4edd-9c1c-e4db7bb710bc",
@@ -253,7 +253,8 @@
       "company": "Clera",
       "title": "Product Engineer Intern, Mobile",
       "locations": [
-        "United States"
+        "United States",
+        "Remote"
       ],
       "cities": [],
       "countries": [
@@ -662,6 +663,32 @@
       "updatedAt": "2026-12-05T00:29:00.000Z"
     },
     {
+      "id": "ccd1bf3c-3dc9-4821-a384-ff263c4cd4d1",
+      "company": "Tactile Medical",
+      "title": "Salesforce Software Engineer Intern",
+      "locations": [
+        "Minneapolis, Minnesota",
+        "Minneapolis, MN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://job-boards.greenhouse.io/tactilemedical/jobs/4530529009",
+      "url": "https://trueinterview.io/jobs/tactile-medical-salesforce-software-engineer-intern-ccd1bf3c3dc9",
+      "postedAt": "2026-12-04T22:30:43.000Z",
+      "updatedAt": "2026-12-05T00:21:16.000Z"
+    },
+    {
       "id": "589da3e0-8051-42ec-bfe3-54f707ab9ac2",
       "company": "OCLC",
       "title": "Software Engineer Summer Intern",
@@ -822,6 +849,32 @@
       "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
+      "id": "c1f2eb49-1164-4c9b-b412-8206fa3eff69",
+      "company": "Rescale",
+      "title": "Intern - Software Engineer, AI",
+      "locations": [
+        "Remote (United States)",
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.ashbyhq.com/rescale/bd05ed91-5452-4e83-8698-f1445aa50912",
+      "url": "https://trueinterview.io/jobs/rescale-intern-software-engineer-ai-c1f2eb491164",
+      "postedAt": "2026-12-04T20:14:27.000Z",
+      "updatedAt": "2026-12-04T23:28:00.000Z"
+    },
+    {
       "id": "35083ed9-90e2-401e-ba23-068397822018",
       "company": "Crane Company",
       "title": "Software Engineering Intern",
@@ -845,6 +898,61 @@
       "url": "https://trueinterview.io/jobs/crane-company-software-engineering-intern-35083ed990e2",
       "postedAt": "2026-12-04T23:21:00.000Z",
       "updatedAt": "2026-12-04T23:21:00.000Z"
+    },
+    {
+      "id": "cd498be1-fd85-410f-a34d-5c7c8e1228d7",
+      "company": "Honeywell Technologies",
+      "title": "Full Stack Data Engineer (Masters Coop)",
+      "locations": [
+        "Atlanta, GA"
+      ],
+      "cities": [
+        "Atlanta, GA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/159301",
+      "url": "https://trueinterview.io/jobs/honeywell-technologies-full-stack-data-engineer-masters-coop-cd498be1fd85",
+      "postedAt": "2026-12-04T22:59:00.000Z",
+      "updatedAt": "2026-12-04T22:59:00.000Z"
+    },
+    {
+      "id": "c84dc59e-271c-4495-a155-e974a15f1e8a",
+      "company": "Coherent Corp.",
+      "title": "Electrical Engineer Intern",
+      "locations": [
+        "Fremont, CA, United States",
+        "Fremont, CA"
+      ],
+      "cities": [
+        "Fremont, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://hcwp.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/2016423",
+      "url": "https://trueinterview.io/jobs/coherent-corp-electrical-engineer-intern-c84dc59e271c",
+      "postedAt": "2026-12-04T00:00:00.000Z",
+      "updatedAt": "2026-12-04T22:52:00.000Z"
     },
     {
       "id": "9aa2fa7e-ea39-4417-a0be-0ef671c4c67e",
@@ -1099,6 +1207,32 @@
       "updatedAt": "2026-12-04T20:12:00.000Z"
     },
     {
+      "id": "caa9729a-8359-4547-80d5-98ff7580d89f",
+      "company": "Bosch",
+      "title": "Manufacturing Engineering/Operations Co-op - Spring 2027",
+      "locations": [
+        "Pineville, North Carolina, United States",
+        "Pineville, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000165317827-manufacturing-engineering-operations-co-op-spring-2027",
+      "url": "https://trueinterview.io/jobs/bosch-manufacturing-engineering-operations-co-op-spring-2027-caa9729a8359",
+      "postedAt": "2026-12-04T19:52:36.000Z",
+      "updatedAt": "2026-12-04T19:52:36.000Z"
+    },
+    {
       "id": "ad729e06-e904-43b7-8a9e-9d62545fab89",
       "company": "L3Harris Technologies",
       "title": "Systems Engineer Intern",
@@ -1332,6 +1466,31 @@
       "updatedAt": "2026-12-04T16:36:14.000Z"
     },
     {
+      "id": "ca927aba-59e6-46df-a886-8f5581b34d73",
+      "company": "Marketeq Digital Solutions",
+      "title": "AI Product Engineering Internship ( U.S.A Only )",
+      "locations": [
+        "Miami, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Frontend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4498537758/",
+      "url": "https://trueinterview.io/jobs/marketeq-digital-solutions-ai-product-engineering-internship-u-s-ca927aba59e6",
+      "postedAt": "2026-12-04T15:39:00.000Z",
+      "updatedAt": "2026-12-04T15:39:00.000Z"
+    },
+    {
       "id": "2207ae93-b770-4917-af38-b592afacf812",
       "company": "Proofpoint",
       "title": "AI GTM Engineer Intern - Marketing Intelligence",
@@ -1516,6 +1675,31 @@
       "url": "https://trueinterview.io/jobs/tiktok-client-security-and-data-foundation-software-engineer-intern-b796d3e09d67",
       "postedAt": "2026-12-04T08:04:00.000Z",
       "updatedAt": "2026-12-04T08:04:00.000Z"
+    },
+    {
+      "id": "cad604c3-0258-485a-a498-38d65fd54e2f",
+      "company": "FDE Times",
+      "title": "Forward Deployed Engineer, Data De-Identification (Co-op)",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495457872/",
+      "url": "https://trueinterview.io/jobs/fde-times-forward-deployed-engineer-data-de-identification-co-op-cad604c30258",
+      "postedAt": "2026-12-03T08:04:00.000Z",
+      "updatedAt": "2026-12-04T07:59:00.000Z"
     },
     {
       "id": "4e1ef68f-a1fd-4ebf-9add-550bb751bf47",
@@ -2171,6 +2355,32 @@
       "updatedAt": "2026-12-03T23:25:00.000Z"
     },
     {
+      "id": "c8ce5896-99ef-4af7-bcaa-c97923bbf8ca",
+      "company": "Jabil",
+      "title": "Software Engineer Intern (Power Electronics)",
+      "locations": [
+        "St. Petersburg, FL",
+        "Saint Petersburg, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/St-PetersburgTampa-FL/Software-Engineer-Intern--Power-Electronics-_J2470637",
+      "url": "https://trueinterview.io/jobs/jabil-software-engineer-intern-power-electronics-c8ce589699ef",
+      "postedAt": "2026-12-03T23:25:00.000Z",
+      "updatedAt": "2026-12-03T23:25:00.000Z"
+    },
+    {
       "id": "1e90b9ba-0156-4eb7-a0c0-d60bf619dc4b",
       "company": "Life Time Inc.",
       "title": "AI Software Engineer - Internship",
@@ -2192,6 +2402,31 @@
       "source": "linkedin",
       "applyUrl": "https://careers.lifetime.life/job/R-178181/AI-Software-Engineer-Internship",
       "url": "https://trueinterview.io/jobs/life-time-inc-ai-software-engineer-internship-1e90b9ba0156",
+      "postedAt": "2026-12-03T23:25:00.000Z",
+      "updatedAt": "2026-12-03T23:25:00.000Z"
+    },
+    {
+      "id": "c7b91dde-1644-4d9f-a15d-98feed80c56e",
+      "company": "Pacific Defense",
+      "title": "Software Engineering Intern- Mukilteo, WA",
+      "locations": [
+        "Mukilteo, WA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://apply.workable.com/j/C366B12CAE",
+      "url": "https://trueinterview.io/jobs/pacific-defense-software-engineering-intern-mukilteo-wa-c7b91dde1644",
       "postedAt": "2026-12-03T23:25:00.000Z",
       "updatedAt": "2026-12-03T23:25:00.000Z"
     },
@@ -2592,9 +2827,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -2604,6 +2839,33 @@
       "url": "https://trueinterview.io/jobs/hyundai-motor-company-adas-software-engineering-intern-internship-83f88babdc0b",
       "postedAt": "2026-12-03T18:27:06.000Z",
       "updatedAt": "2026-12-03T18:27:06.000Z"
+    },
+    {
+      "id": "bf8b63fc-eecf-4b57-a5dd-2724f0f80930",
+      "company": "Harmattan Ai",
+      "title": "Machine Learning Engineer Intern - Agentic Drones",
+      "locations": [
+        "Paris"
+      ],
+      "cities": [
+        "Paris"
+      ],
+      "countries": [
+        "France"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.ashbyhq.com/harmattan-ai/c66fb1c8-fcf0-476f-97b6-884e01573b5e",
+      "url": "https://trueinterview.io/jobs/harmattan-ai-machine-learning-engineer-intern-agentic-drones-bf8b63fceecf",
+      "postedAt": "2026-12-03T18:22:09.000Z",
+      "updatedAt": "2026-12-03T18:22:09.000Z"
     },
     {
       "id": "00a2cfd4-839a-48e7-9fae-3618f7f4035f",
@@ -2633,83 +2895,6 @@
       "updatedAt": "2026-12-03T18:20:00.000Z"
     },
     {
-      "id": "283d5843-716e-4616-9359-bdd9cb7d6d6b",
-      "company": "QTS Data Centers",
-      "title": "Summer 2027 Internship: QA Engineer",
-      "locations": [
-        "Irving, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4498186830/",
-      "url": "https://trueinterview.io/jobs/qts-data-centers-summer-2027-internship-qa-engineer-283d5843716e",
-      "postedAt": "2026-12-03T17:15:00.000Z",
-      "updatedAt": "2026-12-03T17:15:00.000Z"
-    },
-    {
-      "id": "0a1345a2-f360-45d3-9ca2-0bfefbcf0b07",
-      "company": "Genentech",
-      "title": "2027 Summer Intern - Systems Biology | AI for Biology Translation (AIBT)",
-      "locations": [
-        "South San Francisco, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4498192251/",
-      "url": "https://trueinterview.io/jobs/genentech-2027-summer-intern-systems-biology-ai-for-biology-0a1345a2f360",
-      "postedAt": "2026-12-03T16:51:00.000Z",
-      "updatedAt": "2026-12-03T16:51:00.000Z"
-    },
-    {
-      "id": "5546b5e7-87d6-4f67-87fe-5e45832df723",
-      "company": "Alice & Bob",
-      "title": "C&B Data Analyst Intern F/M",
-      "locations": [
-        "Paris"
-      ],
-      "cities": [
-        "Paris"
-      ],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/alice-bob/65e91543-1a98-4702-8a0d-9ea22ab9cd88",
-      "url": "https://trueinterview.io/jobs/alice-and-bob-c-and-b-data-analyst-intern-f-m-5546b5e787d6",
-      "postedAt": "2026-12-03T16:17:24.000Z",
-      "updatedAt": "2026-12-03T16:17:24.000Z"
-    },
-    {
       "id": "06d020d5-522e-48cb-8625-484fd9fba94d",
       "company": "Bluecrest Partners",
       "title": "Firmware and Software Test Intern",
@@ -2722,7 +2907,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "QA Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -2747,7 +2932,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -2758,32 +2943,6 @@
       "url": "https://trueinterview.io/jobs/mission-critical-group-engineering-intern-summer-2027-b4ec17168647",
       "postedAt": "2026-12-03T16:05:48.000Z",
       "updatedAt": "2026-12-03T16:05:48.000Z"
-    },
-    {
-      "id": "70646439-5928-4733-8364-be2ada5338b0",
-      "company": "Saputo Inc.",
-      "title": "Intern, Trade Promotion Management Business and Data Analyst",
-      "locations": [
-        "Georgetown, Ontario, Canada",
-        "Mississauga, Ontario, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490051403/",
-      "url": "https://trueinterview.io/jobs/saputo-inc-intern-trade-promotion-management-business-and-data-706464395928",
-      "postedAt": "2026-12-03T15:01:00.000Z",
-      "updatedAt": "2026-12-03T16:01:00.000Z"
     },
     {
       "id": "1c4cf73f-aa6b-4edf-85cf-40913d40f68b",
@@ -2798,12 +2957,12 @@
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
+      "remote": "remote",
       "category": "Software",
       "family": "Software",
       "role": "Mobile Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
+      "seniority": "junior",
+      "level": "experienced",
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
@@ -3607,7 +3766,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4495424854/",
+      "applyUrl": "https://grnh.se/da1j4e5z1us",
       "url": "https://trueinterview.io/jobs/podium-software-engineering-intern-c3fce1df5525",
       "postedAt": "2026-12-02T23:59:00.000Z",
       "updatedAt": "2026-12-02T23:59:00.000Z"
@@ -3919,6 +4078,31 @@
       "url": "https://trueinterview.io/jobs/tactile-medical-industrial-engineer-intern-cbc931e4ebc8",
       "postedAt": "2026-12-02T21:03:01.000Z",
       "updatedAt": "2026-12-02T21:03:01.000Z"
+    },
+    {
+      "id": "c4c3da8f-984c-4820-94ef-31b88b5fba53",
+      "company": "Apple",
+      "title": "Machine Learning Engineer Intern, Video Generation",
+      "locations": [
+        "Beijing, 100045, China"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://jobs.apple.com/en-us/details/200697433/machine-learning-engineer-intern-video-generation",
+      "url": "https://trueinterview.io/jobs/apple-machine-learning-engineer-intern-video-generation-c4c3da8f984c",
+      "postedAt": "2026-12-02T20:56:27.000Z",
+      "updatedAt": "2026-12-02T20:56:27.000Z"
     },
     {
       "id": "e95de4c7-0463-49da-86a3-bd826e028ee2",
@@ -5025,10 +5209,39 @@
       "updatedAt": "2026-12-02T07:41:00.000Z"
     },
     {
-      "id": "f239d73f-ec8c-484d-959d-e68dc9799345",
-      "company": "Intuitive",
+      "id": "85e6f2ab-7049-48dc-a985-23d19f1dbb34",
+      "company": "Intuitive Surgical",
+      "title": "Software Engineering Intern",
+      "locations": [
+        "Sunnyvale, California, United States",
+        "Sunnyvale, CA"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/Intuitive/744000164668929-software-engineering-intern",
+      "url": "https://trueinterview.io/jobs/intuitive-surgical-software-engineering-intern-85e6f2ab7049",
+      "postedAt": "2026-12-02T00:12:51.000Z",
+      "updatedAt": "2026-12-02T07:22:00.000Z"
+    },
+    {
+      "id": "35988d86-60f6-4558-895d-2c4280ca55b8",
+      "company": "Intuitive Surgical",
       "title": "AI Solutions Engineering Intern, Global Operations",
       "locations": [
+        "Sunnyvale, California, United States",
         "Sunnyvale, CA"
       ],
       "cities": [
@@ -5045,10 +5258,10 @@
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4495145770/",
-      "url": "https://trueinterview.io/jobs/intuitive-ai-solutions-engineering-intern-global-operations-f239d73fec8c",
-      "postedAt": "2026-12-02T07:21:00.000Z",
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/Intuitive/744000164668000-ai-solutions-engineering-intern-global-operations",
+      "url": "https://trueinterview.io/jobs/intuitive-surgical-ai-solutions-engineering-intern-global-35988d8660f6",
+      "postedAt": "2026-12-02T00:14:48.000Z",
       "updatedAt": "2026-12-02T07:21:00.000Z"
     },
     {
@@ -5388,6 +5601,33 @@
       "updatedAt": "2026-12-02T06:00:00.000Z"
     },
     {
+      "id": "d0116837-5090-40dc-837e-66b77b86bf5b",
+      "company": "Zimmer Biomet",
+      "title": "2027 Spring Co-Op, Mechanical Engineering",
+      "locations": [
+        "Austin, TX"
+      ],
+      "cities": [
+        "Austin, TX"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.zimmerbiomet.com/us/en/job/ZBUZBRUS13957EXTERNALENUS/2027-Spring-Co-Op-Mechanical-Engineering",
+      "url": "https://trueinterview.io/jobs/zimmer-biomet-2027-spring-co-op-mechanical-engineering-d01168375090",
+      "postedAt": "2026-12-02T06:00:00.000Z",
+      "updatedAt": "2026-12-02T06:00:00.000Z"
+    },
+    {
       "id": "3ef5e2f6-1759-4c11-97e9-a44c5b5bb128",
       "company": "BioSpace",
       "title": "Summer Intern – GxP AI Compliance & Documentation",
@@ -5646,10 +5886,11 @@
       "updatedAt": "2026-12-02T03:15:00.000Z"
     },
     {
-      "id": "832e8944-d8be-4062-b5b4-7dd05ce5f1c9",
-      "company": "Intuitive",
+      "id": "23e7b457-8e62-4841-94e1-435521612c38",
+      "company": "Intuitive Surgical",
       "title": "Embedded Software Engineering Intern",
       "locations": [
+        "Sunnyvale, California, United States",
         "Sunnyvale, CA"
       ],
       "cities": [
@@ -5666,10 +5907,10 @@
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4497256920/",
-      "url": "https://trueinterview.io/jobs/intuitive-embedded-software-engineering-intern-832e8944d8be",
-      "postedAt": "2026-12-02T01:22:00.000Z",
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/Intuitive/744000164668489-embedded-software-engineering-intern",
+      "url": "https://trueinterview.io/jobs/intuitive-surgical-embedded-software-engineering-intern-23e7b4578e62",
+      "postedAt": "2026-12-02T00:09:04.000Z",
       "updatedAt": "2026-12-02T01:22:00.000Z"
     },
     {
@@ -6150,89 +6391,6 @@
       "url": "https://trueinterview.io/jobs/proofpoint-software-engineering-intern-agentic-security-ba609f6e1fe8",
       "postedAt": "2026-12-02T00:15:00.000Z",
       "updatedAt": "2026-12-02T00:15:00.000Z"
-    },
-    {
-      "id": "35988d86-60f6-4558-895d-2c4280ca55b8",
-      "company": "Intuitive Surgical",
-      "title": "AI Solutions Engineering Intern, Global Operations",
-      "locations": [
-        "Sunnyvale, California, United States"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/Intuitive/744000164668000-ai-solutions-engineering-intern-global-operations",
-      "url": "https://trueinterview.io/jobs/intuitive-surgical-ai-solutions-engineering-intern-global-35988d8660f6",
-      "postedAt": "2026-12-02T00:14:48.000Z",
-      "updatedAt": "2026-12-02T00:14:48.000Z"
-    },
-    {
-      "id": "85e6f2ab-7049-48dc-a985-23d19f1dbb34",
-      "company": "Intuitive Surgical",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "Sunnyvale, California, United States",
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/Intuitive/744000164668929-software-engineering-intern",
-      "url": "https://trueinterview.io/jobs/intuitive-surgical-software-engineering-intern-85e6f2ab7049",
-      "postedAt": "2026-12-02T00:12:51.000Z",
-      "updatedAt": "2026-12-02T00:12:51.000Z"
-    },
-    {
-      "id": "23e7b457-8e62-4841-94e1-435521612c38",
-      "company": "Intuitive Surgical",
-      "title": "Embedded Software Engineering Intern",
-      "locations": [
-        "Sunnyvale, California, United States",
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/Intuitive/744000164668489-embedded-software-engineering-intern",
-      "url": "https://trueinterview.io/jobs/intuitive-surgical-embedded-software-engineering-intern-23e7b4578e62",
-      "postedAt": "2026-12-02T00:09:04.000Z",
-      "updatedAt": "2026-12-02T00:09:04.000Z"
     },
     {
       "id": "ed190b1f-5882-4a5a-acc4-a8a43f87f8ab",
@@ -7963,33 +8121,6 @@
       "url": "https://trueinterview.io/jobs/iheartmedia-ux-design-intern-103c8f85535e",
       "postedAt": "2026-12-01T11:46:00.000Z",
       "updatedAt": "2026-12-01T11:46:00.000Z"
-    },
-    {
-      "id": "3b67790b-85a7-40e7-be43-353485c9a75f",
-      "company": "Intuitive",
-      "title": "AI/ML Engineer Intern",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486444041/",
-      "url": "https://trueinterview.io/jobs/intuitive-ai-ml-engineer-intern-3b67790b85a7",
-      "postedAt": "2026-12-01T11:30:00.000Z",
-      "updatedAt": "2026-12-01T11:30:00.000Z"
     },
     {
       "id": "c0e537bb-737b-496d-974d-0a02fae49e1a",
@@ -34358,31 +34489,6 @@
       "updatedAt": "2026-11-17T01:08:00.000Z"
     },
     {
-      "id": "cc29ec22-1907-4080-8e78-3ec127768738",
-      "company": "BHE (Berkshire Hathaway Energy)",
-      "title": "Intern - Engineering",
-      "locations": [
-        "Omaha, NE, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10006017",
-      "url": "https://trueinterview.io/jobs/bhe-berkshire-hathaway-energy-intern-engineering-cc29ec221907",
-      "postedAt": "2026-11-17T00:00:00.000Z",
-      "updatedAt": "2026-11-17T00:00:00.000Z"
-    },
-    {
       "id": "cfbe6548-183d-4958-911c-0397a55bf2fb",
       "company": "Gdh",
       "title": "Engineering Intern - Process",
@@ -37113,31 +37219,6 @@
       "updatedAt": "2026-11-15T17:29:00.000Z"
     },
     {
-      "id": "01fe54c8-7e46-4c21-a39d-6b6dee1159fd",
-      "company": "Direct Supply",
-      "title": "Software Engineer Intern",
-      "locations": [
-        "Milwaukee, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4466394769/",
-      "url": "https://trueinterview.io/jobs/direct-supply-software-engineer-intern-01fe54c87e46",
-      "postedAt": "2026-11-15T17:05:00.000Z",
-      "updatedAt": "2026-11-15T17:05:00.000Z"
-    },
-    {
       "id": "4745ebaf-bb27-444a-9df1-cddd82964c0c",
       "company": "Direct Supply",
       "title": "AI Engineer Intern",
@@ -38067,34 +38148,6 @@
       "url": "https://trueinterview.io/jobs/docusign-software-engineering-intern-self-service-directory-be7d35988fe6",
       "postedAt": "2026-11-14T22:53:00.000Z",
       "updatedAt": "2026-11-14T22:53:00.000Z"
-    },
-    {
-      "id": "3adbfc97-b622-4400-9e76-924026bd33a6",
-      "company": "ICE",
-      "title": "Summer Internship Program 2027 - Software Engineering Intern",
-      "locations": [
-        "New York, NY",
-        "Jacksonville, FL"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483172497/",
-      "url": "https://trueinterview.io/jobs/ice-summer-internship-program-2027-software-engineering-intern-3adbfc97b622",
-      "postedAt": "2026-11-14T19:58:00.000Z",
-      "updatedAt": "2026-11-14T22:47:00.000Z"
     },
     {
       "id": "00df2f1d-da01-4487-aae1-7308add9cedd",
@@ -46548,33 +46601,6 @@
       "updatedAt": "2026-11-12T10:18:00.000Z"
     },
     {
-      "id": "cb692340-47ab-4ac9-ab10-197a727c1350",
-      "company": "TikTok",
-      "title": "Research Scientist Intern (Monetization Technology - Business Integrity) - 2027 Summer",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4447983886/",
-      "url": "https://trueinterview.io/jobs/tiktok-research-scientist-intern-monetization-technology-business-cb69234047ab",
-      "postedAt": "2026-11-12T10:18:00.000Z",
-      "updatedAt": "2026-11-12T10:18:00.000Z"
-    },
-    {
       "id": "343d6de0-459b-4869-8b9f-06ccc48a1d61",
       "company": "TikTok",
       "title": "Researcher Intern (Intelligent Creation-Vision and Graphics) - 2026 Start (PhD)",
@@ -51514,6 +51540,33 @@
       "updatedAt": "2026-11-10T23:44:00.000Z"
     },
     {
+      "id": "c6be24bf-d16f-4734-aaec-fe8753fcafad",
+      "company": "General Motors",
+      "title": "2027 Summer Intern - Machine Learning Engineer, Embodied AI",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Engineer--Embodied-AI_JR-202624034",
+      "url": "https://trueinterview.io/jobs/general-motors-2027-summer-intern-machine-learning-engineer-c6be24bfd16f",
+      "postedAt": "2026-11-10T06:00:00.000Z",
+      "updatedAt": "2026-11-10T23:43:00.000Z"
+    },
+    {
       "id": "71038cdf-3628-4cf3-8482-fc8c7c027d5e",
       "company": "University of South Florida",
       "title": "IAE Software Engineering Internship – Spring 2027",
@@ -53654,33 +53707,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.kula.ai/crossbeam/66928",
       "url": "https://trueinterview.io/jobs/crossbeam-ai-operations-engineer-intern-m-f-x-f57040601fd2",
-      "postedAt": "2026-11-10T06:00:00.000Z",
-      "updatedAt": "2026-11-10T06:00:00.000Z"
-    },
-    {
-      "id": "c6be24bf-d16f-4734-aaec-fe8753fcafad",
-      "company": "General Motors (GM)",
-      "title": "2027 Summer Intern - Machine Learning Engineer, Embodied AI",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Engineer--Embodied-AI_JR-202624034",
-      "url": "https://trueinterview.io/jobs/general-motors-gm-2027-summer-intern-machine-learning-engineer-c6be24bfd16f",
       "postedAt": "2026-11-10T06:00:00.000Z",
       "updatedAt": "2026-11-10T06:00:00.000Z"
     },
@@ -65440,31 +65466,6 @@
       "updatedAt": "2026-11-05T10:15:00.000Z"
     },
     {
-      "id": "c7a40690-5f5c-47ee-bfe8-40d248d69087",
-      "company": "Tencent",
-      "title": "Tencent Cloud – AI Native Solution Architecture Intern (6 months, Indonesia)",
-      "locations": [
-        "Jakarta, Indonesia"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486582677/",
-      "url": "https://trueinterview.io/jobs/tencent-cloud-ai-native-solution-architecture-intern-6-months-c7a406905f5c",
-      "postedAt": "2026-11-05T10:11:00.000Z",
-      "updatedAt": "2026-11-05T10:11:00.000Z"
-    },
-    {
       "id": "2388232c-e4f1-4b10-98a5-bd8507d8f29b",
       "company": "TikTok",
       "title": "Product Designer Project Intern (TikTok-Design-UX) - 2026 Start (BS/MS)",
@@ -66051,32 +66052,6 @@
       "url": "https://trueinterview.io/jobs/google-mechanical-engineer-intern-phd-summer-2027-dfd53f7efe52",
       "postedAt": "2026-11-05T07:08:11.000Z",
       "updatedAt": "2026-11-05T07:08:11.000Z"
-    },
-    {
-      "id": "074e3ff7-6507-4346-815a-046899c7e74d",
-      "company": "Axiom Consultants",
-      "title": "AI Developer Intern",
-      "locations": [
-        "Rockville, MD",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.applicantpro.com/openings/axiomconsultants/jobs/4268287-499465",
-      "url": "https://trueinterview.io/jobs/axiom-consultants-ai-developer-intern-074e3ff76507",
-      "postedAt": "2026-11-05T07:00:00.000Z",
-      "updatedAt": "2026-11-05T07:00:00.000Z"
     },
     {
       "id": "877585e3-703b-49a7-8706-336ff76c01c1",
@@ -78924,31 +78899,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.lever.co/shieldai/1be0e71a-cf7f-4966-8532-09e6f40bb9dc",
       "url": "https://trueinterview.io/jobs/shield-structures-mechanical-test-co-op-january-2027-co-op-2078c9e46921",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
-      "id": "39d89372-7f3b-4200-a7d8-6bde47038eb4",
-      "company": "Siemens",
-      "title": "AI Quality Assurance Intern",
-      "locations": [
-        "Katowice, Poland"
-      ],
-      "cities": [],
-      "countries": [
-        "Poland"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.siemens.com/externaljobs/JobDetail/528011",
-      "url": "https://trueinterview.io/jobs/siemens-ai-quality-assurance-intern-39d893727f3b",
       "postedAt": "2026-11-02T06:00:00.000Z",
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
@@ -102913,10 +102863,11 @@
       "updatedAt": "2026-10-28T19:10:00.000Z"
     },
     {
-      "id": "1f440fb8-e3f9-47e0-94de-490680d607c8",
-      "company": "Intuitive",
+      "id": "87a86f24-de15-4435-9611-4f04805097d1",
+      "company": "Intuitive Surgical",
       "title": "Robotics Engineering Intern",
       "locations": [
+        "Sunnyvale, California, United States",
         "Sunnyvale, CA"
       ],
       "cities": [
@@ -102933,10 +102884,10 @@
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484730130/",
-      "url": "https://trueinterview.io/jobs/intuitive-robotics-engineering-intern-1f440fb8e3f9",
-      "postedAt": "2026-10-28T19:05:00.000Z",
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/Intuitive/744000158313717-robotics-engineering-intern",
+      "url": "https://trueinterview.io/jobs/intuitive-surgical-robotics-engineering-intern-87a86f24de15",
+      "postedAt": "2026-10-28T14:41:49.000Z",
       "updatedAt": "2026-10-28T19:05:00.000Z"
     },
     {
@@ -103572,10 +103523,11 @@
       "updatedAt": "2026-10-28T18:43:00.000Z"
     },
     {
-      "id": "4936b346-b62d-439a-ad34-dbc24c4b416a",
-      "company": "Intuitive",
+      "id": "c46a56a2-e366-4beb-8dae-9310b4788170",
+      "company": "Intuitive Surgical",
       "title": "Manufacturing Software Engineering Intern",
       "locations": [
+        "Sunnyvale, California, United States",
         "Sunnyvale, CA"
       ],
       "cities": [
@@ -103592,10 +103544,10 @@
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484719543/",
-      "url": "https://trueinterview.io/jobs/intuitive-manufacturing-software-engineering-intern-4936b346b62d",
-      "postedAt": "2026-10-28T18:41:00.000Z",
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/Intuitive/744000158313919-manufacturing-software-engineering-intern",
+      "url": "https://trueinterview.io/jobs/intuitive-surgical-manufacturing-software-engineering-intern-c46a56a2e366",
+      "postedAt": "2026-10-28T14:41:54.000Z",
       "updatedAt": "2026-10-28T18:41:00.000Z"
     },
     {
@@ -106720,60 +106672,6 @@
       "url": "https://trueinterview.io/jobs/evr-may-2027-mechanical-engineering-co-op-5b4585742e37",
       "postedAt": "2026-10-28T14:42:52.000Z",
       "updatedAt": "2026-10-28T14:42:52.000Z"
-    },
-    {
-      "id": "c46a56a2-e366-4beb-8dae-9310b4788170",
-      "company": "Intuitive Surgical",
-      "title": "Manufacturing Software Engineering Intern",
-      "locations": [
-        "Sunnyvale, California, United States"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/Intuitive/744000158313919-manufacturing-software-engineering-intern",
-      "url": "https://trueinterview.io/jobs/intuitive-surgical-manufacturing-software-engineering-intern-c46a56a2e366",
-      "postedAt": "2026-10-28T14:41:54.000Z",
-      "updatedAt": "2026-10-28T14:41:54.000Z"
-    },
-    {
-      "id": "87a86f24-de15-4435-9611-4f04805097d1",
-      "company": "Intuitive Surgical",
-      "title": "Robotics Engineering Intern",
-      "locations": [
-        "Sunnyvale, California, United States"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/Intuitive/744000158313717-robotics-engineering-intern",
-      "url": "https://trueinterview.io/jobs/intuitive-surgical-robotics-engineering-intern-87a86f24de15",
-      "postedAt": "2026-10-28T14:41:49.000Z",
-      "updatedAt": "2026-10-28T14:41:49.000Z"
     },
     {
       "id": "51ac6764-f214-48cd-9519-09f51ff1a96b",
@@ -121666,33 +121564,6 @@
       "url": "https://trueinterview.io/jobs/happyrobot-inc-product-operations-engineer-intern-34c8a538ff54",
       "postedAt": "2026-10-07T21:27:31.000Z",
       "updatedAt": "2026-10-07T21:27:31.000Z"
-    },
-    {
-      "id": "f3085200-f378-42e3-8c5f-919b254f91a1",
-      "company": "pdt-partners",
-      "title": "Summer 2027 Quantitative Research Intern - PhD/Postdoctoral",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Researcher",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/pdtpartners/jobs/8263031",
-      "url": "https://trueinterview.io/jobs/pdt-partners-summer-2027-quantitative-research-intern-phd-f3085200f378",
-      "postedAt": "2026-10-07T20:17:28.000Z",
-      "updatedAt": "2026-10-07T20:17:28.000Z"
     }
   ]
 }
