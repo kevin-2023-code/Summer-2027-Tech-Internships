@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-06T16:09:17.311Z",
-  "count": 4726,
+  "listingsChangedAt": "2026-12-06T17:07:58.137Z",
+  "count": 4715,
   "listings": [
     {
       "id": "2ff0f94a-12d2-445f-a0ae-4b9b5993ca79",
@@ -34,6 +34,33 @@
       "url": "https://trueinterview.io/jobs/bytedance-data-ai-engineer-intern-global-payment-2027-start-2ff0f94a12d2",
       "postedAt": "2026-12-06T10:13:00.000Z",
       "updatedAt": "2026-12-06T10:13:00.000Z"
+    },
+    {
+      "id": "6efff9a8-c831-4359-b642-352736974db7",
+      "company": "NVIDIA",
+      "title": "Agentic AI Engineer Intern - Summer 2027",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4497790072/",
+      "url": "https://trueinterview.io/jobs/nvidia-agentic-ai-engineer-intern-summer-2027-6efff9a8c831",
+      "postedAt": "2026-12-06T06:58:00.000Z",
+      "updatedAt": "2026-12-06T06:58:00.000Z"
     },
     {
       "id": "2a8f6a70-ae46-4114-9d06-02150a402091",
@@ -294,6 +321,33 @@
       "updatedAt": "2026-12-05T06:57:00.000Z"
     },
     {
+      "id": "7dbb064d-2a5d-4d09-95ac-74d09e37b133",
+      "company": "Lam Research",
+      "title": "2027 Summer - Computational Software Engineering Intern - PhD",
+      "locations": [
+        "Waltham, MA",
+        "US-MA-Waltham (1037)",
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://lamresearch.eightfold.ai/careers/job/1099557272232",
+      "url": "https://trueinterview.io/jobs/lam-research-2027-summer-computational-software-engineering-intern-7dbb064d2a5d",
+      "postedAt": "2026-12-05T05:41:00.000Z",
+      "updatedAt": "2026-12-05T05:41:00.000Z"
+    },
+    {
       "id": "03c8bd98-9438-4206-9b1d-75309db69444",
       "company": "Gentex Corporation",
       "title": "UI/UX Design Summer Intern 2027",
@@ -344,6 +398,32 @@
       "url": "https://trueinterview.io/jobs/tesla-internship-embedded-software-engineer-silicon-development-4dcc35db4709",
       "postedAt": "2026-12-05T04:11:00.000Z",
       "updatedAt": "2026-12-05T04:11:00.000Z"
+    },
+    {
+      "id": "6ebb31ac-b832-4c74-8a11-74055e0c129a",
+      "company": "Delta Controls",
+      "title": "Software QA Specialist - Coop",
+      "locations": [
+        "Surrey, British Columbia, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States",
+        "Canada"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://apply.clearcompany.com/deltacontrols?jobId=ce1e9574-c51d-f0cd-7995-ae4dc174dfba",
+      "url": "https://trueinterview.io/jobs/delta-controls-software-qa-specialist-coop-6ebb31acb832",
+      "postedAt": "2026-12-05T03:20:16.000Z",
+      "updatedAt": "2026-12-05T03:20:16.000Z"
     },
     {
       "id": "54374480-e3e7-421f-ba9a-305bf3460f60",
@@ -421,6 +501,33 @@
       "updatedAt": "2026-12-05T00:17:00.000Z"
     },
     {
+      "id": "7e025a9c-979e-46e8-a264-6711c489d972",
+      "company": "NCR Voyix",
+      "title": "Software Engineer Intern",
+      "locations": [
+        "Atlanta, GA"
+      ],
+      "cities": [
+        "Atlanta, GA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://ncr.wd1.myworkdayjobs.com/ext_intern/job/ATLANTA-GA-USA/Software-Engineer-Intern--_R0158553-2",
+      "url": "https://trueinterview.io/jobs/ncr-voyix-software-engineer-intern-7e025a9c979e",
+      "postedAt": "2026-12-05T00:12:00.000Z",
+      "updatedAt": "2026-12-05T00:12:00.000Z"
+    },
+    {
       "id": "2e0e261a-f538-4df8-a192-be9d1a9b818f",
       "company": "Boston Public Health Commission",
       "title": "AI Engineer Intern",
@@ -473,6 +580,33 @@
       "url": "https://trueinterview.io/jobs/lianna-s-lens-prev-lxn-photography-lianna-xiaokui-nakashima-ai-4ed455f1992a",
       "postedAt": "2026-12-05T00:08:00.000Z",
       "updatedAt": "2026-12-05T00:08:00.000Z"
+    },
+    {
+      "id": "78fe096a-5712-4e40-bef9-853f38666a32",
+      "company": "Marvell Technology",
+      "title": "Research Intern, Physical AI and Robotics Systems (PhD)",
+      "locations": [
+        "Hyderabad, Telangana, India"
+      ],
+      "cities": [
+        "Hyderabad"
+      ],
+      "countries": [
+        "India"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4472914265/",
+      "url": "https://trueinterview.io/jobs/marvell-technology-research-intern-physical-ai-and-robotics-systems-78fe096a5712",
+      "postedAt": "2026-12-05T00:00:00.000Z",
+      "updatedAt": "2026-12-05T00:00:00.000Z"
     },
     {
       "id": "35083ed9-90e2-401e-ba23-068397822018",
@@ -548,6 +682,106 @@
       "url": "https://trueinterview.io/jobs/north-carolina-s-electric-cooperatives-cybersecurity-intern-3a9cbbb23ae9",
       "postedAt": "2026-12-04T20:44:09.000Z",
       "updatedAt": "2026-12-04T20:44:09.000Z"
+    },
+    {
+      "id": "70011d10-be18-4459-9b2a-43e69ad8b411",
+      "company": "Americo",
+      "title": "Cybersecurity Intern",
+      "locations": [
+        "Kansas City, MO, US"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://apply.clearcompany.com/americo?jobId=c9689fad-a09d-fd04-54a0-214b33631c79",
+      "url": "https://trueinterview.io/jobs/americo-cybersecurity-intern-70011d10be18",
+      "postedAt": "2026-12-04T20:23:17.000Z",
+      "updatedAt": "2026-12-04T20:23:17.000Z"
+    },
+    {
+      "id": "7f52342e-3ac6-4830-9a46-e5930dfc4abb",
+      "company": "Integration Innovation, Inc.",
+      "title": "Software Engineering Internship",
+      "locations": [
+        "Huntsville, AL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4498599707/",
+      "url": "https://trueinterview.io/jobs/integration-innovation-inc-software-engineering-internship-7f52342e3ac6",
+      "postedAt": "2026-12-04T20:12:00.000Z",
+      "updatedAt": "2026-12-04T20:12:00.000Z"
+    },
+    {
+      "id": "6ae9b9bd-4161-4190-9ed6-515cb9c21846",
+      "company": "Charles Schwab",
+      "title": "2027 Model Risk Software Engineering Intern (Southlake Only)",
+      "locations": [
+        "Southlake, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496132263/",
+      "url": "https://trueinterview.io/jobs/charles-schwab-2027-model-risk-software-engineering-intern-6ae9b9bd4161",
+      "postedAt": "2026-12-04T19:26:00.000Z",
+      "updatedAt": "2026-12-04T19:26:00.000Z"
+    },
+    {
+      "id": "6b3ef237-2cc5-434b-a516-e7faeab59b12",
+      "company": "Acorn Product Development, Inc.",
+      "title": "Mechanical Engineer Co-Op - Waltham, MA",
+      "locations": [
+        "Waltham, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://apply.workable.com/j/39D7C4EC15",
+      "url": "https://trueinterview.io/jobs/acorn-product-development-inc-mechanical-engineer-co-op-waltham-ma-6b3ef2372cc5",
+      "postedAt": "2026-12-04T19:05:19.000Z",
+      "updatedAt": "2026-12-04T19:05:19.000Z"
     },
     {
       "id": "4ddad24b-c50a-4698-878b-406996ff2267",
@@ -687,34 +921,6 @@
       "updatedAt": "2026-12-04T12:10:00.000Z"
     },
     {
-      "id": "2a88f367-98cd-4299-81de-8d44ffa0526e",
-      "company": "Meta",
-      "title": "AI Research Scientist Intern, Neural Interfaces(PhD)",
-      "locations": [
-        "Burlingame, CA",
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4479489360/",
-      "url": "https://trueinterview.io/jobs/meta-ai-research-scientist-intern-neural-interfaces-phd-2a88f36798cd",
-      "postedAt": "2026-12-03T15:00:00.000Z",
-      "updatedAt": "2026-12-04T11:55:00.000Z"
-    },
-    {
       "id": "2da517b7-aa49-4e11-8142-71e21eaeac80",
       "company": "American Industrial Transport - AITX",
       "title": "IT - Software Development & QA Internship",
@@ -728,7 +934,7 @@
       "remote": "onsite",
       "category": "Software",
       "family": "Software",
-      "role": "QA Engineer",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -779,7 +985,7 @@
       ],
       "remote": "onsite",
       "category": "Data & AI",
-      "family": "Data & AI",
+      "family": "Software",
       "role": "AI Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -817,6 +1023,33 @@
       "updatedAt": "2026-12-04T07:32:00.000Z"
     },
     {
+      "id": "6fba4e3b-1663-429f-8058-7b14df9eac1f",
+      "company": "Bloom Energy",
+      "title": "Controls Engineering Intern",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://bloomenergy.wd1.myworkdayjobs.com/en-US/BloomEnergyCareers/job/San-Jose-California/Controls-Engineering-Intern_JR-25650",
+      "url": "https://trueinterview.io/jobs/bloom-energy-controls-engineering-intern-6fba4e3b1663",
+      "postedAt": "2026-12-04T06:00:00.000Z",
+      "updatedAt": "2026-12-04T06:00:00.000Z"
+    },
+    {
       "id": "301f8c17-ec2f-4d52-bedc-552185c80b97",
       "company": "Parsons",
       "title": "Computer Engineering - Intern (Spring 2027)",
@@ -827,10 +1060,10 @@
       "cities": [],
       "countries": [],
       "remote": "remote",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -1212,6 +1445,31 @@
       "updatedAt": "2026-12-03T23:00:00.000Z"
     },
     {
+      "id": "740510b6-f8d9-4225-91ad-8c08df3248e3",
+      "company": "Zebra Technologies",
+      "title": "2027 Summer Internship (US) – WLAN Engineer, Mobile Computing",
+      "locations": [
+        "Holtsville, NY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4495728717/",
+      "url": "https://trueinterview.io/jobs/zebra-technologies-2027-summer-internship-us-wlan-engineer-mobile-740510b6f8d9",
+      "postedAt": "2026-12-03T23:00:00.000Z",
+      "updatedAt": "2026-12-03T23:00:00.000Z"
+    },
+    {
       "id": "016a7dcf-b03e-49db-9af8-c0f280451b40",
       "company": "Arkansas Blue Cross and Blue Shield",
       "title": "Data Engineer Intern",
@@ -1362,6 +1620,33 @@
       "url": "https://trueinterview.io/jobs/layer5-software-engineer-internship-1e1efa3f8028",
       "postedAt": "2026-12-03T19:45:00.000Z",
       "updatedAt": "2026-12-03T19:45:00.000Z"
+    },
+    {
+      "id": "6fd4bcf0-79a6-45f6-aa4b-5b0580ab60d9",
+      "company": "Analog Devices",
+      "title": "Layout Designer Intern",
+      "locations": [
+        "Valencia, Valencian Community, Spain"
+      ],
+      "cities": [
+        "Valencia"
+      ],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4479429675/",
+      "url": "https://trueinterview.io/jobs/analog-devices-layout-designer-intern-6fd4bcf079a6",
+      "postedAt": "2026-12-03T19:29:00.000Z",
+      "updatedAt": "2026-12-03T19:29:00.000Z"
     },
     {
       "id": "35f58084-80d1-476c-aa7e-13e5e2f4a551",
@@ -1593,6 +1878,32 @@
       "updatedAt": "2026-12-03T16:11:00.000Z"
     },
     {
+      "id": "70646439-5928-4733-8364-be2ada5338b0",
+      "company": "Saputo Inc.",
+      "title": "Intern, Trade Promotion Management Business and Data Analyst",
+      "locations": [
+        "Georgetown, Ontario, Canada",
+        "Mississauga, Ontario, Canada"
+      ],
+      "cities": [],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4490051403/",
+      "url": "https://trueinterview.io/jobs/saputo-inc-intern-trade-promotion-management-business-and-data-706464395928",
+      "postedAt": "2026-12-03T15:01:00.000Z",
+      "updatedAt": "2026-12-03T16:01:00.000Z"
+    },
+    {
       "id": "1c4cf73f-aa6b-4edf-85cf-40913d40f68b",
       "company": "Sports Excitement",
       "title": "Non Paid Mobile Developer internship US residents",
@@ -1641,6 +1952,31 @@
       "url": "https://trueinterview.io/jobs/doctolib-product-marketing-and-ux-ui-intern-x-f-m-milan-2ad6a4da9076",
       "postedAt": "2026-12-03T15:21:24.000Z",
       "updatedAt": "2026-12-03T15:21:24.000Z"
+    },
+    {
+      "id": "7a3491c5-04a2-479e-8ffb-da732ae0e3e7",
+      "company": "Los Alamos National Laboratory",
+      "title": "Earth System Modeling and Data Analyst Intern",
+      "locations": [
+        "Los Alamos, NM"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4498162130/",
+      "url": "https://trueinterview.io/jobs/los-alamos-national-laboratory-earth-system-modeling-and-data-7a3491c504a2",
+      "postedAt": "2026-12-03T12:49:00.000Z",
+      "updatedAt": "2026-12-03T12:49:00.000Z"
     },
     {
       "id": "01a2c72e-d015-43b9-b94d-7e616b593df1",
@@ -2159,6 +2495,31 @@
       "url": "https://trueinterview.io/jobs/rwe-ai-engineer-intern-summer-2027-b6463d07b55b",
       "postedAt": "2026-12-03T00:04:00.000Z",
       "updatedAt": "2026-12-03T00:04:00.000Z"
+    },
+    {
+      "id": "7869b356-aeeb-400a-b6f1-523d367cedcd",
+      "company": "Nokia",
+      "title": "Customer Engineering Intern",
+      "locations": [
+        "Brazil"
+      ],
+      "cities": [],
+      "countries": [
+        "Brazil"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/41338",
+      "url": "https://trueinterview.io/jobs/nokia-customer-engineering-intern-7869b356aeeb",
+      "postedAt": "2026-12-03T00:00:00.000Z",
+      "updatedAt": "2026-12-03T00:00:00.000Z"
     },
     {
       "id": "c3fce1df-5525-4fa7-b665-d8e8fa608049",
@@ -27927,31 +28288,6 @@
       "updatedAt": "2026-11-19T00:00:00.000Z"
     },
     {
-      "id": "7921e5a9-dba4-4c1c-b799-202d6efaa7cc",
-      "company": "Texas Instruments",
-      "title": "Systems Engineering Intern (GaN)",
-      "locations": [
-        "Dallas, TX, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020388",
-      "url": "https://trueinterview.io/jobs/texas-instruments-systems-engineering-intern-gan-7921e5a9dba4",
-      "postedAt": "2026-11-19T00:00:00.000Z",
-      "updatedAt": "2026-11-19T00:00:00.000Z"
-    },
-    {
       "id": "1c0a64c8-608c-4a13-977e-ebf9dd4ad8e8",
       "company": "Texas Instruments",
       "title": "Systems Engineering Intern (Robotics and AI) at Kilby Labs",
@@ -32168,33 +32504,6 @@
       "updatedAt": "2026-11-17T15:08:00.000Z"
     },
     {
-      "id": "79823bf2-f398-4b95-acd6-c13905350675",
-      "company": "TikTok",
-      "title": "AI Reinforcement Training Intern (TikTok Platform Responsibility) - 2027 Start",
-      "locations": [
-        "Dublin, County Dublin, Ireland"
-      ],
-      "cities": [
-        "Dublin"
-      ],
-      "countries": [
-        "Ireland"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482953199/",
-      "url": "https://trueinterview.io/jobs/tiktok-ai-reinforcement-training-intern-tiktok-platform-79823bf2f398",
-      "postedAt": "2026-11-17T15:05:00.000Z",
-      "updatedAt": "2026-11-17T15:05:00.000Z"
-    },
-    {
       "id": "7a252e10-6651-42fa-b5f5-abec8d6b05ba",
       "company": "Vetaion",
       "title": "Product Engineering Intern",
@@ -36310,31 +36619,6 @@
       "updatedAt": "2026-11-15T13:39:00.000Z"
     },
     {
-      "id": "56a61c43-de68-473f-8f34-a3a57367993a",
-      "company": "Stanley Black & Decker, Inc.",
-      "title": "UX/UI Design Intern - Summer 2027",
-      "locations": [
-        "Valley City, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483324990/",
-      "url": "https://trueinterview.io/jobs/stanley-black-and-decker-inc-ux-ui-design-intern-summer-2027-56a61c43de68",
-      "postedAt": "2026-11-15T13:21:00.000Z",
-      "updatedAt": "2026-11-15T13:21:00.000Z"
-    },
-    {
       "id": "80b5c9ef-87c5-4dd5-860a-9cd57e1a2dc4",
       "company": "Fanatics Collectibles",
       "title": "Summer 2027 Internship - Manufacturing Engineering & Capital Projects Intern",
@@ -36438,33 +36722,6 @@
       "url": "https://trueinterview.io/jobs/milliman-ai-product-engineer-intern-spring-2027-full-time-cmh-30876d1ed387",
       "postedAt": "2026-11-14T12:43:21.000Z",
       "updatedAt": "2026-11-15T12:38:00.000Z"
-    },
-    {
-      "id": "6df7b793-6809-4919-a245-488ed45160ed",
-      "company": "TikTok",
-      "title": "Site Reliability Engineer Intern (Global SRE) - 2027 Summer",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Site Reliability Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4455468449/",
-      "url": "https://trueinterview.io/jobs/tiktok-site-reliability-engineer-intern-global-sre-2027-summer-6df7b7936809",
-      "postedAt": "2026-11-15T12:00:00.000Z",
-      "updatedAt": "2026-11-15T12:00:00.000Z"
     },
     {
       "id": "72ce9e67-8fe4-4eeb-a767-b36d0bc14529",
@@ -45250,33 +45507,6 @@
       "updatedAt": "2026-11-12T11:18:00.000Z"
     },
     {
-      "id": "74725b3b-1ac8-4b26-9220-9a0567ea4c58",
-      "company": "TikTok",
-      "title": "AI Product Design Intern (TikTok-Design)-2027 Start",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4447692215/",
-      "url": "https://trueinterview.io/jobs/tiktok-ai-product-design-intern-tiktok-design-2027-start-74725b3b1ac8",
-      "postedAt": "2026-11-12T11:18:00.000Z",
-      "updatedAt": "2026-11-12T11:18:00.000Z"
-    },
-    {
       "id": "3ce9d011-b207-4ed8-bb64-e38bd788130b",
       "company": "TikTok",
       "title": "Machine Learning Engineer Project Intern (MultiModal ML Direction) - 2026 Start (BS/MS)",
@@ -46725,33 +46955,6 @@
       "source": "indeed",
       "applyUrl": "https://originbank.wd1.myworkdayjobs.com/en-US/Careers/job/Ruston-LA/Salesforce-Systems-Development-Intern_R-2562",
       "url": "https://trueinterview.io/jobs/origin-bank-salesforce-systems-development-intern-8760cce53314",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "73493686-d982-4f46-8667-883a245e7fa4",
-      "company": "PTC",
-      "title": "Onshape Site Reliability Engineering Intern (Summer 2027)",
-      "locations": [
-        "Boston, MA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ptc.wd1.myworkdayjobs.com/en-US/PTC/job/Boston-MA-USA/Onshape-Site-Reliability-Engineering-Intern--Summer-2027-_JR112926",
-      "url": "https://trueinterview.io/jobs/ptc-onshape-site-reliability-engineering-intern-summer-2027-73493686d982",
       "postedAt": "2026-11-12T06:00:00.000Z",
       "updatedAt": "2026-11-12T06:00:00.000Z"
     },
@@ -49156,10 +49359,11 @@
       "updatedAt": "2026-11-11T12:52:00.000Z"
     },
     {
-      "id": "b46ebcac-2cbc-49ef-8031-67a146e6a328",
+      "id": "1737ce30-4c2a-45bf-8f67-99af28a99b60",
       "company": "Daimler Truck North America",
       "title": "Cybersecurity Intern: Governance, Risk, and Compliance (GRC) Analyst",
       "locations": [
+        "Detroit, MI US",
         "Detroit, MI"
       ],
       "cities": [],
@@ -49168,16 +49372,16 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "IT & Support",
       "role": "Security Engineer",
-      "seniority": "intern",
+      "seniority": "new-grad",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488203890/",
-      "url": "https://trueinterview.io/jobs/daimler-truck-north-america-cybersecurity-intern-governance-risk-b46ebcac2cbc",
-      "postedAt": "2026-11-11T12:32:00.000Z",
+      "source": "career-sites",
+      "applyUrl": "https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Detroit-MI-US/Cybersecurity-Intern--Governance--Risk--and-Compliance--GRC--Analyst_DT-20656",
+      "url": "https://trueinterview.io/jobs/daimler-truck-north-america-cybersecurity-intern-governance-risk-1737ce304c2a",
+      "postedAt": "2026-11-11T00:00:00.000Z",
       "updatedAt": "2026-11-11T12:32:00.000Z"
     },
     {
@@ -49654,33 +49858,6 @@
       "updatedAt": "2026-11-11T11:14:00.000Z"
     },
     {
-      "id": "6eaf2b20-0cb1-4606-91bb-679b52daafc8",
-      "company": "TikTok",
-      "title": "LLM/Multimodal AI Engineer Intern (TikTok Search) - 2027 Start",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4447681464/",
-      "url": "https://trueinterview.io/jobs/tiktok-llm-multimodal-ai-engineer-intern-tiktok-search-2027-start-6eaf2b200cb1",
-      "postedAt": "2026-11-11T11:14:00.000Z",
-      "updatedAt": "2026-11-11T11:14:00.000Z"
-    },
-    {
       "id": "a6c4648f-1ddd-4e45-9784-a72aa4eaa150",
       "company": "TikTok",
       "title": "Logistics Risk Data Analyst Project Intern (TikTok Shop) - 2026 Start",
@@ -49761,33 +49938,6 @@
       "url": "https://trueinterview.io/jobs/tiktok-research-engineer-intern-ai-infrastructure-large-model-b2e6d16c6268",
       "postedAt": "2026-11-11T11:14:00.000Z",
       "updatedAt": "2026-11-11T11:14:00.000Z"
-    },
-    {
-      "id": "73852cae-d752-4581-8669-9d5947fbd728",
-      "company": "TikTok",
-      "title": "Applied Scientist Intern - Business Integrity - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4404425338/",
-      "url": "https://trueinterview.io/jobs/tiktok-applied-scientist-intern-business-integrity-global-frontier-73852caed752",
-      "postedAt": "2026-11-11T11:13:00.000Z",
-      "updatedAt": "2026-11-11T11:13:00.000Z"
     },
     {
       "id": "e4049b0e-5049-4d8c-9b1d-59f737df9976",
@@ -50870,31 +51020,6 @@
       "url": "https://trueinterview.io/jobs/skydio-hardware-in-loop-hil-software-engineer-intern-winter-2027-1c90629d2e37",
       "postedAt": "2026-11-10T18:03:40.000Z",
       "updatedAt": "2026-11-11T00:02:00.000Z"
-    },
-    {
-      "id": "1737ce30-4c2a-45bf-8f67-99af28a99b60",
-      "company": "Daimler Truck",
-      "title": "Cybersecurity Intern: Governance, Risk, and Compliance (GRC) Analyst",
-      "locations": [
-        "Detroit, MI US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Detroit-MI-US/Cybersecurity-Intern--Governance--Risk--and-Compliance--GRC--Analyst_DT-20656",
-      "url": "https://trueinterview.io/jobs/daimler-truck-cybersecurity-intern-governance-risk-and-compliance-1737ce304c2a",
-      "postedAt": "2026-11-11T00:00:00.000Z",
-      "updatedAt": "2026-11-11T00:00:00.000Z"
     },
     {
       "id": "f32f8cf4-4fdc-4c18-a96b-f6fa60623e02",
@@ -59203,6 +59328,32 @@
       "updatedAt": "2026-11-06T20:25:25.000Z"
     },
     {
+      "id": "6b7fa8a3-937c-4bfd-989e-46e878ab96d0",
+      "company": "Bosch",
+      "title": "Motorsport Software and Data Analytics Graduate Intern",
+      "locations": [
+        "Farmington Hills, Michigan, United States",
+        "Farmington Hills, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000160208440-motorsport-software-and-data-analytics-graduate-intern-",
+      "url": "https://trueinterview.io/jobs/bosch-motorsport-software-and-data-analytics-graduate-intern-6b7fa8a3937c",
+      "postedAt": "2026-11-06T13:56:59.000Z",
+      "updatedAt": "2026-11-06T20:18:00.000Z"
+    },
+    {
       "id": "9598752c-ecdb-40d3-b8db-b9041c696f00",
       "company": "Tinder",
       "title": "Data Scientist Intern",
@@ -60562,31 +60713,6 @@
       "url": "https://trueinterview.io/jobs/hubbell-incorporated-2027-summer-intern-product-marketing-ux-design-147081d91d37",
       "postedAt": "2026-11-06T14:16:00.000Z",
       "updatedAt": "2026-11-06T14:16:00.000Z"
-    },
-    {
-      "id": "6b7fa8a3-937c-4bfd-989e-46e878ab96d0",
-      "company": "Bosch",
-      "title": "Motorsport Software and Data Analytics Graduate Intern",
-      "locations": [
-        "Farmington Hills, Michigan, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000160208440-motorsport-software-and-data-analytics-graduate-intern-",
-      "url": "https://trueinterview.io/jobs/bosch-motorsport-software-and-data-analytics-graduate-intern-6b7fa8a3937c",
-      "postedAt": "2026-11-06T13:56:59.000Z",
-      "updatedAt": "2026-11-06T13:56:59.000Z"
     },
     {
       "id": "e0461b75-7f42-492b-b389-6b4f34f3d2de",
@@ -65374,33 +65500,6 @@
       "url": "https://trueinterview.io/jobs/ascend-learning-intern-software-engineering-c42fb8b2c0e1",
       "postedAt": "2026-11-05T09:06:00.000Z",
       "updatedAt": "2026-11-05T09:06:00.000Z"
-    },
-    {
-      "id": "78fdef22-7d9b-49e2-a279-5858889777e4",
-      "company": "Old Republic Commercial Risk",
-      "title": "IT Intern – DevSecOps",
-      "locations": [
-        "Bala-Cynwyd, PA",
-        "Blue Bell, PA",
-        "Norristown, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4442799593/",
-      "url": "https://trueinterview.io/jobs/old-republic-commercial-risk-it-intern-devsecops-78fdef227d9b",
-      "postedAt": "2026-11-05T09:05:00.000Z",
-      "updatedAt": "2026-11-05T09:05:00.000Z"
     },
     {
       "id": "cafba895-120e-43fc-9813-00fdf2382a1f",
@@ -75347,33 +75446,6 @@
       "updatedAt": "2026-11-03T01:21:05.000Z"
     },
     {
-      "id": "36306fdc-c785-417e-912f-bb8da884900e",
-      "company": "Costco Wholesale",
-      "title": "CDS Intern - InfoSec AI/ML",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486465866/",
-      "url": "https://trueinterview.io/jobs/costco-wholesale-cds-intern-infosec-ai-ml-36306fdcc785",
-      "postedAt": "2026-11-03T00:55:14.000Z",
-      "updatedAt": "2026-11-03T00:55:14.000Z"
-    },
-    {
       "id": "65f94030-d1aa-48e0-91b2-7434c18df9b2",
       "company": "MITRE",
       "title": "AI Engineering Intern",
@@ -75451,33 +75523,6 @@
       "updatedAt": "2026-11-03T00:42:00.000Z"
     },
     {
-      "id": "292f4a60-3293-4bee-9379-05de0723cb58",
-      "company": "Costco IT",
-      "title": "CDS Intern - InfoSec AI/ML",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486471359/",
-      "url": "https://trueinterview.io/jobs/costco-it-cds-intern-infosec-ai-ml-292f4a603293",
-      "postedAt": "2026-11-03T00:32:00.000Z",
-      "updatedAt": "2026-11-03T00:32:00.000Z"
-    },
-    {
       "id": "271986b9-5ab8-49cb-9ada-598ad8fea3c5",
       "company": "Werner",
       "title": "AI Intern (Summer 2027)",
@@ -75526,33 +75571,6 @@
       "url": "https://trueinterview.io/jobs/american-express-campus-undergraduate-summer-internship-program-b5d9ff921f0d",
       "postedAt": "2026-11-03T00:19:00.000Z",
       "updatedAt": "2026-11-03T00:19:00.000Z"
-    },
-    {
-      "id": "d576ac4e-6ada-495a-b1d8-697e06f54d17",
-      "company": "Costco Wholesale",
-      "title": "CDS Intern - Software Engineer - International Depot",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=10993",
-      "url": "https://trueinterview.io/jobs/costco-wholesale-cds-intern-software-engineer-international-depot-d576ac4e6ada",
-      "postedAt": "2026-11-03T00:18:00.000Z",
-      "updatedAt": "2026-11-03T00:18:00.000Z"
     },
     {
       "id": "42f43239-de0a-40a3-8820-9c4365e8e2a1",
@@ -75990,33 +76008,6 @@
       "updatedAt": "2026-11-02T23:54:00.000Z"
     },
     {
-      "id": "3a369222-e5ed-4388-af90-286bccf998b0",
-      "company": "Costco IT",
-      "title": "CDS Intern - Software Engineer - IT Retail Media",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486466670/",
-      "url": "https://trueinterview.io/jobs/costco-it-cds-intern-software-engineer-it-retail-media-3a369222e5ed",
-      "postedAt": "2026-11-02T23:48:00.000Z",
-      "updatedAt": "2026-11-02T23:48:00.000Z"
-    },
-    {
       "id": "e2183dcd-5bbb-495c-a42a-0a0f37737595",
       "company": "Keysight Technologies",
       "title": "DevSecOps, Intern",
@@ -76040,60 +76031,6 @@
       "url": "https://trueinterview.io/jobs/keysight-technologies-devsecops-intern-e2183dcd5bbb",
       "postedAt": "2026-11-02T23:48:00.000Z",
       "updatedAt": "2026-11-02T23:48:00.000Z"
-    },
-    {
-      "id": "ed2c0253-d194-410d-b971-d1c273a1d546",
-      "company": "Costco Wholesale",
-      "title": "CDS Intern - Central Engineering UX/UI Designer",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486469572/",
-      "url": "https://trueinterview.io/jobs/costco-wholesale-cds-intern-central-engineering-ux-ui-designer-ed2c0253d194",
-      "postedAt": "2026-11-02T23:47:00.000Z",
-      "updatedAt": "2026-11-02T23:47:00.000Z"
-    },
-    {
-      "id": "cc60b00a-cba9-43aa-824a-d6b362f512ab",
-      "company": "Costco Wholesale",
-      "title": "CDS Intern - IT Product Owner - Costco Travel",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Software",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486479156/",
-      "url": "https://trueinterview.io/jobs/costco-wholesale-cds-intern-it-product-owner-costco-travel-cc60b00acba9",
-      "postedAt": "2026-11-02T23:47:00.000Z",
-      "updatedAt": "2026-11-02T23:47:00.000Z"
     },
     {
       "id": "fb9e72fd-a2b1-4b2c-9dcb-f80c79b2cb07",
@@ -76228,33 +76165,6 @@
       "updatedAt": "2026-11-02T23:34:00.000Z"
     },
     {
-      "id": "5b217327-7793-4a97-9050-76fcad0e1a73",
-      "company": "Costco IT",
-      "title": "CDS Intern - IT Product Owner - Costco Travel",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Software",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486476177/",
-      "url": "https://trueinterview.io/jobs/costco-it-cds-intern-it-product-owner-costco-travel-5b2173277793",
-      "postedAt": "2026-11-02T23:33:00.000Z",
-      "updatedAt": "2026-11-02T23:33:00.000Z"
-    },
-    {
       "id": "4202c7cd-1849-4e21-9055-cbada40860f9",
       "company": "The Aerospace Corporation",
       "title": "2027 Software Engineering Grad Intern",
@@ -76279,87 +76189,6 @@
       "url": "https://trueinterview.io/jobs/the-aerospace-corporation-2027-software-engineering-grad-intern-4202c7cd1849",
       "postedAt": "2026-11-02T00:00:00.000Z",
       "updatedAt": "2026-11-02T23:33:00.000Z"
-    },
-    {
-      "id": "380a6139-2f3b-42cd-a55f-feee43da6869",
-      "company": "Costco IT",
-      "title": "CDS Intern - Central Engineering UX/UI Designer",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486462761/",
-      "url": "https://trueinterview.io/jobs/costco-it-cds-intern-central-engineering-ux-ui-designer-380a61392f3b",
-      "postedAt": "2026-11-02T23:31:00.000Z",
-      "updatedAt": "2026-11-02T23:31:00.000Z"
-    },
-    {
-      "id": "68531b95-0729-4552-9a9e-858ea86d9a43",
-      "company": "Costco IT",
-      "title": "CDS Intern - PowerApps Developer - ECM Digital Workflow",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486466668/",
-      "url": "https://trueinterview.io/jobs/costco-it-cds-intern-powerapps-developer-ecm-digital-workflow-68531b950729",
-      "postedAt": "2026-11-02T23:30:00.000Z",
-      "updatedAt": "2026-11-02T23:30:00.000Z"
-    },
-    {
-      "id": "5759b262-21de-4999-a703-09c5c8901617",
-      "company": "Costco IT",
-      "title": "CDS Intern - Software Engineer - Costco Travel",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486457973/",
-      "url": "https://trueinterview.io/jobs/costco-it-cds-intern-software-engineer-costco-travel-5759b26221de",
-      "postedAt": "2026-11-02T23:30:00.000Z",
-      "updatedAt": "2026-11-02T23:30:00.000Z"
     },
     {
       "id": "4977afa4-51ca-4928-84d1-5d8379f60b9c",
@@ -78452,6 +78281,33 @@
       "source": "indeed",
       "applyUrl": "https://www.paycomonline.net/v4/ats/web.php/portal/4772B050B5C6CDB7F069E4A9A5904C26/jobs/356990",
       "url": "https://trueinterview.io/jobs/colortech-inc-quality-engineering-coop-3446439496cc",
+      "postedAt": "2026-11-02T06:00:00.000Z",
+      "updatedAt": "2026-11-02T06:00:00.000Z"
+    },
+    {
+      "id": "e83fb108-cfc5-4116-ba07-6bd189c6ed84",
+      "company": "Costco Wholesale",
+      "title": "CDS Intern - Innovation",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "cities": [
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://phf.tbe.taleo.net/phf02/ats/careers/v2/viewRequisition?org=COSTCO&cws=41&rid=10998",
+      "url": "https://trueinterview.io/jobs/costco-wholesale-cds-intern-innovation-e83fb108cfc5",
       "postedAt": "2026-11-02T06:00:00.000Z",
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
@@ -84703,33 +84559,6 @@
       "updatedAt": "2026-10-30T18:22:49.000Z"
     },
     {
-      "id": "7345330a-22a4-4c97-bc09-0d817df969af",
-      "company": "Electronic Arts (EA)",
-      "title": "Quality Designer Co-op (Summer 2027)",
-      "locations": [
-        "Vancouver, British Columbia, Canada"
-      ],
-      "cities": [
-        "Vancouver, BC"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483463947/",
-      "url": "https://trueinterview.io/jobs/electronic-arts-ea-quality-designer-co-op-summer-2027-7345330a22a4",
-      "postedAt": "2026-10-30T17:55:00.000Z",
-      "updatedAt": "2026-10-30T17:55:00.000Z"
-    },
-    {
       "id": "f0d72156-7d73-4cab-9197-e3dd4cc80418",
       "company": "Samsung Semiconductor",
       "title": "Intern, SRAM Design Engineer",
@@ -84880,34 +84709,6 @@
       "url": "https://trueinterview.io/jobs/inetum-telecommunications-and-cybersecurity-operations-internship-7c61508c724b",
       "postedAt": "2026-10-30T16:36:23.000Z",
       "updatedAt": "2026-10-30T16:36:23.000Z"
-    },
-    {
-      "id": "6a57a759-0c1a-4f90-a6c5-866bd6b0a0a7",
-      "company": "Electronic Arts",
-      "title": "Quality Designer Co-op (Summer 2027)",
-      "locations": [
-        "Vancouver, British Columbia, Canada",
-        "Vancouver, Canada"
-      ],
-      "cities": [
-        "Vancouver, BC"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.ea.com/en_US/careers/JobDetail/Quality-Designer-Co-op/216286",
-      "url": "https://trueinterview.io/jobs/electronic-arts-quality-designer-co-op-summer-2027-6a57a7590c1a",
-      "postedAt": "2026-10-30T16:19:43.000Z",
-      "updatedAt": "2026-10-30T16:19:43.000Z"
     },
     {
       "id": "0a550c95-ee5a-498a-a803-54858939cfd0",
@@ -104869,31 +104670,6 @@
       "updatedAt": "2026-10-28T17:39:00.000Z"
     },
     {
-      "id": "1d0e3a88-88b0-4d45-9abe-53788acc322c",
-      "company": "Federal Home Loan Bank of Indianapolis (FHLBI)",
-      "title": "Automation Quality Engineer Intern",
-      "locations": [
-        "Indianapolis, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482540466/",
-      "url": "https://trueinterview.io/jobs/federal-home-loan-bank-of-indianapolis-fhlbi-automation-quality-1d0e3a8888b0",
-      "postedAt": "2026-10-28T17:38:00.000Z",
-      "updatedAt": "2026-10-28T17:38:00.000Z"
-    },
-    {
       "id": "cbdfccc5-ffe5-44cf-9a85-6441eec23015",
       "company": "Graphic Packaging International",
       "title": "Engineering Intern I",
@@ -110198,31 +109974,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.corning.com/us/en/job/78521",
       "url": "https://trueinterview.io/jobs/corning-packaging-engineer-6-month-co-op-553ba846731c",
-      "postedAt": "2026-10-28T05:00:00.000Z",
-      "updatedAt": "2026-10-28T05:00:00.000Z"
-    },
-    {
-      "id": "7bb5e923-643e-410a-9db4-416fa24685b3",
-      "company": "FEDERAL HOME LOAN BANK OF INDIANAPOLIS",
-      "title": "Automation Quality Engineer Intern",
-      "locations": [
-        "Indianapolis, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://fhlbi.wd1.myworkdayjobs.com/en-US/FHLBI_Careers/job/Indianapolis/Automation-Quality-Engineer-Intern_R633",
-      "url": "https://trueinterview.io/jobs/federal-home-loan-bank-of-indianapolis-automation-quality-engineer-7bb5e923643e",
       "postedAt": "2026-10-28T05:00:00.000Z",
       "updatedAt": "2026-10-28T05:00:00.000Z"
     },
@@ -122241,59 +121992,6 @@
       "url": "https://trueinterview.io/jobs/meta-product-security-engineer-intern-summer-2027-081feb0a245b",
       "postedAt": "2026-10-07T17:54:39.000Z",
       "updatedAt": "2026-10-07T17:54:39.000Z"
-    },
-    {
-      "id": "643505b9-152d-447c-bd9f-23528b4fe9ef",
-      "company": "Loenbro",
-      "title": "Project Engineer Intern",
-      "locations": [
-        "Centennial, CO",
-        "Fort Collins, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/loenbro/jobs/4433425009",
-      "url": "https://trueinterview.io/jobs/loenbro-project-engineer-intern-643505b9152d",
-      "postedAt": "2026-10-07T17:00:35.000Z",
-      "updatedAt": "2026-10-07T17:00:35.000Z"
-    },
-    {
-      "id": "255d546c-bcbf-4d3a-b18e-ce56cc9c24f3",
-      "company": "Loenbro",
-      "title": "Project Engineer Intern - Travel",
-      "locations": [
-        "Atlanta, Georgia, United States"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/loenbro/jobs/4437021009",
-      "url": "https://trueinterview.io/jobs/loenbro-project-engineer-intern-travel-255d546cbcbf",
-      "postedAt": "2026-10-07T16:57:51.000Z",
-      "updatedAt": "2026-10-07T16:57:51.000Z"
     }
   ]
 }
