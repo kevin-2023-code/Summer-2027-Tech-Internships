@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-06T22:08:20.542Z",
-  "count": 4689,
+  "listingsChangedAt": "2026-12-06T23:08:15.912Z",
+  "count": 4686,
   "listings": [
     {
       "id": "b9674a00-8306-4edd-9c1c-e4db7bb710bc",
@@ -640,6 +640,33 @@
       "updatedAt": "2026-12-05T02:33:06.000Z"
     },
     {
+      "id": "ead50856-8f04-4d2b-9fa0-28d8b2751403",
+      "company": "Tesla",
+      "title": "Internship, Software Engineer, Robotaxi (Summer 2027)",
+      "locations": [
+        "Austin, TX"
+      ],
+      "cities": [
+        "Austin, TX"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.tesla.com/careers/search/job/291830",
+      "url": "https://trueinterview.io/jobs/tesla-internship-software-engineer-robotaxi-summer-2027-ead508568f04",
+      "postedAt": "2026-12-04T06:00:00.000Z",
+      "updatedAt": "2026-12-05T01:42:00.000Z"
+    },
+    {
       "id": "54374480-e3e7-421f-ba9a-305bf3460f60",
       "company": "Mitsubishi Electric US",
       "title": "Engineering Intern",
@@ -714,6 +741,32 @@
       "url": "https://trueinterview.io/jobs/tactile-medical-salesforce-software-engineer-intern-ccd1bf3c3dc9",
       "postedAt": "2026-12-04T22:30:43.000Z",
       "updatedAt": "2026-12-05T00:21:16.000Z"
+    },
+    {
+      "id": "e8665a88-5fbc-4f01-a8bb-97aa8f43e51b",
+      "company": "Tactile Medical",
+      "title": "Digital Firmware Engineer Intern",
+      "locations": [
+        "Minneapolis, Minnesota",
+        "Minneapolis, MN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://job-boards.greenhouse.io/tactilemedical/jobs/4533268009",
+      "url": "https://trueinterview.io/jobs/tactile-medical-digital-firmware-engineer-intern-e8665a885fbc",
+      "postedAt": "2026-12-04T22:18:39.000Z",
+      "updatedAt": "2026-12-05T00:20:00.000Z"
     },
     {
       "id": "589da3e0-8051-42ec-bfe3-54f707ab9ac2",
@@ -793,6 +846,58 @@
       "url": "https://trueinterview.io/jobs/ncr-voyix-software-engineer-intern-7e025a9c979e",
       "postedAt": "2026-12-05T00:12:00.000Z",
       "updatedAt": "2026-12-05T00:12:00.000Z"
+    },
+    {
+      "id": "ec8573ef-f200-4d75-9f26-84e9531af824",
+      "company": "US Foods",
+      "title": "Intern – Application Developer (Hybrid: Onsite & Remote)",
+      "locations": [
+        "Rosemont, IL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://usfoods.wd1.myworkdayjobs.com/usfoodscareersExternal/job/Rosemont-IL/Intern---Application-Developer--Hybrid--Onsite---Remote-_R284447",
+      "url": "https://trueinterview.io/jobs/us-foods-intern-application-developer-hybrid-onsite-and-remote-ec8573eff200",
+      "postedAt": "2026-12-05T00:12:00.000Z",
+      "updatedAt": "2026-12-05T00:12:00.000Z"
+    },
+    {
+      "id": "f06d8699-caee-4e15-9f65-311bb00d8180",
+      "company": "Bloom Energy",
+      "title": "MLOps Software Engineering Intern (MS/PhD)",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://bloomenergy.wd1.myworkdayjobs.com/en-US/BloomEnergyCareers/job/San-Jose-California/MLOps-Software-Engineering-Intern--MS-PhD-_JR-25612",
+      "url": "https://trueinterview.io/jobs/bloom-energy-mlops-software-engineering-intern-ms-phd-f06d8699caee",
+      "postedAt": "2026-12-05T00:09:00.000Z",
+      "updatedAt": "2026-12-05T00:09:00.000Z"
     },
     {
       "id": "2e0e261a-f538-4df8-a192-be9d1a9b818f",
@@ -1032,6 +1137,33 @@
       "url": "https://trueinterview.io/jobs/honeywell-technologies-data-science-engineer-phd-coop-a732a0a1c291",
       "postedAt": "2026-12-04T22:19:00.000Z",
       "updatedAt": "2026-12-04T22:19:00.000Z"
+    },
+    {
+      "id": "eac6fa7e-024e-4ddf-aa90-cf0471b4ede5",
+      "company": "Rivian and Volkswagen Group Technologies",
+      "title": "Mechanical Lab Engineering Intern (May/June - December 2027)",
+      "locations": [
+        "Palo Alto, California"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.ashbyhq.com/rivianvw.tech/69cf5348-3371-44b5-88ad-796c5fc61a61",
+      "url": "https://trueinterview.io/jobs/rivian-and-volkswagen-group-technologies-mechanical-lab-engineering-eac6fa7e024e",
+      "postedAt": "2026-12-04T22:08:33.000Z",
+      "updatedAt": "2026-12-04T22:08:33.000Z"
     },
     {
       "id": "26c4077e-e7d0-47ac-bee9-372ed365e6e9",
@@ -3101,6 +3233,29 @@
       "updatedAt": "2026-12-03T18:39:00.000Z"
     },
     {
+      "id": "efe3fcc1-62c5-484b-bbd7-75984acd9264",
+      "company": "SAP",
+      "title": "SAP China iXp Intern – Cloud Engineer for SAP HANA Cloud Tooling",
+      "locations": [
+        "Xi'an Metropolitan Area"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4480018689/",
+      "url": "https://trueinterview.io/jobs/sap-china-ixp-intern-cloud-engineer-for-sap-hana-cloud-tooling-efe3fcc162c5",
+      "postedAt": "2026-12-03T18:36:00.000Z",
+      "updatedAt": "2026-12-03T18:36:00.000Z"
+    },
+    {
       "id": "e439e631-a9d4-4b61-a3b3-561ab852698b",
       "company": "Analog Devices",
       "title": "Analog IC Designer Intern",
@@ -3332,6 +3487,31 @@
       "updatedAt": "2026-12-03T15:21:24.000Z"
     },
     {
+      "id": "f32f2766-a690-4a93-a06e-18d748ddb57d",
+      "company": "SAP IT Business Systeme",
+      "title": "Internship - Application Developer",
+      "locations": [
+        "Bratislava, Slovakia (Slovak Republic)"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000165032839-internship-application-developer",
+      "url": "https://trueinterview.io/jobs/sap-it-business-systeme-internship-application-developer-f32f2766a690",
+      "postedAt": "2026-12-03T12:58:37.000Z",
+      "updatedAt": "2026-12-03T12:58:37.000Z"
+    },
+    {
       "id": "25d51c86-a7b3-42da-a6d6-6771b46e749f",
       "company": "Ericsson",
       "title": "Intern-Embedded Software Developer",
@@ -3407,33 +3587,6 @@
       "updatedAt": "2026-12-03T11:52:00.000Z"
     },
     {
-      "id": "5387b236-5163-4df7-b250-863dbbe6aab3",
-      "company": "Atlassian",
-      "title": "Financial Data Analyst Intern, 2027 Summer U.S.",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4497851885/",
-      "url": "https://trueinterview.io/jobs/atlassian-financial-data-analyst-intern-2027-summer-u-s-5387b2365163",
-      "postedAt": "2026-12-03T08:41:00.000Z",
-      "updatedAt": "2026-12-03T08:41:00.000Z"
-    },
-    {
       "id": "5472edd4-b49d-49c5-ad7d-170e22c4bdef",
       "company": "Scout Space",
       "title": "Embedded Firmware Engineering Intern (Summer 2027)",
@@ -3444,9 +3597,9 @@
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
+      "remote": "remote",
       "category": "Software",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Embedded Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -3470,9 +3623,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -3496,9 +3649,9 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
-      "seniority": "intern",
+      "seniority": "new-grad",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -4261,6 +4414,32 @@
       "updatedAt": "2026-12-02T21:03:01.000Z"
     },
     {
+      "id": "f1c16d33-d723-486d-9a58-c1b689af75e4",
+      "company": "Bosch",
+      "title": "AI Research Intern",
+      "locations": [
+        "Pittsburgh, Pennsylvania, United States",
+        "Pittsburgh, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000164843655-ai-research-intern",
+      "url": "https://trueinterview.io/jobs/bosch-ai-research-intern-f1c16d33d723",
+      "postedAt": "2026-12-02T16:55:13.000Z",
+      "updatedAt": "2026-12-02T21:02:00.000Z"
+    },
+    {
       "id": "c4c3da8f-984c-4820-94ef-31b88b5fba53",
       "company": "Apple",
       "title": "Machine Learning Engineer Intern, Video Generation",
@@ -4717,31 +4896,6 @@
       "url": "https://trueinterview.io/jobs/asml-internship-cs-infrastructure-architecture-and-security-team-fb4f5216b006",
       "postedAt": "2026-12-02T17:16:00.000Z",
       "updatedAt": "2026-12-02T17:16:00.000Z"
-    },
-    {
-      "id": "f1c16d33-d723-486d-9a58-c1b689af75e4",
-      "company": "Bosch",
-      "title": "AI Research Intern",
-      "locations": [
-        "Pittsburgh, Pennsylvania, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000164843655-ai-research-intern",
-      "url": "https://trueinterview.io/jobs/bosch-ai-research-intern-f1c16d33d723",
-      "postedAt": "2026-12-02T16:55:13.000Z",
-      "updatedAt": "2026-12-02T16:55:13.000Z"
     },
     {
       "id": "f9c2cc19-a63a-41d9-994b-a2deef3aa94f",
@@ -5649,6 +5803,31 @@
       "source": "indeed",
       "applyUrl": "https://careers.getinge.com/job/Boston-Quality-Engineering-Co-Op-MA-02108/1462652033/",
       "url": "https://trueinterview.io/jobs/getinge-quality-engineering-co-op-112180f4037d",
+      "postedAt": "2026-12-02T06:00:00.000Z",
+      "updatedAt": "2026-12-02T06:00:00.000Z"
+    },
+    {
+      "id": "e9699225-dcd5-4c98-bcd3-bafa8475cd39",
+      "company": "Globus Medical",
+      "title": "Electrical Engineering Co-op",
+      "locations": [
+        "Methuen, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://globusmedical.wd5.myworkdayjobs.com/en-US/GMED_Careers/job/Methuen-MA/Electrical-Engineering-Co-op_JR108216-1",
+      "url": "https://trueinterview.io/jobs/globus-medical-electrical-engineering-co-op-e9699225dcd5",
       "postedAt": "2026-12-02T06:00:00.000Z",
       "updatedAt": "2026-12-02T06:00:00.000Z"
     },
@@ -20170,31 +20349,6 @@
       "updatedAt": "2026-11-24T03:47:17.000Z"
     },
     {
-      "id": "f0403b91-5fd2-431d-9feb-4cad49cf8f1a",
-      "company": "Veolia",
-      "title": "Assemblies Engineering intern",
-      "locations": [
-        "Minnetonka, Minnesota, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163376109-assemblies-engineering-intern",
-      "url": "https://trueinterview.io/jobs/veolia-assemblies-engineering-intern-f0403b915fd2",
-      "postedAt": "2026-11-24T02:20:30.000Z",
-      "updatedAt": "2026-11-24T02:20:30.000Z"
-    },
-    {
       "id": "33504da4-66b2-4852-a8b8-a9400d014630",
       "company": "Shield AI",
       "title": "Electrical Engineering - 2027 January Co-Op",
@@ -30466,7 +30620,7 @@
       "updatedAt": "2026-11-18T16:40:47.000Z"
     },
     {
-      "id": "f6d0088e-4861-40b1-b4d5-2af5b378df36",
+      "id": "9b529fab-e47d-448c-b159-ab4df891c830",
       "company": "Lumentum",
       "title": "Internship - SW Developer Support - Program Management Office",
       "locations": [
@@ -30482,14 +30636,14 @@
       "category": "Software",
       "family": "Software",
       "role": "Software Engineer",
-      "seniority": "intern",
+      "seniority": "new-grad",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490811888/",
-      "url": "https://trueinterview.io/jobs/lumentum-internship-sw-developer-support-program-management-office-f6d0088e4861",
-      "postedAt": "2026-11-18T16:34:00.000Z",
+      "source": "indeed",
+      "applyUrl": "https://lumentum.wd5.myworkdayjobs.com/en-US/LITE/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729",
+      "url": "https://trueinterview.io/jobs/lumentum-internship-sw-developer-support-program-management-office-9b529fabe47d",
+      "postedAt": "2026-11-18T06:00:00.000Z",
       "updatedAt": "2026-11-18T16:34:00.000Z"
     },
     {
@@ -31522,33 +31676,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.ashbyhq.com/kira/9d275e39-e62b-4ee6-9625-97a3ca6b88fe",
       "url": "https://trueinterview.io/jobs/kira-software-engineering-intern-winter-27-6eddd0ac21fb",
-      "postedAt": "2026-11-18T06:00:00.000Z",
-      "updatedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
-      "id": "9b529fab-e47d-448c-b159-ab4df891c830",
-      "company": "Lumentum Operations",
-      "title": "Internship - SW Developer Support - Program Management Office",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://lumentum.wd5.myworkdayjobs.com/en-US/LITE/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729",
-      "url": "https://trueinterview.io/jobs/lumentum-operations-internship-sw-developer-support-program-9b529fabe47d",
       "postedAt": "2026-11-18T06:00:00.000Z",
       "updatedAt": "2026-11-18T06:00:00.000Z"
     },
@@ -37962,7 +38089,13 @@
         "Boston Area",
         "Dallas",
         "Chicago",
-        "Miami"
+        "Miami",
+        "Atlanta",
+        "Las Vegas",
+        "Milwaukee",
+        "St. Louis",
+        "Virginia Beach",
+        "Minneapolis"
       ],
       "cities": [
         "San Francisco, CA",
@@ -45630,33 +45763,6 @@
       "updatedAt": "2026-11-12T13:01:00.000Z"
     },
     {
-      "id": "f347b44e-4054-49a2-89b1-655bfa8fa27a",
-      "company": "TikTok",
-      "title": "Research Scientist Intern - LLM Applications for International E-commerce Scenarios - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4401867441/",
-      "url": "https://trueinterview.io/jobs/tiktok-research-scientist-intern-llm-applications-for-international-f347b44e4054",
-      "postedAt": "2026-11-12T13:01:00.000Z",
-      "updatedAt": "2026-11-12T13:01:00.000Z"
-    },
-    {
       "id": "734a20e7-7445-4481-8bf9-df137614e500",
       "company": "TikTok",
       "title": "Security & Threat Management Project Intern (Global Security) - 2026 Start (BS/MS)",
@@ -45792,33 +45898,6 @@
       "updatedAt": "2026-11-12T13:00:00.000Z"
     },
     {
-      "id": "eede9ef2-d3fe-440d-97b1-c3a3fc54a08b",
-      "company": "TikTok",
-      "title": "AI Product Manager Project Intern (TikTok LIVE-Platform)- 2026 Start",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4449761047/",
-      "url": "https://trueinterview.io/jobs/tiktok-ai-product-manager-project-intern-tiktok-live-platform-2026-eede9ef2d3fe",
-      "postedAt": "2026-11-12T12:59:00.000Z",
-      "updatedAt": "2026-11-12T12:59:00.000Z"
-    },
-    {
       "id": "a8818637-56c8-44f9-b3c5-589a4deb73ec",
       "company": "ByteDance",
       "title": "Network Reliability Engineer Intern (Network Infrastructure) - 2027 Start",
@@ -45900,33 +45979,6 @@
       "updatedAt": "2026-11-12T12:45:00.000Z"
     },
     {
-      "id": "f0dfd541-e603-4530-87f9-3d32d91e578a",
-      "company": "TikTok",
-      "title": "Multimodal LLM Algorithm Engineer Intern (Global E-Commerce, Knowledge Graph) - 2027 Start",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4447682419/",
-      "url": "https://trueinterview.io/jobs/tiktok-multimodal-llm-algorithm-engineer-intern-global-e-commerce-f0dfd541e603",
-      "postedAt": "2026-11-12T12:45:00.000Z",
-      "updatedAt": "2026-11-12T12:45:00.000Z"
-    },
-    {
       "id": "6dbcd0e5-9283-4269-b601-f06dfee10b5c",
       "company": "TikTok",
       "title": "Machine Learning Engineer Project Intern（TikTok Search）- 2026 Start（BS/MS）",
@@ -45952,33 +46004,6 @@
       "url": "https://trueinterview.io/jobs/tiktok-machine-learning-engineer-project-intern-tiktok-search-2026-6dbcd0e59283",
       "postedAt": "2026-11-12T12:44:00.000Z",
       "updatedAt": "2026-11-12T12:44:00.000Z"
-    },
-    {
-      "id": "e857ec86-b103-4663-bf00-8fedd5f14acd",
-      "company": "TikTok",
-      "title": "Multimodal LLM Algorithm Engineer Intern (Global E-Commerce, Knowledge Graph) - 2027 Start (PhD)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4447695194/",
-      "url": "https://trueinterview.io/jobs/tiktok-multimodal-llm-algorithm-engineer-intern-global-e-commerce-e857ec86b103",
-      "postedAt": "2026-11-12T12:42:00.000Z",
-      "updatedAt": "2026-11-12T12:42:00.000Z"
     },
     {
       "id": "f86e607a-4627-4200-a106-7523d57352b2",
@@ -46110,33 +46135,6 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4421486327/",
       "url": "https://trueinterview.io/jobs/tiktok-product-manager-shop-ads-creative-project-intern-ads-08453364e8da",
-      "postedAt": "2026-11-12T11:18:00.000Z",
-      "updatedAt": "2026-11-12T11:18:00.000Z"
-    },
-    {
-      "id": "ea38ca39-d041-469f-9e89-bf356d49a9b0",
-      "company": "TikTok",
-      "title": "Site Reliability Engineer Intern (Global SRE- GMPT) - 2027 Start",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Site Reliability Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4447985869/",
-      "url": "https://trueinterview.io/jobs/tiktok-site-reliability-engineer-intern-global-sre-gmpt-2027-start-ea38ca39d041",
       "postedAt": "2026-11-12T11:18:00.000Z",
       "updatedAt": "2026-11-12T11:18:00.000Z"
     },
@@ -58273,33 +58271,6 @@
       "url": "https://trueinterview.io/jobs/leidos-ai-automation-development-intern-assessment-44eb14c16752",
       "postedAt": "2026-11-07T05:06:00.000Z",
       "updatedAt": "2026-11-07T05:06:00.000Z"
-    },
-    {
-      "id": "ee5cd08a-fcdd-412e-b9c6-b69462ed53ea",
-      "company": "TikTok",
-      "title": "GEO Content Product Manager Intern (TikTok Local Services) - 2027 Start",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487601099/",
-      "url": "https://trueinterview.io/jobs/tiktok-geo-content-product-manager-intern-tiktok-local-services-ee5cd08afcdd",
-      "postedAt": "2026-11-07T05:03:00.000Z",
-      "updatedAt": "2026-11-07T05:03:00.000Z"
     },
     {
       "id": "487541b2-8ea6-4381-84ea-2fb5cdf0d58f",
@@ -117907,31 +117878,6 @@
       "updatedAt": "2026-10-15T00:00:00.000Z"
     },
     {
-      "id": "f07b217c-bc3a-4261-b2f9-5a8d9f5546e1",
-      "company": "ITT Inc.",
-      "title": "QA Engineering Co-op (Spring/Summer 2027)",
-      "locations": [
-        "Seneca Falls, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careersintern-us-itt-inc.icims.com/jobs/18441/job",
-      "url": "https://trueinterview.io/jobs/itt-inc-qa-engineering-co-op-spring-summer-2027-f07b217cbc3a",
-      "postedAt": "2026-10-15T00:00:00.000Z",
-      "updatedAt": "2026-10-15T00:00:00.000Z"
-    },
-    {
       "id": "86329e1e-18de-45a2-b18b-603ea97ba696",
       "company": "Nokia",
       "title": "Embedded C/C++ SW Developer Co-op/Intern",
@@ -118629,32 +118575,6 @@
       "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-intern-machine-learning-988037b94555",
       "postedAt": "2026-10-14T05:00:00.000Z",
       "updatedAt": "2026-10-14T05:00:00.000Z"
-    },
-    {
-      "id": "f0865080-85c1-4840-9ca2-0fc7fabd24b9",
-      "company": "anduril",
-      "title": "2027 Product Designer Intern",
-      "locations": [
-        "Costa Mesa, California, United States, Costa Mesa, CA (OC-00)",
-        "Costa Mesa, California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5265097007?gh_jid=5265097007",
-      "url": "https://trueinterview.io/jobs/anduril-2027-product-designer-intern-f086508085c1",
-      "postedAt": "2026-10-14T00:00:00.000Z",
-      "updatedAt": "2026-10-14T00:00:00.000Z"
     },
     {
       "id": "2a890b2e-f47d-4f2d-915d-ee53eda79652",
