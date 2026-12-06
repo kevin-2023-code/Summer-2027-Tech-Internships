@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-06T12:12:21.771Z",
-  "count": 4745,
+  "listingsChangedAt": "2026-12-06T13:08:25.276Z",
+  "count": 4737,
   "listings": [
     {
       "id": "2a8f6a70-ae46-4114-9d06-02150a402091",
@@ -294,6 +294,31 @@
       "updatedAt": "2026-12-05T04:11:00.000Z"
     },
     {
+      "id": "54374480-e3e7-421f-ba9a-305bf3460f60",
+      "company": "Mitsubishi Electric US",
+      "title": "Engineering Intern",
+      "locations": [
+        "Mason, OH, US"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://apply.clearcompany.com/meus-mea?jobId=5414beff-a1e2-e4d4-af04-c3e1df46a17c",
+      "url": "https://trueinterview.io/jobs/mitsubishi-electric-us-engineering-intern-54374480e3e7",
+      "postedAt": "2026-12-05T01:00:14.000Z",
+      "updatedAt": "2026-12-05T01:00:14.000Z"
+    },
+    {
       "id": "32ff02ee-42f5-4a63-861d-accb9e863b0d",
       "company": "Intel",
       "title": "Research PhD Intern - AI Systems",
@@ -306,7 +331,7 @@
       ],
       "remote": "onsite",
       "category": "Data & AI",
-      "family": "Data & AI",
+      "family": "Hardware & Engineering",
       "role": "AI Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -319,31 +344,29 @@
       "updatedAt": "2026-12-05T00:29:00.000Z"
     },
     {
-      "id": "2b48f9e1-1689-4acf-b02f-7f569a2058f5",
-      "company": "Bloom Energy",
-      "title": "Data Science Intern, Edge AI / Model Optimization (MS/PhD)",
+      "id": "589da3e0-8051-42ec-bfe3-54f707ab9ac2",
+      "company": "OCLC",
+      "title": "Software Engineer Summer Intern",
       "locations": [
-        "San Jose, CA"
+        "Dublin, OH"
       ],
-      "cities": [
-        "San Jose, CA"
-      ],
+      "cities": [],
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4498836426/",
-      "url": "https://trueinterview.io/jobs/bloom-energy-data-science-intern-edge-ai-model-optimization-ms-phd-2b48f9e11689",
-      "postedAt": "2026-12-05T00:20:00.000Z",
-      "updatedAt": "2026-12-05T00:20:00.000Z"
+      "applyUrl": "https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Software-Engineer-Summer-Intern_R0003982",
+      "url": "https://trueinterview.io/jobs/oclc-software-engineer-summer-intern-589da3e08051",
+      "postedAt": "2026-12-05T00:17:00.000Z",
+      "updatedAt": "2026-12-05T00:17:00.000Z"
     },
     {
       "id": "2e0e261a-f538-4df8-a192-be9d1a9b818f",
@@ -385,7 +408,7 @@
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
+      "remote": "remote",
       "category": "Data & AI",
       "family": "Data & AI",
       "role": "AI Engineer",
@@ -663,6 +686,33 @@
       "url": "https://trueinterview.io/jobs/american-industrial-transport-aitx-it-software-development-and-qa-2da517b7aa49",
       "postedAt": "2026-12-04T11:21:00.000Z",
       "updatedAt": "2026-12-04T11:21:00.000Z"
+    },
+    {
+      "id": "696367ed-09ea-4e24-8d6a-3a8af6413f7e",
+      "company": "Harmattan Ai",
+      "title": "Machine Learning Engineer Intern - Radar Processing",
+      "locations": [
+        "Paris"
+      ],
+      "cities": [
+        "Paris"
+      ],
+      "countries": [
+        "France"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.ashbyhq.com/harmattan-ai/4846ac49-5be0-4765-a1ff-7c55ed148dd9",
+      "url": "https://trueinterview.io/jobs/harmattan-ai-machine-learning-engineer-intern-radar-processing-696367ed09ea",
+      "postedAt": "2026-12-04T08:11:43.000Z",
+      "updatedAt": "2026-12-04T08:11:43.000Z"
     },
     {
       "id": "4e1ef68f-a1fd-4ebf-9add-550bb751bf47",
@@ -2214,7 +2264,7 @@
       "updatedAt": "2026-12-02T23:19:00.000Z"
     },
     {
-      "id": "b4aa078d-7221-4b8b-acc5-0ffc4f235022",
+      "id": "356d8e01-7c2a-45f5-bde7-230b9fa39979",
       "company": "Arkansas Blue Cross and Blue Shield",
       "title": "Enterprise System Team Developer Intern",
       "locations": [
@@ -2232,10 +2282,10 @@
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4497852024/",
-      "url": "https://trueinterview.io/jobs/arkansas-blue-cross-and-blue-shield-enterprise-system-team-b4aa078d7221",
-      "postedAt": "2026-12-02T23:19:00.000Z",
+      "source": "indeed",
+      "applyUrl": "https://arkbluecross.wd1.myworkdayjobs.com/en-US/ABCBS_External_Careers/job/Little-Rock-AR/Enterprise-System-Team-Developer-Intern_R0013889",
+      "url": "https://trueinterview.io/jobs/arkansas-blue-cross-and-blue-shield-enterprise-system-team-356d8e017c2a",
+      "postedAt": "2026-12-02T06:00:00.000Z",
       "updatedAt": "2026-12-02T23:19:00.000Z"
     },
     {
@@ -2694,6 +2744,31 @@
       "url": "https://trueinterview.io/jobs/tactile-medical-product-engineer-intern-0843e90fafc9",
       "postedAt": "2026-12-02T18:46:38.000Z",
       "updatedAt": "2026-12-02T18:46:38.000Z"
+    },
+    {
+      "id": "6af686c0-3659-4dc1-afe6-40aac7e610bd",
+      "company": "Shamrock Foods",
+      "title": "Summer 2027 - Data Science (Workforce Intelligence) Intern",
+      "locations": [
+        "Phoenix, AZ, 85016"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=6f259ba1-0786-4cbb-a353-c6c6cc3a56df",
+      "url": "https://trueinterview.io/jobs/shamrock-foods-summer-2027-data-science-workforce-intelligence-6af686c03659",
+      "postedAt": "2026-12-02T18:01:41.000Z",
+      "updatedAt": "2026-12-02T18:01:41.000Z"
     },
     {
       "id": "41abd384-3faa-40b0-beeb-1df640d479b1",
@@ -3157,31 +3232,6 @@
       "url": "https://trueinterview.io/jobs/infineon-technologies-internship-ai-engineer-6beeb484a7e3",
       "postedAt": "2026-12-02T12:43:00.000Z",
       "updatedAt": "2026-12-02T12:43:00.000Z"
-    },
-    {
-      "id": "b46ed3a8-0a2c-4619-b32d-a684794819ab",
-      "company": "Anduril Industries",
-      "title": "2027 Guidance, Navigation, & Control Engineer Intern",
-      "locations": [
-        "Costa Mesa, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481270657/",
-      "url": "https://trueinterview.io/jobs/anduril-industries-2027-guidance-navigation-and-control-engineer-b46ed3a80a2c",
-      "postedAt": "2026-12-02T12:15:00.000Z",
-      "updatedAt": "2026-12-02T12:15:00.000Z"
     },
     {
       "id": "12fcc001-e16b-47c8-93b6-4a83c075556d",
@@ -3652,31 +3702,6 @@
       "url": "https://trueinterview.io/jobs/rivian-uiuc-research-park-intern-fpga-design-3fa42b112e46",
       "postedAt": "2026-12-02T06:17:00.000Z",
       "updatedAt": "2026-12-02T06:17:00.000Z"
-    },
-    {
-      "id": "356d8e01-7c2a-45f5-bde7-230b9fa39979",
-      "company": "Arkansas Blue Cross Blue Shield",
-      "title": "Enterprise System Team Developer Intern",
-      "locations": [
-        "Little Rock, AR"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://arkbluecross.wd1.myworkdayjobs.com/en-US/ABCBS_External_Careers/job/Little-Rock-AR/Enterprise-System-Team-Developer-Intern_R0013889",
-      "url": "https://trueinterview.io/jobs/arkansas-blue-cross-blue-shield-enterprise-system-team-developer-356d8e017c2a",
-      "postedAt": "2026-12-02T06:00:00.000Z",
-      "updatedAt": "2026-12-02T06:00:00.000Z"
     },
     {
       "id": "65118dce-f971-40c6-8e88-8711f7c241b5",
@@ -5253,31 +5278,6 @@
       "url": "https://trueinterview.io/jobs/broadfutures-general-dynamics-mission-systems-gdms-broadfutures-04425c1e6207",
       "postedAt": "2026-12-01T22:43:06.000Z",
       "updatedAt": "2026-12-01T22:43:06.000Z"
-    },
-    {
-      "id": "dc7f1d13-9a4b-4ce2-99cd-6e327ecb4a5a",
-      "company": "Shamrock Foods",
-      "title": "Summer 2027 - Data Analytics Engineering Intern",
-      "locations": [
-        "Phoenix, AZ, 85016"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef",
-      "url": "https://trueinterview.io/jobs/shamrock-foods-summer-2027-data-analytics-engineering-intern-dc7f1d139a4b",
-      "postedAt": "2026-12-01T21:49:35.000Z",
-      "updatedAt": "2026-12-01T21:49:35.000Z"
     },
     {
       "id": "e357e161-12a1-40b2-af29-58c838402bd8",
@@ -8165,7 +8165,7 @@
       "updatedAt": "2026-11-30T23:30:00.000Z"
     },
     {
-      "id": "4545dbac-b568-4402-95f9-ed571d8d89db",
+      "id": "35fe9e84-e64c-469f-a61d-8fb300de5619",
       "company": "Arkansas Blue Cross and Blue Shield",
       "title": "Federal Employee Program Developer Intern",
       "locations": [
@@ -8183,10 +8183,10 @@
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4496524515/",
-      "url": "https://trueinterview.io/jobs/arkansas-blue-cross-and-blue-shield-federal-employee-program-4545dbacb568",
-      "postedAt": "2026-11-30T23:24:00.000Z",
+      "source": "indeed",
+      "applyUrl": "https://arkbluecross.wd1.myworkdayjobs.com/en-US/ABCBS_External_Careers/job/Little-Rock-AR/Federal-Employee-Program-Developer-Intern_R0013890",
+      "url": "https://trueinterview.io/jobs/arkansas-blue-cross-and-blue-shield-federal-employee-program-35fe9e84e64c",
+      "postedAt": "2026-11-30T06:00:00.000Z",
       "updatedAt": "2026-11-30T23:24:00.000Z"
     },
     {
@@ -9635,31 +9635,6 @@
       "source": "indeed",
       "applyUrl": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/RF---Embedded-Software-Intern_R267086",
       "url": "https://trueinterview.io/jobs/analog-devices-rf-and-embedded-software-intern-7cb0da6975fe",
-      "postedAt": "2026-11-30T06:00:00.000Z",
-      "updatedAt": "2026-11-30T06:00:00.000Z"
-    },
-    {
-      "id": "35fe9e84-e64c-469f-a61d-8fb300de5619",
-      "company": "Arkansas Blue Cross Blue Shield",
-      "title": "Federal Employee Program Developer Intern",
-      "locations": [
-        "Little Rock, AR"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://arkbluecross.wd1.myworkdayjobs.com/en-US/ABCBS_External_Careers/job/Little-Rock-AR/Federal-Employee-Program-Developer-Intern_R0013890",
-      "url": "https://trueinterview.io/jobs/arkansas-blue-cross-blue-shield-federal-employee-program-developer-35fe9e84e64c",
       "postedAt": "2026-11-30T06:00:00.000Z",
       "updatedAt": "2026-11-30T06:00:00.000Z"
     },
@@ -17631,31 +17606,6 @@
       "url": "https://trueinterview.io/jobs/woven-by-toyota-machine-learning-engineer-perception-internship-5e7707cd3b5f",
       "postedAt": "2026-11-24T06:23:28.000Z",
       "updatedAt": "2026-11-24T06:23:28.000Z"
-    },
-    {
-      "id": "6d943dc8-18e2-44aa-8127-4f29987a9475",
-      "company": "Advanced Energy Industries, Inc.",
-      "title": "Intern - Firmware Engineer - Spring 2027",
-      "locations": [
-        "Fort Collins, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.advanced-energy.com/job/Fort-Collins-Intern-Firmware-Engineer-Spring-2027-CO-80525/1453648400/",
-      "url": "https://trueinterview.io/jobs/advanced-energy-industries-inc-intern-firmware-engineer-spring-2027-6d943dc818e2",
-      "postedAt": "2026-11-24T06:00:00.000Z",
-      "updatedAt": "2026-11-24T06:00:00.000Z"
     },
     {
       "id": "8cd3dbdb-7050-44d3-8f7b-2bec0539be0d",
@@ -31805,31 +31755,6 @@
       "updatedAt": "2026-11-17T15:47:00.000Z"
     },
     {
-      "id": "682d38aa-644c-414e-a62c-da706870c41c",
-      "company": "WebstaurantStore",
-      "title": "Front-End Developer Intern - Marketing Sites (Remote)",
-      "locations": [
-        "Lititz, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Frontend Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490103251/",
-      "url": "https://trueinterview.io/jobs/webstaurantstore-front-end-developer-intern-marketing-sites-remote-682d38aa644c",
-      "postedAt": "2026-11-17T15:46:00.000Z",
-      "updatedAt": "2026-11-17T15:46:00.000Z"
-    },
-    {
       "id": "5dc00de7-85f0-4e32-bfe0-db3c580774bd",
       "company": "Minitab",
       "title": "Software Engineering Intern",
@@ -41421,33 +41346,6 @@
       "updatedAt": "2026-11-13T13:54:00.000Z"
     },
     {
-      "id": "6acf4192-bb67-4ebc-89d4-e81fe7374744",
-      "company": "TikTok",
-      "title": "Machine Learning Ops Engineer Intern (Ads Infra) - 2027 Start",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Data & AI",
-      "role": "Site Reliability Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4448200242/",
-      "url": "https://trueinterview.io/jobs/tiktok-machine-learning-ops-engineer-intern-ads-infra-2027-start-6acf4192bb67",
-      "postedAt": "2026-11-13T13:52:00.000Z",
-      "updatedAt": "2026-11-13T13:52:00.000Z"
-    },
-    {
       "id": "fa4552df-3e66-465c-8827-cecc1b98b72b",
       "company": "ByteDance",
       "title": "Big Data Engineer Intern (Data Management Suite, Data Integration) - 2027 Start",
@@ -42141,34 +42039,6 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4372871560/",
       "url": "https://trueinterview.io/jobs/tiktok-backend-engineer-intern-tiktok-live-2027-start-bs-ms-9f4ec037f708",
-      "postedAt": "2026-11-13T09:47:00.000Z",
-      "updatedAt": "2026-11-13T09:47:00.000Z"
-    },
-    {
-      "id": "6c05da99-674d-406b-ab33-869290e9ed63",
-      "company": "TikTok",
-      "title": "Frontend Software Engineer Intern (TikTok Foundation) - 2027 Start (BS/MS)",
-      "locations": [
-        "Sydney, New South Wales, Australia"
-      ],
-      "cities": [
-        "Sydney"
-      ],
-      "countries": [
-        "United Kingdom",
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4438322557/",
-      "url": "https://trueinterview.io/jobs/tiktok-frontend-software-engineer-intern-tiktok-foundation-2027-6c05da99674d",
       "postedAt": "2026-11-13T09:47:00.000Z",
       "updatedAt": "2026-11-13T09:47:00.000Z"
     },
@@ -69234,31 +69104,6 @@
       "updatedAt": "2026-11-04T15:20:00.000Z"
     },
     {
-      "id": "8295efb0-2a8f-400b-af59-f1f83938385f",
-      "company": "Anduril Industries",
-      "title": "2027 Product Designer Intern",
-      "locations": [
-        "Costa Mesa, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4479252800/",
-      "url": "https://trueinterview.io/jobs/anduril-industries-2027-product-designer-intern-8295efb02a8f",
-      "postedAt": "2026-11-04T14:56:00.000Z",
-      "updatedAt": "2026-11-04T14:56:00.000Z"
-    },
-    {
       "id": "215ff951-12d8-41de-b8b2-d9f61cb350ef",
       "company": "STERIS",
       "title": "Software Engineering Co-op - Spring 2027",
@@ -69358,31 +69203,6 @@
       "url": "https://trueinterview.io/jobs/igs-energy-software-engineer-intern-5cbf8f8b8cd8",
       "postedAt": "2026-11-04T14:21:00.000Z",
       "updatedAt": "2026-11-04T14:21:00.000Z"
-    },
-    {
-      "id": "7e40b707-c5dd-4268-8068-4953a96b0b9c",
-      "company": "Anduril Industries",
-      "title": "2027 Firmware Engineer Intern",
-      "locations": [
-        "Costa Mesa, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4479254716/",
-      "url": "https://trueinterview.io/jobs/anduril-industries-2027-firmware-engineer-intern-7e40b707c5dd",
-      "postedAt": "2026-11-04T14:17:00.000Z",
-      "updatedAt": "2026-11-04T14:17:00.000Z"
     },
     {
       "id": "7876d8c2-7378-493e-bbaf-57180810b444",
@@ -119880,32 +119700,6 @@
       "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-intern-machine-learning-988037b94555",
       "postedAt": "2026-10-14T05:00:00.000Z",
       "updatedAt": "2026-10-14T05:00:00.000Z"
-    },
-    {
-      "id": "483b87de-81f2-4681-aa4a-542d189e22bf",
-      "company": "anduril",
-      "title": "2027 Firmware Engineer Intern",
-      "locations": [
-        "Costa Mesa, California, United States, Costa Mesa, CA (OC-00)",
-        "Costa Mesa, California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5265158007?gh_jid=5265158007",
-      "url": "https://trueinterview.io/jobs/anduril-2027-firmware-engineer-intern-483b87de81f2",
-      "postedAt": "2026-10-14T00:00:00.000Z",
-      "updatedAt": "2026-10-14T00:00:00.000Z"
     },
     {
       "id": "f0865080-85c1-4840-9ca2-0fc7fabd24b9",
