@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-07T02:14:04.766Z",
-  "count": 4655,
+  "listingsChangedAt": "2026-12-07T03:12:33.556Z",
+  "count": 4647,
   "listings": [
     {
       "id": "f59d8b34-e907-4aaa-a716-02b21d6c257f",
@@ -6108,9 +6108,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -14296,31 +14296,6 @@
       "url": "https://trueinterview.io/jobs/egis-group-internship-ai-and-automation-engineer-innovation-f73844fe1d04",
       "postedAt": "2026-11-27T16:51:00.000Z",
       "updatedAt": "2026-11-27T16:51:00.000Z"
-    },
-    {
-      "id": "f462d87b-8e13-4f0c-b8c3-1dc83efceacb",
-      "company": "Raft",
-      "title": "DevOps Engineering Intern - Summer 2027",
-      "locations": [
-        "McLean, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486943261/",
-      "url": "https://trueinterview.io/jobs/raft-devops-engineering-intern-summer-2027-f462d87b8e13",
-      "postedAt": "2026-11-27T16:39:00.000Z",
-      "updatedAt": "2026-11-27T16:39:00.000Z"
     },
     {
       "id": "35905da2-b2ab-499b-badc-dd3746c771be",
@@ -62087,56 +62062,6 @@
       "updatedAt": "2026-11-06T00:53:00.000Z"
     },
     {
-      "id": "3fb4704e-04df-4433-b365-930c403a332e",
-      "company": "raft-company-website",
-      "title": "Full Stack Engineering Intern - Summer 2027",
-      "locations": [
-        "McLean, Virginia"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/raft/jobs/6240549004",
-      "url": "https://trueinterview.io/jobs/raft-company-website-full-stack-engineering-intern-summer-2027-3fb4704e04df",
-      "postedAt": "2026-11-06T00:44:40.000Z",
-      "updatedAt": "2026-11-06T00:44:40.000Z"
-    },
-    {
-      "id": "f2ea0f51-4031-4321-ac72-d113116b0fef",
-      "company": "raft-company-website",
-      "title": "AI/ML Intern - Summer 2027",
-      "locations": [
-        "McLean, Virginia, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/raft/jobs/6240555004",
-      "url": "https://trueinterview.io/jobs/raft-company-website-ai-ml-intern-summer-2027-f2ea0f514031",
-      "postedAt": "2026-11-06T00:44:23.000Z",
-      "updatedAt": "2026-11-06T00:44:23.000Z"
-    },
-    {
       "id": "7b3905b2-a932-47e7-9f9e-97cf2df4a862",
       "company": "raft-company-website",
       "title": "Data Engineering Intern - Summer 2027",
@@ -62160,31 +62085,6 @@
       "url": "https://trueinterview.io/jobs/raft-company-website-data-engineering-intern-summer-2027-7b3905b2a932",
       "postedAt": "2026-11-06T00:44:02.000Z",
       "updatedAt": "2026-11-06T00:44:02.000Z"
-    },
-    {
-      "id": "58cf8497-f689-4ebd-9cf7-35b7c1cae06c",
-      "company": "raft-company-website",
-      "title": "DevOps Engineering Intern - Summer 2027",
-      "locations": [
-        "McLean, Virginia"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/raft/jobs/6239819004",
-      "url": "https://trueinterview.io/jobs/raft-company-website-devops-engineering-intern-summer-2027-58cf8497f689",
-      "postedAt": "2026-11-06T00:43:29.000Z",
-      "updatedAt": "2026-11-06T00:43:29.000Z"
     },
     {
       "id": "2719cbb4-1d2d-45cc-aea2-fa5e74f8642d",
@@ -108431,33 +108331,6 @@
       "updatedAt": "2026-10-28T12:12:00.000Z"
     },
     {
-      "id": "476588aa-b8b8-4c95-baf6-c110bad88b8f",
-      "company": "Tencent",
-      "title": "Big Data Development Engineer Intern",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4462158296/",
-      "url": "https://trueinterview.io/jobs/tencent-big-data-development-engineer-intern-476588aab8b8",
-      "postedAt": "2026-10-28T12:10:00.000Z",
-      "updatedAt": "2026-10-28T12:10:00.000Z"
-    },
-    {
       "id": "c0f8de57-9afc-433f-9ed7-a873c09ce59b",
       "company": "Fintech",
       "title": ".Net Engineer Intern",
@@ -108896,33 +108769,6 @@
       "updatedAt": "2026-10-28T11:47:00.000Z"
     },
     {
-      "id": "42817e29-a2e3-4f52-bf90-23b75e77cb40",
-      "company": "TikTok",
-      "title": "Data Science Project Intern (TikTok LIVE) - 2026 Start",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483854953/",
-      "url": "https://trueinterview.io/jobs/tiktok-data-science-project-intern-tiktok-live-2026-start-42817e29a2e3",
-      "postedAt": "2026-10-28T11:42:00.000Z",
-      "updatedAt": "2026-10-28T11:42:00.000Z"
-    },
-    {
       "id": "1af5da58-1088-4948-9927-e073875c4efa",
       "company": "Envy Electrical and Automation",
       "title": "Electrical Engineering Intern",
@@ -109153,33 +108999,6 @@
       "url": "https://trueinterview.io/jobs/imc-trading-deep-learning-research-intern-2027-sydney-067ac0a84816",
       "postedAt": "2026-10-28T10:41:00.000Z",
       "updatedAt": "2026-10-28T10:41:00.000Z"
-    },
-    {
-      "id": "23f431b0-c541-4713-9ca0-51905839a65a",
-      "company": "DoorDash",
-      "title": "Software Engineer, Intern (Summer 2027) - TOR",
-      "locations": [
-        "Toronto, Ontario, Canada"
-      ],
-      "cities": [
-        "Toronto, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4466147913/",
-      "url": "https://trueinterview.io/jobs/doordash-software-engineer-intern-summer-2027-tor-23f431b0c541",
-      "postedAt": "2026-10-28T09:43:00.000Z",
-      "updatedAt": "2026-10-28T09:43:00.000Z"
     },
     {
       "id": "1e1c4b49-9166-4d73-b80b-2bf3287de01b",
@@ -109755,33 +109574,6 @@
       "url": "https://trueinterview.io/jobs/ups-2027-americas-region-industrial-engineering-summer-intern-7f49e85da4b7",
       "postedAt": "2026-10-28T01:40:00.000Z",
       "updatedAt": "2026-10-28T01:40:00.000Z"
-    },
-    {
-      "id": "c00ecc71-dcf9-4ce2-ba5f-1fca00edf344",
-      "company": "42dot",
-      "title": "Internship, Foundation Models",
-      "locations": [
-        "Sunnyvale, United States"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.ashbyhq.com/42dot/da2487a2-afa1-464e-9f08-bf448e2b2f3b/application",
-      "url": "https://trueinterview.io/jobs/42dot-internship-foundation-models-c00ecc71dcf9",
-      "postedAt": "2026-10-28T00:00:00.000Z",
-      "updatedAt": "2026-10-28T00:00:00.000Z"
     },
     {
       "id": "1c990e9c-7435-4be6-9e78-104b82e00666",
