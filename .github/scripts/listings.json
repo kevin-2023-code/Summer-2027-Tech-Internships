@@ -5,9 +5,67 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-07T18:11:19.860Z",
-  "count": 4303,
+  "listingsChangedAt": "2026-12-07T19:09:11.460Z",
+  "count": 4301,
   "listings": [
+    {
+      "id": "9904a192-86fa-41e4-9af1-bdf7b1e6008d",
+      "company": "Pinterest",
+      "title": "Software Engineer Intern, AI Enablement (USA)",
+      "locations": [
+        "San Francisco, CA, US",
+        "Seattle, WA, US",
+        "Seattle, WA",
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA",
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://www.pinterestcareers.com/jobs/?gh_jid=8443043",
+      "url": "https://trueinterview.io/jobs/pinterest-software-engineer-intern-ai-enablement-usa-9904a19286fa",
+      "postedAt": "2026-12-07T17:07:52.000Z",
+      "updatedAt": "2026-12-07T18:22:00.000Z"
+    },
+    {
+      "id": "52b3963a-8dcb-4e0d-8345-8b79d24d8656",
+      "company": "Marvell Technology",
+      "title": "Research Intern (PhD), FPGA & Silicon Prototyping",
+      "locations": [
+        "Hyderabad, Telangana, India"
+      ],
+      "cities": [
+        "Hyderabad"
+      ],
+      "countries": [
+        "India"
+      ],
+      "remote": "onsite",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4473499054/",
+      "url": "https://trueinterview.io/jobs/marvell-technology-research-intern-phd-fpga-and-silicon-prototyping-52b3963a8dcb",
+      "postedAt": "2026-12-07T17:42:00.000Z",
+      "updatedAt": "2026-12-07T17:42:00.000Z"
+    },
     {
       "id": "3492b429-1e4d-4248-a4ab-63400a970800",
       "company": "KLA",
@@ -976,6 +1034,33 @@
       "url": "https://trueinterview.io/jobs/tesla-internship-hardware-validation-engineer-optimus-summer-2027-1910be262e5e",
       "postedAt": "2026-12-07T01:34:00.000Z",
       "updatedAt": "2026-12-07T01:34:00.000Z"
+    },
+    {
+      "id": "7be5a8e6-e333-477d-a471-dcd14f712b6e",
+      "company": "Wsp",
+      "title": "Intern, Transmission Line Engineering - Summer 2027 - 8 Months",
+      "locations": [
+        "Toronto, ON, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100443",
+      "url": "https://trueinterview.io/jobs/wsp-intern-transmission-line-engineering-summer-2027-8-months-7be5a8e6e333",
+      "postedAt": "2026-12-07T00:00:00.000Z",
+      "updatedAt": "2026-12-07T00:00:00.000Z"
     },
     {
       "id": "f59d8b34-e907-4aaa-a716-02b21d6c257f",
@@ -3598,7 +3683,7 @@
       "countries": [
         "Poland"
       ],
-      "remote": "onsite",
+      "remote": "hybrid",
       "category": "Software",
       "family": "Software",
       "role": "Software Engineer",
@@ -3623,9 +3708,9 @@
       "countries": [
         "Poland"
       ],
-      "remote": "onsite",
+      "remote": "hybrid",
       "category": "Data & AI",
-      "family": "Data & AI",
+      "family": "Software",
       "role": "AI Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -3648,10 +3733,10 @@
       "countries": [
         "Poland"
       ],
-      "remote": "onsite",
+      "remote": "hybrid",
       "category": "Software",
       "family": "Software",
-      "role": "Frontend Engineer",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -3673,7 +3758,7 @@
       "countries": [
         "Poland"
       ],
-      "remote": "onsite",
+      "remote": "hybrid",
       "category": "Software",
       "family": "Software",
       "role": "Software Engineer",
@@ -3698,7 +3783,7 @@
       "countries": [
         "Poland"
       ],
-      "remote": "onsite",
+      "remote": "hybrid",
       "category": "Software",
       "family": "Software",
       "role": "Software Engineer",
@@ -32601,6 +32686,80 @@
       "updatedAt": "2026-11-18T09:18:22.000Z"
     },
     {
+      "id": "9e4cf11a-c97b-4384-afb1-2472f7175f2a",
+      "company": "Doctolib",
+      "title": "AI Engineer intern (x/f/m) - Milano",
+      "locations": [
+        "Milan"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.ashbyhq.com/doctolib/8eee07c8-dd36-4a3c-99cd-a95d65415dec",
+      "url": "https://trueinterview.io/jobs/doctolib-ai-engineer-intern-x-f-m-milano-9e4cf11ac97b",
+      "postedAt": "2026-11-18T09:16:56.000Z",
+      "updatedAt": "2026-11-18T09:16:56.000Z"
+    },
+    {
+      "id": "a07acc31-c775-4227-93c1-e90dfbf8304b",
+      "company": "Doctolib",
+      "title": "AI Engineer Intern (x/f/m) - Nantes",
+      "locations": [
+        "Nantes"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.ashbyhq.com/doctolib/170c2710-df1d-4630-8451-9433e959f4eb",
+      "url": "https://trueinterview.io/jobs/doctolib-ai-engineer-intern-x-f-m-nantes-a07acc31c775",
+      "postedAt": "2026-11-18T09:16:36.000Z",
+      "updatedAt": "2026-11-18T09:16:36.000Z"
+    },
+    {
+      "id": "e2a26617-a81f-4288-8188-4241d6f4d57b",
+      "company": "Doctolib",
+      "title": "AI Engineer intern (x/f/m) - Berlin",
+      "locations": [
+        "Berlin, Deutschland",
+        "Berlin"
+      ],
+      "cities": [
+        "Berlin"
+      ],
+      "countries": [
+        "Germany"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.ashbyhq.com/doctolib/2a909eff-070e-4c49-a305-5adf5aa5c5a2",
+      "url": "https://trueinterview.io/jobs/doctolib-ai-engineer-intern-x-f-m-berlin-e2a26617a81f",
+      "postedAt": "2026-11-18T06:00:00.000Z",
+      "updatedAt": "2026-11-18T09:15:30.000Z"
+    },
+    {
       "id": "73368acd-6b02-4ccc-84d8-59187bf46cd4",
       "company": "Doctolib",
       "title": "AI Engineer Intern (x/f/m) - Paris",
@@ -46481,32 +46640,6 @@
       "updatedAt": "2026-11-12T14:50:00.000Z"
     },
     {
-      "id": "55b5cd6a-7aab-41e9-ab90-82d0424682c8",
-      "company": "Bybit",
-      "title": "Mobile Development Engineer Intern",
-      "locations": [
-        "Hong Kong SAR",
-        "Kuala Lumpur, Malaysia"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Mobile Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.eu.greenhouse.io/bybit/jobs/5005977101",
-      "url": "https://trueinterview.io/jobs/bybit-mobile-development-engineer-intern-55b5cd6a7aab",
-      "postedAt": "2026-11-12T14:33:12.000Z",
-      "updatedAt": "2026-11-12T14:34:41.000Z"
-    },
-    {
       "id": "a197bc48-5012-4f2c-9b45-ab6f52b20614",
       "company": "Parker Hannifin",
       "title": "AI/ML Engineering Co-op",
@@ -59120,42 +59253,6 @@
       "url": "https://trueinterview.io/jobs/reyco-granning-artificial-intelligence-engineering-intern-co-op-e3fcd60adde8",
       "postedAt": "2026-11-07T04:32:20.000Z",
       "updatedAt": "2026-11-07T04:32:20.000Z"
-    },
-    {
-      "id": "123cf0e9-4f86-412b-961e-087e61aec403",
-      "company": "Pinterest",
-      "title": "UX Quantitative Research Intern (USA)",
-      "locations": [
-        "Seattle, WA",
-        "United States",
-        "New York, NY",
-        "San Francisco, CA",
-        "Remote, US",
-        "San Francisco, CA, US",
-        "Seattle, WA, US",
-        "New York, NY, US"
-      ],
-      "cities": [
-        "Seattle, WA",
-        "New York, NY",
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Quantitative Finance",
-      "family": "Data & AI",
-      "role": "Quantitative Researcher",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.pinterestcareers.com/jobs/?gh_jid=8140217",
-      "url": "https://trueinterview.io/jobs/pinterest-ux-quantitative-research-intern-usa-123cf0e94f86",
-      "postedAt": "2026-11-07T00:47:00.000Z",
-      "updatedAt": "2026-11-07T04:28:00.000Z"
     },
     {
       "id": "850bd560-3115-450d-a9e1-efea1cfaf96e",
@@ -100909,34 +101006,6 @@
       "updatedAt": "2026-10-29T00:00:00.000Z"
     },
     {
-      "id": "0a997860-acab-4845-a41c-479d1696fb82",
-      "company": "schonfeld",
-      "title": "2027 Enterprise AI Intern",
-      "locations": [
-        "New York, New York, United States, New York",
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/schonfeld/jobs/8171694",
-      "url": "https://trueinterview.io/jobs/schonfeld-2027-enterprise-ai-intern-0a997860acab",
-      "postedAt": "2026-10-29T00:00:00.000Z",
-      "updatedAt": "2026-10-29T00:00:00.000Z"
-    },
-    {
       "id": "7b9fbd63-018e-4a55-9ba1-f901798c81e1",
       "company": "SOTI",
       "title": "QA Intern (May 2027, 12 months)",
@@ -101136,32 +101205,6 @@
       "url": "https://trueinterview.io/jobs/centene-corporation-ai-design-systems-intern-master-s-summer-2027-9eea8466a296",
       "postedAt": "2026-10-28T23:32:00.000Z",
       "updatedAt": "2026-10-28T23:32:00.000Z"
-    },
-    {
-      "id": "215b55c5-3797-422c-b114-3060a9c3b4b0",
-      "company": "Valmont Industries, Inc.",
-      "title": "AI & Data Engineering Intern",
-      "locations": [
-        "Omaha, Nebraska, United States",
-        "Omaha, NE"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://valmont.wd1.myworkdayjobs.com/ValmontCareers/job/Omaha-NE/AI---Data-Engineering-Intern_R29310",
-      "url": "https://trueinterview.io/jobs/valmont-industries-inc-ai-and-data-engineering-intern-215b55c53797",
-      "postedAt": "2026-10-28T00:00:00.000Z",
-      "updatedAt": "2026-10-28T23:26:00.000Z"
     },
     {
       "id": "f4a297cc-b3af-459c-9114-6cc31748fb12",
@@ -101983,79 +102026,6 @@
       "updatedAt": "2026-10-28T21:13:00.000Z"
     },
     {
-      "id": "f8e05d8c-a8b2-432b-8342-371a77f4391e",
-      "company": "Bombardier",
-      "title": "Year-round Flight Sciences Engineering Intern",
-      "locations": [
-        "Wichita, KS"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4466563478/",
-      "url": "https://trueinterview.io/jobs/bombardier-year-round-flight-sciences-engineering-intern-f8e05d8ca8b2",
-      "postedAt": "2026-10-28T19:41:00.000Z",
-      "updatedAt": "2026-10-28T19:41:00.000Z"
-    },
-    {
-      "id": "a2bc5374-9a74-4796-9b78-7cb90cde1f12",
-      "company": "Modern Woodmen of America",
-      "title": "Data Analyst Intern",
-      "locations": [
-        "Rock Island, IL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484731371/",
-      "url": "https://trueinterview.io/jobs/modern-woodmen-of-america-data-analyst-intern-a2bc53749a74",
-      "postedAt": "2026-10-28T19:41:00.000Z",
-      "updatedAt": "2026-10-28T19:41:00.000Z"
-    },
-    {
-      "id": "2e2b99ff-8d7d-4429-90c8-a5f454589e48",
-      "company": "FlightSafety International",
-      "title": "Visual Software Engineer Internship - Summer 2027",
-      "locations": [
-        "Greater St. Louis"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481795736/",
-      "url": "https://trueinterview.io/jobs/flightsafety-international-visual-software-engineer-internship-2e2b99ff8d7d",
-      "postedAt": "2026-10-28T19:21:00.000Z",
-      "updatedAt": "2026-10-28T19:21:00.000Z"
-    },
-    {
       "id": "87a86f24-de15-4435-9611-4f04805097d1",
       "company": "Intuitive Surgical",
       "title": "Robotics Engineering Intern",
@@ -102082,31 +102052,6 @@
       "url": "https://trueinterview.io/jobs/intuitive-surgical-robotics-engineering-intern-87a86f24de15",
       "postedAt": "2026-10-28T14:41:49.000Z",
       "updatedAt": "2026-10-28T19:05:00.000Z"
-    },
-    {
-      "id": "cc58235c-8bf9-4b45-a49a-df24f6e4471a",
-      "company": "MAHLE",
-      "title": "Internship Machine Learning for Energy-Efficient Vehicle Control and Thermal Management (m/f/d)",
-      "locations": [
-        "Stuttgart, Baden-Württemberg, Germany"
-      ],
-      "cities": [],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4480978169/",
-      "url": "https://trueinterview.io/jobs/mahle-internship-machine-learning-for-energy-efficient-vehicle-cc58235c8bf9",
-      "postedAt": "2026-10-28T18:47:00.000Z",
-      "updatedAt": "2026-10-28T18:47:00.000Z"
     },
     {
       "id": "c46a56a2-e366-4beb-8dae-9310b4788170",
