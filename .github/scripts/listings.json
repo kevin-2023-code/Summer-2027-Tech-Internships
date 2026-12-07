@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-07T07:12:35.521Z",
-  "count": 4531,
+  "listingsChangedAt": "2026-12-07T08:14:09.381Z",
+  "count": 4519,
   "listings": [
+    {
+      "id": "0d086fa0-8bef-421c-917b-4b533d58f9e8",
+      "company": "Archer",
+      "title": "Product Manager Intern",
+      "locations": [
+        "McLean, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Software",
+      "role": "Product Manager",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4498081455/",
+      "url": "https://trueinterview.io/jobs/archer-product-manager-intern-0d086fa08bef",
+      "postedAt": "2026-12-07T06:44:00.000Z",
+      "updatedAt": "2026-12-07T06:44:00.000Z"
+    },
     {
       "id": "f8780977-bb57-449f-8d1c-3278812b0ec2",
       "company": "Philo Homes",
@@ -17143,10 +17168,11 @@
       "updatedAt": "2026-11-26T05:14:00.000Z"
     },
     {
-      "id": "be2f2043-a99a-421d-bbf3-effb6462ada9",
-      "company": "Xona",
+      "id": "b02a0575-9fce-413a-a965-03e8dbac0333",
+      "company": "Xona Space Systems",
       "title": "Software Engineering (Engineering Productivity) Intern",
       "locations": [
+        "Burlingame, California",
         "Burlingame, CA"
       ],
       "cities": [],
@@ -17154,17 +17180,17 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Software",
+      "category": "Other",
       "family": "Software",
-      "role": "Software Engineer",
+      "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4495224807/",
-      "url": "https://trueinterview.io/jobs/xona-software-engineering-engineering-productivity-intern-be2f2043a99a",
-      "postedAt": "2026-11-26T04:30:00.000Z",
+      "source": "ats-boards",
+      "applyUrl": "https://jobs.ashbyhq.com/xona-space/d3549244-52e2-4894-87f9-99fc8cbe26ab",
+      "url": "https://trueinterview.io/jobs/xona-space-systems-software-engineering-engineering-productivity-b02a05759fce",
+      "postedAt": "2026-11-25T19:32:27.000Z",
       "updatedAt": "2026-11-26T04:30:00.000Z"
     },
     {
@@ -17469,32 +17495,6 @@
       "url": "https://trueinterview.io/jobs/the-tombras-group-data-science-intern-46f0634ac211",
       "postedAt": "2026-11-25T20:01:34.000Z",
       "updatedAt": "2026-11-25T20:01:34.000Z"
-    },
-    {
-      "id": "b02a0575-9fce-413a-a965-03e8dbac0333",
-      "company": "Xona Space Systems",
-      "title": "Software Engineering (Engineering Productivity) Intern",
-      "locations": [
-        "Burlingame, California",
-        "Burlingame, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/xona-space/d3549244-52e2-4894-87f9-99fc8cbe26ab",
-      "url": "https://trueinterview.io/jobs/xona-space-systems-software-engineering-engineering-productivity-b02a05759fce",
-      "postedAt": "2026-11-25T19:32:27.000Z",
-      "updatedAt": "2026-11-25T19:32:27.000Z"
     },
     {
       "id": "c171ceed-b104-4d95-9659-edb5aca4bd1b",
@@ -24591,7 +24591,7 @@
       "updatedAt": "2026-11-20T17:22:52.000Z"
     },
     {
-      "id": "fb569b0d-664a-48c7-ac0d-6671a0b86290",
+      "id": "3aae387f-0648-453f-9c89-aa383e906dd5",
       "company": "ZOLL Medical Corporation",
       "title": "Software Automation Intern",
       "locations": [
@@ -24609,10 +24609,10 @@
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492809345/",
-      "url": "https://trueinterview.io/jobs/zoll-medical-corporation-software-automation-intern-fb569b0d664a",
-      "postedAt": "2026-11-20T17:18:00.000Z",
+      "source": "career-sites",
+      "applyUrl": "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Chelmsford-MA/Software-Automation-Intern_R20929",
+      "url": "https://trueinterview.io/jobs/zoll-medical-corporation-software-automation-intern-3aae387f0648",
+      "postedAt": "2026-11-20T00:00:00.000Z",
       "updatedAt": "2026-11-20T17:18:00.000Z"
     },
     {
@@ -26764,31 +26764,6 @@
       "source": "career-sites",
       "applyUrl": "https://cigna.wd5.myworkdayjobs.com/cignacareers/job/CT-Bloomfield-900-Cottage-Grove-Rd-Wilde-Bldg/Analytics-Leadership-Development-Program--ALDP--Summer-Internship_26010711",
       "url": "https://trueinterview.io/jobs/the-cigna-group-analytics-leadership-development-program-aldp-55893d9052d2",
-      "postedAt": "2026-11-20T00:00:00.000Z",
-      "updatedAt": "2026-11-20T00:00:00.000Z"
-    },
-    {
-      "id": "3aae387f-0648-453f-9c89-aa383e906dd5",
-      "company": "ZOLL LifeVest",
-      "title": "Software Automation Intern",
-      "locations": [
-        "Chelmsford, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://zoll.wd5.myworkdayjobs.com/ZOLLMedicalCorp/job/Chelmsford-MA/Software-Automation-Intern_R20929",
-      "url": "https://trueinterview.io/jobs/zoll-lifevest-software-automation-intern-3aae387f0648",
       "postedAt": "2026-11-20T00:00:00.000Z",
       "updatedAt": "2026-11-20T00:00:00.000Z"
     },
@@ -106499,33 +106474,6 @@
       "updatedAt": "2026-10-28T13:11:00.000Z"
     },
     {
-      "id": "27b08190-9c94-40df-b337-7c05c24df76e",
-      "company": "The Ascott Limited",
-      "title": "Intern, Product Management (UI/UX)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4476721379/",
-      "url": "https://trueinterview.io/jobs/the-ascott-limited-intern-product-management-ui-ux-27b081909c94",
-      "postedAt": "2026-10-28T13:08:00.000Z",
-      "updatedAt": "2026-10-28T13:08:00.000Z"
-    },
-    {
       "id": "dc759001-ba01-44f7-acb0-220551f5bb18",
       "company": "Intuit",
       "title": "Summer 2027: Technical Program Manager (TPM) Intern",
@@ -106554,31 +106502,6 @@
       "updatedAt": "2026-10-28T13:05:00.000Z"
     },
     {
-      "id": "ec98c158-548a-4769-abbc-1e1068cc6c8b",
-      "company": "Sécheron SA",
-      "title": "Intern Power Electronics Engineer",
-      "locations": [
-        "Satigny, Geneva, Switzerland"
-      ],
-      "cities": [],
-      "countries": [
-        "Switzerland"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483881391/",
-      "url": "https://trueinterview.io/jobs/secheron-sa-intern-power-electronics-engineer-ec98c158548a",
-      "postedAt": "2026-10-28T13:00:00.000Z",
-      "updatedAt": "2026-10-28T13:00:00.000Z"
-    },
-    {
       "id": "7cb80617-87a4-4448-ad76-5ba6d9ae9ff1",
       "company": "Olsson",
       "title": "Engineering Internship - Fire Protection",
@@ -106603,33 +106526,6 @@
       "url": "https://trueinterview.io/jobs/olsson-engineering-internship-fire-protection-7cb8061787a4",
       "postedAt": "2026-10-28T12:28:16.000Z",
       "updatedAt": "2026-10-28T12:28:16.000Z"
-    },
-    {
-      "id": "4c4aa132-3c24-477a-a8b2-9aae3f9e7aef",
-      "company": "Centre for Strategic Infocomm Technologies (CSIT)",
-      "title": "Platform & SRE Engineer Intern (Digital Workplace)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484451577/",
-      "url": "https://trueinterview.io/jobs/centre-for-strategic-infocomm-technologies-csit-platform-and-sre-4c4aa1323c24",
-      "postedAt": "2026-10-28T12:16:00.000Z",
-      "updatedAt": "2026-10-28T12:16:00.000Z"
     },
     {
       "id": "f0e9ad60-67ae-48f2-ba49-afcf4127589c",
@@ -106733,31 +106629,6 @@
       "url": "https://trueinterview.io/jobs/hackerrank-ai-researcher-intern-4cfb047343fc",
       "postedAt": "2026-10-28T11:48:00.000Z",
       "updatedAt": "2026-10-28T11:48:00.000Z"
-    },
-    {
-      "id": "1af5da58-1088-4948-9927-e073875c4efa",
-      "company": "Envy Electrical and Automation",
-      "title": "Electrical Engineering Intern",
-      "locations": [
-        "Adelaide, South Australia, Australia"
-      ],
-      "cities": [],
-      "countries": [
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483866385/",
-      "url": "https://trueinterview.io/jobs/envy-electrical-and-automation-electrical-engineering-intern-1af5da581088",
-      "postedAt": "2026-10-28T11:18:00.000Z",
-      "updatedAt": "2026-10-28T11:18:00.000Z"
     },
     {
       "id": "33107ec1-09d0-4cdd-8f42-34c8265dcced",
@@ -107355,60 +107226,6 @@
       "source": "career-sites",
       "applyUrl": "https://amat.wd1.myworkdayjobs.com/External/job/Santa-ClaraCA/Summer-2027-Data-Finance-Analyst-Intern--Bachelor-s--Santa-Clara--CA-_R2626652",
       "url": "https://trueinterview.io/jobs/applied-materials-summer-2027-data-finance-analyst-intern-bachelor-1dc284a5c983",
-      "postedAt": "2026-10-28T00:00:00.000Z",
-      "updatedAt": "2026-10-28T00:00:00.000Z"
-    },
-    {
-      "id": "e1f810dd-d405-4368-a429-2c6886cedbf7",
-      "company": "Google",
-      "title": "Data Science PhD Intern, 2027",
-      "locations": [
-        "Zurich, Zurich, Switzerland"
-      ],
-      "cities": [
-        "Zurich"
-      ],
-      "countries": [
-        "Switzerland"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4454295266/",
-      "url": "https://trueinterview.io/jobs/google-data-science-phd-intern-2027-e1f810ddd405",
-      "postedAt": "2026-10-28T00:00:00.000Z",
-      "updatedAt": "2026-10-28T00:00:00.000Z"
-    },
-    {
-      "id": "b56bbd6f-15dc-4a18-a897-fa2f0965cbb9",
-      "company": "Google",
-      "title": "Research Scientist PhD Intern, 2027",
-      "locations": [
-        "Zurich, Zurich, Switzerland"
-      ],
-      "cities": [
-        "Zurich"
-      ],
-      "countries": [
-        "Switzerland"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4454284077/",
-      "url": "https://trueinterview.io/jobs/google-research-scientist-phd-intern-2027-b56bbd6f15dc",
       "postedAt": "2026-10-28T00:00:00.000Z",
       "updatedAt": "2026-10-28T00:00:00.000Z"
     },
@@ -108216,31 +108033,6 @@
       "updatedAt": "2026-10-27T05:00:00.000Z"
     },
     {
-      "id": "0bfb265d-9a90-4865-95e7-63db1f14f38b",
-      "company": "City of Cincinnati",
-      "title": "COLLEGE CO-OP (WASTEWATER ENGINEERING) Project Management",
-      "locations": [
-        "Cincinnati, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.governmentjobs.com/careers/cincinnati/jobs/5529891/college-co-op-wastewater-engineering-project-management",
-      "url": "https://trueinterview.io/jobs/city-of-cincinnati-college-co-op-wastewater-engineering-project-0bfb265d9a90",
-      "postedAt": "2026-10-27T05:00:00.000Z",
-      "updatedAt": "2026-10-27T05:00:00.000Z"
-    },
-    {
       "id": "09afc3ec-5904-4732-8ae4-3bc25aa15914",
       "company": "Collins Aerospace",
       "title": "Systems Engineering Co-op",
@@ -108337,31 +108129,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.holcimgroup.com/job/Saint-Quentin-Fallavier-R&D-Engineer-Intern-Ecopact-2_0Biochar-38291/1375971257/",
       "url": "https://trueinterview.io/jobs/holcim-r-and-d-engineer-intern-ecopact-2-0-biochar-fa69dd36d3ec",
-      "postedAt": "2026-10-27T05:00:00.000Z",
-      "updatedAt": "2026-10-27T05:00:00.000Z"
-    },
-    {
-      "id": "f5394e03-4b4f-46e9-8c25-0aa2eb065a13",
-      "company": "Mayo Clinic",
-      "title": "Graduate Engineering Intern - Software Development",
-      "locations": [
-        "Rochester, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.mayoclinic.org/job/rochester/graduate-engineering-intern-software-development/33647/102511819760",
-      "url": "https://trueinterview.io/jobs/mayo-clinic-graduate-engineering-intern-software-development-f5394e034b4f",
       "postedAt": "2026-10-27T05:00:00.000Z",
       "updatedAt": "2026-10-27T05:00:00.000Z"
     },
@@ -110063,7 +109830,7 @@
       "countries": [
         "Canada"
       ],
-      "remote": "onsite",
+      "remote": "hybrid",
       "category": "Other",
       "family": "Software",
       "role": "Other",
@@ -110090,7 +109857,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -110101,31 +109868,6 @@
       "url": "https://trueinterview.io/jobs/path-robotics-manufacturing-design-engineering-internship-spring-95db14410fa3",
       "postedAt": "2026-10-23T15:32:50.000Z",
       "updatedAt": "2026-10-23T15:32:50.000Z"
-    },
-    {
-      "id": "e32a1a60-af5e-4293-9636-51f8417dbb33",
-      "company": "Path Robotics",
-      "title": "Manufacturing Design Engineering Internship",
-      "locations": [
-        "Columbus, Ohio"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://boards.greenhouse.io/pathrobotics/jobs/8911570002?gh_jid=8911570002",
-      "url": "https://trueinterview.io/jobs/path-robotics-manufacturing-design-engineering-internship-e32a1a60af5e",
-      "postedAt": "2026-10-23T15:32:37.000Z",
-      "updatedAt": "2026-10-23T15:32:37.000Z"
     },
     {
       "id": "d2887d46-3af8-4aa4-81dd-01d2e3dbc6ba",
@@ -110142,7 +109884,7 @@
       "category": "Other",
       "family": "Hardware & Engineering",
       "role": "Other",
-      "seniority": "intern",
+      "seniority": "new-grad",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -110165,9 +109907,9 @@
       ],
       "remote": "onsite",
       "category": "Data & AI",
-      "family": "Data & AI",
+      "family": "Hardware & Engineering",
       "role": "AI Engineer",
-      "seniority": "intern",
+      "seniority": "new-grad",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -110190,7 +109932,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -110214,9 +109956,9 @@
         "Other"
       ],
       "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -110355,31 +110097,6 @@
       "source": "bigtech-careers",
       "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Facilities-Services---Intern--Graduate_JR0288230",
       "url": "https://trueinterview.io/jobs/intel-facilities-services-intern-graduate-198a7feb0159",
-      "postedAt": "2026-10-23T00:00:00.000Z",
-      "updatedAt": "2026-10-23T00:00:00.000Z"
-    },
-    {
-      "id": "4cdaaa49-b3ec-4504-b518-e7c46af25e0f",
-      "company": "J.D. Irving, Limited",
-      "title": "Continuous Improvement Engineering Co-op - Winter 2027",
-      "locations": [
-        "Macon, GA, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/11884",
-      "url": "https://trueinterview.io/jobs/j-d-irving-limited-continuous-improvement-engineering-co-op-winter-4cdaaa49b3ec",
       "postedAt": "2026-10-23T00:00:00.000Z",
       "updatedAt": "2026-10-23T00:00:00.000Z"
     },
@@ -110534,7 +110251,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -110615,7 +110332,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -117109,33 +116826,6 @@
       "url": "https://trueinterview.io/jobs/lyceum-forward-deployed-engineer-ai-inference-intern-8e971910b44e",
       "postedAt": "2026-10-08T09:14:44.000Z",
       "updatedAt": "2026-10-08T09:14:44.000Z"
-    },
-    {
-      "id": "7d50d46b-b66c-41f0-af62-8c6aad4d5f60",
-      "company": "NCS",
-      "title": "[Uni - Jan till Jun 2027] Business & Strategy Analyst Intern (AI and Smart Systems)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/NCS3/6000000001472450--uni-jan-till-jun-2027-business-strategy-analyst-intern-ai-and-smart-systems-",
-      "url": "https://trueinterview.io/jobs/ncs-uni-jan-till-jun-2027-business-and-strategy-analyst-intern-ai-7d50d46bb66c",
-      "postedAt": "2026-10-08T07:17:01.000Z",
-      "updatedAt": "2026-10-08T07:17:01.000Z"
     }
   ]
 }
