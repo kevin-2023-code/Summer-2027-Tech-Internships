@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-07T00:24:12.795Z",
-  "count": 4676,
+  "listingsChangedAt": "2026-12-07T01:10:40.692Z",
+  "count": 4670,
   "listings": [
     {
       "id": "f59d8b34-e907-4aaa-a716-02b21d6c257f",
@@ -4433,10 +4433,10 @@
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
-      "category": "Other",
+      "remote": "hybrid",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -4460,10 +4460,10 @@
       "countries": [
         "Canada"
       ],
-      "remote": "onsite",
-      "category": "Other",
+      "remote": "hybrid",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -4485,7 +4485,7 @@
       "countries": [
         "Brazil"
       ],
-      "remote": "onsite",
+      "remote": "hybrid",
       "category": "Other",
       "family": "Software",
       "role": "Other",
@@ -4512,7 +4512,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -4921,9 +4921,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -5200,7 +5200,7 @@
       "countries": [
         "Canada"
       ],
-      "remote": "onsite",
+      "remote": "hybrid",
       "category": "Software",
       "family": "Software",
       "role": "QA Engineer",
@@ -5213,31 +5213,6 @@
       "url": "https://trueinterview.io/jobs/eaton-stagiaire-assurance-qualite-logiciel-internship-software-af56fea8eea3",
       "postedAt": "2026-12-02T18:27:45.000Z",
       "updatedAt": "2026-12-02T18:30:15.000Z"
-    },
-    {
-      "id": "6af686c0-3659-4dc1-afe6-40aac7e610bd",
-      "company": "Shamrock Foods",
-      "title": "Summer 2027 - Data Science (Workforce Intelligence) Intern",
-      "locations": [
-        "Phoenix, AZ, 85016"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=6f259ba1-0786-4cbb-a353-c6c6cc3a56df",
-      "url": "https://trueinterview.io/jobs/shamrock-foods-summer-2027-data-science-workforce-intelligence-6af686c03659",
-      "postedAt": "2026-12-02T18:01:41.000Z",
-      "updatedAt": "2026-12-02T18:01:41.000Z"
     },
     {
       "id": "41abd384-3faa-40b0-beeb-1df640d479b1",
@@ -7614,6 +7589,31 @@
       "url": "https://trueinterview.io/jobs/broadfutures-general-dynamics-mission-systems-gdms-broadfutures-04425c1e6207",
       "postedAt": "2026-12-01T22:43:06.000Z",
       "updatedAt": "2026-12-01T22:43:06.000Z"
+    },
+    {
+      "id": "dc7f1d13-9a4b-4ce2-99cd-6e327ecb4a5a",
+      "company": "Shamrock Foods",
+      "title": "Summer 2027 - Data Analytics Engineering Intern",
+      "locations": [
+        "Phoenix, AZ, 85016"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Data & AI",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://recruiting2.ultipro.com/SHA1012SHRO/JobBoard/bd133796-9230-4370-9ed3-1ee1ae84a55f/OpportunityDetail?opportunityId=80459315-0532-4935-8ce0-7c056677e4ef",
+      "url": "https://trueinterview.io/jobs/shamrock-foods-summer-2027-data-analytics-engineering-intern-dc7f1d139a4b",
+      "postedAt": "2026-12-01T21:49:35.000Z",
+      "updatedAt": "2026-12-01T21:49:35.000Z"
     },
     {
       "id": "e357e161-12a1-40b2-af29-58c838402bd8",
@@ -22221,31 +22221,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.northropgrumman.com/careers/job/1340075526485?code=JB-17946&domain=ngc.com",
       "url": "https://trueinterview.io/jobs/northrop-grumman-2027-software-engineering-intern-colorado-springs-9efd034f2592",
-      "postedAt": "2026-11-23T06:00:00.000Z",
-      "updatedAt": "2026-11-23T06:00:00.000Z"
-    },
-    {
-      "id": "44849768-9eda-48b6-8ed0-220a99c88bff",
-      "company": "Nucor Towers & Structures",
-      "title": "Software Engineer Intern",
-      "locations": [
-        "Rock Hill, SC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.nucor.com/job/Rock-Hill-Software-Engineer-Intern-SC-29730/1453148000/?feedId=408100",
-      "url": "https://trueinterview.io/jobs/nucor-towers-and-structures-software-engineer-intern-448497689eda",
       "postedAt": "2026-11-23T06:00:00.000Z",
       "updatedAt": "2026-11-23T06:00:00.000Z"
     },
@@ -115348,33 +115323,6 @@
       "updatedAt": "2026-10-21T00:00:00.000Z"
     },
     {
-      "id": "2fc03ec0-3d0d-40f2-88e9-83b1ee278d3d",
-      "company": "patreon",
-      "title": "Product Design Intern - Summer 2027",
-      "locations": [
-        "New York, San Francisco"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.ashbyhq.com/patreon/b492a008-4218-4ec8-91dc-0fb512027849/application",
-      "url": "https://trueinterview.io/jobs/patreon-product-design-intern-summer-2027-2fc03ec03d0d",
-      "postedAt": "2026-10-21T00:00:00.000Z",
-      "updatedAt": "2026-10-21T00:00:00.000Z"
-    },
-    {
       "id": "1c5846d9-28c4-49a8-9613-15524955f1a7",
       "company": "sierra",
       "title": "Software Engineer Intern, Agent (London 2027)",
@@ -116028,106 +115976,6 @@
       "source": "bigtech-careers",
       "applyUrl": "https://careers.garmin.com/jobs/19938?lang=en-us",
       "url": "https://trueinterview.io/jobs/garmin-user-interface-designer-intern-d481ae67242f",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "467e32b3-6e04-4965-959a-43f389630043",
-      "company": "insomniac-games",
-      "title": "Concept Art Intern- Undergraduate",
-      "locations": [
-        "United States, Burbank, CA, USA-CA-Burbank"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/insomniac/jobs/6226354004",
-      "url": "https://trueinterview.io/jobs/insomniac-games-concept-art-intern-undergraduate-467e32b36e04",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "16432824-092a-44d3-980f-6542d2b61483",
-      "company": "insomniac-games",
-      "title": "Dialogue Intern- Unergraduate",
-      "locations": [
-        "United States, Burbank, CA, USA-CA-Burbank"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/insomniac/jobs/6228761004",
-      "url": "https://trueinterview.io/jobs/insomniac-games-dialogue-intern-unergraduate-16432824092a",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "1816d397-7764-4858-99a3-feafeb6c93ba",
-      "company": "insomniac-games",
-      "title": "Environment Art Intern- Undergraduate",
-      "locations": [
-        "United States, Burbank, CA, USA-CA-Burbank"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/insomniac/jobs/6221850004",
-      "url": "https://trueinterview.io/jobs/insomniac-games-environment-art-intern-undergraduate-1816d3977764",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "3a0f2e16-ea41-4d6c-8844-5b4451d3a4fd",
-      "company": "insomniac-games",
-      "title": "XDev Props Intern- Undergraduate",
-      "locations": [
-        "United States, Burbank, CA, USA-CA-Burbank"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/insomniac/jobs/6226349004",
-      "url": "https://trueinterview.io/jobs/insomniac-games-xdev-props-intern-undergraduate-3a0f2e16ea41",
       "postedAt": "2026-10-20T00:00:00.000Z",
       "updatedAt": "2026-10-20T00:00:00.000Z"
     },
