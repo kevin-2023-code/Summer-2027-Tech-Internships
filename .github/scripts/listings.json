@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-08T21:08:26.401Z",
-  "count": 3712,
+  "listingsChangedAt": "2026-12-08T22:08:08.657Z",
+  "count": 3703,
   "listings": [
     {
       "id": "951dd7e1-7960-4d5b-9369-d19984b9ab1d",
@@ -183,6 +183,74 @@
       "url": "https://trueinterview.io/jobs/innovative-defense-technologies-idt-tactical-software-engineer-e0153f17668f",
       "postedAt": "2026-12-08T17:20:00.000Z",
       "updatedAt": "2026-12-08T17:20:00.000Z"
+    },
+    {
+      "id": "1334dda7-86dc-4fce-be47-41e3d88e8e9d",
+      "company": "Mistral",
+      "title": "AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD)",
+      "locations": [
+        "Linz, Upper Austria, Austria",
+        "London, England, United Kingdom",
+        "Munich, Bavaria, Germany",
+        "Amsterdam, North Holland, Netherlands"
+      ],
+      "cities": [
+        "London",
+        "Munich",
+        "Amsterdam"
+      ],
+      "countries": [
+        "United Kingdom",
+        "Germany",
+        "Netherlands"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500003741/",
+      "url": "https://trueinterview.io/jobs/mistral-ai-scientist-agentic-engineering-ai4engineering-internship-1334dda786dc",
+      "postedAt": "2026-12-08T16:52:00.000Z",
+      "updatedAt": "2026-12-08T16:52:00.000Z"
+    },
+    {
+      "id": "80431756-6a9c-4b70-98ef-c8ac6d5cfefd",
+      "company": "Mistral",
+      "title": "AI Scientist - Physics Models (Internship, Masters or Phd)",
+      "locations": [
+        "Linz, Upper Austria, Austria",
+        "London, England, United Kingdom",
+        "Munich, Bavaria, Germany",
+        "Amsterdam, North Holland, Netherlands"
+      ],
+      "cities": [
+        "London",
+        "Munich",
+        "Amsterdam"
+      ],
+      "countries": [
+        "United Kingdom",
+        "Germany",
+        "Netherlands"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500007445/",
+      "url": "https://trueinterview.io/jobs/mistral-ai-scientist-physics-models-internship-masters-or-phd-804317566a9c",
+      "postedAt": "2026-12-08T16:52:00.000Z",
+      "updatedAt": "2026-12-08T16:52:00.000Z"
     },
     {
       "id": "cff32df2-93b4-4478-a3aa-ad97b2f97406",
@@ -86509,208 +86577,6 @@
       "updatedAt": "2026-10-30T12:22:56.000Z"
     },
     {
-      "id": "bc6f7d5d-277e-4809-b1c2-39f50160a7bf",
-      "company": "Hendler Family Brewing Co.",
-      "title": "Software Engineering and IT Co-Op",
-      "locations": [
-        "Framingham, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483441729/",
-      "url": "https://trueinterview.io/jobs/hendler-family-brewing-co-software-engineering-and-it-co-op-bc6f7d5d277e",
-      "postedAt": "2026-10-30T12:15:00.000Z",
-      "updatedAt": "2026-10-30T12:15:00.000Z"
-    },
-    {
-      "id": "da9ea264-bef8-49a7-b9dc-86cf25548d61",
-      "company": "ChampionX",
-      "title": "Reliability Engineering Co-Op",
-      "locations": [
-        "Sugar Land, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485322773/",
-      "url": "https://trueinterview.io/jobs/championx-reliability-engineering-co-op-da9ea264bef8",
-      "postedAt": "2026-10-30T11:56:00.000Z",
-      "updatedAt": "2026-10-30T11:56:00.000Z"
-    },
-    {
-      "id": "aa31bd4c-bb0a-4656-8ad5-bda2aa5c3e30",
-      "company": "Ericsson",
-      "title": "Cybersecurity Analyst Intern",
-      "locations": [
-        "Plano, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475963978/",
-      "url": "https://trueinterview.io/jobs/ericsson-cybersecurity-analyst-intern-aa31bd4cbb0a",
-      "postedAt": "2026-10-30T11:52:00.000Z",
-      "updatedAt": "2026-10-30T11:52:00.000Z"
-    },
-    {
-      "id": "b8d84ea3-4fc9-43b7-965f-2212f7049682",
-      "company": "General Motors",
-      "title": "2027 Summer Intern – Autonomous Driving Software Engineer (Bachelor's & Master's)",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4477418054/",
-      "url": "https://trueinterview.io/jobs/general-motors-2027-summer-intern-autonomous-driving-software-b8d84ea34fc9",
-      "postedAt": "2026-10-30T11:49:00.000Z",
-      "updatedAt": "2026-10-30T11:49:00.000Z"
-    },
-    {
-      "id": "8fb62b14-55ff-4afa-b46a-415f4b6470da",
-      "company": "MSA - The Safety Company",
-      "title": "Co-op: Electrical Engineering Technology, Cranberry (Spring 2027)",
-      "locations": [
-        "Greater Pittsburgh Region"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474851247/",
-      "url": "https://trueinterview.io/jobs/msa-the-safety-company-co-op-electrical-engineering-technology-8fb62b1455ff",
-      "postedAt": "2026-10-30T11:49:00.000Z",
-      "updatedAt": "2026-10-30T11:49:00.000Z"
-    },
-    {
-      "id": "cbccc99b-a9f0-4375-ace1-ec879380663f",
-      "company": "Spectrum",
-      "title": "2027 Summer Intern: Security Engineer",
-      "locations": [
-        "Greenwood Village, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483451177/",
-      "url": "https://trueinterview.io/jobs/spectrum-2027-summer-intern-security-engineer-cbccc99ba9f0",
-      "postedAt": "2026-10-30T11:46:00.000Z",
-      "updatedAt": "2026-10-30T11:46:00.000Z"
-    },
-    {
-      "id": "9e53c91e-c23a-4f64-9718-d14a2dd62d70",
-      "company": "General Motors",
-      "title": "2027 Summer Intern, Fleet Reliability & Test Engineering, ASD",
-      "locations": [
-        "Milford, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4477462898/",
-      "url": "https://trueinterview.io/jobs/general-motors-2027-summer-intern-fleet-reliability-and-test-9e53c91ec23a",
-      "postedAt": "2026-10-30T11:43:00.000Z",
-      "updatedAt": "2026-10-30T11:43:00.000Z"
-    },
-    {
-      "id": "8e8c1548-bba0-47ff-900e-db631a9132bf",
-      "company": "Vertex Pharmaceuticals",
-      "title": "Spring 2027 Co-op, People Research and Analytics, Human Resources",
-      "locations": [
-        "Boston, MA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475990442/",
-      "url": "https://trueinterview.io/jobs/vertex-pharmaceuticals-spring-2027-co-op-people-research-8e8c1548bba0",
-      "postedAt": "2026-10-30T11:43:00.000Z",
-      "updatedAt": "2026-10-30T11:43:00.000Z"
-    },
-    {
       "id": "18d63f4c-9fac-4adb-8d3a-b625641eb12c",
       "company": "SAP IT Business Systeme",
       "title": "SAP iXp Intern - Test Automation Trainee",
@@ -86734,83 +86600,6 @@
       "url": "https://trueinterview.io/jobs/sap-it-business-systeme-sap-ixp-intern-test-automation-trainee-18d63f4c9fac",
       "postedAt": "2026-10-30T11:40:26.000Z",
       "updatedAt": "2026-10-30T11:40:26.000Z"
-    },
-    {
-      "id": "18cd6591-3c7a-4302-a3b9-c07d6f3d56de",
-      "company": "Moody's Corporation",
-      "title": "Data Visualization & Brand Design Summer Intern",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4477626386/",
-      "url": "https://trueinterview.io/jobs/moody-s-corporation-data-visualization-and-brand-design-summer-18cd65913c7a",
-      "postedAt": "2026-10-30T11:23:00.000Z",
-      "updatedAt": "2026-10-30T11:23:00.000Z"
-    },
-    {
-      "id": "d4cca3f7-5420-4a88-a08c-15579c2a5d53",
-      "company": "WebFX",
-      "title": "Web Developer Internship",
-      "locations": [
-        "Harrisburg, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Frontend Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4468292698/",
-      "url": "https://trueinterview.io/jobs/webfx-web-developer-internship-d4cca3f75420",
-      "postedAt": "2026-10-30T11:17:00.000Z",
-      "updatedAt": "2026-10-30T11:17:00.000Z"
-    },
-    {
-      "id": "5e0f599a-1daf-4ce1-879e-436d93061005",
-      "company": "Rehlko",
-      "title": "Mechanical Engineering Spring/Fall Co-op 2027 (Wisconsin)",
-      "locations": [
-        "Sheboygan, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4468325881/",
-      "url": "https://trueinterview.io/jobs/rehlko-mechanical-engineering-spring-fall-co-op-2027-wisconsin-5e0f599a1daf",
-      "postedAt": "2026-10-30T11:05:00.000Z",
-      "updatedAt": "2026-10-30T11:05:00.000Z"
     },
     {
       "id": "82c5dee9-cac0-4592-9857-8aea1aad64dd",
