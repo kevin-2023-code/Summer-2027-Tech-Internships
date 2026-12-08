@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-08T18:11:41.196Z",
-  "count": 3798,
+  "listingsChangedAt": "2026-12-08T19:07:52.036Z",
+  "count": 3778,
   "listings": [
     {
       "id": "cff32df2-93b4-4478-a3aa-ad97b2f97406",
@@ -2895,31 +2895,6 @@
       "updatedAt": "2026-12-07T06:00:00.000Z"
     },
     {
-      "id": "e2e1edc9-8161-475b-925d-899d98d4056c",
-      "company": "Roche",
-      "title": "Internship: International Product Manager Intern in Neurology (12 months in Rotkreuz)",
-      "locations": [
-        "Zug, Switzerland"
-      ],
-      "cities": [],
-      "countries": [
-        "Switzerland"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.roche.com/de/de/job/202611-130294",
-      "url": "https://trueinterview.io/jobs/roche-internship-international-product-manager-intern-in-neurology-e2e1edc98161",
-      "postedAt": "2026-12-07T06:00:00.000Z",
-      "updatedAt": "2026-12-07T06:00:00.000Z"
-    },
-    {
       "id": "f2e971bf-fc10-4aa8-af5e-00272bcc7fec",
       "company": "Saputo",
       "title": "Intern, Business Intelligence Analyst Finance & HR Solutions",
@@ -3003,7 +2978,7 @@
       ],
       "cities": [],
       "countries": [],
-      "remote": "onsite",
+      "remote": "hybrid",
       "category": "Data & AI",
       "family": "Data & AI",
       "role": "Data Engineer",
@@ -88338,31 +88313,6 @@
       "updatedAt": "2026-10-30T08:29:00.000Z"
     },
     {
-      "id": "867662c8-2b4d-417b-8e0c-51743eb615c6",
-      "company": "Dell Technologies",
-      "title": "ISG Product Management Graduate Internship",
-      "locations": [
-        "Round Rock, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484819756/",
-      "url": "https://trueinterview.io/jobs/dell-technologies-isg-product-management-graduate-internship-867662c82b4d",
-      "postedAt": "2026-10-30T08:22:00.000Z",
-      "updatedAt": "2026-10-30T08:22:00.000Z"
-    },
-    {
       "id": "7fd5477d-e9b3-4c22-a729-2b08b0170a28",
       "company": "Kimi (Moonshot AI)",
       "title": "Visual Content Designer Intern",
@@ -88386,361 +88336,6 @@
       "url": "https://trueinterview.io/jobs/kimi-moonshot-ai-visual-content-designer-intern-7fd5477de9b3",
       "postedAt": "2026-10-30T08:17:00.000Z",
       "updatedAt": "2026-10-30T08:17:00.000Z"
-    },
-    {
-      "id": "1dd8db05-0dcc-46dd-bb60-64b291775c48",
-      "company": "Carrier",
-      "title": "Lab Assistant Engineering - Co-Op",
-      "locations": [
-        "Fort Wayne, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483416832/",
-      "url": "https://trueinterview.io/jobs/carrier-lab-assistant-engineering-co-op-1dd8db050dcc",
-      "postedAt": "2026-10-30T08:13:00.000Z",
-      "updatedAt": "2026-10-30T08:13:00.000Z"
-    },
-    {
-      "id": "9607260a-ab5f-4037-b214-b04802366cc9",
-      "company": "Reid Middleton",
-      "title": "Intern, Structural Engineer – WA",
-      "locations": [
-        "Everett, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484837041/",
-      "url": "https://trueinterview.io/jobs/reid-middleton-intern-structural-engineer-wa-9607260aab5f",
-      "postedAt": "2026-10-30T07:42:00.000Z",
-      "updatedAt": "2026-10-30T07:42:00.000Z"
-    },
-    {
-      "id": "0e01a6b4-5496-4614-91b7-a8cd4be700f5",
-      "company": "Archer",
-      "title": "College to Corporate IT Internship - Risk & Security - Engineer",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484830152/",
-      "url": "https://trueinterview.io/jobs/archer-college-to-corporate-it-internship-risk-and-security-0e01a6b45496",
-      "postedAt": "2026-10-30T06:46:00.000Z",
-      "updatedAt": "2026-10-30T06:46:00.000Z"
-    },
-    {
-      "id": "2bf82ea7-45f7-4fa4-a5e4-aac3585093b7",
-      "company": "Rysein",
-      "title": "Summer 2027 Intern - Forward Deployed Engineer – Global Public Sector",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485307316/",
-      "url": "https://trueinterview.io/jobs/rysein-summer-2027-intern-forward-deployed-engineer-global-public-2bf82ea745f7",
-      "postedAt": "2026-10-30T06:46:00.000Z",
-      "updatedAt": "2026-10-30T06:46:00.000Z"
-    },
-    {
-      "id": "f5562a26-ec60-40fe-a692-e9d4ee98fb4f",
-      "company": "Archer",
-      "title": "2027 Focused Analytics Solutions Team (FAST) Intern Associate Program - Analytics Solutions",
-      "locations": [
-        "Columbus, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484809997/",
-      "url": "https://trueinterview.io/jobs/archer-2027-focused-analytics-solutions-team-fast-intern-associate-f5562a26ec60",
-      "postedAt": "2026-10-30T06:44:00.000Z",
-      "updatedAt": "2026-10-30T06:44:00.000Z"
-    },
-    {
-      "id": "16d2e0c7-329a-4786-ad3c-923163e9f4c1",
-      "company": "Archer",
-      "title": "2027 Quantitative Research - Risk and Treasury - Summer Internship - Associate - United States",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Researcher",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484813832/",
-      "url": "https://trueinterview.io/jobs/archer-2027-quantitative-research-risk-and-treasury-summer-16d2e0c7329a",
-      "postedAt": "2026-10-30T06:43:00.000Z",
-      "updatedAt": "2026-10-30T06:43:00.000Z"
-    },
-    {
-      "id": "e02359e7-db98-4ab3-8e0e-6995f6fc0687",
-      "company": "Archer",
-      "title": "OH Product Manager Intern - OVIP",
-      "locations": [
-        "Kansas City, MO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484813837/",
-      "url": "https://trueinterview.io/jobs/archer-oh-product-manager-intern-ovip-e02359e7db98",
-      "postedAt": "2026-10-30T06:43:00.000Z",
-      "updatedAt": "2026-10-30T06:43:00.000Z"
-    },
-    {
-      "id": "bd3e0a34-d36e-40e7-844e-7ba4e7eaa923",
-      "company": "Archer",
-      "title": "CEGIU Demo Data Strategy Intern - OVIP",
-      "locations": [
-        "Redwood City, CA"
-      ],
-      "cities": [
-        "Redwood City, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484833050/",
-      "url": "https://trueinterview.io/jobs/archer-cegiu-demo-data-strategy-intern-ovip-bd3e0a34d36e",
-      "postedAt": "2026-10-30T06:42:00.000Z",
-      "updatedAt": "2026-10-30T06:42:00.000Z"
-    },
-    {
-      "id": "7cc77704-9d90-4b96-adc0-aad39c47b08c",
-      "company": "Stratolaunch",
-      "title": "Manufacturing (Electrical) Engineering Intern Summer 2027",
-      "locations": [
-        "Mojave, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484829164/",
-      "url": "https://trueinterview.io/jobs/stratolaunch-manufacturing-electrical-engineering-intern-summer-7cc777049d90",
-      "postedAt": "2026-10-30T06:34:00.000Z",
-      "updatedAt": "2026-10-30T06:41:00.000Z"
-    },
-    {
-      "id": "369d7e1c-29e9-4857-abbe-52da46c1dbc1",
-      "company": "Enercon Services, Inc.",
-      "title": "Intern- Asset Integrity & Corrosion Control Engineer – Energy Group",
-      "locations": [
-        "Spring, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484819315/",
-      "url": "https://trueinterview.io/jobs/enercon-services-inc-intern-asset-integrity-and-corrosion-control-369d7e1c29e9",
-      "postedAt": "2026-10-30T06:33:00.000Z",
-      "updatedAt": "2026-10-30T06:33:00.000Z"
-    },
-    {
-      "id": "f5393e75-fae5-49db-8b04-ec58986768bb",
-      "company": "Marvin Engineering Company",
-      "title": "INTERN (AI DEVELOPER)",
-      "locations": [
-        "Los Angeles Metropolitan Area",
-        "Inglewood, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://jobs.marvingroup.com/job/Inglewood-INTERN-%28AI-DEVELOPER%29-CA-90302/1445228600/",
-      "url": "https://trueinterview.io/jobs/marvin-engineering-company-intern-ai-developer-f5393e75fae5",
-      "postedAt": "2026-10-30T06:33:00.000Z",
-      "updatedAt": "2026-10-30T06:33:00.000Z"
-    },
-    {
-      "id": "e1e1c6ca-f367-40d0-ba18-4d23a59caa2f",
-      "company": "StructaLink Group",
-      "title": "Mechanical Engineering Internship",
-      "locations": [
-        "California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483416524/",
-      "url": "https://trueinterview.io/jobs/structalink-group-mechanical-engineering-internship-e1e1c6caf367",
-      "postedAt": "2026-10-30T06:09:00.000Z",
-      "updatedAt": "2026-10-30T06:09:00.000Z"
-    },
-    {
-      "id": "6acd9e70-8aaa-49e1-aa1e-21371abea756",
-      "company": "Horizon Lane",
-      "title": "Manufacturing Engineer Interns",
-      "locations": [
-        "California, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483408961/",
-      "url": "https://trueinterview.io/jobs/horizon-lane-manufacturing-engineer-interns-6acd9e708aaa",
-      "postedAt": "2026-10-30T06:08:00.000Z",
-      "updatedAt": "2026-10-30T06:08:00.000Z"
-    },
-    {
-      "id": "b75e7a08-f80f-4d89-8089-705281a9a337",
-      "company": "BAE Systems, Inc.",
-      "title": "Industrial Engineering Intern II, Summer 2027 - Nashua, NH",
-      "locations": [
-        "Nashua, NH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483425150/",
-      "url": "https://trueinterview.io/jobs/bae-systems-inc-industrial-engineering-intern-ii-summer-2027-nashua-b75e7a08f80f",
-      "postedAt": "2026-10-30T06:06:00.000Z",
-      "updatedAt": "2026-10-30T06:06:00.000Z"
     },
     {
       "id": "9daf2067-c8d9-4009-834d-224363e627e9",
@@ -90569,31 +90164,6 @@
       "updatedAt": "2026-10-29T05:00:00.000Z"
     },
     {
-      "id": "0985e3ec-ec34-4f0f-b997-d629005f1079",
-      "company": "Schneider Electric",
-      "title": "Stage - Business Data Analyst Intern – Corporate Strategy - H/F",
-      "locations": [
-        "Rueil-Malmaison, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.se.com/jobs/140284/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/schneider-electric-stage-business-data-analyst-intern-corporate-0985e3ecec34",
-      "postedAt": "2026-10-29T05:00:00.000Z",
-      "updatedAt": "2026-10-29T05:00:00.000Z"
-    },
-    {
       "id": "50127fb3-0a58-4ae3-9d1e-198866e1db68",
       "company": "Sonos",
       "title": "Software Partner Engineering Intern (Boston)",
@@ -90993,33 +90563,6 @@
       "updatedAt": "2026-10-28T05:00:00.000Z"
     },
     {
-      "id": "d2a77997-db4d-4cfc-86fe-bd4b88ba7694",
-      "company": "The Estée Lauder Companies",
-      "title": "Analytical Development Lab Engineer Assistant Intern",
-      "locations": [
-        "Paris, France"
-      ],
-      "cities": [
-        "Paris"
-      ],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.elcompanies.com/careers/job/1168276325169?domain=elcompanies.com",
-      "url": "https://trueinterview.io/jobs/the-estee-lauder-companies-analytical-development-lab-engineer-d2a77997db4d",
-      "postedAt": "2026-10-28T05:00:00.000Z",
-      "updatedAt": "2026-10-28T05:00:00.000Z"
-    },
-    {
       "id": "e1d601d0-0c04-4b18-8eec-567309264473",
       "company": "mercor",
       "title": "Research Engineer Intern - Environments, Data and Post-Training",
@@ -91352,33 +90895,6 @@
       "url": "https://trueinterview.io/jobs/bosch-development-engineer-intern-39c220462f37",
       "postedAt": "2026-10-27T12:29:50.000Z",
       "updatedAt": "2026-10-27T12:29:50.000Z"
-    },
-    {
-      "id": "db008136-1660-40e3-a63c-07a7fffabe78",
-      "company": "Cea - Commissariat à l'Energie Atomique",
-      "title": "Internship - Experimentally Grounded Fault Modeling for Pre-Silicon Security Verification-Grenoble-H/F",
-      "locations": [
-        "Grenoble, France"
-      ],
-      "cities": [
-        "Grenoble"
-      ],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.emploi.cea.fr/offre-de-emploi/emploi-internship-experimentally-grounded-fault-modeling-for-pre-silicon-security-verification-grenoble-h-f_42332.aspx",
-      "url": "https://trueinterview.io/jobs/cea-commissariat-a-l-energie-atomique-internship-experimentally-db0081361660",
-      "postedAt": "2026-10-27T05:00:00.000Z",
-      "updatedAt": "2026-10-27T05:00:00.000Z"
     },
     {
       "id": "09afc3ec-5904-4732-8ae4-3bc25aa15914",
@@ -98253,33 +97769,6 @@
       "url": "https://trueinterview.io/jobs/affirm-it-engineer-intern-early-careers-summer-2027-8dd98e815667",
       "postedAt": "2026-10-10T00:00:00.000Z",
       "updatedAt": "2026-10-10T00:00:00.000Z"
-    },
-    {
-      "id": "42f134d3-b731-4333-b576-2190b4459cd4",
-      "company": "Olsson",
-      "title": "Structural Engineering Internship - Facilities",
-      "locations": [
-        "Dallas, TX",
-        "Fort Worth, TX",
-        "Omaha, NE"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/olsson/jobs/5441485008",
-      "url": "https://trueinterview.io/jobs/olsson-structural-engineering-internship-facilities-42f134d3b731",
-      "postedAt": "2026-10-09T18:50:24.000Z",
-      "updatedAt": "2026-10-09T18:50:24.000Z"
     }
   ]
 }
