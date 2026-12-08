@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-08T02:12:47.992Z",
-  "count": 4167,
+  "listingsChangedAt": "2026-12-08T03:10:34.110Z",
+  "count": 4164,
   "listings": [
+    {
+      "id": "66a9f7cb-71e4-4ed8-b749-0d3929473b89",
+      "company": "Arm",
+      "title": "DirectX Intern Developer",
+      "locations": [
+        "Raanana, Center District, Israel"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4498678031/",
+      "url": "https://trueinterview.io/jobs/arm-directx-intern-developer-66a9f7cb71e4",
+      "postedAt": "2026-12-08T01:03:00.000Z",
+      "updatedAt": "2026-12-08T01:03:00.000Z"
+    },
     {
       "id": "f42f4e55-2f23-4019-8dae-a0ece72f1f03",
       "company": "The Aerospace Corporation",
@@ -160,7 +185,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4498655647/",
+      "applyUrl": "https://job-boards.greenhouse.io/trace3/jobs/8460690?gh_jid=8460690",
       "url": "https://trueinterview.io/jobs/trace3-software-engineer-intern-c8124a7bc1cb",
       "postedAt": "2026-12-08T00:13:00.000Z",
       "updatedAt": "2026-12-08T00:13:00.000Z"
@@ -349,6 +374,33 @@
       "updatedAt": "2026-12-07T23:58:00.000Z"
     },
     {
+      "id": "d6cda3d8-5418-47fc-9d7e-c9975658166f",
+      "company": "Marvell Technology",
+      "title": "RTL Design Intern, BS - Summer 2027",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4496828108/",
+      "url": "https://trueinterview.io/jobs/marvell-technology-rtl-design-intern-bs-summer-2027-d6cda3d85418",
+      "postedAt": "2026-12-07T23:55:00.000Z",
+      "updatedAt": "2026-12-07T23:55:00.000Z"
+    },
+    {
       "id": "a6777dda-c801-4ae0-8045-6c390195da38",
       "company": "Ally",
       "title": "Summer 2027 Internship – Technology – Software Engineering",
@@ -440,7 +492,7 @@
       ],
       "remote": "onsite",
       "category": "Software",
-      "family": "Software",
+      "family": "IT & Support",
       "role": "Platform Engineer",
       "seniority": "intern",
       "level": "newgrad",
@@ -631,6 +683,33 @@
       "updatedAt": "2026-12-07T23:15:00.000Z"
     },
     {
+      "id": "a93b4731-1eb6-40e9-9346-e3f1ffa6e5f3",
+      "company": "Merqube Inc",
+      "title": "Financial Engineering Intern",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Quantitative Finance",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://job-boards.greenhouse.io/merqube/jobs/4734604006",
+      "url": "https://trueinterview.io/jobs/merqube-inc-financial-engineering-intern-a93b47311eb6",
+      "postedAt": "2026-12-07T22:39:22.000Z",
+      "updatedAt": "2026-12-07T22:39:22.000Z"
+    },
+    {
       "id": "4a172f98-1827-4f24-8b00-6af083aa8901",
       "company": "SPX Technologies",
       "title": "Intern, Embedded Software Engineer",
@@ -721,9 +800,9 @@
         "United States"
       ],
       "remote": "hybrid",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -835,6 +914,56 @@
       "url": "https://trueinterview.io/jobs/jobply-software-engineer-intern-ai-enablement-usa-4cab8ef65a33",
       "postedAt": "2026-12-07T20:19:00.000Z",
       "updatedAt": "2026-12-07T20:19:00.000Z"
+    },
+    {
+      "id": "819fd93d-1032-43a4-a5f1-b24b59641cdc",
+      "company": "Duolingo",
+      "title": "Motion Designer Thrive Intern",
+      "locations": [
+        "Detroit, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://careers.duolingo.com/jobs/8974212002?gh_jid=8974212002",
+      "url": "https://trueinterview.io/jobs/duolingo-motion-designer-thrive-intern-819fd93d1032",
+      "postedAt": "2026-12-07T20:00:03.000Z",
+      "updatedAt": "2026-12-07T20:00:03.000Z"
+    },
+    {
+      "id": "4e6ef2f3-88eb-4fab-8b66-0cd288f40210",
+      "company": "Duolingo",
+      "title": "Technical Animator, Thrive Intern",
+      "locations": [
+        "Pittsburgh, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002",
+      "url": "https://trueinterview.io/jobs/duolingo-technical-animator-thrive-intern-4e6ef2f388eb",
+      "postedAt": "2026-12-07T20:00:03.000Z",
+      "updatedAt": "2026-12-07T20:00:03.000Z"
     },
     {
       "id": "29f35eee-3e86-41e5-8e8b-eb0b65468d78",
@@ -20396,33 +20525,6 @@
       "source": "indeed",
       "applyUrl": "https://clearalign.com/about/careers/job/details/software-engineering-internship",
       "url": "https://trueinterview.io/jobs/clear-align-software-engineering-internship-12eed4dc3e18",
-      "postedAt": "2026-11-25T06:00:00.000Z",
-      "updatedAt": "2026-11-25T06:00:00.000Z"
-    },
-    {
-      "id": "77356671-e2f6-4131-8b23-e345f7fc7d01",
-      "company": "CodeRabbit",
-      "title": "Software Engineer - Intern",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.ashbyhq.com/coderabbit/c30ab34a-98f3-4c41-b4ba-179bdbab32c9",
-      "url": "https://trueinterview.io/jobs/coderabbit-software-engineer-intern-77356671e2f6",
       "postedAt": "2026-11-25T06:00:00.000Z",
       "updatedAt": "2026-11-25T06:00:00.000Z"
     },
@@ -97693,31 +97795,6 @@
       "updatedAt": "2026-10-29T10:54:00.000Z"
     },
     {
-      "id": "77f72fa5-772d-4db9-8438-6eb894660cc1",
-      "company": "Fenner Precision Polymers",
-      "title": "IT Cybersecurity Analyst Intern - Summer 2027",
-      "locations": [
-        "Lititz, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4465937066/",
-      "url": "https://trueinterview.io/jobs/fenner-precision-polymers-it-cybersecurity-analyst-intern-summer-77f72fa5772d",
-      "postedAt": "2026-10-29T10:53:00.000Z",
-      "updatedAt": "2026-10-29T10:53:00.000Z"
-    },
-    {
       "id": "e7c00323-c566-4c2a-96fc-78e89c01b151",
       "company": "Infineon Technologies",
       "title": "Internship - Artificial Intelligence and Machine Learning (Finance)",
@@ -97849,31 +97926,6 @@
       "updatedAt": "2026-10-29T10:50:00.000Z"
     },
     {
-      "id": "241471a4-7b70-447c-8b1a-bd8e2cb8fe2b",
-      "company": "Bass Pro Shops",
-      "title": "IT Developer Intern Summer 2027",
-      "locations": [
-        "Springfield, MO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4468257655/",
-      "url": "https://trueinterview.io/jobs/bass-pro-shops-it-developer-intern-summer-2027-241471a47b70",
-      "postedAt": "2026-10-29T10:45:00.000Z",
-      "updatedAt": "2026-10-29T10:45:00.000Z"
-    },
-    {
       "id": "087e72fd-2b87-401a-a429-a6b34892c8d0",
       "company": "Infineon Technologies",
       "title": "Internship - AI-driven Solution for Product Engineering Work Packages",
@@ -97980,31 +98032,6 @@
       "updatedAt": "2026-10-29T10:40:00.000Z"
     },
     {
-      "id": "d0b0515a-b887-40c8-a45e-67a7aeb7a3f8",
-      "company": "Nordson Corporation",
-      "title": "Electrical Engineering Intern",
-      "locations": [
-        "East Providence, RI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475726179/",
-      "url": "https://trueinterview.io/jobs/nordson-corporation-electrical-engineering-intern-d0b0515ab887",
-      "postedAt": "2026-10-29T10:40:00.000Z",
-      "updatedAt": "2026-10-29T10:40:00.000Z"
-    },
-    {
       "id": "d4da8053-8a16-4fca-af34-f471e2481ed0",
       "company": "Werfen",
       "title": "Acute Care Hardware Systems Engineering Co-op",
@@ -98055,85 +98082,6 @@
       "url": "https://trueinterview.io/jobs/infineon-technologies-internship-supply-chain-data-scientist-d1941edcd0b7",
       "postedAt": "2026-10-29T10:37:00.000Z",
       "updatedAt": "2026-10-29T10:37:00.000Z"
-    },
-    {
-      "id": "569c1faa-e8b5-41fc-9bb3-26b3c6c469f8",
-      "company": "Arcadis",
-      "title": "Water Engineering Intern",
-      "locations": [
-        "Detroit, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484935612/",
-      "url": "https://trueinterview.io/jobs/arcadis-water-engineering-intern-569c1faae8b5",
-      "postedAt": "2026-10-29T10:33:00.000Z",
-      "updatedAt": "2026-10-29T10:33:00.000Z"
-    },
-    {
-      "id": "518ae1b9-70f6-4951-a68c-27aed145afe7",
-      "company": "S&C Electric Company",
-      "title": "Electrical Engineer Co-Op",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4476791229/",
-      "url": "https://trueinterview.io/jobs/s-and-c-electric-company-electrical-engineer-co-op-518ae1b970f6",
-      "postedAt": "2026-10-29T10:33:00.000Z",
-      "updatedAt": "2026-10-29T10:33:00.000Z"
-    },
-    {
-      "id": "6dc6bcad-d069-481f-b635-39f5d6dc6ec4",
-      "company": "Allen Control Systems",
-      "title": "Systems Engineering Intern, 2027",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4464933800/",
-      "url": "https://trueinterview.io/jobs/allen-control-systems-systems-engineering-intern-2027-6dc6bcadd069",
-      "postedAt": "2026-10-29T10:32:00.000Z",
-      "updatedAt": "2026-10-29T10:32:00.000Z"
     },
     {
       "id": "9b1bf3f4-5d73-42bc-8395-b5344a8bfbab",
@@ -98269,31 +98217,6 @@
       "url": "https://trueinterview.io/jobs/infineon-technologies-internship-ai-ml-implementation-on-chip-ad7c1e941616",
       "postedAt": "2026-10-29T10:26:00.000Z",
       "updatedAt": "2026-10-29T10:26:00.000Z"
-    },
-    {
-      "id": "982fec4e-617b-437e-8b29-c0a32db1f0ea",
-      "company": "Signify",
-      "title": "Mechanical Engineering Intern, Cooper Lighting Solutions - Spring 2027",
-      "locations": [
-        "Aurora, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4476934840/",
-      "url": "https://trueinterview.io/jobs/signify-mechanical-engineering-intern-cooper-lighting-solutions-982fec4e617b",
-      "postedAt": "2026-10-29T10:20:00.000Z",
-      "updatedAt": "2026-10-29T10:20:00.000Z"
     },
     {
       "id": "46192529-6a5c-4784-8441-bb7e4b901834",
