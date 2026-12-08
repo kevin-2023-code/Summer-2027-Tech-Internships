@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-08T13:09:48.075Z",
-  "count": 3924,
+  "listingsChangedAt": "2026-12-08T14:10:02.171Z",
+  "count": 3906,
   "listings": [
+    {
+      "id": "43da01e1-3b34-480d-bd02-7544b0aaece9",
+      "company": "Meta",
+      "title": "Research Scientist Intern, Intelligent Camera Systems (PhD)",
+      "locations": [
+        "Redmond, WA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4490430756/",
+      "url": "https://trueinterview.io/jobs/meta-research-scientist-intern-intelligent-camera-systems-phd-43da01e13b34",
+      "postedAt": "2026-12-08T12:40:00.000Z",
+      "updatedAt": "2026-12-08T12:40:00.000Z"
+    },
     {
       "id": "2b3fa95d-4fe7-48d9-bdfe-02ed65301620",
       "company": "Synopsys Inc",
@@ -844,7 +869,8 @@
       "company": "Teradyne",
       "title": "Software Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA)",
       "locations": [
-        "North Reading, MA"
+        "North Reading, MA",
+        "North Reading, MA, US"
       ],
       "cities": [],
       "countries": [
@@ -991,6 +1017,33 @@
       "url": "https://trueinterview.io/jobs/sandisk-intern-for-ai-infrastructure-engineer-ba7394ad85a6",
       "postedAt": "2026-12-07T23:15:00.000Z",
       "updatedAt": "2026-12-07T23:15:00.000Z"
+    },
+    {
+      "id": "9f432c64-dec8-4009-806d-82263769af6e",
+      "company": "Nebo Agency",
+      "title": "Full Stack Engineering Intern",
+      "locations": [
+        "Atlanta, GA"
+      ],
+      "cities": [
+        "Atlanta, GA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://neboagency.applytojob.com/apply/LjpaOqetOU/Full-Stack-Engineering-Intern",
+      "url": "https://trueinterview.io/jobs/nebo-agency-full-stack-engineering-intern-9f432c64dec8",
+      "postedAt": "2026-12-07T22:48:18.000Z",
+      "updatedAt": "2026-12-07T22:48:18.000Z"
     },
     {
       "id": "a93b4731-1eb6-40e9-9346-e3f1ffa6e5f3",
@@ -1376,6 +1429,33 @@
       "url": "https://trueinterview.io/jobs/waymo-2027-summer-intern-ms-phd-waymo-planner-technology-machine-ac35e66449b0",
       "postedAt": "2026-12-07T19:47:50.000Z",
       "updatedAt": "2026-12-07T19:47:50.000Z"
+    },
+    {
+      "id": "eec9bd56-2283-4b56-b6b9-ea14271920a0",
+      "company": "Genfare",
+      "title": "Intern, Embedded Software Engineer",
+      "locations": [
+        "Fremont, California, United States"
+      ],
+      "cities": [
+        "Fremont, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://career8.successfactors.com/career?career_ns=job_listing&company=SPX&rcm_site_locale=en_US&career_job_req_id=75066",
+      "url": "https://trueinterview.io/jobs/genfare-intern-embedded-software-engineer-eec9bd562283",
+      "postedAt": "2026-12-07T19:05:09.000Z",
+      "updatedAt": "2026-12-07T19:05:09.000Z"
     },
     {
       "id": "a0d3ea7f-b3c7-4ac9-a3b2-8b0ba0161cc0",
@@ -6735,31 +6815,6 @@
       "url": "https://trueinterview.io/jobs/analog-devices-analog-ic-designer-intern-e439e631a9d4",
       "postedAt": "2026-12-03T18:29:00.000Z",
       "updatedAt": "2026-12-03T18:29:00.000Z"
-    },
-    {
-      "id": "83f88bab-dc0b-46d8-87a4-f48fe0314e8f",
-      "company": "Hyundai Motor Company",
-      "title": "ADAS Software Engineering Intern (Internship - Summer 2027)",
-      "locations": [
-        "Superior Charter Township, MI, US, 48198"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://career8.successfactors.com/career?career_ns=job_listing&company=hmc1&rcm_site_locale=en_US&career_job_req_id=4611",
-      "url": "https://trueinterview.io/jobs/hyundai-motor-company-adas-software-engineering-intern-internship-83f88babdc0b",
-      "postedAt": "2026-12-03T18:27:06.000Z",
-      "updatedAt": "2026-12-03T18:27:06.000Z"
     },
     {
       "id": "bf8b63fc-eecf-4b57-a5dd-2724f0f80930",
@@ -36084,34 +36139,6 @@
       "url": "https://trueinterview.io/jobs/cohesity-software-engineering-intern-summer-2027-d8f68dadf33d",
       "postedAt": "2026-11-17T15:43:00.000Z",
       "updatedAt": "2026-11-17T15:43:00.000Z"
-    },
-    {
-      "id": "46e9e8df-95eb-494a-9a4a-8bf33ce4b0b0",
-      "company": "Kensho Technologies",
-      "title": "Machine Learning Engineer - Summer Intern 2027",
-      "locations": [
-        "Cambridge, MA",
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490954961/",
-      "url": "https://trueinterview.io/jobs/kensho-technologies-machine-learning-engineer-summer-intern-2027-46e9e8df95eb",
-      "postedAt": "2026-11-17T15:41:00.000Z",
-      "updatedAt": "2026-11-17T15:41:00.000Z"
     },
     {
       "id": "4663a6bc-ea85-4661-9d1a-29c03ea9dc89",
@@ -90696,31 +90723,6 @@
       "updatedAt": "2026-10-30T00:39:00.000Z"
     },
     {
-      "id": "23b2b871-e871-4abd-962a-0ceb07ddb441",
-      "company": "NVIDIA",
-      "title": "Server Firmware Developer (RDSS Intern)",
-      "locations": [
-        "Taipei, Taipei City, Taiwan"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4467130464/",
-      "url": "https://trueinterview.io/jobs/nvidia-server-firmware-developer-rdss-intern-23b2b871e871",
-      "postedAt": "2026-10-29T18:57:00.000Z",
-      "updatedAt": "2026-10-30T00:39:00.000Z"
-    },
-    {
       "id": "0ab40b7a-b0f3-491f-9ac5-bb9cea55b9a9",
       "company": "NVIDIA",
       "title": "System Level Product Engineer (RDSS Intern)",
@@ -92234,335 +92236,6 @@
       "updatedAt": "2026-10-29T20:34:40.000Z"
     },
     {
-      "id": "26c5da57-03d4-4e0e-bba6-d33948f639a5",
-      "company": "Renewables - Bazefield",
-      "title": "Product Designer/Developer Intern",
-      "locations": [
-        "Del Mar, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4478488260/",
-      "url": "https://trueinterview.io/jobs/renewables-bazefield-product-designer-developer-intern-26c5da5703d4",
-      "postedAt": "2026-10-29T19:43:00.000Z",
-      "updatedAt": "2026-10-29T19:43:00.000Z"
-    },
-    {
-      "id": "a6432486-b0ac-4a39-b03f-c05c0764d51c",
-      "company": "Bombardier",
-      "title": "Intern, Supply Chain (Data Insights and Profitability), (Winter 2027)",
-      "locations": [
-        "Dorval, Quebec, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4477432801/",
-      "url": "https://trueinterview.io/jobs/bombardier-intern-supply-chain-data-insights-and-profitability-a6432486b0ac",
-      "postedAt": "2026-10-29T19:38:00.000Z",
-      "updatedAt": "2026-10-29T19:38:00.000Z"
-    },
-    {
-      "id": "7709a155-eec6-4a60-831d-a48668112bb4",
-      "company": "Huawei Canada",
-      "title": "Intern Researcher- AI Agents",
-      "locations": [
-        "Markham, Ontario, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485203598/",
-      "url": "https://trueinterview.io/jobs/huawei-canada-intern-researcher-ai-agents-7709a155eec6",
-      "postedAt": "2026-10-29T19:12:00.000Z",
-      "updatedAt": "2026-10-29T19:12:00.000Z"
-    },
-    {
-      "id": "c6005c00-7179-4812-8ba1-e1ada4780cee",
-      "company": "NVIDIA",
-      "title": "Firmware Application Engineer (RDSS Intern)",
-      "locations": [
-        "Taipei, Taipei City, Taiwan"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4467119641/",
-      "url": "https://trueinterview.io/jobs/nvidia-firmware-application-engineer-rdss-intern-c6005c007179",
-      "postedAt": "2026-10-29T18:57:00.000Z",
-      "updatedAt": "2026-10-29T18:57:00.000Z"
-    },
-    {
-      "id": "7bb12426-8d55-4d00-a014-e1677210fb34",
-      "company": "NVIDIA",
-      "title": "ASIC Engineering Intern, Networking Chip Design - 2027",
-      "locations": [
-        "Shanghai, Shanghai, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4457649630/",
-      "url": "https://trueinterview.io/jobs/nvidia-asic-engineering-intern-networking-chip-design-2027-7bb124268d55",
-      "postedAt": "2026-10-29T18:41:00.000Z",
-      "updatedAt": "2026-10-29T18:41:00.000Z"
-    },
-    {
-      "id": "98712caf-c27b-4657-8290-ab4c3ea68eae",
-      "company": "NVIDIA",
-      "title": "Physical Design Engineer (RDSS Intern)",
-      "locations": [
-        "Hsinchu City, Taiwan, Taiwan"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4466588639/",
-      "url": "https://trueinterview.io/jobs/nvidia-physical-design-engineer-rdss-intern-98712cafc27b",
-      "postedAt": "2026-10-29T18:41:00.000Z",
-      "updatedAt": "2026-10-29T18:41:00.000Z"
-    },
-    {
-      "id": "fe969280-b23f-490d-bf37-811305145b9d",
-      "company": "NVIDIA",
-      "title": "System Design Engineer - LDE (RDSS Intern)",
-      "locations": [
-        "Taipei, Taipei City, Taiwan"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4448263401/",
-      "url": "https://trueinterview.io/jobs/nvidia-system-design-engineer-lde-rdss-intern-fe969280b23f",
-      "postedAt": "2026-10-29T18:41:00.000Z",
-      "updatedAt": "2026-10-29T18:41:00.000Z"
-    },
-    {
-      "id": "f5ebd829-9bdd-4898-b75c-8053e3b99334",
-      "company": "Apple",
-      "title": "Manufacturing Quality Assurance Intern",
-      "locations": [
-        "Shenzhen, Guangdong, China",
-        "Shanghai, Shanghai, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.apple.com/en-us/details/200690946",
-      "url": "https://trueinterview.io/jobs/apple-manufacturing-quality-assurance-intern-f5ebd8299bdd",
-      "postedAt": "2026-10-29T18:28:07.000Z",
-      "updatedAt": "2026-10-29T18:28:07.000Z"
-    },
-    {
-      "id": "13cff4f5-2f80-4ce9-be70-b81e2b9426b2",
-      "company": "Tencent",
-      "title": "Cyber Security Intern",
-      "locations": [
-        "London, England, United Kingdom"
-      ],
-      "cities": [
-        "London"
-      ],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4465697967/",
-      "url": "https://trueinterview.io/jobs/tencent-cyber-security-intern-13cff4f52f80",
-      "postedAt": "2026-10-29T18:12:00.000Z",
-      "updatedAt": "2026-10-29T18:12:00.000Z"
-    },
-    {
-      "id": "ebee3ee5-d0eb-43c3-851e-aeb9354ffaa6",
-      "company": "Devryxa",
-      "title": "DATA ANALYST INTERN",
-      "locations": [
-        "India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485220021/",
-      "url": "https://trueinterview.io/jobs/devryxa-data-analyst-intern-ebee3ee5d0eb",
-      "postedAt": "2026-10-29T18:01:00.000Z",
-      "updatedAt": "2026-10-29T18:01:00.000Z"
-    },
-    {
-      "id": "55eb4d90-22d0-47cd-80eb-13f37a09ec4b",
-      "company": "NVIDIA",
-      "title": "Architecture Energy Modeling Engineering Intern - 2027",
-      "locations": [
-        "Shanghai, Shanghai, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4466804410/",
-      "url": "https://trueinterview.io/jobs/nvidia-architecture-energy-modeling-engineering-intern-2027-55eb4d9022d0",
-      "postedAt": "2026-10-29T17:57:00.000Z",
-      "updatedAt": "2026-10-29T17:57:00.000Z"
-    },
-    {
-      "id": "f3cd12e2-e148-4b2d-bc5f-23b69e0d8745",
-      "company": "NVIDIA",
-      "title": "Developer Technology Engineering Intern, AI - 2027",
-      "locations": [
-        "Shanghai, Shanghai, China",
-        "Beijing, Beijing, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4458300957/",
-      "url": "https://trueinterview.io/jobs/nvidia-developer-technology-engineering-intern-ai-2027-f3cd12e2e148",
-      "postedAt": "2026-10-29T17:57:00.000Z",
-      "updatedAt": "2026-10-29T17:57:00.000Z"
-    },
-    {
-      "id": "d3295a46-697e-453e-8295-8d11a48b1a4d",
-      "company": "NVIDIA",
-      "title": "Silicon Software Engineer - System and AI (RDSS Intern)",
-      "locations": [
-        "Taipei, Taipei City, Taiwan"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Hardware & Engineering",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4467121615/",
-      "url": "https://trueinterview.io/jobs/nvidia-silicon-software-engineer-system-and-ai-rdss-intern-d3295a46697e",
-      "postedAt": "2026-10-29T17:57:00.000Z",
-      "updatedAt": "2026-10-29T17:57:00.000Z"
-    },
-    {
       "id": "d6bd42bb-f003-4b02-8e75-bd462bc5dece",
       "company": "Hut 8",
       "title": "Civil & Structural Engineering Intern, Data Center Infrastructure",
@@ -93102,32 +92775,6 @@
       "updatedAt": "2026-10-29T05:00:00.000Z"
     },
     {
-      "id": "fa9b488d-9dd6-43b2-b707-885e01401b07",
-      "company": "HII",
-      "title": "Software Engineer, Intern - Summer 2027",
-      "locations": [
-        "Crane, Indiana, United States",
-        "Crane, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.hii-tsd.com/job/Crane%2C-IN-Software-Engineer%2C-Intern-Summer-2027-30942-Indi/1445119200/",
-      "url": "https://trueinterview.io/jobs/hii-software-engineer-intern-summer-2027-fa9b488d9dd6",
-      "postedAt": "2026-10-29T00:00:00.000Z",
-      "updatedAt": "2026-10-29T05:00:00.000Z"
-    },
-    {
       "id": "a3969f10-cc69-4e05-9795-f82d81bf3a2a",
       "company": "Hilti Group",
       "title": "Intern – Mechanical Engineer – Finite Element Analysis (m/f/x)",
@@ -93456,32 +93103,6 @@
       "applyUrl": "https://careers.se.com/jobs/140284/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
       "url": "https://trueinterview.io/jobs/schneider-electric-stage-business-data-analyst-intern-corporate-0985e3ecec34",
       "postedAt": "2026-10-29T05:00:00.000Z",
-      "updatedAt": "2026-10-29T05:00:00.000Z"
-    },
-    {
-      "id": "f5f97e8e-7945-43c2-9da2-1da5b7a295ae",
-      "company": "Schweitzer Engineering Laboratories",
-      "title": "Engineering Intern",
-      "locations": [
-        "Charlotte, North Carolina, United States",
-        "Charlotte, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://selinc.wd1.myworkdayjobs.com/SEL/job/North-Carolina---Charlotte/Engineering-Intern_2026-23468",
-      "url": "https://trueinterview.io/jobs/schweitzer-engineering-laboratories-engineering-intern-f5f97e8e7945",
-      "postedAt": "2026-10-29T00:00:00.000Z",
       "updatedAt": "2026-10-29T05:00:00.000Z"
     },
     {
@@ -94479,33 +94100,6 @@
       "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Remote/Software-Engineering-Intern--AI-Agents---Backend-Infrastructure---2027_JR2027942",
       "url": "https://trueinterview.io/jobs/nvidia-software-engineering-intern-ai-agents-and-backend-e524250fe01d",
       "postedAt": "2026-10-27T00:00:00.000Z",
-      "updatedAt": "2026-10-27T05:00:00.000Z"
-    },
-    {
-      "id": "4c0a4b82-9e15-4cdd-94a1-e4a7a3c646ac",
-      "company": "Parsons",
-      "title": "Civil Engineer Diploma Intern (UAE National)",
-      "locations": [
-        "Dubai, UAE"
-      ],
-      "cities": [
-        "Dubai"
-      ],
-      "countries": [
-        "United Arab Emirates"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.parsons.com/jobs/civil-engineer-diploma-intern-uae-national-r-187770-jobs--internship-program--",
-      "url": "https://trueinterview.io/jobs/parsons-civil-engineer-diploma-intern-uae-national-4c0a4b829e15",
-      "postedAt": "2026-10-27T05:00:00.000Z",
       "updatedAt": "2026-10-27T05:00:00.000Z"
     },
     {
@@ -96834,33 +96428,6 @@
       "source": "bigtech-careers",
       "applyUrl": "https://careers.appliedmaterials.com/careers/job/790318749632",
       "url": "https://trueinterview.io/jobs/applied-materials-summer-2027-process-engineer-intern-master-s-42f54b77fdeb",
-      "postedAt": "2026-10-21T00:00:00.000Z",
-      "updatedAt": "2026-10-21T00:00:00.000Z"
-    },
-    {
-      "id": "6b4cfb49-abd2-4f13-a2d9-3b599d9c9c89",
-      "company": "Behaviour Interactive",
-      "title": "Technical Animator - 7 Days to Die - Internship Winter 2027 | Animateur·trice technique - 7 Days to Die - Stage Hiver 2027",
-      "locations": [
-        "Montreal, Quebec, Canada"
-      ],
-      "cities": [
-        "Montreal, QC"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.lever.co/bhvr/2ea4517a-0730-4f28-bcb0-7a643ad62d97",
-      "url": "https://trueinterview.io/jobs/behaviour-interactive-technical-animator-7-days-to-die-internship-6b4cfb49abd2",
       "postedAt": "2026-10-21T00:00:00.000Z",
       "updatedAt": "2026-10-21T00:00:00.000Z"
     },
@@ -101478,33 +101045,6 @@
       "url": "https://trueinterview.io/jobs/sap-it-business-systeme-internship-fullstack-cloud-developer-ai-cd853433b6c0",
       "postedAt": "2026-10-09T14:36:51.000Z",
       "updatedAt": "2026-10-09T14:36:51.000Z"
-    },
-    {
-      "id": "b56c4037-ae47-4be1-aab3-380ec343ff3c",
-      "company": "Zynga",
-      "title": "Product Manager Intern",
-      "locations": [
-        "Barcelona, Spain"
-      ],
-      "cities": [
-        "Barcelona"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "hybrid",
-      "category": "Product & Design",
-      "family": "Software",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/zyngacareers/jobs/6221172004",
-      "url": "https://trueinterview.io/jobs/zynga-product-manager-intern-b56c4037ae47",
-      "postedAt": "2026-10-09T13:36:28.000Z",
-      "updatedAt": "2026-10-09T13:36:28.000Z"
     }
   ]
 }
