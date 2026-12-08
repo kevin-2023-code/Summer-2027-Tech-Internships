@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-08T11:08:40.394Z",
-  "count": 3991,
+  "listingsChangedAt": "2026-12-08T12:13:02.441Z",
+  "count": 3975,
   "listings": [
     {
       "id": "055eb21c-84f2-4798-ab83-e2a20ef3c3d0",
@@ -832,7 +832,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4496814285/",
+      "applyUrl": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1456544200/",
       "url": "https://trueinterview.io/jobs/teradyne-software-engineering-co-op-spring-2027-teradyne-north-ef0663a0c946",
       "postedAt": "2026-12-07T23:35:00.000Z",
       "updatedAt": "2026-12-07T23:35:00.000Z"
@@ -2304,6 +2304,31 @@
       "updatedAt": "2026-12-07T06:44:00.000Z"
     },
     {
+      "id": "d01a8e4c-64b6-4a77-af42-fd848b180f43",
+      "company": "Boston Dynamics",
+      "title": "Platform Electrical Engineer Co-Op",
+      "locations": [
+        "Waltham, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Platform Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Platform-Electrical-Engineer-Co-Op_R3465",
+      "url": "https://trueinterview.io/jobs/boston-dynamics-platform-electrical-engineer-co-op-d01a8e4c64b6",
+      "postedAt": "2026-12-07T06:00:00.000Z",
+      "updatedAt": "2026-12-07T06:00:00.000Z"
+    },
+    {
       "id": "1acbe39f-9abc-42c7-b049-4acdb6b9c1cf",
       "company": "Hitachi Energy",
       "title": "Internship Product Engineer SV",
@@ -2323,6 +2348,83 @@
       "source": "indeed",
       "applyUrl": "https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Hitachi-Ibaraki-Japan/Internship-Product-Engineer-SV_R0152407",
       "url": "https://trueinterview.io/jobs/hitachi-energy-internship-product-engineer-sv-1acbe39f9abc",
+      "postedAt": "2026-12-07T06:00:00.000Z",
+      "updatedAt": "2026-12-07T06:00:00.000Z"
+    },
+    {
+      "id": "c4c3f73a-dec8-4871-b5ab-979563c193aa",
+      "company": "Jacobs",
+      "title": "Electrical Engineering Co-op - Spring 2027",
+      "locations": [
+        "Boston, MA"
+      ],
+      "cities": [
+        "Boston, MA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.jacobs.com/en_US/careers/JobDetail/Electrical-Engineering-Co-op-Spring-2027/49361",
+      "url": "https://trueinterview.io/jobs/jacobs-electrical-engineering-co-op-spring-2027-c4c3f73adec8",
+      "postedAt": "2026-12-07T06:00:00.000Z",
+      "updatedAt": "2026-12-07T06:00:00.000Z"
+    },
+    {
+      "id": "89628980-3074-48b8-bd94-6c406e473236",
+      "company": "Methanex Corporation",
+      "title": "Mechanical Engineering Co-op",
+      "locations": [
+        "Nederland, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://app.jobvite.com/CompanyJobs/Job.aspx?j=oHIbBfwV&s=Indeed",
+      "url": "https://trueinterview.io/jobs/methanex-corporation-mechanical-engineering-co-op-896289803074",
+      "postedAt": "2026-12-07T06:00:00.000Z",
+      "updatedAt": "2026-12-07T06:00:00.000Z"
+    },
+    {
+      "id": "044cc688-0e53-41e4-b98c-a718dd3e9a67",
+      "company": "Nexteer Automotive",
+      "title": "Systems Engineer- Functional Safety and Cybersecurity Co-Op 2026",
+      "locations": [
+        "Saginaw, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Security Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.nexteer.com/job/Saginaw-Systems-Engineer-Functional-Safety-and-Cybersecurity-Co-Op-2026-MI/1456566800/",
+      "url": "https://trueinterview.io/jobs/nexteer-automotive-systems-engineer-functional-safety-044cc6880e53",
       "postedAt": "2026-12-07T06:00:00.000Z",
       "updatedAt": "2026-12-07T06:00:00.000Z"
     },
@@ -38652,31 +38754,6 @@
       "source": "indeed",
       "applyUrl": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Software-Engineering-Intern--Medical-Device---Healthcare-Integration-_R269165",
       "url": "https://trueinterview.io/jobs/analog-devices-software-engineering-intern-medical-device-c5fdb5b6a8b6",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "f444f1e7-ec45-4033-af45-3c40ae03ea59",
-      "company": "bioMerieux",
-      "title": "Machine Learning Co-Op",
-      "locations": [
-        "Durham, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://app.jobvite.com/CompanyJobs/Job.aspx?j=ol94AfwS&s=Indeed",
-      "url": "https://trueinterview.io/jobs/biomerieux-machine-learning-co-op-f444f1e7ec45",
       "postedAt": "2026-11-16T06:00:00.000Z",
       "updatedAt": "2026-11-16T06:00:00.000Z"
     },
@@ -92640,106 +92717,6 @@
       "updatedAt": "2026-10-29T18:57:00.000Z"
     },
     {
-      "id": "70927a9a-39c7-4262-9f7a-0be9dd768348",
-      "company": "Brunswick Corporation",
-      "title": "Mercury Marine: Quality Engineering Co-op",
-      "locations": [
-        "Fond du Lac, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4459387319/",
-      "url": "https://trueinterview.io/jobs/brunswick-corporation-mercury-marine-quality-engineering-co-op-70927a9a39c7",
-      "postedAt": "2026-10-29T18:48:32.000Z",
-      "updatedAt": "2026-10-29T18:48:32.000Z"
-    },
-    {
-      "id": "f6eeb58b-cb1d-4e2e-b92c-cd8b40eba77f",
-      "company": "Black & Veatch",
-      "title": "Electrical Engineer Intern - BESS",
-      "locations": [
-        "Overland Park, KS"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4467165309/",
-      "url": "https://trueinterview.io/jobs/black-and-veatch-electrical-engineer-intern-bess-f6eeb58bcb1d",
-      "postedAt": "2026-10-29T18:48:00.000Z",
-      "updatedAt": "2026-10-29T18:48:00.000Z"
-    },
-    {
-      "id": "34e8d4b8-cf22-41a3-834c-5574279d12ec",
-      "company": "Nassau Financial Group",
-      "title": "Intern - AI Center of Excellence",
-      "locations": [
-        "Hartford, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475496521/",
-      "url": "https://trueinterview.io/jobs/nassau-financial-group-intern-ai-center-of-excellence-34e8d4b8cf22",
-      "postedAt": "2026-10-29T18:44:00.000Z",
-      "updatedAt": "2026-10-29T18:44:00.000Z"
-    },
-    {
-      "id": "5799cf2e-a55b-4685-bac4-df4b4f19b734",
-      "company": "Paylocity",
-      "title": "Software Engineering Intern, AI Labs",
-      "locations": [
-        "Pittsford, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4473038702/",
-      "url": "https://trueinterview.io/jobs/paylocity-software-engineering-intern-ai-labs-5799cf2ea55b",
-      "postedAt": "2026-10-29T18:44:00.000Z",
-      "updatedAt": "2026-10-29T18:44:00.000Z"
-    },
-    {
       "id": "c55d1302-c49e-41b4-9cd5-021d9d051a47",
       "company": "OneFourTwo Design Group",
       "title": "Structural Engineering Intern (Summer 2027)",
@@ -93067,31 +93044,6 @@
       "updatedAt": "2026-10-29T18:28:07.000Z"
     },
     {
-      "id": "90dbbfb7-6825-404f-897f-35174fbe599b",
-      "company": "Brunswick Corporation",
-      "title": "Mercury Marine - Systems/Software Engineering Co-op",
-      "locations": [
-        "Fond du Lac, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4459032868/",
-      "url": "https://trueinterview.io/jobs/brunswick-corporation-mercury-marine-systems-software-engineering-90dbbfb76825",
-      "postedAt": "2026-10-29T18:28:00.000Z",
-      "updatedAt": "2026-10-29T18:28:00.000Z"
-    },
-    {
       "id": "68916aa7-9889-49c0-86a2-cbb90c7be134",
       "company": "Adventus",
       "title": "IT Infrastructure Intern",
@@ -93248,31 +93200,6 @@
       "updatedAt": "2026-10-29T18:08:00.000Z"
     },
     {
-      "id": "8b481e71-99e7-4c39-8a68-c80553164b26",
-      "company": "MSD Netherlands",
-      "title": "Intern – Master Statistics/Bioinformatics– Global Statistics and Data Management",
-      "locations": [
-        "Boxmeer, North Brabant, Netherlands"
-      ],
-      "cities": [],
-      "countries": [
-        "Netherlands"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484984997/",
-      "url": "https://trueinterview.io/jobs/msd-netherlands-intern-master-statistics-bioinformatics-global-8b481e7199e7",
-      "postedAt": "2026-10-29T18:03:00.000Z",
-      "updatedAt": "2026-10-29T18:03:00.000Z"
-    },
-    {
       "id": "ffa61535-a1d6-4be7-9719-1ec74401c91c",
       "company": "Carrier",
       "title": "Software Engineering Intern - Summer",
@@ -93346,31 +93273,6 @@
       "url": "https://trueinterview.io/jobs/webs-it-solution-data-analyst-intern-244d62fabcb0",
       "postedAt": "2026-10-29T18:01:00.000Z",
       "updatedAt": "2026-10-29T18:01:00.000Z"
-    },
-    {
-      "id": "53199213-54bf-4756-a433-1ae7a9ea3f1b",
-      "company": "Mercury Systems",
-      "title": "2027 Manufacturing Engineering Intern",
-      "locations": [
-        "Phoenix, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4467194811/",
-      "url": "https://trueinterview.io/jobs/mercury-systems-2027-manufacturing-engineering-intern-5319921354bf",
-      "postedAt": "2026-10-29T17:59:00.000Z",
-      "updatedAt": "2026-10-29T17:59:00.000Z"
     },
     {
       "id": "55eb4d90-22d0-47cd-80eb-13f37a09ec4b",
@@ -93449,56 +93351,6 @@
       "updatedAt": "2026-10-29T17:57:00.000Z"
     },
     {
-      "id": "ba2996ce-7bea-40b9-9be3-8b895d6b4098",
-      "company": "RS&H",
-      "title": "Roadway/Traffic Control Engineering Intern - Summer 2027",
-      "locations": [
-        "Raleigh, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4468309700/",
-      "url": "https://trueinterview.io/jobs/rs-and-h-roadway-traffic-control-engineering-intern-summer-2027-ba2996ce7bea",
-      "postedAt": "2026-10-29T17:56:00.000Z",
-      "updatedAt": "2026-10-29T17:56:00.000Z"
-    },
-    {
-      "id": "3514243a-a168-463e-b78a-03ed80a619ec",
-      "company": "GM Performance Power Units",
-      "title": "Simulation Engineer Intern (Summer 2027)",
-      "locations": [
-        "Concord, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485213179/",
-      "url": "https://trueinterview.io/jobs/gm-performance-power-units-simulation-engineer-intern-summer-2027-3514243aa168",
-      "postedAt": "2026-10-29T17:54:00.000Z",
-      "updatedAt": "2026-10-29T17:54:00.000Z"
-    },
-    {
       "id": "6d0240f6-b180-4bf9-b5f4-fe5930a03c20",
       "company": "Interco",
       "title": "Paid Internship -- Software Development -- React",
@@ -93573,83 +93425,6 @@
       "url": "https://trueinterview.io/jobs/hut-8-electrical-engineering-intern-data-center-infrastructure-d8f3b1cf2b5f",
       "postedAt": "2026-10-29T17:51:19.000Z",
       "updatedAt": "2026-10-29T17:51:19.000Z"
-    },
-    {
-      "id": "e66a95b2-1521-49ca-8b69-d2bd24756d2d",
-      "company": "Lenovo",
-      "title": "Knowledge Management Data Analyst Intern",
-      "locations": [
-        "North Carolina, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475712538/",
-      "url": "https://trueinterview.io/jobs/lenovo-knowledge-management-data-analyst-intern-e66a95b21521",
-      "postedAt": "2026-10-29T17:51:00.000Z",
-      "updatedAt": "2026-10-29T17:51:00.000Z"
-    },
-    {
-      "id": "f33a40bf-384d-4f7d-8cb0-60e4bcc43f68",
-      "company": "Boehringer Ingelheim",
-      "title": "CMC Regulatory Data Science Co-Op (Hybrid/On-site)",
-      "locations": [
-        "Ridgefield, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4477139901/",
-      "url": "https://trueinterview.io/jobs/boehringer-ingelheim-cmc-regulatory-data-science-co-op-hybrid-f33a40bf384d",
-      "postedAt": "2026-10-29T17:44:00.000Z",
-      "updatedAt": "2026-10-29T17:44:00.000Z"
-    },
-    {
-      "id": "8bd32d31-0f4d-4ace-a119-6a0b1df5a970",
-      "company": "Georgia-Pacific LLC",
-      "title": "Georgia-Pacific Data Science Internship - Atlanta, GA (Summer 2027)",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474843181/",
-      "url": "https://trueinterview.io/jobs/georgia-pacific-llc-georgia-pacific-data-science-internship-atlanta-8bd32d310f4d",
-      "postedAt": "2026-10-29T17:44:00.000Z",
-      "updatedAt": "2026-10-29T17:44:00.000Z"
     },
     {
       "id": "9ae7ce32-a057-41b2-b39a-a92686222b7d",
@@ -93755,58 +93530,6 @@
       "updatedAt": "2026-10-29T17:37:00.000Z"
     },
     {
-      "id": "8bdcaae3-5d79-45e2-a83c-f00871411ca1",
-      "company": "Roche",
-      "title": "Internship - AI Metadata Augmentation",
-      "locations": [
-        "Kaiseraugst, Aargau, Switzerland",
-        "Kaiseraugst, Switzerland"
-      ],
-      "cities": [],
-      "countries": [
-        "Switzerland"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.roche.com/de/de/job/202609-123518",
-      "url": "https://trueinterview.io/jobs/roche-internship-ai-metadata-augmentation-8bdcaae35d79",
-      "postedAt": "2026-10-29T17:34:00.000Z",
-      "updatedAt": "2026-10-29T17:34:00.000Z"
-    },
-    {
-      "id": "b43c0905-8188-4190-b3fa-146823f4593b",
-      "company": "Roche",
-      "title": "Internship: Generative AI Designer (as of January 2027 for 12 months in Rotkreuz)",
-      "locations": [
-        "Rotkreuz, Zug, Switzerland",
-        "Zug, Switzerland"
-      ],
-      "cities": [],
-      "countries": [
-        "Switzerland"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.roche.com/de/de/job/202610-127757",
-      "url": "https://trueinterview.io/jobs/roche-internship-generative-ai-designer-as-of-january-2027-for-12-b43c09058188",
-      "postedAt": "2026-10-29T17:32:00.000Z",
-      "updatedAt": "2026-10-29T17:32:00.000Z"
-    },
-    {
       "id": "6c338bec-7041-49ce-8fc6-a7496d8a3f48",
       "company": "Hut 8",
       "title": "Mechanical Engineering Intern, Data Center Infrastructure",
@@ -93882,56 +93605,6 @@
       "url": "https://trueinterview.io/jobs/siemens-lean-industrial-engineer-co-op-spring-2027-ut-arlington-062c98b3ec89",
       "postedAt": "2026-10-29T17:13:00.000Z",
       "updatedAt": "2026-10-29T17:13:00.000Z"
-    },
-    {
-      "id": "ec96c6f8-2c93-497d-a639-fd923b91734a",
-      "company": "Infineon Technologies",
-      "title": "Data Analysis Intern",
-      "locations": [
-        "Shanghai, Shanghai, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4458747734/",
-      "url": "https://trueinterview.io/jobs/infineon-technologies-data-analysis-intern-ec96c6f82c93",
-      "postedAt": "2026-10-29T17:08:00.000Z",
-      "updatedAt": "2026-10-29T17:08:00.000Z"
-    },
-    {
-      "id": "7bc609a6-fe62-4fa6-afd0-10182baacde6",
-      "company": "Caldera Medical",
-      "title": "EMS Engineering Intern 2027",
-      "locations": [
-        "Neuchâtel, Neuchâtel, Switzerland"
-      ],
-      "cities": [],
-      "countries": [
-        "Switzerland"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484998348/",
-      "url": "https://trueinterview.io/jobs/caldera-medical-ems-engineering-intern-2027-7bc609a6fe62",
-      "postedAt": "2026-10-29T16:24:00.000Z",
-      "updatedAt": "2026-10-29T16:24:00.000Z"
     },
     {
       "id": "2b67b2dd-4bc9-4e7d-9ec2-e581066f9467",
@@ -94908,58 +94581,6 @@
       "url": "https://trueinterview.io/jobs/wood-piping-stress-engineering-internship-361900587122",
       "postedAt": "2026-10-29T05:00:00.000Z",
       "updatedAt": "2026-10-29T05:00:00.000Z"
-    },
-    {
-      "id": "c132ca03-5ec0-408e-b204-f639c45a415c",
-      "company": "Amazon Web Services (AWS)",
-      "title": "System Engineer internship 2027 (6 months), ESC Managed Operations",
-      "locations": [
-        "Dublin, County Dublin, Ireland"
-      ],
-      "cities": [
-        "Dublin"
-      ],
-      "countries": [
-        "Ireland"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4476791697/",
-      "url": "https://trueinterview.io/jobs/amazon-web-services-aws-system-engineer-internship-2027-6-months-c132ca035ec0",
-      "postedAt": "2026-10-29T00:00:00.000Z",
-      "updatedAt": "2026-10-29T00:00:00.000Z"
-    },
-    {
-      "id": "2fceaded-ca67-4b46-bb85-bc03cb0aafd6",
-      "company": "Boston Scientific",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "Arden Hills, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://bostonscientific.eightfold.ai/careers/job/563602813600558?domain=bostonscientific.com",
-      "url": "https://trueinterview.io/jobs/boston-scientific-software-engineering-intern-2fceadedca67",
-      "postedAt": "2026-10-29T00:00:00.000Z",
-      "updatedAt": "2026-10-29T00:00:00.000Z"
     },
     {
       "id": "934376ac-a7cc-41cc-a9a7-50eeae1d08ec",
@@ -103178,33 +102799,6 @@
       "url": "https://trueinterview.io/jobs/zynga-product-manager-intern-b56c4037ae47",
       "postedAt": "2026-10-09T13:36:28.000Z",
       "updatedAt": "2026-10-09T13:36:28.000Z"
-    },
-    {
-      "id": "8e64db9b-c72e-40ce-a03a-140ddac2cd69",
-      "company": "Delivery Hero",
-      "title": "Data Analyst Intern",
-      "locations": [
-        "Barcelona, Spain"
-      ],
-      "cities": [
-        "Barcelona"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "hybrid",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/DeliveryHero/744000154651959-data-analyst-intern",
-      "url": "https://trueinterview.io/jobs/delivery-hero-data-analyst-intern-8e64db9bc72e",
-      "postedAt": "2026-10-09T11:26:58.000Z",
-      "updatedAt": "2026-10-09T11:26:58.000Z"
     }
   ]
 }
