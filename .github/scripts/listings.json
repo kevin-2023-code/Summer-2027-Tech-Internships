@@ -5,9 +5,62 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-08T08:12:04.904Z",
-  "count": 4028,
+  "listingsChangedAt": "2026-12-08T09:10:43.966Z",
+  "count": 4020,
   "listings": [
+    {
+      "id": "22368942-606e-4871-a6cc-27dce0ec04d7",
+      "company": "Viasat",
+      "title": "Cybersecurity Software Engineer Intern",
+      "locations": [
+        "Carlsbad, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499466065/",
+      "url": "https://trueinterview.io/jobs/viasat-cybersecurity-software-engineer-intern-22368942606e",
+      "postedAt": "2026-12-07T23:58:00.000Z",
+      "updatedAt": "2026-12-08T07:45:00.000Z"
+    },
+    {
+      "id": "25d5a575-5334-4a2f-9179-b14ef9a9bc3c",
+      "company": "Samsung Semiconductor",
+      "title": "Intern, Generative AI Software Engineer",
+      "locations": [
+        "San Jose, California, United States",
+        "San Jose, CA"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "ats-boards",
+      "applyUrl": "https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003",
+      "url": "https://trueinterview.io/jobs/samsung-semiconductor-intern-generative-ai-software-engineer-25d5a5755334",
+      "postedAt": "2026-12-08T05:35:49.000Z",
+      "updatedAt": "2026-12-08T07:23:00.000Z"
+    },
     {
       "id": "b336d38e-c117-4444-90ac-57d62a44e37e",
       "company": "Mutuals",
@@ -549,31 +602,6 @@
       "url": "https://trueinterview.io/jobs/stv-data-analyst-intern-spring-2027-90b2be81f461",
       "postedAt": "2026-12-07T23:59:00.000Z",
       "updatedAt": "2026-12-07T23:59:00.000Z"
-    },
-    {
-      "id": "22368942-606e-4871-a6cc-27dce0ec04d7",
-      "company": "Viasat",
-      "title": "Cybersecurity Software Engineer Intern",
-      "locations": [
-        "Carlsbad, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499466065/",
-      "url": "https://trueinterview.io/jobs/viasat-cybersecurity-software-engineer-intern-22368942606e",
-      "postedAt": "2026-12-07T23:58:00.000Z",
-      "updatedAt": "2026-12-07T23:58:00.000Z"
     },
     {
       "id": "d6cda3d8-5418-47fc-9d7e-c9975658166f",
@@ -28868,31 +28896,6 @@
       "url": "https://trueinterview.io/jobs/geocomply-software-engineer-intern-infrastructure-and-platform-43b826ddcbb7",
       "postedAt": "2026-11-20T02:48:05.000Z",
       "updatedAt": "2026-11-20T02:48:05.000Z"
-    },
-    {
-      "id": "75411e89-b86d-4c15-863c-99bc73c2858d",
-      "company": "Brady Corporation",
-      "title": "Embedded Firmware Engineering Intern",
-      "locations": [
-        "Lexington, KY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://myjobs.adp.com/bradycorp/cx/job-details?reqId=5001239470806",
-      "url": "https://trueinterview.io/jobs/brady-corporation-embedded-firmware-engineering-intern-75411e89b86d",
-      "postedAt": "2026-11-20T02:04:41.000Z",
-      "updatedAt": "2026-11-20T02:04:41.000Z"
     },
     {
       "id": "b36592a1-d398-4dd1-8f34-c38c785f1c7c",
@@ -90057,33 +90060,6 @@
       "updatedAt": "2026-10-30T04:05:00.000Z"
     },
     {
-      "id": "0db767cf-28d1-459b-a46e-b26d36b72b0b",
-      "company": "Jabil",
-      "title": "Validation Engineer Intern",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483221251/",
-      "url": "https://trueinterview.io/jobs/jabil-validation-engineer-intern-0db767cf28d1",
-      "postedAt": "2026-10-29T16:53:00.000Z",
-      "updatedAt": "2026-10-30T04:05:00.000Z"
-    },
-    {
       "id": "e3f11b32-a05e-4644-b075-c6b357d56bb2",
       "company": "Feather Robotics",
       "title": "Mechanical Design Engineer Intern",
@@ -94521,31 +94497,6 @@
       "updatedAt": "2026-10-29T16:49:00.000Z"
     },
     {
-      "id": "a98643ea-e4ea-497e-8b15-caebf7b78374",
-      "company": "Raytheon",
-      "title": "Software Engineer Intern",
-      "locations": [
-        "Tucson, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4468296586/",
-      "url": "https://trueinterview.io/jobs/raytheon-software-engineer-intern-a98643eae4ea",
-      "postedAt": "2026-10-29T16:48:10.000Z",
-      "updatedAt": "2026-10-29T16:48:10.000Z"
-    },
-    {
       "id": "c474cd05-4a34-4473-9ad7-e19d3e53bc83",
       "company": "All jobs",
       "title": "Cybersecurity Associate (Intern)",
@@ -94571,31 +94522,6 @@
       "url": "https://trueinterview.io/jobs/all-jobs-cybersecurity-associate-intern-c474cd054a34",
       "postedAt": "2026-10-29T16:48:00.000Z",
       "updatedAt": "2026-10-29T16:48:00.000Z"
-    },
-    {
-      "id": "77526c8f-0642-4e13-bebd-82e3881f177b",
-      "company": "Enterprise Mobility",
-      "title": "Intern - Software Engineer, Summer 2027",
-      "locations": [
-        "St Louis, MO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4466887436/",
-      "url": "https://trueinterview.io/jobs/enterprise-mobility-intern-software-engineer-summer-2027-77526c8f0642",
-      "postedAt": "2026-10-29T16:47:00.000Z",
-      "updatedAt": "2026-10-29T16:47:00.000Z"
     },
     {
       "id": "d3aff155-2692-4f57-a733-4e630718e247",
@@ -94675,33 +94601,6 @@
       "updatedAt": "2026-10-29T16:43:00.000Z"
     },
     {
-      "id": "04669b4c-0ae0-485b-9917-b610b1c16fba",
-      "company": "Burns & McDonnell",
-      "title": "Environmental Scientist Intern - Environmental Services, Environmental Studies (Austin)",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475731412/",
-      "url": "https://trueinterview.io/jobs/burns-and-mcdonnell-environmental-scientist-intern-environmental-04669b4c0ae0",
-      "postedAt": "2026-10-29T16:26:00.000Z",
-      "updatedAt": "2026-10-29T16:26:00.000Z"
-    },
-    {
       "id": "7bc609a6-fe62-4fa6-afd0-10182baacde6",
       "company": "Caldera Medical",
       "title": "EMS Engineering Intern 2027",
@@ -94754,31 +94653,6 @@
       "updatedAt": "2026-10-29T16:10:00.000Z"
     },
     {
-      "id": "f62ed672-e1a0-46cb-9e77-10d587ccce08",
-      "company": "Skyworks Solutions, Inc.",
-      "title": "Manufacturing Digital Transformation & AI Summer Intern (May-Aug '27)",
-      "locations": [
-        "Thousand Oaks, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484974589/",
-      "url": "https://trueinterview.io/jobs/skyworks-solutions-inc-manufacturing-digital-transformation-and-ai-f62ed672e1a0",
-      "postedAt": "2026-10-29T16:00:00.000Z",
-      "updatedAt": "2026-10-29T16:00:00.000Z"
-    },
-    {
       "id": "555bf1ad-5c23-4ab6-9141-0ff53ceb630f",
       "company": "AECOM",
       "title": "Digital Engineering Intern (BIM) – AECOM Hunt",
@@ -94829,58 +94703,6 @@
       "url": "https://trueinterview.io/jobs/base-power-power-systems-engineering-intern-693533d54906",
       "postedAt": "2026-10-29T15:44:33.000Z",
       "updatedAt": "2026-10-29T15:44:33.000Z"
-    },
-    {
-      "id": "2f3fdcd2-3ce0-409f-ad57-ce0b2b5c3bcd",
-      "company": "JR Automation",
-      "title": "Quality Assurance (QA) Intern",
-      "locations": [
-        "Norman, OK"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "QA Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484967690/",
-      "url": "https://trueinterview.io/jobs/jr-automation-quality-assurance-qa-intern-2f3fdcd23ce0",
-      "postedAt": "2026-10-29T15:41:00.000Z",
-      "updatedAt": "2026-10-29T15:41:00.000Z"
-    },
-    {
-      "id": "ea435cf0-4e0d-47e3-9ac1-2f4d560f69c8",
-      "company": "JR Automation",
-      "title": "Research Intern, Knowledge Engineering & Generative AI",
-      "locations": [
-        "Santa Clara, CA"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484977446/",
-      "url": "https://trueinterview.io/jobs/jr-automation-research-intern-knowledge-engineering-and-generative-ea435cf04e0d",
-      "postedAt": "2026-10-29T15:41:00.000Z",
-      "updatedAt": "2026-10-29T15:41:00.000Z"
     },
     {
       "id": "b431c471-eda7-4581-8aa1-552d51e1f006",
@@ -95853,31 +95675,6 @@
       "source": "career-sites",
       "applyUrl": "https://searchcareers.caci.com/careers/job/1443154261084-software-engineering-co-op-intern-spring-2027-rochester-ny-us",
       "url": "https://trueinterview.io/jobs/caci-software-engineering-co-op-intern-spring-2027-934376aca7cc",
-      "postedAt": "2026-10-29T00:00:00.000Z",
-      "updatedAt": "2026-10-29T00:00:00.000Z"
-    },
-    {
-      "id": "78ae2751-90e4-4c6d-aed2-50ba8761571d",
-      "company": "First Solar",
-      "title": "Intern- Manufacturing Engineering - Integration (Spring 2027)",
-      "locations": [
-        "Perrysburg, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4479370815/",
-      "url": "https://trueinterview.io/jobs/first-solar-intern-manufacturing-engineering-integration-spring-78ae275190e4",
       "postedAt": "2026-10-29T00:00:00.000Z",
       "updatedAt": "2026-10-29T00:00:00.000Z"
     },
