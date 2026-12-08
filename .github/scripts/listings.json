@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-08T15:09:14.741Z",
-  "count": 3875,
+  "listingsChangedAt": "2026-12-08T16:10:45.142Z",
+  "count": 3847,
   "listings": [
+    {
+      "id": "5a49e303-72ac-468b-8242-570666647bb8",
+      "company": "Princess Cruises",
+      "title": "Intern, UX Design",
+      "locations": [
+        "Fort Lauderdale, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4491116365/",
+      "url": "https://trueinterview.io/jobs/princess-cruises-intern-ux-design-5a49e30372ac",
+      "postedAt": "2026-12-08T15:21:00.000Z",
+      "updatedAt": "2026-12-08T15:21:00.000Z"
+    },
     {
       "id": "43da01e1-3b34-480d-bd02-7544b0aaece9",
       "company": "Meta",
@@ -90031,33 +90056,6 @@
       "updatedAt": "2026-10-30T04:11:00.000Z"
     },
     {
-      "id": "4cea20cc-af1d-4820-aaa2-d96b86afbd6c",
-      "company": "Apple",
-      "title": "Intern - Swift Runtimes Engineer",
-      "locations": [
-        "London, England, United Kingdom"
-      ],
-      "cities": [
-        "London"
-      ],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.apple.com/en-us/details/200692438",
-      "url": "https://trueinterview.io/jobs/apple-intern-swift-runtimes-engineer-4cea20ccaf1d",
-      "postedAt": "2026-10-29T22:59:38.000Z",
-      "updatedAt": "2026-10-30T04:07:00.000Z"
-    },
-    {
       "id": "223e7639-292c-4f00-8f92-19d3fda79b5d",
       "company": "Base Power Company",
       "title": "Deployments Engineering Intern (Product Launch)",
@@ -90214,29 +90212,6 @@
       "updatedAt": "2026-10-30T02:51:00.000Z"
     },
     {
-      "id": "021ba770-9859-48cb-8da2-1b394ea0ce81",
-      "company": "What's The Move",
-      "title": "iOS Software Development Internship",
-      "locations": [
-        "Miami-Fort Lauderdale Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Mobile Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485283188/",
-      "url": "https://trueinterview.io/jobs/what-s-the-move-ios-software-development-internship-021ba7709859",
-      "postedAt": "2026-10-30T01:55:47.000Z",
-      "updatedAt": "2026-10-30T01:55:47.000Z"
-    },
-    {
       "id": "152b9d14-37c4-4302-a89f-8fd8756a465f",
       "company": "Western Digital",
       "title": "Internship - Data Engineering",
@@ -90260,31 +90235,6 @@
       "url": "https://trueinterview.io/jobs/western-digital-internship-data-engineering-152b9d1437c4",
       "postedAt": "2026-10-30T01:55:14.000Z",
       "updatedAt": "2026-10-30T01:55:14.000Z"
-    },
-    {
-      "id": "c27e1927-af48-44ea-a1e4-409a651fa82d",
-      "company": "Biasly",
-      "title": "UX Design Internship",
-      "locations": [
-        "Salt Lake City, UT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483098683/",
-      "url": "https://trueinterview.io/jobs/biasly-ux-design-internship-c27e1927af48",
-      "postedAt": "2026-10-30T01:48:00.000Z",
-      "updatedAt": "2026-10-30T01:48:00.000Z"
     },
     {
       "id": "c67be1ca-1a8e-4d1a-bb9c-567f3bb2027f",
@@ -90365,210 +90315,6 @@
       "updatedAt": "2026-10-30T01:18:00.000Z"
     },
     {
-      "id": "77dccc9e-6f03-492c-ad96-46f6981326bf",
-      "company": "Sargento",
-      "title": "IT Network Administrator Intern",
-      "locations": [
-        "Plymouth, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484804123/",
-      "url": "https://trueinterview.io/jobs/sargento-it-network-administrator-intern-77dccc9e6f03",
-      "postedAt": "2026-10-30T01:18:00.000Z",
-      "updatedAt": "2026-10-30T01:18:00.000Z"
-    },
-    {
-      "id": "0f97581c-2e2a-4e6f-8a16-b6dcae443884",
-      "company": "ASML",
-      "title": "Internship - Mechatronics Engineer",
-      "locations": [
-        "Wilton Center, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485280282/",
-      "url": "https://trueinterview.io/jobs/asml-internship-mechatronics-engineer-0f97581c2e2a",
-      "postedAt": "2026-10-30T01:02:00.000Z",
-      "updatedAt": "2026-10-30T01:02:00.000Z"
-    },
-    {
-      "id": "fcb780e7-1c5e-4fb8-bb74-9aabf6ff4a13",
-      "company": "STMicroelectronics",
-      "title": "Embedded Software Sensor Algorithm Intern",
-      "locations": [
-        "Santa Clara, CA"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://stmicroelectronics.eightfold.ai/careers/job/563637173607734",
-      "url": "https://trueinterview.io/jobs/stmicroelectronics-embedded-software-sensor-algorithm-intern-fcb780e71c5e",
-      "postedAt": "2026-10-30T01:01:00.000Z",
-      "updatedAt": "2026-10-30T01:01:00.000Z"
-    },
-    {
-      "id": "97060d88-5f1e-413a-bede-2f1711bd862b",
-      "company": "Amazon",
-      "title": "UX Designer Intern – Summer 2027",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485271449/",
-      "url": "https://trueinterview.io/jobs/amazon-ux-designer-intern-summer-2027-97060d885f1e",
-      "postedAt": "2026-10-30T00:58:00.000Z",
-      "updatedAt": "2026-10-30T00:58:00.000Z"
-    },
-    {
-      "id": "20f1283c-443e-492f-b893-fbf8ab904efc",
-      "company": "Amazon",
-      "title": "UX Researcher Intern – Summer 2027",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485280227/",
-      "url": "https://trueinterview.io/jobs/amazon-ux-researcher-intern-summer-2027-20f1283c443e",
-      "postedAt": "2026-10-30T00:58:00.000Z",
-      "updatedAt": "2026-10-30T00:58:00.000Z"
-    },
-    {
-      "id": "d6ca240a-acd7-4b8d-9eb7-dfcc7b017e8b",
-      "company": "Mission Technologies, a division of HII",
-      "title": "Software Engineer, Intern - Summer 2027 - 30942",
-      "locations": [
-        "Crane, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484801282/",
-      "url": "https://trueinterview.io/jobs/mission-technologies-a-division-of-hii-software-engineer-intern-d6ca240aacd7",
-      "postedAt": "2026-10-30T00:58:00.000Z",
-      "updatedAt": "2026-10-30T00:58:00.000Z"
-    },
-    {
-      "id": "92f6bef5-ef06-49a5-a836-253919c93ac0",
-      "company": "Hewlett Packard Enterprise",
-      "title": "Technical Support Engineer Intern – Networking / TAC",
-      "locations": [
-        "Bucharest Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485271059/",
-      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-technical-support-engineer-intern-92f6bef5ef06",
-      "postedAt": "2026-10-30T00:53:00.000Z",
-      "updatedAt": "2026-10-30T00:53:00.000Z"
-    },
-    {
-      "id": "3a56b46e-08d0-4198-a7a2-dc3aa049f741",
-      "company": "NVIDIA",
-      "title": "Compiler Software Engineering Intern - Summer 2027",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-WA-Redmond/Compiler-Software-Engineering-Intern---Summer-2027_JR2028607",
-      "url": "https://trueinterview.io/jobs/nvidia-compiler-software-engineering-intern-summer-2027-3a56b46e08d0",
-      "postedAt": "2026-10-30T00:41:00.000Z",
-      "updatedAt": "2026-10-30T00:41:00.000Z"
-    },
-    {
       "id": "d44cbac7-979c-4a8a-af56-8aac501c17b0",
       "company": "Join Our Talent Community",
       "title": "2027 US Software Engineering Internship (Dedrone)",
@@ -90595,33 +90341,6 @@
       "url": "https://trueinterview.io/jobs/join-our-talent-community-2027-us-software-engineering-internship-d44cbac7979c",
       "postedAt": "2026-10-30T00:39:54.000Z",
       "updatedAt": "2026-10-30T00:39:54.000Z"
-    },
-    {
-      "id": "e32da889-0e91-4cfe-bfc4-52efd8f854f3",
-      "company": "NVIDIA",
-      "title": "AI Systems Software Engineering Intern – Summer 2027",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-TX-Austin/AI-Systems-Software-Engineering-Intern---Summer-2027_JR2027170",
-      "url": "https://trueinterview.io/jobs/nvidia-ai-systems-software-engineering-intern-summer-2027-e32da8890e91",
-      "postedAt": "2026-10-30T00:39:00.000Z",
-      "updatedAt": "2026-10-30T00:39:00.000Z"
     },
     {
       "id": "27b745d7-dfa7-4dd2-8315-82297e9ebfc0",
@@ -90799,33 +90518,6 @@
       "updatedAt": "2026-10-30T00:39:00.000Z"
     },
     {
-      "id": "7245404f-fa71-4a6b-b607-0ad9bb64be96",
-      "company": "NVIDIA",
-      "title": "VLSI CAD Timing Intern, Applied AI - Summer 2027",
-      "locations": [
-        "Santa Clara, CA"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484807119/",
-      "url": "https://trueinterview.io/jobs/nvidia-vlsi-cad-timing-intern-applied-ai-summer-2027-7245404ffa71",
-      "postedAt": "2026-10-30T00:39:00.000Z",
-      "updatedAt": "2026-10-30T00:39:00.000Z"
-    },
-    {
       "id": "7ceb73fc-ebf9-4373-b4b4-960bd62ae01d",
       "company": "Tesla",
       "title": "Industrial Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg",
@@ -90876,131 +90568,6 @@
       "url": "https://trueinterview.io/jobs/tesla-technical-program-manager-intern-battery-engineering-tesla-c433fc6ab1e9",
       "postedAt": "2026-10-30T00:39:00.000Z",
       "updatedAt": "2026-10-30T00:39:00.000Z"
-    },
-    {
-      "id": "251a87db-26bc-444a-affa-874e806e8485",
-      "company": "Great American Insurance Group",
-      "title": "DevOps Developer Intern - Summer 2027",
-      "locations": [
-        "Cincinnati, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://gaig.wd1.myworkdayjobs.com/GAIG_External/job/Cincinnati-OH-USA/DevOps-Developer-Intern---Summer-2027_R9826",
-      "url": "https://trueinterview.io/jobs/great-american-insurance-group-devops-developer-intern-summer-2027-251a87db26bc",
-      "postedAt": "2026-10-30T00:36:00.000Z",
-      "updatedAt": "2026-10-30T00:36:00.000Z"
-    },
-    {
-      "id": "caab481c-1a99-42a0-aac4-02bf0772c731",
-      "company": "Amcor",
-      "title": "Product Development Engineering Intern",
-      "locations": [
-        "Lawrence, KS"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485275078/",
-      "url": "https://trueinterview.io/jobs/amcor-product-development-engineering-intern-caab481c1a99",
-      "postedAt": "2026-10-30T00:35:00.000Z",
-      "updatedAt": "2026-10-30T00:35:00.000Z"
-    },
-    {
-      "id": "50b77bb9-1152-4fb2-9db6-9eb2f1d3ae75",
-      "company": "Axiom Space",
-      "title": "Electrical Engineering Intern (Summer 2027)",
-      "locations": [
-        "Houston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484565592/",
-      "url": "https://trueinterview.io/jobs/axiom-space-electrical-engineering-intern-summer-2027-50b77bb91152",
-      "postedAt": "2026-10-30T00:35:00.000Z",
-      "updatedAt": "2026-10-30T00:35:00.000Z"
-    },
-    {
-      "id": "6e899555-8520-411c-80fc-1171c96b3d51",
-      "company": "Mercury Systems",
-      "title": "Mechanical Engineering Co-Op",
-      "locations": [
-        "Andover, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484593021/",
-      "url": "https://trueinterview.io/jobs/mercury-systems-mechanical-engineering-co-op-6e8995558520",
-      "postedAt": "2026-10-30T00:35:00.000Z",
-      "updatedAt": "2026-10-30T00:35:00.000Z"
-    },
-    {
-      "id": "6515a847-c7de-4393-ae74-17983a66ae51",
-      "company": "RBC Bearings",
-      "title": "Manufacturing Engineer Co-op",
-      "locations": [
-        "Westminster, SC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485255928/",
-      "url": "https://trueinterview.io/jobs/rbc-bearings-manufacturing-engineer-co-op-6515a847c7de",
-      "postedAt": "2026-10-30T00:35:00.000Z",
-      "updatedAt": "2026-10-30T00:35:00.000Z"
     },
     {
       "id": "4a897e0a-b81b-4407-8a61-faff155fa714",
@@ -91055,133 +90622,6 @@
       "url": "https://trueinterview.io/jobs/behaviour-interactive-product-graphic-designer-internship-winter-f848a685deb3",
       "postedAt": "2026-10-30T00:27:00.000Z",
       "updatedAt": "2026-10-30T00:27:00.000Z"
-    },
-    {
-      "id": "a1d05198-cbb4-4b32-a3f2-d4e50141de29",
-      "company": "Systems Planning & Analysis",
-      "title": "Systems Engineering Intern (Summer 2027)",
-      "locations": [
-        "Alexandria, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485276180/",
-      "url": "https://trueinterview.io/jobs/systems-planning-and-analysis-systems-engineering-intern-summer-a1d05198cbb4",
-      "postedAt": "2026-10-30T00:23:00.000Z",
-      "updatedAt": "2026-10-30T00:23:00.000Z"
-    },
-    {
-      "id": "736953f2-466f-4969-8de4-ca843638e223",
-      "company": "BAE Systems, Inc.",
-      "title": "Software Engineering Intern II, (Summer 2027) Onsite",
-      "locations": [
-        "Nashua, NH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483400411/",
-      "url": "https://trueinterview.io/jobs/bae-systems-inc-software-engineering-intern-ii-summer-2027-onsite-736953f2466f",
-      "postedAt": "2026-10-30T00:18:00.000Z",
-      "updatedAt": "2026-10-30T00:18:00.000Z"
-    },
-    {
-      "id": "a2a6592a-a167-4029-9b87-3e4f2a5f5e97",
-      "company": "BAE Systems, Inc.",
-      "title": "Software Engineering Intern IV, (Summer 2027) Onsite",
-      "locations": [
-        "Nashua, NH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483091748/",
-      "url": "https://trueinterview.io/jobs/bae-systems-inc-software-engineering-intern-iv-summer-2027-onsite-a2a6592aa167",
-      "postedAt": "2026-10-30T00:18:00.000Z",
-      "updatedAt": "2026-10-30T00:18:00.000Z"
-    },
-    {
-      "id": "cf286d4b-87e8-4024-9845-d06c35e2de30",
-      "company": "E2 Consulting Engineers, LP",
-      "title": "Substation Design Engineer Intern –Part Time",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485268314/",
-      "url": "https://trueinterview.io/jobs/e2-consulting-engineers-lp-substation-design-engineer-intern-part-cf286d4b87e8",
-      "postedAt": "2026-10-30T00:16:00.000Z",
-      "updatedAt": "2026-10-30T00:16:00.000Z"
-    },
-    {
-      "id": "f386cbea-0893-484b-97a3-d7fb1cc95c01",
-      "company": "Marathon Petroleum Corporation",
-      "title": "Process Optimization Engineer I - Midstream Natural Gas & NGL Services (Intern to Full-Time Conversion)",
-      "locations": [
-        "Denver, CO"
-      ],
-      "cities": [
-        "Denver, CO"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485259470/",
-      "url": "https://trueinterview.io/jobs/marathon-petroleum-corporation-process-optimization-engineer-i-f386cbea0893",
-      "postedAt": "2026-10-30T00:05:00.000Z",
-      "updatedAt": "2026-10-30T00:05:00.000Z"
     },
     {
       "id": "5eb55ddd-6b2c-45c0-adaf-ad094e4e2e1e",
@@ -91462,108 +90902,6 @@
       "url": "https://trueinterview.io/jobs/bosch-it-systems-engineering-intern-19-hours-per-week-2fa8d7574d9a",
       "postedAt": "2026-10-29T23:59:43.000Z",
       "updatedAt": "2026-10-29T23:59:43.000Z"
-    },
-    {
-      "id": "dce0b20a-32fc-40e1-94a9-9a266a1ca0d2",
-      "company": "Black & Veatch",
-      "title": "Engineering Technician Intern (Bloomington)",
-      "locations": [
-        "Bloomington, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485250765/",
-      "url": "https://trueinterview.io/jobs/black-and-veatch-engineering-technician-intern-bloomington-dce0b20a32fc",
-      "postedAt": "2026-10-29T23:35:00.000Z",
-      "updatedAt": "2026-10-29T23:35:00.000Z"
-    },
-    {
-      "id": "8bce5c50-309b-4fbb-a2eb-955ed4a6ea53",
-      "company": "Bose Corporation",
-      "title": "Acoustic Systems Engineering Co-op",
-      "locations": [
-        "Bloomfield Hills, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.bose.com/us/en/job/R29347",
-      "url": "https://trueinterview.io/jobs/bose-corporation-acoustic-systems-engineering-co-op-8bce5c50309b",
-      "postedAt": "2026-10-29T23:35:00.000Z",
-      "updatedAt": "2026-10-29T23:35:00.000Z"
-    },
-    {
-      "id": "2dc6a196-7aea-4935-b85e-b17dd1e9db95",
-      "company": "Dennis Group",
-      "title": "Packaging Engineer Intern",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484572837/",
-      "url": "https://trueinterview.io/jobs/dennis-group-packaging-engineer-intern-2dc6a1967aea",
-      "postedAt": "2026-10-29T23:35:00.000Z",
-      "updatedAt": "2026-10-29T23:35:00.000Z"
-    },
-    {
-      "id": "4a501272-c4be-4fdc-ac1f-d38a78e97f4d",
-      "company": "Pratt & Whitney",
-      "title": "F135 Engine Core Upgrade (ECU) Propulsion Systems Analysis Engineering Intern (Summer 2027) (Onsite)",
-      "locations": [
-        "East Hartford, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485261044/",
-      "url": "https://trueinterview.io/jobs/pratt-and-whitney-f135-engine-core-upgrade-ecu-propulsion-systems-4a501272c4be",
-      "postedAt": "2026-10-29T23:35:00.000Z",
-      "updatedAt": "2026-10-29T23:35:00.000Z"
     },
     {
       "id": "bf7cb3f6-37c2-40d1-a1c8-102404895612",
@@ -92885,31 +92223,6 @@
       "updatedAt": "2026-10-28T05:00:00.000Z"
     },
     {
-      "id": "dee4702a-40d8-44cd-947f-9900b374de96",
-      "company": "Xradar",
-      "title": "Software Engineer Co-op",
-      "locations": [
-        "Burnaby, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://xradar.bamboohr.com/careers/203?postedDate=2026-10-28",
-      "url": "https://trueinterview.io/jobs/xradar-software-engineer-co-op-dee4702a40d8",
-      "postedAt": "2026-10-28T05:00:00.000Z",
-      "updatedAt": "2026-10-28T05:00:00.000Z"
-    },
-    {
       "id": "e1d601d0-0c04-4b18-8eec-567309264473",
       "company": "mercor",
       "title": "Research Engineer Intern - Environments, Data and Post-Training",
@@ -93961,33 +93274,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.mercedes-benz.com/product-management-intern-243987-MER00049WH",
       "url": "https://trueinterview.io/jobs/mercedes-benz-group-product-management-intern-eae7eacb76a4",
-      "postedAt": "2026-10-26T05:00:00.000Z",
-      "updatedAt": "2026-10-26T05:00:00.000Z"
-    },
-    {
-      "id": "4aca6322-d7d9-4fc6-b54d-a2c0e49888d3",
-      "company": "Walt Disney Animation Studios Vancouver",
-      "title": "Software Engineer Intern, Pipeline Infrastructure",
-      "locations": [
-        "Vancouver, Canada"
-      ],
-      "cities": [
-        "Vancouver, BC"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://join.disneycareers.com/global/en/job/TWNTWDUS10163949EXTERNALENGLOBAL/Software-Engineer-Intern-Pipeline-Infrastructure",
-      "url": "https://trueinterview.io/jobs/walt-disney-animation-studios-vancouver-software-engineer-intern-4aca6322d7d9",
       "postedAt": "2026-10-26T05:00:00.000Z",
       "updatedAt": "2026-10-26T05:00:00.000Z"
     },
