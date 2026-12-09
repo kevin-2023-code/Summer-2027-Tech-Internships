@@ -5,9 +5,190 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-09T12:16:05.707Z",
+  "listingsChangedAt": "2026-12-09T13:11:21.249Z",
   "count": 3476,
   "listings": [
+    {
+      "id": "dfb5d825-ea42-4b0a-aeda-dc15722dd9c8",
+      "company": "Lowe's Companies, Inc.",
+      "title": "Software Engineer – Undergrad Internship – Summer 2027",
+      "locations": [
+        "Charlotte, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4467485195/",
+      "url": "https://trueinterview.io/jobs/lowe-s-companies-inc-software-engineer-undergrad-internship-summer-dfb5d825ea42",
+      "postedAt": "2026-12-09T12:21:00.000Z",
+      "updatedAt": "2026-12-09T12:21:00.000Z"
+    },
+    {
+      "id": "e3083480-dba3-4f6f-8ca7-7ed0ff581604",
+      "company": "Synopsys Inc",
+      "title": "Summer 2027 R&D Software Engineering Internship",
+      "locations": [
+        "Exton, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500260740/",
+      "url": "https://trueinterview.io/jobs/synopsys-inc-summer-2027-r-and-d-software-engineering-internship-e3083480dba3",
+      "postedAt": "2026-12-09T12:20:00.000Z",
+      "updatedAt": "2026-12-09T12:20:00.000Z"
+    },
+    {
+      "id": "975b56f0-698f-4e5f-ad18-778876c2f3dc",
+      "company": "Emerson",
+      "title": "Cloud Software Engineering Intern",
+      "locations": [
+        "Austin, TX"
+      ],
+      "cities": [
+        "Austin, TX"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500278048/",
+      "url": "https://trueinterview.io/jobs/emerson-cloud-software-engineering-intern-975b56f0698f",
+      "postedAt": "2026-12-09T12:15:00.000Z",
+      "updatedAt": "2026-12-09T12:15:00.000Z"
+    },
+    {
+      "id": "00ddeb6f-526d-4186-8395-93330095a6a4",
+      "company": "Teli Labs",
+      "title": "Software Engineering Intern - Summer 2027",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499327355/",
+      "url": "https://trueinterview.io/jobs/teli-labs-software-engineering-intern-summer-2027-00ddeb6f526d",
+      "postedAt": "2026-12-09T11:57:00.000Z",
+      "updatedAt": "2026-12-09T11:57:00.000Z"
+    },
+    {
+      "id": "89033614-016f-438c-b406-ec7d3c8034cb",
+      "company": "Coherent Corp.",
+      "title": "Internship (Module Engineering)",
+      "locations": [
+        "Ipoh, Perak, Malaysia"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499350111/",
+      "url": "https://trueinterview.io/jobs/coherent-corp-internship-module-engineering-89033614016f",
+      "postedAt": "2026-12-09T11:52:00.000Z",
+      "updatedAt": "2026-12-09T11:52:00.000Z"
+    },
+    {
+      "id": "0ceb17a5-1aaa-4f22-9f10-54808835b2bf",
+      "company": "Nordson Corporation",
+      "title": "Intern (Software Engineering)",
+      "locations": [
+        "East Providence, RI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4472855137/",
+      "url": "https://trueinterview.io/jobs/nordson-corporation-intern-software-engineering-0ceb17a51aaa",
+      "postedAt": "2026-12-09T11:22:00.000Z",
+      "updatedAt": "2026-12-09T11:22:00.000Z"
+    },
+    {
+      "id": "73ddde91-f149-46b0-a9b0-fcce74c4f443",
+      "company": "Rivian",
+      "title": "Software Engineering Intern - Embedded Software (Spring 2027 Co-op)",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4474674387/",
+      "url": "https://trueinterview.io/jobs/rivian-software-engineering-intern-embedded-software-spring-2027-co-73ddde91f149",
+      "postedAt": "2026-12-09T11:22:00.000Z",
+      "updatedAt": "2026-12-09T11:22:00.000Z"
+    },
     {
       "id": "0cc13caf-6547-4b7e-8945-842c64ff683e",
       "company": "Lowe's Companies, Inc.",
@@ -20,9 +201,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -32,6 +213,31 @@
       "url": "https://trueinterview.io/jobs/lowe-s-companies-inc-exploratory-software-engineering-undergrad-0cc13caf6547",
       "postedAt": "2026-12-09T10:46:00.000Z",
       "updatedAt": "2026-12-09T10:46:00.000Z"
+    },
+    {
+      "id": "3460c084-9603-487d-9c8f-75ce4b95f883",
+      "company": "Booz Allen Hamilton",
+      "title": "University - 2027 Summer Games Software Developer Intern - Dayton, OH",
+      "locations": [
+        "Dayton, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4483741836/",
+      "url": "https://trueinterview.io/jobs/booz-allen-hamilton-university-2027-summer-games-software-developer-3460c0849603",
+      "postedAt": "2026-12-09T10:22:00.000Z",
+      "updatedAt": "2026-12-09T10:22:00.000Z"
     },
     {
       "id": "123e7c02-ec03-48aa-bd40-cfc39668fb08",
@@ -1275,6 +1481,31 @@
       "source": "indeed",
       "applyUrl": "https://axcelis.wd1.myworkdayjobs.com/en-US/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184",
       "url": "https://trueinterview.io/jobs/axcelis-technologies-data-scientist-co-op-08fd2361b512",
+      "postedAt": "2026-12-08T06:00:00.000Z",
+      "updatedAt": "2026-12-08T06:00:00.000Z"
+    },
+    {
+      "id": "2459d809-9f11-4424-8d57-1be71193370b",
+      "company": "Eaton",
+      "title": "Manufacturing Quality Engineer Co-op",
+      "locations": [
+        "Rumford, RI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79348&lang=en_US&jobPipeline=Indeed",
+      "url": "https://trueinterview.io/jobs/eaton-manufacturing-quality-engineer-co-op-2459d8099f11",
       "postedAt": "2026-12-08T06:00:00.000Z",
       "updatedAt": "2026-12-08T06:00:00.000Z"
     },
@@ -9929,32 +10160,6 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4495194811/",
       "url": "https://trueinterview.io/jobs/lockheed-martin-engineering-intern-65a954a14a98",
-      "postedAt": "2026-12-02T16:02:00.000Z",
-      "updatedAt": "2026-12-02T16:02:00.000Z"
-    },
-    {
-      "id": "bb6f0e4f-b33e-4b33-8439-6ebfe8d9196e",
-      "company": "Teradyne",
-      "title": "AI Engineering Intern, Spring 2027, (Teradyne, North Reading, MA)",
-      "locations": [
-        "North Reading, MA",
-        "North Reading, MA, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://career41.sapsf.com/career?career_ns=job_listing&company=teradynein&rcm_site_locale=en_US&career_job_req_id=13254",
-      "url": "https://trueinterview.io/jobs/teradyne-ai-engineering-intern-spring-2027-teradyne-north-reading-bb6f0e4fb33e",
       "postedAt": "2026-12-02T16:02:00.000Z",
       "updatedAt": "2026-12-02T16:02:00.000Z"
     },
@@ -79507,31 +79712,6 @@
       "updatedAt": "2026-11-02T16:14:59.000Z"
     },
     {
-      "id": "49d95df4-9f67-42d5-8e96-c2a4b70fe34a",
-      "company": "Plexus Corp.",
-      "title": "Intern - Software Engineer (Summer 2027)",
-      "locations": [
-        "Neenah, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://jobs.plexus.com/careers/job/1099551218197?domain=plexus.com",
-      "url": "https://trueinterview.io/jobs/plexus-corp-intern-software-engineer-summer-2027-49d95df49f67",
-      "postedAt": "2026-11-02T16:09:00.000Z",
-      "updatedAt": "2026-11-02T16:09:00.000Z"
-    },
-    {
       "id": "d8167563-d684-4548-9384-94012d4c333d",
       "company": "Elevated Web Design",
       "title": "Application Software Engineering Internship",
@@ -79581,58 +79761,6 @@
       "url": "https://trueinterview.io/jobs/nov-marketing-and-data-analyst-intern-13bacdf066a7",
       "postedAt": "2026-11-02T15:00:39.000Z",
       "updatedAt": "2026-11-02T15:00:39.000Z"
-    },
-    {
-      "id": "9ed85ee0-9a5a-4d30-8d40-4c8da961ff03",
-      "company": "SAP IT Business Systeme",
-      "title": "SAP Concur iXp Intern - Data Strategy",
-      "locations": [
-        "Bellevue, Washington, United States"
-      ],
-      "cities": [
-        "Bellevue, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000159154348-sap-concur-ixp-intern-data-strategy",
-      "url": "https://trueinterview.io/jobs/sap-it-business-systeme-sap-concur-ixp-intern-data-strategy-9ed85ee09a5a",
-      "postedAt": "2026-11-02T14:20:06.000Z",
-      "updatedAt": "2026-11-02T14:20:06.000Z"
-    },
-    {
-      "id": "98200126-8e47-4663-bd69-6824cb9d6088",
-      "company": "AXA",
-      "title": "Summer 2027 - Operations Metrics and Reporting Intern",
-      "locations": [
-        "Scottsdale, Arizona, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://careers.axa.com/careers-home/jobs/25497",
-      "url": "https://trueinterview.io/jobs/axa-summer-2027-operations-metrics-and-reporting-intern-982001268e47",
-      "postedAt": "2026-11-02T13:49:00.000Z",
-      "updatedAt": "2026-11-02T13:49:00.000Z"
     },
     {
       "id": "d4bc225b-db68-4017-83b1-26dfddd898a7",
@@ -79687,56 +79815,6 @@
       "url": "https://trueinterview.io/jobs/aecom-civil-engineering-transit-intern-779e53ab66d7",
       "postedAt": "2026-11-02T13:10:32.000Z",
       "updatedAt": "2026-11-02T13:10:32.000Z"
-    },
-    {
-      "id": "3c60cfc0-a1d6-401a-9ec7-e88b5fa13839",
-      "company": "Finbox",
-      "title": "Intern - Software Engineer",
-      "locations": [
-        "India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Frontend Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.reczee.com/finbox/kJKi9/apply?_src=Indeed",
-      "url": "https://trueinterview.io/jobs/finbox-intern-software-engineer-3c60cfc0a1d6",
-      "postedAt": "2026-11-02T12:56:55.000Z",
-      "updatedAt": "2026-11-02T12:56:55.000Z"
-    },
-    {
-      "id": "b18c47d4-88b2-4ea4-8a75-271d6d17142c",
-      "company": "Rockland Trust",
-      "title": "Corporate Security Intern",
-      "locations": [
-        "Rockland, Massachusetts, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://eehb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3041",
-      "url": "https://trueinterview.io/jobs/rockland-trust-corporate-security-intern-b18c47d488b2",
-      "postedAt": "2026-11-02T12:06:30.000Z",
-      "updatedAt": "2026-11-02T12:06:30.000Z"
     },
     {
       "id": "0ccd9dc7-8875-4b8d-a65e-6a9e93dfb774",
@@ -80820,31 +80898,6 @@
       "updatedAt": "2026-11-02T00:00:00.000Z"
     },
     {
-      "id": "727f70e8-9c0e-4e2d-878a-7452e53fa4a7",
-      "company": "CoStar Group",
-      "title": "Data Science Intern – Richmond, VA (Summer 2027)",
-      "locations": [
-        "Richmond, Virginia, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://costar.wd1.myworkdayjobs.com/Costar_Campus/job/US-VA-Richmond/Data-Science-Intern---Richmond--VA--Summer-2027-_R40140",
-      "url": "https://trueinterview.io/jobs/costar-group-data-science-intern-richmond-va-summer-2027-727f70e89c0e",
-      "postedAt": "2026-11-02T00:00:00.000Z",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
       "id": "ebcf9fe4-ecab-46d6-b9fa-1df4a22d58c5",
       "company": "Dell Technologies",
       "title": "Data & AI Intern",
@@ -80891,33 +80944,6 @@
       "source": "ats-boards",
       "applyUrl": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012073",
       "url": "https://trueinterview.io/jobs/emerson-mechanical-engineer-co-op-july-december-3134dc4f7af7",
-      "postedAt": "2026-11-02T00:00:00.000Z",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "id": "38d87753-46c4-41e1-9a20-1dffdf11fa7c",
-      "company": "Federal Reserve System",
-      "title": "2027 Summer Internship Program - Supervision & Regulation (Analytics, Innovation and Modeling)",
-      "locations": [
-        "Atlanta, Georgia, United States"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://rb.wd5.myworkdayjobs.com/FRS/job/Atlanta-GA/XMLNAME-2027-Summer-Internship-Program---Supervision---Regulation--Analytics--Innovation-and-Modeling-_R-0000033861",
-      "url": "https://trueinterview.io/jobs/federal-reserve-system-2027-summer-internship-program-supervision-38d8775346c4",
       "postedAt": "2026-11-02T00:00:00.000Z",
       "updatedAt": "2026-11-02T00:00:00.000Z"
     },
@@ -81226,32 +81252,6 @@
       "source": "career-sites",
       "applyUrl": "https://globalhr.wd5.myworkdayjobs.com/Private_Posting_No_TMP/job/CA-QC-LONGUEUIL-J01--1000-Blvd-Marie-Victorin--J01-BLDG/Stage---Hiver-2027---Soutien-numrique-et-intelligence-d-affaires--Informatique----Internship---Winter-2027-Digital-Support---Business-Intelligence-Intern--Computer-Science-_01866869-1",
       "url": "https://trueinterview.io/jobs/rtx-stage-hiver-2027-soutien-numerique-et-intelligence-d-affaires-fc260e330b54",
-      "postedAt": "2026-11-02T00:00:00.000Z",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "id": "526637c5-3223-49e8-b467-43fd95df059d",
-      "company": "Sedgwick",
-      "title": "Data Analyst Intern",
-      "locations": [
-        "Massachusetts, United States",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://sedgwick.wd1.myworkdayjobs.com/Sedgwick/job/Telecommuter-MA/Data-Analyst-Intern_R79691",
-      "url": "https://trueinterview.io/jobs/sedgwick-data-analyst-intern-526637c53223",
       "postedAt": "2026-11-02T00:00:00.000Z",
       "updatedAt": "2026-11-02T00:00:00.000Z"
     },
