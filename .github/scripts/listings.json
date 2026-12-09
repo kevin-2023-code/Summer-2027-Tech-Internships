@@ -5,9 +5,86 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-09T04:12:15.227Z",
-  "count": 3612,
+  "listingsChangedAt": "2026-12-09T05:11:46.223Z",
+  "count": 3603,
   "listings": [
+    {
+      "id": "7b151ab4-d465-45a1-a064-398289bd2315",
+      "company": "The Aerospace Corporation",
+      "title": "2027 Data Engineer Undergrad Intern",
+      "locations": [
+        "Chantilly, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500206801/",
+      "url": "https://trueinterview.io/jobs/the-aerospace-corporation-2027-data-engineer-undergrad-intern-7b151ab4d465",
+      "postedAt": "2026-12-09T04:17:00.000Z",
+      "updatedAt": "2026-12-09T04:17:00.000Z"
+    },
+    {
+      "id": "73c89db7-f906-4982-b840-c03c91046dbf",
+      "company": "Scout AI",
+      "title": "Embedded Software Engineer Intern (Summer 2027)",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500087853/",
+      "url": "https://trueinterview.io/jobs/scout-ai-embedded-software-engineer-intern-summer-2027-73c89db7f906",
+      "postedAt": "2026-12-09T04:13:00.000Z",
+      "updatedAt": "2026-12-09T04:13:00.000Z"
+    },
+    {
+      "id": "4239ecd5-e7c5-43e5-8782-6849ece84b09",
+      "company": "The Global Institute for Health and Human Rights",
+      "title": "Embedded Firmware Engineering Intern",
+      "locations": [
+        "Brady, MT"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500205316/",
+      "url": "https://trueinterview.io/jobs/the-global-institute-for-health-and-human-rights-embedded-firmware-4239ecd5e7c5",
+      "postedAt": "2026-12-09T03:19:00.000Z",
+      "updatedAt": "2026-12-09T03:19:00.000Z"
+    },
     {
       "id": "215cf130-f829-4715-bbc8-a74df65b3f33",
       "company": "Lucid Motors",
@@ -26746,45 +26823,6 @@
       "updatedAt": "2026-11-21T16:40:00.000Z"
     },
     {
-      "id": "d02467a6-6a64-43f7-884a-d43885e22ce6",
-      "company": "Amazon",
-      "title": "Software Development Engineer Intern, Machine Learning/Automated Reasoning- Summer 2027",
-      "locations": [
-        "Bellevue, WA",
-        "Irvine, CA",
-        "Sunnyvale, CA",
-        "Austin, TX",
-        "Seattle, WA",
-        "Arlington, VA",
-        "Boston, MA",
-        "New York, United States"
-      ],
-      "cities": [
-        "Bellevue, WA",
-        "Sunnyvale, CA",
-        "Austin, TX",
-        "Seattle, WA",
-        "Boston, MA",
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485386809/",
-      "url": "https://trueinterview.io/jobs/amazon-software-development-engineer-intern-machine-learning-d02467a66a64",
-      "postedAt": "2026-11-21T14:17:00.000Z",
-      "updatedAt": "2026-11-21T16:38:00.000Z"
-    },
-    {
       "id": "afcb9816-f5d9-456b-aae6-76420bae3399",
       "company": "Fabri",
       "title": "DevOps, IT & Cybersecurity Intern",
@@ -45129,35 +45167,6 @@
       "url": "https://trueinterview.io/jobs/servicenow-ai-security-engineer-intern-d345c961266a",
       "postedAt": "2026-11-13T17:50:24.000Z",
       "updatedAt": "2026-11-13T17:50:24.000Z"
-    },
-    {
-      "id": "038e0219-c290-4427-8da1-afe3540c82fc",
-      "company": "Amazon Web Services (AWS)",
-      "title": "Software Development Engineer Intern, AWS Database - 2027 (US)",
-      "locations": [
-        "Austin, TX",
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Austin, TX",
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4473971949/",
-      "url": "https://trueinterview.io/jobs/amazon-web-services-aws-software-development-engineer-intern-aws-038e0219c290",
-      "postedAt": "2026-11-13T17:37:00.000Z",
-      "updatedAt": "2026-11-13T17:37:00.000Z"
     },
     {
       "id": "b6521d38-b479-4424-812f-03979fedbcc9",
@@ -82289,39 +82298,6 @@
       "updatedAt": "2026-11-01T15:05:00.000Z"
     },
     {
-      "id": "3ae511d8-045a-4b0e-af1b-fdf39115288b",
-      "company": "Annapurna Labs",
-      "title": "Software Development Engineer Intern, Annapurna Labs - 2027",
-      "locations": [
-        "Seattle, WA",
-        "Cupertino, CA",
-        "New York, United States",
-        "Austin, TX"
-      ],
-      "cities": [
-        "Seattle, WA",
-        "Cupertino, CA",
-        "New York, NY",
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4460336386/",
-      "url": "https://trueinterview.io/jobs/annapurna-labs-software-development-engineer-intern-annapurna-labs-3ae511d8045a",
-      "postedAt": "2026-10-31T15:11:00.000Z",
-      "updatedAt": "2026-11-01T14:49:00.000Z"
-    },
-    {
       "id": "096a918e-386e-457c-ac62-f65880ddaf50",
       "company": "West Monroe",
       "title": "2027 Cybersecurity & Cloud and Infrastructure Consulting Intern",
@@ -84060,31 +84036,6 @@
       "updatedAt": "2026-10-31T12:44:50.000Z"
     },
     {
-      "id": "ca330bf6-264a-44d5-8c84-a7515e3f1064",
-      "company": "Vertiv",
-      "title": "UX Design Intern (Summer 2027)",
-      "locations": [
-        "Westerville, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4469254129/",
-      "url": "https://trueinterview.io/jobs/vertiv-ux-design-intern-summer-2027-ca330bf6264a",
-      "postedAt": "2026-10-31T12:25:00.000Z",
-      "updatedAt": "2026-10-31T12:25:00.000Z"
-    },
-    {
       "id": "26f068b7-1939-4c53-a05b-1bc8d7af8a04",
       "company": "DV Trading LLC",
       "title": "Quantitative Risk Intern - Summer 2027",
@@ -85071,33 +85022,6 @@
       "updatedAt": "2026-10-30T11:40:26.000Z"
     },
     {
-      "id": "82c5dee9-cac0-4592-9857-8aea1aad64dd",
-      "company": "Fifty-five",
-      "title": "Data & AI Engineer Intern (H/F)",
-      "locations": [
-        "Paris, France"
-      ],
-      "cities": [
-        "Paris"
-      ],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://apply.workable.com/j/448A52D1A0",
-      "url": "https://trueinterview.io/jobs/fifty-five-data-and-ai-engineer-intern-h-f-82c5dee9cac0",
-      "postedAt": "2026-10-30T10:43:47.000Z",
-      "updatedAt": "2026-10-30T10:43:47.000Z"
-    },
-    {
       "id": "491be31e-703b-4b19-a79c-4b3bdca400bb",
       "company": "Statkraft",
       "title": "Intern in Algorithmic Trading & Asset Optimization (m/f/d)",
@@ -85194,33 +85118,6 @@
       "source": "indeed",
       "applyUrl": "https://anaxee.careers-page.com/jobs/3fa36d27-75af-44be-b1b4-370ea4b25643",
       "url": "https://trueinterview.io/jobs/anaxee-digital-runners-pvt-ltd-data-analyst-intern-oct-2026-29ee20065dce",
-      "postedAt": "2026-10-30T05:00:00.000Z",
-      "updatedAt": "2026-10-30T05:00:00.000Z"
-    },
-    {
-      "id": "84f1b461-202a-48ab-887d-b7655925584f",
-      "company": "AXA / France",
-      "title": "Internship - HR Data Engineer",
-      "locations": [
-        "Paris, France"
-      ],
-      "cities": [
-        "Paris"
-      ],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.axa.com/jobs/29970/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/axa-france-internship-hr-data-engineer-84f1b461202a",
       "postedAt": "2026-10-30T05:00:00.000Z",
       "updatedAt": "2026-10-30T05:00:00.000Z"
     },
@@ -85430,85 +85327,6 @@
       "updatedAt": "2026-10-30T05:00:00.000Z"
     },
     {
-      "id": "9abef435-3c3e-43f0-9ef2-1510d2c3f7d0",
-      "company": "NetApp",
-      "title": "Professional Services & End User Services Intern",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.netapp.com/job/madrid/professional-services-and-end-user-services-intern/27600/102639938288",
-      "url": "https://trueinterview.io/jobs/netapp-professional-services-and-end-user-services-intern-9abef4353c3e",
-      "postedAt": "2026-10-30T05:00:00.000Z",
-      "updatedAt": "2026-10-30T05:00:00.000Z"
-    },
-    {
-      "id": "42bcf467-43fb-4f42-94fd-0e3cb03955f9",
-      "company": "ODDO BHF Solutions",
-      "title": "AI Engineer Intern (H/F)",
-      "locations": [
-        "Paris, France"
-      ],
-      "cities": [
-        "Paris"
-      ],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recrutement.altays-progiciels.com/oddo/de/offres/ai-engineer-intern-hf-2898932.html?page=9",
-      "url": "https://trueinterview.io/jobs/oddo-bhf-solutions-ai-engineer-intern-h-f-42bcf46743fb",
-      "postedAt": "2026-10-30T05:00:00.000Z",
-      "updatedAt": "2026-10-30T05:00:00.000Z"
-    },
-    {
-      "id": "4fcb2e9a-9535-4f6c-bfc5-fdc1b6fbff90",
-      "company": "OPmobility",
-      "title": "INTERNSHIP - R&D Engineer - AI Applications for Product Development & Injection Processes (M/F)",
-      "locations": [
-        "Sainte-Julie, France"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.opmobility.com/job/Sainte-Julie-France-INTERNSHIP-R&D-Engineer-AI-Applications-for-Product-Development-&-Injection-Processes-%28MF%29/1452940333/",
-      "url": "https://trueinterview.io/jobs/opmobility-internship-r-and-d-engineer-ai-applications-for-product-4fcb2e9a9535",
-      "postedAt": "2026-10-30T05:00:00.000Z",
-      "updatedAt": "2026-10-30T05:00:00.000Z"
-    },
-    {
       "id": "c7a2145c-11aa-4d1b-959b-0cfb3f365e67",
       "company": "Pigment",
       "title": "Data Scientist Internship",
@@ -85561,33 +85379,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.lever.co/pigment/d29b429b-81a5-43f1-abe3-344b8defea7a",
       "url": "https://trueinterview.io/jobs/pigment-internship-software-engineer-back-fullstack-cc7f6e04e5eb",
-      "postedAt": "2026-10-30T05:00:00.000Z",
-      "updatedAt": "2026-10-30T05:00:00.000Z"
-    },
-    {
-      "id": "81cebbc7-9a96-440a-8abe-be8b1bb3abca",
-      "company": "TP ICAP",
-      "title": "Off-Cycle Internship - Big Data Analyst - LCM Paris, March 2027 start",
-      "locations": [
-        "Paris, France"
-      ],
-      "cities": [
-        "Paris"
-      ],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://tp.wd107.myworkdayjobs.com/en-US/TP-ICAP/job/Paris/Off-Cycle-Internship---Big-Data-Analyst---LCM-Paris--March-2027-start_R5991",
-      "url": "https://trueinterview.io/jobs/tp-icap-off-cycle-internship-big-data-analyst-lcm-paris-march-2027-81cebbc79a96",
       "postedAt": "2026-10-30T05:00:00.000Z",
       "updatedAt": "2026-10-30T05:00:00.000Z"
     },
@@ -86176,60 +85967,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.sanofi.com/job/-/-/2649/46466013056",
       "url": "https://trueinterview.io/jobs/sanofi-2027-spring-co-op-process-and-cmc-data-science-waltham-ma-81c2e934ef4d",
-      "postedAt": "2026-10-29T05:00:00.000Z",
-      "updatedAt": "2026-10-29T05:00:00.000Z"
-    },
-    {
-      "id": "fa9a27b3-b515-4a3c-9a25-9e7043a6f2d2",
-      "company": "Wood",
-      "title": "Piping Design Engineering- Internship",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/33229",
-      "url": "https://trueinterview.io/jobs/wood-piping-design-engineering-internship-fa9a27b3b515",
-      "postedAt": "2026-10-29T05:00:00.000Z",
-      "updatedAt": "2026-10-29T05:00:00.000Z"
-    },
-    {
-      "id": "36190058-7122-4672-839d-89abef092cc3",
-      "company": "Wood",
-      "title": "Piping Stress Engineering - Internship",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ehif.fa.em2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/33228",
-      "url": "https://trueinterview.io/jobs/wood-piping-stress-engineering-internship-361900587122",
       "postedAt": "2026-10-29T05:00:00.000Z",
       "updatedAt": "2026-10-29T05:00:00.000Z"
     },
