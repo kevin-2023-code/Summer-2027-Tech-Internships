@@ -5,15 +5,66 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-09T05:11:46.223Z",
-  "count": 3603,
+  "listingsChangedAt": "2026-12-09T06:17:41.923Z",
+  "count": 3568,
   "listings": [
+    {
+      "id": "aacf0d06-5f2d-4af3-8087-3ac43df69122",
+      "company": "Leidos",
+      "title": "Business Systems AI Intern",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4497911641/",
+      "url": "https://trueinterview.io/jobs/leidos-business-systems-ai-intern-aacf0d065f2d",
+      "postedAt": "2026-12-09T05:05:00.000Z",
+      "updatedAt": "2026-12-09T05:05:00.000Z"
+    },
+    {
+      "id": "a7f5cd21-4df0-4078-9d19-af030d61183c",
+      "company": "Sandisk",
+      "title": "Engineering Intern – AI, Firmware & Automation",
+      "locations": [
+        "Irvine, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500224386/",
+      "url": "https://trueinterview.io/jobs/sandisk-engineering-intern-ai-firmware-and-automation-a7f5cd214df0",
+      "postedAt": "2026-12-09T04:54:00.000Z",
+      "updatedAt": "2026-12-09T04:54:00.000Z"
+    },
     {
       "id": "7b151ab4-d465-45a1-a064-398289bd2315",
       "company": "The Aerospace Corporation",
       "title": "2027 Data Engineer Undergrad Intern",
       "locations": [
-        "Chantilly, VA"
+        "Chantilly, VA",
+        "El Segundo, CA"
       ],
       "cities": [],
       "countries": [
@@ -31,7 +82,7 @@
       "applyUrl": "https://www.linkedin.com/jobs/view/4500206801/",
       "url": "https://trueinterview.io/jobs/the-aerospace-corporation-2027-data-engineer-undergrad-intern-7b151ab4d465",
       "postedAt": "2026-12-09T04:17:00.000Z",
-      "updatedAt": "2026-12-09T04:17:00.000Z"
+      "updatedAt": "2026-12-09T04:18:00.000Z"
     },
     {
       "id": "73c89db7-f906-4982-b840-c03c91046dbf",
@@ -83073,31 +83124,6 @@
       "updatedAt": "2026-11-01T05:00:00.000Z"
     },
     {
-      "id": "3c550206-5662-4352-be73-d94c9dccdb00",
-      "company": "Arango",
-      "title": "Software Engineer Intern - Arango Cookbooks",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485934151/",
-      "url": "https://trueinterview.io/jobs/arango-software-engineer-intern-arango-cookbooks-3c5502065662",
-      "postedAt": "2026-11-01T00:33:00.000Z",
-      "updatedAt": "2026-11-01T00:33:00.000Z"
-    },
-    {
       "id": "dbb83249-9583-4f59-bf0e-75fce4d67344",
       "company": "GIRO",
       "title": "Winter 2027 - Front-End Web Development Intern",
@@ -83125,87 +83151,6 @@
       "updatedAt": "2026-11-01T00:00:00.000Z"
     },
     {
-      "id": "8955a067-ecc7-46e8-a2d7-d91d90844cc3",
-      "company": "TaskVerse",
-      "title": "Software Developer Intern",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485914798/",
-      "url": "https://trueinterview.io/jobs/taskverse-software-developer-intern-8955a067ecc7",
-      "postedAt": "2026-10-31T22:37:00.000Z",
-      "updatedAt": "2026-10-31T22:37:00.000Z"
-    },
-    {
-      "id": "e2295242-0525-4a30-8389-228b7d46ad9e",
-      "company": "BlackRock",
-      "title": "2027 Quantitative Masters Internship Program - Investments - Portfolio Management - Atlanta",
-      "locations": [
-        "New York, NY",
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "New York, NY",
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Developer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4468689542/",
-      "url": "https://trueinterview.io/jobs/blackrock-2027-quantitative-masters-internship-program-investments-e22952420525",
-      "postedAt": "2026-10-31T15:58:00.000Z",
-      "updatedAt": "2026-10-31T20:59:00.000Z"
-    },
-    {
-      "id": "be5af77e-f5fa-4167-8377-a8776373356f",
-      "company": "CHEManager International",
-      "title": "Quantitative Researcher - Intern",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Researcher",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485174389/",
-      "url": "https://trueinterview.io/jobs/chemanager-international-quantitative-researcher-intern-be5af77ef5fa",
-      "postedAt": "2026-10-31T20:20:00.000Z",
-      "updatedAt": "2026-10-31T20:20:00.000Z"
-    },
-    {
       "id": "85241c2c-8d94-47f7-9f60-d3b3ccde63ab",
       "company": "BlackRock",
       "title": "2027 Quantitative Masters Internship Program - Sales & Relationship Management - Institutional Wealth - Chicago",
@@ -83231,210 +83176,6 @@
       "url": "https://trueinterview.io/jobs/blackrock-2027-quantitative-masters-internship-program-sales-85241c2c8d94",
       "postedAt": "2026-10-31T19:45:00.000Z",
       "updatedAt": "2026-10-31T19:45:00.000Z"
-    },
-    {
-      "id": "67139365-71b6-4a80-9374-ccdba4c858e4",
-      "company": "Economy Polymers & Chemicals",
-      "title": "AI & Business Systems Automation Intern",
-      "locations": [
-        "Houston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485907864/",
-      "url": "https://trueinterview.io/jobs/economy-polymers-and-chemicals-ai-and-business-systems-automation-6713936571b6",
-      "postedAt": "2026-10-31T19:21:00.000Z",
-      "updatedAt": "2026-10-31T19:21:00.000Z"
-    },
-    {
-      "id": "1074cbb4-2055-4bb1-b63f-1ec35263cbc6",
-      "company": "L3Harris Technologies",
-      "title": "Intern, Information Security Systems Engineer (Salt Lake City, UT)",
-      "locations": [
-        "Salt Lake City, UT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4478081281/",
-      "url": "https://trueinterview.io/jobs/l3harris-technologies-intern-information-security-systems-engineer-1074cbb42055",
-      "postedAt": "2026-10-31T19:13:00.000Z",
-      "updatedAt": "2026-10-31T19:13:00.000Z"
-    },
-    {
-      "id": "18a422d8-d322-44c3-86d9-10b562c6f90e",
-      "company": "BlackRock",
-      "title": "2027 Quantitative Masters Internship Program - Investments - Portfolio Management - San Francisco",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Developer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4468676813/",
-      "url": "https://trueinterview.io/jobs/blackrock-2027-quantitative-masters-internship-program-investments-18a422d8d322",
-      "postedAt": "2026-10-31T19:00:00.000Z",
-      "updatedAt": "2026-10-31T19:00:00.000Z"
-    },
-    {
-      "id": "a7b5b342-22f0-48b8-950d-9ffc23ad5664",
-      "company": "BlackRock",
-      "title": "2027 Quantitative Masters Internship Program - Technology - Analytics & Modeling - San Francisco",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Developer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4468677751/",
-      "url": "https://trueinterview.io/jobs/blackrock-2027-quantitative-masters-internship-program-technology-a7b5b34222f0",
-      "postedAt": "2026-10-31T19:00:00.000Z",
-      "updatedAt": "2026-10-31T19:00:00.000Z"
-    },
-    {
-      "id": "f1caff93-9bcf-41be-ae8e-f7561b74dffd",
-      "company": "Church & Dwight Co., Inc.",
-      "title": "AI Developer Co-op - Graduate Program (9 Months)",
-      "locations": [
-        "Ewing, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4468679563/",
-      "url": "https://trueinterview.io/jobs/church-and-dwight-co-inc-ai-developer-co-op-graduate-program-9-f1caff939bcf",
-      "postedAt": "2026-10-31T18:42:00.000Z",
-      "updatedAt": "2026-10-31T18:42:00.000Z"
-    },
-    {
-      "id": "cfef3a32-8be7-4644-a222-aeda7d8d35fe",
-      "company": "NVIDIA",
-      "title": "Developer Technology Engineering Intern - 2027",
-      "locations": [
-        "Shanghai, Shanghai, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4458903339/",
-      "url": "https://trueinterview.io/jobs/nvidia-developer-technology-engineering-intern-2027-cfef3a328be7",
-      "postedAt": "2026-10-31T18:39:00.000Z",
-      "updatedAt": "2026-10-31T18:39:00.000Z"
-    },
-    {
-      "id": "cc56f209-9f66-4786-a8a1-39baa2296b28",
-      "company": "Motorola Solutions",
-      "title": "Intern - Embedded Software, System, and Test Engineer - 2026",
-      "locations": [
-        "Irvine, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4375807812/",
-      "url": "https://trueinterview.io/jobs/motorola-solutions-intern-embedded-software-system-and-test-cc56f2099f66",
-      "postedAt": "2026-10-31T18:16:00.000Z",
-      "updatedAt": "2026-10-31T18:16:00.000Z"
-    },
-    {
-      "id": "b676a847-a7d0-4329-a542-c497d0801f47",
-      "company": "Pacific Life",
-      "title": "Summer 2027 Software Engineering Internship",
-      "locations": [
-        "Newport Beach, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4477851496/",
-      "url": "https://trueinterview.io/jobs/pacific-life-summer-2027-software-engineering-internship-b676a847a7d0",
-      "postedAt": "2026-10-31T18:13:00.000Z",
-      "updatedAt": "2026-10-31T18:13:00.000Z"
     },
     {
       "id": "b172fcf2-9b9f-4183-892b-0017cd03af61",
@@ -83490,525 +83231,6 @@
       "url": "https://trueinterview.io/jobs/asml-information-technology-cyber-security-internship-it-controls-129029ae2640",
       "postedAt": "2026-10-31T17:43:00.000Z",
       "updatedAt": "2026-10-31T17:43:00.000Z"
-    },
-    {
-      "id": "69e5faca-7984-437d-bb4d-2db4846e7443",
-      "company": "Qualcomm",
-      "title": "FY27 Intern - Camera HW ASIC Verification Intern - Canada (12 or 16 months)",
-      "locations": [
-        "Vancouver, British Columbia, Canada",
-        "Vancouver, Canada"
-      ],
-      "cities": [
-        "Vancouver, BC"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://app.eightfold.ai/careers/job/446721829462?domain=qualcomm.com",
-      "url": "https://trueinterview.io/jobs/qualcomm-fy27-intern-camera-hw-asic-verification-intern-canada-12-69e5faca7984",
-      "postedAt": "2026-10-31T17:39:00.000Z",
-      "updatedAt": "2026-10-31T17:39:00.000Z"
-    },
-    {
-      "id": "22b7cf02-1e3d-432b-96d6-cf4399f69ac6",
-      "company": "General Atomics",
-      "title": "Intern - Software/ Computer Engineering, Computer Science",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4469535507/",
-      "url": "https://trueinterview.io/jobs/general-atomics-intern-software-computer-engineering-computer-22b7cf021e3d",
-      "postedAt": "2026-10-31T17:11:00.000Z",
-      "updatedAt": "2026-10-31T17:11:00.000Z"
-    },
-    {
-      "id": "bf3b9a46-a3e9-43cc-b8a9-60666a254d86",
-      "company": "Federal Reserve Board",
-      "title": "Summer 2027 Intern – Software Developer – IT",
-      "locations": [
-        "Washington, DC"
-      ],
-      "cities": [
-        "Washington, DC"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4477837993/",
-      "url": "https://trueinterview.io/jobs/federal-reserve-board-summer-2027-intern-software-developer-it-bf3b9a46a3e9",
-      "postedAt": "2026-10-31T16:40:00.000Z",
-      "updatedAt": "2026-10-31T16:40:00.000Z"
-    },
-    {
-      "id": "18d7769d-6ca9-4a6d-9599-1a35bfc108f8",
-      "company": "IBM",
-      "title": "Site Reliability Engineer Intern - OneIT - Poughkeepsie, NY",
-      "locations": [
-        "Poughkeepsie, AR"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Site Reliability Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4466618183/",
-      "url": "https://trueinterview.io/jobs/ibm-site-reliability-engineer-intern-oneit-poughkeepsie-ny-18d7769d6ca9",
-      "postedAt": "2026-10-31T16:40:00.000Z",
-      "updatedAt": "2026-10-31T16:40:00.000Z"
-    },
-    {
-      "id": "c8fc1cf6-f1fc-4487-b146-42f0cb9bff09",
-      "company": "IBM",
-      "title": "Site Reliability Engineer Intern - OneIT - Rochester, MN",
-      "locations": [
-        "Rochester, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Site Reliability Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4466298969/",
-      "url": "https://trueinterview.io/jobs/ibm-site-reliability-engineer-intern-oneit-rochester-mn-c8fc1cf6f1fc",
-      "postedAt": "2026-10-31T16:40:00.000Z",
-      "updatedAt": "2026-10-31T16:40:00.000Z"
-    },
-    {
-      "id": "810f1fad-abe2-4f59-8440-76cb33aa98aa",
-      "company": "Ancestry",
-      "title": "Machine Learning Engineer, Co-op",
-      "locations": [
-        "Lehi, UT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4477858941/",
-      "url": "https://trueinterview.io/jobs/ancestry-machine-learning-engineer-co-op-810f1fadabe2",
-      "postedAt": "2026-10-31T16:35:00.000Z",
-      "updatedAt": "2026-10-31T16:35:00.000Z"
-    },
-    {
-      "id": "341afcf3-7b19-436f-83d4-596aa7f0c4fc",
-      "company": "New York Life",
-      "title": "2027 New York Life Direct Summer Internship Program - AI & DS",
-      "locations": [
-        "Tampa, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4460146093/",
-      "url": "https://trueinterview.io/jobs/new-york-life-2027-new-york-life-direct-summer-internship-program-341afcf37b19",
-      "postedAt": "2026-10-31T16:27:00.000Z",
-      "updatedAt": "2026-10-31T16:27:00.000Z"
-    },
-    {
-      "id": "63f09f83-2803-4380-9560-0f7123f67ff2",
-      "company": "Federal Reserve Board",
-      "title": "Summer 2027 Intern – Cloud Engineer – IT",
-      "locations": [
-        "Washington, DC"
-      ],
-      "cities": [
-        "Washington, DC"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4477846467/",
-      "url": "https://trueinterview.io/jobs/federal-reserve-board-summer-2027-intern-cloud-engineer-it-63f09f832803",
-      "postedAt": "2026-10-31T16:19:00.000Z",
-      "updatedAt": "2026-10-31T16:19:00.000Z"
-    },
-    {
-      "id": "a943bafd-70e5-4a8d-9ed4-f1a9a584098a",
-      "company": "Zekelman Industries",
-      "title": "AI Intern",
-      "locations": [
-        "Wheatland, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4466633684/",
-      "url": "https://trueinterview.io/jobs/zekelman-industries-ai-intern-a943bafd70e5",
-      "postedAt": "2026-10-31T16:10:00.000Z",
-      "updatedAt": "2026-10-31T16:10:00.000Z"
-    },
-    {
-      "id": "5aa0a310-b1c8-4efe-858a-5745f4abcbe8",
-      "company": "Celestica",
-      "title": "Student Intern, AI / Data Science",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4468015714/",
-      "url": "https://trueinterview.io/jobs/celestica-student-intern-ai-data-science-5aa0a310b1c8",
-      "postedAt": "2026-10-31T16:05:00.000Z",
-      "updatedAt": "2026-10-31T16:05:00.000Z"
-    },
-    {
-      "id": "7ddba54d-9ef1-4d9e-ac1b-b57787c8bf80",
-      "company": "Bitdeer (NASDAQ: BTDR)",
-      "title": "Research Engineer-Model Efficiency (Intern)",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4448421222/",
-      "url": "https://trueinterview.io/jobs/bitdeer-nasdaq-btdr-research-engineer-model-efficiency-intern-7ddba54d9ef1",
-      "postedAt": "2026-10-31T15:58:00.000Z",
-      "updatedAt": "2026-10-31T15:58:00.000Z"
-    },
-    {
-      "id": "cc7840c2-b575-4b23-96dd-185e392947e7",
-      "company": "BlackRock",
-      "title": "2027 Quantitative Masters Internship Program - Investments - Global Capital Markets - San Francisco",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Researcher",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4468695467/",
-      "url": "https://trueinterview.io/jobs/blackrock-2027-quantitative-masters-internship-program-investments-cc7840c2b575",
-      "postedAt": "2026-10-31T15:58:00.000Z",
-      "updatedAt": "2026-10-31T15:58:00.000Z"
-    },
-    {
-      "id": "8ee0363e-da0b-4ce6-94ec-7ba72aac9dc4",
-      "company": "Nissan Motor Corporation",
-      "title": "AI Agent Architect Intern - Summer 2027 - Farmington Hills, MI",
-      "locations": [
-        "Farmington Hills, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4477691884/",
-      "url": "https://trueinterview.io/jobs/nissan-motor-corporation-ai-agent-architect-intern-summer-2027-8ee0363eda0b",
-      "postedAt": "2026-10-31T15:58:00.000Z",
-      "updatedAt": "2026-10-31T15:58:00.000Z"
-    },
-    {
-      "id": "be335bc6-9167-4c25-a56a-1ecf7500a662",
-      "company": "BorgWarner",
-      "title": "Systems Test Automation Engineering Intern",
-      "locations": [
-        "Kokomo, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4476848948/",
-      "url": "https://trueinterview.io/jobs/borgwarner-systems-test-automation-engineering-intern-be335bc69167",
-      "postedAt": "2026-10-31T15:46:00.000Z",
-      "updatedAt": "2026-10-31T15:46:00.000Z"
-    },
-    {
-      "id": "4b39f308-a5b1-4b4a-9586-d5f458eecb6e",
-      "company": "Newell Brands",
-      "title": "2027 Newell Brands Intern- Sales AI & Analytics Developer Intern",
-      "locations": [
-        "Huntersville, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4468852361/",
-      "url": "https://trueinterview.io/jobs/newell-brands-2027-newell-brands-intern-sales-ai-and-analytics-4b39f308a5b1",
-      "postedAt": "2026-10-31T15:22:00.000Z",
-      "updatedAt": "2026-10-31T15:22:00.000Z"
-    },
-    {
-      "id": "75cd7890-2a14-4c80-863a-e4cf927aa40b",
-      "company": "Enterprise Fleet Management",
-      "title": "Intern - Software Analyst (EFM IT), Summer 2027",
-      "locations": [
-        "St Louis, MO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4476852805/",
-      "url": "https://trueinterview.io/jobs/enterprise-fleet-management-intern-software-analyst-efm-it-summer-75cd78902a14",
-      "postedAt": "2026-10-31T14:40:00.000Z",
-      "updatedAt": "2026-10-31T14:40:00.000Z"
-    },
-    {
-      "id": "023e224d-028b-4a77-ab54-907d87f1fe6d",
-      "company": "Two Sigma",
-      "title": "AI Research Scientist - Intern [2027 Summer]",
-      "locations": [
-        "New York, United States"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4438439116/",
-      "url": "https://trueinterview.io/jobs/two-sigma-ai-research-scientist-intern-2027-summer-023e224d028b",
-      "postedAt": "2026-10-31T14:31:00.000Z",
-      "updatedAt": "2026-10-31T14:31:00.000Z"
-    },
-    {
-      "id": "9d8aa090-c51f-4474-b86f-84a9f45443c9",
-      "company": "Waymo",
-      "title": "2027 Summer Intern, BS/MS, Software Engineer, RO Performance team, Release Evaluation (Simulation)",
-      "locations": [
-        "Warsaw, Mazowieckie, Poland"
-      ],
-      "cities": [
-        "Warsaw"
-      ],
-      "countries": [
-        "Poland"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4468043959/",
-      "url": "https://trueinterview.io/jobs/waymo-2027-summer-intern-bs-ms-software-engineer-ro-performance-9d8aa090c51f",
-      "postedAt": "2026-10-31T13:56:00.000Z",
-      "updatedAt": "2026-10-31T13:56:00.000Z"
-    },
-    {
-      "id": "d1e36767-0330-4ee7-97f4-1f63aa9952a8",
-      "company": "Armadin",
-      "title": "Summer 2027 Internship - Member of Technical Staff - Frontend",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "cities": [
-        "Palo Alto, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Frontend Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4479242044/",
-      "url": "https://trueinterview.io/jobs/armadin-summer-2027-internship-member-of-technical-staff-frontend-d1e367670330",
-      "postedAt": "2026-10-31T13:40:00.000Z",
-      "updatedAt": "2026-10-31T13:40:00.000Z"
-    },
-    {
-      "id": "b40129cd-0a48-4935-8299-599019617987",
-      "company": "P2S",
-      "title": "Software Development Internship - Summer 2027",
-      "locations": [
-        "Long Beach, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4476885608/",
-      "url": "https://trueinterview.io/jobs/p2s-software-development-internship-summer-2027-b40129cd0a48",
-      "postedAt": "2026-10-31T13:20:00.000Z",
-      "updatedAt": "2026-10-31T13:20:00.000Z"
     },
     {
       "id": "cf8ec45d-bf41-4a5d-9752-8353fe0af20d",
@@ -85122,31 +84344,6 @@
       "updatedAt": "2026-10-30T05:00:00.000Z"
     },
     {
-      "id": "2dc0ffa0-b55f-4782-aabd-d4fe19351aa6",
-      "company": "Carnegie Mellon University",
-      "title": "Agentic Development Intern",
-      "locations": [
-        "Pittsburgh, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://cmu.wd115.myworkdayjobs.com/en-US/CMU/job/Pittsburgh-PA/Agentic-Development-Intern_2025292",
-      "url": "https://trueinterview.io/jobs/carnegie-mellon-university-agentic-development-intern-2dc0ffa0b55f",
-      "postedAt": "2026-10-30T05:00:00.000Z",
-      "updatedAt": "2026-10-30T05:00:00.000Z"
-    },
-    {
       "id": "a5b667e0-4b6c-4610-a26b-42c8ec5e5858",
       "company": "DNV",
       "title": "Data Science Intern",
@@ -85227,58 +84424,6 @@
       "updatedAt": "2026-10-30T05:00:00.000Z"
     },
     {
-      "id": "011a0b9f-2abb-4b72-b274-b1a6c4d6fa8e",
-      "company": "Hewlett Packard Enterprise | HPE",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.hpe.com/us/en/job/HPE1US1214146EXTERNALENUS/Software-Engineering-Intern",
-      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-hpe-software-engineering-intern-011a0b9f2abb",
-      "postedAt": "2026-10-30T05:00:00.000Z",
-      "updatedAt": "2026-10-30T05:00:00.000Z"
-    },
-    {
-      "id": "0bf0b563-96f7-43dc-bb6f-6a8ce6050705",
-      "company": "Itron",
-      "title": "Intern - Systems Engineer (Spring 2027)",
-      "locations": [
-        "West Union, SC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://itron.wd5.myworkdayjobs.com/en-US/Itron/job/United-States-of-America-South-Carolina-West-Union/Intern---Systems-Engineer--Spring-2027-_JR102789-2",
-      "url": "https://trueinterview.io/jobs/itron-intern-systems-engineer-spring-2027-0bf0b56396f7",
-      "postedAt": "2026-10-30T05:00:00.000Z",
-      "updatedAt": "2026-10-30T05:00:00.000Z"
-    },
-    {
       "id": "46266620-df9b-4323-b69b-05772d5225f4",
       "company": "Kärcher",
       "title": "Praktikum / Internship User Experience Research (Digital Channel Marketing)",
@@ -85298,31 +84443,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.kaercher.com/job/Winnenden-Praktikum-Internship-User-Experience-Research-%28Digital-Channel-Marketing%29-71364/1375035855/",
       "url": "https://trueinterview.io/jobs/karcher-praktikum-internship-user-experience-research-digital-46266620df9b",
-      "postedAt": "2026-10-30T05:00:00.000Z",
-      "updatedAt": "2026-10-30T05:00:00.000Z"
-    },
-    {
-      "id": "a20059f5-69be-4591-a0ed-002b8b2ef8aa",
-      "company": "KoiReader Technologies, Inc.",
-      "title": "Robotics Intern",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.gusto.com/postings/koireader-technologies-inc-robotics-intern-434ee92c-3df8-414b-90e1-fb419ba33427",
-      "url": "https://trueinterview.io/jobs/koireader-technologies-inc-robotics-intern-a20059f569be",
       "postedAt": "2026-10-30T05:00:00.000Z",
       "updatedAt": "2026-10-30T05:00:00.000Z"
     },
@@ -85843,31 +84963,6 @@
       "url": "https://trueinterview.io/jobs/reonic-ai-product-manager-intern-ai-x-greentech-m-f-d-327138e6000b",
       "postedAt": "2026-10-29T05:00:00.000Z",
       "updatedAt": "2026-10-29T08:49:09.000Z"
-    },
-    {
-      "id": "df3d9cbc-af7e-4b1c-932b-3f3c060d7a17",
-      "company": "Boston Dynamics",
-      "title": "Technical Program Manager Co-Op",
-      "locations": [
-        "Waltham, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Technical-Program-Manager-Co-Op_R3331",
-      "url": "https://trueinterview.io/jobs/boston-dynamics-technical-program-manager-co-op-df3d9cbcaf7e",
-      "postedAt": "2026-10-29T05:00:00.000Z",
-      "updatedAt": "2026-10-29T05:00:00.000Z"
     },
     {
       "id": "21e1f0d0-da05-4445-af92-22446068ee4d",
