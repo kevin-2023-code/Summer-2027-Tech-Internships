@@ -5,33 +5,33 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-09T17:09:27.507Z",
-  "count": 3398,
+  "listingsChangedAt": "2026-12-09T18:12:01.480Z",
+  "count": 3379,
   "listings": [
     {
-      "id": "6b6eec4d-a372-4f4e-971b-eb530c227c2c",
-      "company": "Lockheed Martin",
-      "title": "Manufacturing Engineering Intern",
+      "id": "21b7fd23-c336-4dc7-908d-7e05fd3a437d",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, BS/MS/PhD, Software Engineer, Eval Data Infra",
       "locations": [
-        "Sunnyvale, CA"
+        "Mountain View, CA"
       ],
       "cities": [
-        "Sunnyvale, CA"
+        "Mountain View, CA"
       ],
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4497979711/",
-      "url": "https://trueinterview.io/jobs/lockheed-martin-manufacturing-engineering-intern-6b6eec4da372",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4474636290/",
+      "url": "https://trueinterview.io/jobs/waymo-2027-summer-intern-bs-ms-phd-software-engineer-eval-data-21b7fd23c336",
       "postedAt": "2026-12-09T16:01:00.000Z",
       "updatedAt": "2026-12-09T16:01:00.000Z"
     },
@@ -1744,6 +1744,60 @@
       "source": "indeed",
       "applyUrl": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79348&lang=en_US&jobPipeline=Indeed",
       "url": "https://trueinterview.io/jobs/eaton-manufacturing-quality-engineer-co-op-2459d8099f11",
+      "postedAt": "2026-12-08T06:00:00.000Z",
+      "updatedAt": "2026-12-08T06:00:00.000Z"
+    },
+    {
+      "id": "75f9eebe-aa45-4ba9-8d84-eb993bc0c8a8",
+      "company": "ecobee Technologies ULC",
+      "title": "Software Engineer co-op",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Backend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://generac.wd5.myworkdayjobs.com/External/job/Toronto-Canada/Software-Engineer-co-op_JR19063",
+      "url": "https://trueinterview.io/jobs/ecobee-technologies-ulc-software-engineer-co-op-75f9eebeaa45",
+      "postedAt": "2026-12-08T06:00:00.000Z",
+      "updatedAt": "2026-12-08T06:00:00.000Z"
+    },
+    {
+      "id": "541c2ac8-3a28-4ee7-bd7b-8a4845758acb",
+      "company": "Miru Smart Technologies Corp.",
+      "title": "Software Developer Co-op",
+      "locations": [
+        "Vancouver, Canada"
+      ],
+      "cities": [
+        "Vancouver, BC"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://secure.collage.co/jobs/mirucareers/67666?origin=indeed",
+      "url": "https://trueinterview.io/jobs/miru-smart-technologies-corp-software-developer-co-op-541c2ac83a28",
       "postedAt": "2026-12-08T06:00:00.000Z",
       "updatedAt": "2026-12-08T06:00:00.000Z"
     },
@@ -36752,31 +36806,6 @@
       "updatedAt": "2026-11-17T19:24:00.000Z"
     },
     {
-      "id": "c5e722dc-5384-4c93-b5d6-357c357cec2e",
-      "company": "Anduril Industries",
-      "title": "2027 Machine Learning Engineer Intern",
-      "locations": [
-        "Santa Ana, California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5274037007?gh_jid=5274037007",
-      "url": "https://trueinterview.io/jobs/anduril-industries-2027-machine-learning-engineer-intern-c5e722dc5384",
-      "postedAt": "2026-11-17T19:17:45.000Z",
-      "updatedAt": "2026-11-17T19:17:45.000Z"
-    },
-    {
       "id": "cde31afc-0535-41b9-973b-6cd9beea07bc",
       "company": "Renesas",
       "title": "Field Applications Engineer Intern",
@@ -43412,33 +43441,6 @@
       "url": "https://trueinterview.io/jobs/bytedance-fullstack-engineer-intern-global-payment-2027-start-87ff97a6c4ff",
       "postedAt": "2026-11-14T12:57:00.000Z",
       "updatedAt": "2026-11-14T12:57:00.000Z"
-    },
-    {
-      "id": "c5c9ce4a-f03e-4898-9bf4-6f43a750b952",
-      "company": "ByteDance",
-      "title": "AI Agent Engineering Project Intern (Corporate Service System - Procurement) - 2026 Start（BS/MS）",
-      "locations": [
-        "Dubai, Dubai, United Arab Emirates"
-      ],
-      "cities": [
-        "Dubai"
-      ],
-      "countries": [
-        "United Arab Emirates"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475052625/",
-      "url": "https://trueinterview.io/jobs/bytedance-ai-agent-engineering-project-intern-corporate-service-c5c9ce4af03e",
-      "postedAt": "2026-11-14T12:54:00.000Z",
-      "updatedAt": "2026-11-14T12:54:00.000Z"
     },
     {
       "id": "4913d575-94df-4112-bfd9-36df810aa2ec",
@@ -76955,216 +76957,6 @@
       "updatedAt": "2026-11-03T09:04:40.000Z"
     },
     {
-      "id": "76e2837a-6727-4edc-87f7-54e0d172f62e",
-      "company": "Pacific Northwest National Laboratory",
-      "title": "NSIP Masters Intern - Artificial Intelligence & Data Analytics - SWE Conference",
-      "locations": [
-        "Seattle, WA",
-        "Richland, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486017781/",
-      "url": "https://trueinterview.io/jobs/pacific-northwest-national-laboratory-nsip-masters-intern-76e2837a6727",
-      "postedAt": "2026-11-03T08:43:00.000Z",
-      "updatedAt": "2026-11-03T08:43:00.000Z"
-    },
-    {
-      "id": "de6952ac-7a09-4cfb-aeaa-d80cd725e3c8",
-      "company": "Pacific Northwest National Laboratory",
-      "title": "NSIP Undergraduate Intern – Artificial Intelligence & Data Analytics - SWE Conference",
-      "locations": [
-        "Seattle, WA",
-        "Richland, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486011800/",
-      "url": "https://trueinterview.io/jobs/pacific-northwest-national-laboratory-nsip-undergraduate-intern-de6952ac7a09",
-      "postedAt": "2026-11-03T08:43:00.000Z",
-      "updatedAt": "2026-11-03T08:43:00.000Z"
-    },
-    {
-      "id": "f058875b-5d1e-4f51-b465-4280b35963cd",
-      "company": "WoodmenLife",
-      "title": "2027 Summer AI Engineer Intern",
-      "locations": [
-        "Omaha, NE"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486013999/",
-      "url": "https://trueinterview.io/jobs/woodmenlife-2027-summer-ai-engineer-intern-f058875b5d1e",
-      "postedAt": "2026-11-03T08:04:00.000Z",
-      "updatedAt": "2026-11-03T08:04:00.000Z"
-    },
-    {
-      "id": "7ee0529a-f3f7-453e-bdc1-0646b0e167a2",
-      "company": "Vaccine Vets",
-      "title": "Software Engineering Intern (Japanese Speaking Preferred)",
-      "locations": [
-        "Los Angeles, CA"
-      ],
-      "cities": [
-        "Los Angeles, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486837055/",
-      "url": "https://trueinterview.io/jobs/vaccine-vets-software-engineering-intern-japanese-speaking-7ee0529af3f7",
-      "postedAt": "2026-11-03T08:01:00.000Z",
-      "updatedAt": "2026-11-03T08:01:00.000Z"
-    },
-    {
-      "id": "de44ae50-01da-4fcd-a5c9-88c35b9fb8a8",
-      "company": "GlobalFoundries",
-      "title": "Device Engineering Intern, Silicon Photonics (Summer 2027)",
-      "locations": [
-        "Malta, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486023406/",
-      "url": "https://trueinterview.io/jobs/globalfoundries-device-engineering-intern-silicon-photonics-summer-de44ae5001da",
-      "postedAt": "2026-11-03T07:46:00.000Z",
-      "updatedAt": "2026-11-03T07:46:00.000Z"
-    },
-    {
-      "id": "df66c33e-bbe4-4376-b4e3-0fc3abcf461d",
-      "company": "WoodmenLife",
-      "title": "2027 Summer Cybersecurity Intern",
-      "locations": [
-        "Omaha, NE"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486028274/",
-      "url": "https://trueinterview.io/jobs/woodmenlife-2027-summer-cybersecurity-intern-df66c33ebbe4",
-      "postedAt": "2026-11-03T07:36:00.000Z",
-      "updatedAt": "2026-11-03T07:36:00.000Z"
-    },
-    {
-      "id": "45acc3fa-ae77-4aa8-bb5f-244a0c3756fd",
-      "company": "Valency Networks Private Limited",
-      "title": "WordPress Website Developer Intern (Remote)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Frontend Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484647266/",
-      "url": "https://trueinterview.io/jobs/valency-networks-private-limited-wordpress-website-developer-intern-45acc3faae77",
-      "postedAt": "2026-11-03T07:25:00.000Z",
-      "updatedAt": "2026-11-03T07:25:00.000Z"
-    },
-    {
-      "id": "7ff7987b-7f1c-4522-be26-248a458cce9b",
-      "company": "NVIDIA",
-      "title": "Product Marketing MBA Intern, AI Infrastructure — Summer 2027",
-      "locations": [
-        "Santa Clara, CA"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Product & Design",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486038029/",
-      "url": "https://trueinterview.io/jobs/nvidia-product-marketing-mba-intern-ai-infrastructure-summer-2027-7ff7987b7f1c",
-      "postedAt": "2026-11-03T06:57:00.000Z",
-      "updatedAt": "2026-11-03T06:57:00.000Z"
-    },
-    {
       "id": "95121eb9-c114-4453-a618-f4f64601ba3c",
       "company": "Allianz",
       "title": "Ops WFM Forecasting Analyst Intern F/M",
@@ -77833,31 +77625,6 @@
       "url": "https://trueinterview.io/jobs/wood-instrumentation-and-control-engineer-internship-e6a144541623",
       "postedAt": "2026-11-03T06:00:00.000Z",
       "updatedAt": "2026-11-03T06:00:00.000Z"
-    },
-    {
-      "id": "3c658b82-f7dc-465e-9373-843e22925c7d",
-      "company": "Walmart",
-      "title": "Summer 2026 MBA Intern Conversion: 2027 APD Senior Product Manager (MBA)",
-      "locations": [
-        "Bentonville, AR"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "senior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484642135/",
-      "url": "https://trueinterview.io/jobs/walmart-summer-2026-mba-intern-conversion-2027-apd-senior-product-3c658b82f7dc",
-      "postedAt": "2026-11-03T05:46:00.000Z",
-      "updatedAt": "2026-11-03T05:46:00.000Z"
     },
     {
       "id": "7813bba2-82ad-4053-8c6f-7199daab9068",
@@ -78706,56 +78473,6 @@
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
     {
-      "id": "81c74b86-4f07-48a4-b956-cff2a25031dd",
-      "company": "Draper",
-      "title": "Electrical Engineering Co-Op (Spring 2027)",
-      "locations": [
-        "Cambridge, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Electrical-Engineering-Co-Op--Spring-2027-_JR002941",
-      "url": "https://trueinterview.io/jobs/draper-electrical-engineering-co-op-spring-2027-81c74b864f07",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
-      "id": "9808abd8-e39f-4611-a4b6-09ace5a3006c",
-      "company": "Draper",
-      "title": "Sensor Electrical Engineering Co-op (Spring 2027)",
-      "locations": [
-        "Cambridge, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/Sensor-Electrical-Engineering-Co-op--Spring-2027-_JR002885",
-      "url": "https://trueinterview.io/jobs/draper-sensor-electrical-engineering-co-op-spring-2027-9808abd8e39f",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
       "id": "03b656ea-8f22-46e7-bd62-63992417c322",
       "company": "Enterpret",
       "title": "Machine Learning Intern",
@@ -78784,33 +78501,6 @@
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
     {
-      "id": "3df7bdd7-e13c-4e73-b51d-6b6b36b9c533",
-      "company": "GeoComply",
-      "title": "Forward Deployed Engineer Intern (FDE)",
-      "locations": [
-        "Vancouver, Canada"
-      ],
-      "cities": [
-        "Vancouver, BC"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.lever.co/geocomply-2/a6c7ef11-e1ab-4746-9ef7-d1c5f408b765",
-      "url": "https://trueinterview.io/jobs/geocomply-forward-deployed-engineer-intern-fde-3df7bdd7e13c",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
       "id": "e022da69-2b42-4871-8781-a907c3031d01",
       "company": "Gorbel Inc",
       "title": "Mechanical Engineering Co-Op",
@@ -78832,31 +78522,6 @@
       "source": "indeed",
       "applyUrl": "https://gorbel.wd501.myworkdayjobs.com/gorbelcareers/job/USA-New-York-Victor/Mechanical-Engineering-Co-Op_REQ-2026-2343-1",
       "url": "https://trueinterview.io/jobs/gorbel-inc-mechanical-engineering-co-op-e022da692b42",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
-      "id": "7ed4292c-4c17-4829-87cc-091439cb05c6",
-      "company": "HNTB Corporation",
-      "title": "Co-op Engineer: Electrical and Traction Power - Spring 2027",
-      "locations": [
-        "Chelmsford, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://hntb.wd5.myworkdayjobs.com/HNTB_Careers/job/Chelmsford-MA-Lexington/Co-op-Engineer--Electrical-and-Traction-Power---Spring-2027_R-32290-1",
-      "url": "https://trueinterview.io/jobs/hntb-corporation-co-op-engineer-electrical-and-traction-power-7ed4292c4c17",
       "postedAt": "2026-11-02T06:00:00.000Z",
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
@@ -78961,112 +78626,6 @@
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
     {
-      "id": "194b37a8-7a7f-466a-a82a-9fee01a9fa79",
-      "company": "Natixis",
-      "title": "Internship - 6 months - Data Scientist - F/M",
-      "locations": [
-        "Paris, France"
-      ],
-      "cities": [
-        "Paris"
-      ],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recrutement.natixis.com/en/job/internship-6-months-data-scientist-f-m",
-      "url": "https://trueinterview.io/jobs/natixis-internship-6-months-data-scientist-f-m-194b37a87a7f",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
-      "id": "68c9cf2e-639c-4e8b-b2dd-4596de49359c",
-      "company": "Nederlands Lucht- en Ruimtevaartcentrum (NLR)",
-      "title": "Internship: Explainable AI for the qualification of aerospace algorithms",
-      "locations": [
-        "Amsterdam, Netherlands"
-      ],
-      "cities": [
-        "Amsterdam"
-      ],
-      "countries": [
-        "Netherlands"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://werkenbijnlr.recruitee.com/o/internship-explainable-ai-for-the-qualification-of-aerospace-algorithms",
-      "url": "https://trueinterview.io/jobs/nederlands-lucht-en-ruimtevaartcentrum-nlr-internship-explainable-68c9cf2e639c",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
-      "id": "d3b0bf0a-2da7-4d45-b999-45d7a8928878",
-      "company": "Nederlands Lucht- en Ruimtevaartcentrum (NLR)",
-      "title": "Internship: Reliability-Informed Latent Dynamical Models for Aircraft Propulsion Health Monitoring",
-      "locations": [
-        "Amsterdam, Netherlands"
-      ],
-      "cities": [
-        "Amsterdam"
-      ],
-      "countries": [
-        "Netherlands"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://werkenbijnlr.recruitee.com/o/internship-reliability-informed-latent-dynamical-models-for-aircraft-propulsion-health-monitoring",
-      "url": "https://trueinterview.io/jobs/nederlands-lucht-en-ruimtevaartcentrum-nlr-internship-reliability-d3b0bf0a2da7",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
-      "id": "01a5e66c-5966-4dcb-96a0-9891b512ddf5",
-      "company": "Raytheon",
-      "title": "Part Time Systems Engineer Co-Op (Remote)",
-      "locations": [
-        "Aurora, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.rtx.com/global/en/job/01886102",
-      "url": "https://trueinterview.io/jobs/raytheon-part-time-systems-engineer-co-op-remote-01a5e66c5966",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
       "id": "4750fda9-368d-471b-bfec-0d069967932e",
       "company": "Schneider Electric",
       "title": "Tendering Project Engineer Intern STP27",
@@ -79088,31 +78647,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.se.com/jobs/140549/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
       "url": "https://trueinterview.io/jobs/schneider-electric-tendering-project-engineer-intern-stp27-4750fda9368d",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
-      "id": "2078c9e4-6921-4907-af59-a45a64f0430c",
-      "company": "Shield",
-      "title": "Structures / Mechanical Test Co-op - January 2027 Co-op",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.lever.co/shieldai/1be0e71a-cf7f-4966-8532-09e6f40bb9dc",
-      "url": "https://trueinterview.io/jobs/shield-structures-mechanical-test-co-op-january-2027-co-op-2078c9e46921",
       "postedAt": "2026-11-02T06:00:00.000Z",
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
@@ -79318,31 +78852,6 @@
       "url": "https://trueinterview.io/jobs/j-d-irving-limited-chemical-engineering-student-lake-utopia-paper-8-beed7efcbd5e",
       "postedAt": "2026-11-02T00:00:00.000Z",
       "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "id": "b5fa0311-355f-4968-8eeb-a5cae01bbdd2",
-      "company": "Meta",
-      "title": "Research Scientist Intern, Human Sensing for Wearables, AR and VR (PhD)",
-      "locations": [
-        "Zürich, Switzerland"
-      ],
-      "cities": [],
-      "countries": [
-        "Switzerland"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.metacareers.com/jobs/1886852912490515/",
-      "url": "https://trueinterview.io/jobs/meta-research-scientist-intern-human-sensing-for-wearables-ar-b5fa0311355f",
-      "postedAt": "2026-11-01T05:00:00.000Z",
-      "updatedAt": "2026-11-01T05:00:00.000Z"
     },
     {
       "id": "b172fcf2-9b9f-4183-892b-0017cd03af61",
