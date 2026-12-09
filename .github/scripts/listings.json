@@ -5,9 +5,88 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-09T09:12:15.937Z",
-  "count": 3516,
+  "listingsChangedAt": "2026-12-09T10:11:09.434Z",
+  "count": 3506,
   "listings": [
+    {
+      "id": "123e7c02-ec03-48aa-bd40-cfc39668fb08",
+      "company": "Tencent",
+      "title": "AI Engineer Intern",
+      "locations": [
+        "Singapore, Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Platform Engineer",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499325263/",
+      "url": "https://trueinterview.io/jobs/tencent-ai-engineer-intern-123e7c02ec03",
+      "postedAt": "2026-12-09T07:32:00.000Z",
+      "updatedAt": "2026-12-09T07:32:00.000Z"
+    },
+    {
+      "id": "d506f83d-1c7c-48b1-800c-8560b513c3c6",
+      "company": "Tencent",
+      "title": "Finance AI Product Manager Intern",
+      "locations": [
+        "Singapore, Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499308882/",
+      "url": "https://trueinterview.io/jobs/tencent-finance-ai-product-manager-intern-d506f83d1c7c",
+      "postedAt": "2026-12-09T07:32:00.000Z",
+      "updatedAt": "2026-12-09T07:32:00.000Z"
+    },
+    {
+      "id": "8fb9b880-5d35-41f5-87e2-5a9bb682a2d8",
+      "company": "NVIDIA",
+      "title": "System Software Engineer (RDSS Intern)",
+      "locations": [
+        "Taipei, Taipei City, Taiwan"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499303923/",
+      "url": "https://trueinterview.io/jobs/nvidia-system-software-engineer-rdss-intern-8fb9b8805d35",
+      "postedAt": "2026-12-09T07:19:00.000Z",
+      "updatedAt": "2026-12-09T07:19:00.000Z"
+    },
     {
       "id": "aacf0d06-5f2d-4af3-8087-3ac43df69122",
       "company": "Leidos",
@@ -79716,34 +79795,6 @@
       "updatedAt": "2026-11-02T12:56:55.000Z"
     },
     {
-      "id": "32229bb2-62d2-4bea-8d55-44176ea28e76",
-      "company": "Apple",
-      "title": "Finance Data Analyst Intern (6-month Full-time)",
-      "locations": [
-        "Singapore",
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.apple.com/en-us/details/200692415",
-      "url": "https://trueinterview.io/jobs/apple-finance-data-analyst-intern-6-month-full-time-32229bb262d2",
-      "postedAt": "2026-11-02T03:49:25.000Z",
-      "updatedAt": "2026-11-02T12:35:00.000Z"
-    },
-    {
       "id": "59ac2d16-7121-490b-a54e-d6eadcc4e3b2",
       "company": "Shopee",
       "title": "Product Manager Intern, MPID - Identity Verification (Spring 2027)",
@@ -81158,33 +81209,6 @@
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
     {
-      "id": "ffb9778d-940d-4782-9954-a0ac0b8b67c2",
-      "company": "Shopee",
-      "title": "Product Analyst Intern, Traffic & Content - Business Intelligence AI Bot (Fall 2026)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4440213049/",
-      "url": "https://trueinterview.io/jobs/shopee-product-analyst-intern-traffic-and-content-business-ffb9778d940d",
-      "postedAt": "2026-11-02T05:17:00.000Z",
-      "updatedAt": "2026-11-02T05:17:00.000Z"
-    },
-    {
       "id": "90607ea4-5fc0-4aa5-97b1-5b7ce06130b2",
       "company": "Activate Interactive Pte Ltd",
       "title": "Data Science Intern - IN26008",
@@ -81212,85 +81236,6 @@
       "updatedAt": "2026-11-02T05:14:38.000Z"
     },
     {
-      "id": "6cd70c0f-b692-4f06-9516-bd45cc43f3db",
-      "company": "Shopee",
-      "title": "IT Compliance & Cybersecurity Intern, Financial Service (Fall 2026/ Spring 2027)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4437022706/",
-      "url": "https://trueinterview.io/jobs/shopee-it-compliance-and-cybersecurity-intern-financial-service-6cd70c0fb692",
-      "postedAt": "2026-11-02T02:34:00.000Z",
-      "updatedAt": "2026-11-02T02:34:00.000Z"
-    },
-    {
-      "id": "f6210d6a-8b88-4887-8b72-b18a9d7f8d94",
-      "company": "Shopee",
-      "title": "Product Manager Intern, Traffic & Content - Shop Chatbot (Fall 2026)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4447354091/",
-      "url": "https://trueinterview.io/jobs/shopee-product-manager-intern-traffic-and-content-shop-chatbot-fall-f6210d6a8b88",
-      "postedAt": "2026-11-02T02:34:00.000Z",
-      "updatedAt": "2026-11-02T02:34:00.000Z"
-    },
-    {
-      "id": "74281d30-675d-46ba-8ca3-e704fd2808b8",
-      "company": "Apple",
-      "title": "Generative AI Research Intern - Image-to-Video Diffusion",
-      "locations": [
-        "Beijing, Beijing, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.apple.com/en-us/details/200691801",
-      "url": "https://trueinterview.io/jobs/apple-generative-ai-research-intern-image-to-video-diffusion-74281d30675d",
-      "postedAt": "2026-11-02T02:15:53.000Z",
-      "updatedAt": "2026-11-02T02:15:53.000Z"
-    },
-    {
       "id": "31c620f9-0f72-42ac-a63a-59cbaea21727",
       "company": "SOCOTEC Group",
       "title": "CFD Engineer Intern",
@@ -81315,33 +81260,6 @@
       "url": "https://trueinterview.io/jobs/socotec-group-cfd-engineer-intern-31c620f90f72",
       "postedAt": "2026-11-02T02:09:39.000Z",
       "updatedAt": "2026-11-02T02:09:39.000Z"
-    },
-    {
-      "id": "16d30212-7943-4281-9392-099de2d47523",
-      "company": "Tesla",
-      "title": "Machine Learning Intern, Generative SI Applications (m/f/d) - Gigafactory Berlin-Brandenburg",
-      "locations": [
-        "Berlin, Berlin, Germany"
-      ],
-      "cities": [
-        "Berlin"
-      ],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486114299/",
-      "url": "https://trueinterview.io/jobs/tesla-machine-learning-intern-generative-si-applications-m-f-d-16d302127943",
-      "postedAt": "2026-11-02T00:23:00.000Z",
-      "updatedAt": "2026-11-02T00:23:00.000Z"
     },
     {
       "id": "630911b9-4da8-412c-ae28-ca2966d81f62",
@@ -81963,82 +81881,6 @@
       "updatedAt": "2026-11-02T00:00:00.000Z"
     },
     {
-      "id": "75fa9930-bf89-4402-a49e-8194e6f87abc",
-      "company": "KnowBe4",
-      "title": "Software Engineer Summer Internship",
-      "locations": [
-        "Clearwater, Florida, United States",
-        "Clearwater, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://job-boards.greenhouse.io/knowbe4/jobs/8919280002",
-      "url": "https://trueinterview.io/jobs/knowbe4-software-engineer-summer-internship-75fa9930bf89",
-      "postedAt": "2026-11-01T19:25:01.000Z",
-      "updatedAt": "2026-11-01T23:32:00.000Z"
-    },
-    {
-      "id": "40e75538-eeab-4739-8f88-17d329ae7b54",
-      "company": "KnowBe4",
-      "title": "Associate Product Manager Summer Internship (Hybrid)",
-      "locations": [
-        "Clearwater, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485411943/",
-      "url": "https://trueinterview.io/jobs/knowbe4-associate-product-manager-summer-internship-hybrid-40e75538eeab",
-      "postedAt": "2026-11-01T22:33:00.000Z",
-      "updatedAt": "2026-11-01T22:33:00.000Z"
-    },
-    {
-      "id": "868a61c8-9162-4748-9e67-61a31badc3ed",
-      "company": "European Space Agency",
-      "title": "Intern in the Galileo and Egnos Programme Department - AI for Galileo System Engineering and MBSE",
-      "locations": [
-        "Noordwijk, Netherlands"
-      ],
-      "cities": [],
-      "countries": [
-        "Netherlands"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Galileo-and-Egnos-Programme-Department-AI-for-Galileo-System-Engineering-and-MBSE/1452922733/",
-      "url": "https://trueinterview.io/jobs/european-space-agency-intern-in-the-galileo-and-egnos-programme-868a61c89162",
-      "postedAt": "2026-11-01T05:00:00.000Z",
-      "updatedAt": "2026-11-01T05:00:00.000Z"
-    },
-    {
       "id": "e80f52c8-bfdd-43d0-ada3-838025d7ace4",
       "company": "European Space Agency",
       "title": "Intern in the Human Exploration Science Office - Human Research Project Management",
@@ -82060,29 +81902,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Human-Exploration-Science-Office-Human-Research-Project-Management/1452990933/",
       "url": "https://trueinterview.io/jobs/european-space-agency-intern-in-the-human-exploration-science-e80f52c8bfdd",
-      "postedAt": "2026-11-01T05:00:00.000Z",
-      "updatedAt": "2026-11-01T05:00:00.000Z"
-    },
-    {
-      "id": "e3015ec0-6b3d-4be2-9425-2217827dd33d",
-      "company": "European Space Agency",
-      "title": "Intern in the Mission Operations Department - ExoMars Time Correlation Evolution Data Analysis",
-      "locations": [
-        "Darmstadt, Deutschland"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.esa.int/job/Darmstadt-Intern-in-the-Mission-Operations-Department-ExoMars-Time-Correlation-Evolution-Data-Analysis/1452806733/",
-      "url": "https://trueinterview.io/jobs/european-space-agency-intern-in-the-mission-operations-department-e3015ec06b3d",
       "postedAt": "2026-11-01T05:00:00.000Z",
       "updatedAt": "2026-11-01T05:00:00.000Z"
     },
@@ -82189,33 +82008,6 @@
       "url": "https://trueinterview.io/jobs/meta-research-scientist-intern-human-sensing-for-wearables-ar-b5fa0311355f",
       "postedAt": "2026-11-01T05:00:00.000Z",
       "updatedAt": "2026-11-01T05:00:00.000Z"
-    },
-    {
-      "id": "dbb83249-9583-4f59-bf0e-75fce4d67344",
-      "company": "GIRO",
-      "title": "Winter 2027 - Front-End Web Development Intern",
-      "locations": [
-        "Montreal, Quebec, Canada"
-      ],
-      "cities": [
-        "Montreal, QC"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Frontend Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://giro.wd10.myworkdayjobs.com/GIRO/job/Montreal-Rosemont/Hiver-2027---Stagiaire-en-dveloppement-web--Front-end_R-100000317",
-      "url": "https://trueinterview.io/jobs/giro-winter-2027-front-end-web-development-intern-dbb832499583",
-      "postedAt": "2026-11-01T00:00:00.000Z",
-      "updatedAt": "2026-11-01T00:00:00.000Z"
     },
     {
       "id": "b172fcf2-9b9f-4183-892b-0017cd03af61",
@@ -83127,56 +82919,6 @@
       "url": "https://trueinterview.io/jobs/bosch-bd-software-developer-intern-backend-javascript-apis-ci-cd-5d350076a1b5",
       "postedAt": "2026-10-30T10:10:46.000Z",
       "updatedAt": "2026-10-30T10:10:46.000Z"
-    },
-    {
-      "id": "9daf2067-c8d9-4009-834d-224363e627e9",
-      "company": "Addepto",
-      "title": "AI & Engineering Intern",
-      "locations": [
-        "Warszawa, Poland"
-      ],
-      "cities": [],
-      "countries": [
-        "Poland"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://addepto.com/ai-engineering-intern/",
-      "url": "https://trueinterview.io/jobs/addepto-ai-and-engineering-intern-9daf2067c8d9",
-      "postedAt": "2026-10-30T05:00:00.000Z",
-      "updatedAt": "2026-10-30T05:00:00.000Z"
-    },
-    {
-      "id": "29ee2006-5dce-43c2-a494-4acd71a0debc",
-      "company": "Anaxee Digital Runners Pvt Ltd",
-      "title": "Data Analyst Intern || Oct 2026",
-      "locations": [
-        "India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://anaxee.careers-page.com/jobs/3fa36d27-75af-44be-b1b4-370ea4b25643",
-      "url": "https://trueinterview.io/jobs/anaxee-digital-runners-pvt-ltd-data-analyst-intern-oct-2026-29ee20065dce",
-      "postedAt": "2026-10-30T05:00:00.000Z",
-      "updatedAt": "2026-10-30T05:00:00.000Z"
     },
     {
       "id": "0ef67355-c422-400d-b422-25ae60c6593e",
