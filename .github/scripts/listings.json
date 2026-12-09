@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-09T15:10:40.018Z",
-  "count": 3432,
+  "listingsChangedAt": "2026-12-09T16:12:17.482Z",
+  "count": 3424,
   "listings": [
+    {
+      "id": "44d45a91-2ee2-4d42-8d5a-830760f3a3a2",
+      "company": "apexanalytix",
+      "title": "Product Management (DevOps) Intern - Summer 2027",
+      "locations": [
+        "Greensboro, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Software",
+      "role": "Product Manager",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4491442413/",
+      "url": "https://trueinterview.io/jobs/apexanalytix-product-management-devops-intern-summer-2027-44d45a912ee2",
+      "postedAt": "2026-12-09T14:53:00.000Z",
+      "updatedAt": "2026-12-09T14:53:00.000Z"
+    },
     {
       "id": "e3cd5021-61a7-4b40-b48d-12e445f0cc30",
       "company": "IDEMIA Public Security",
@@ -76846,36 +76871,6 @@
       "updatedAt": "2026-11-03T09:04:40.000Z"
     },
     {
-      "id": "719a47a0-a251-4f6e-b80a-4d6c02e17f44",
-      "company": "Pacific Northwest National Laboratory",
-      "title": "NSIP PhD Intern - Artificial Intelligence & Data Analytics - SWE Conference",
-      "locations": [
-        "Richland, Washington, United States",
-        "Seattle, Washington, United States",
-        "Seattle, WA",
-        "Richland, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://careers.pnnl.gov/jobs/12899",
-      "url": "https://trueinterview.io/jobs/pacific-northwest-national-laboratory-nsip-phd-intern-artificial-719a47a0a251",
-      "postedAt": "2026-11-02T22:44:00.000Z",
-      "updatedAt": "2026-11-03T08:54:00.000Z"
-    },
-    {
       "id": "76e2837a-6727-4edc-87f7-54e0d172f62e",
       "company": "Pacific Northwest National Laboratory",
       "title": "NSIP Masters Intern - Artificial Intelligence & Data Analytics - SWE Conference",
@@ -79161,31 +79156,6 @@
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
     {
-      "id": "78ee118d-d9f8-432a-a03b-b861d8d81012",
-      "company": "BC Public Service",
-      "title": "PS INT PRO - Public Service Intern - Programming and Database",
-      "locations": [
-        "Victoria, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://bcpublicservice.hua.hrsmart.com/hr/ats/Posting/view/126647",
-      "url": "https://trueinterview.io/jobs/bc-public-service-ps-int-pro-public-service-intern-programming-78ee118dd9f8",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
       "id": "9b0641c8-c47d-4e4c-93e8-49ec5bdc748f",
       "company": "BXP",
       "title": "IT Services Co-Op",
@@ -79389,34 +79359,6 @@
       "source": "indeed",
       "applyUrl": "https://job-boards.greenhouse.io/enterpret/jobs/7723230003",
       "url": "https://trueinterview.io/jobs/enterpret-machine-learning-intern-03b656ea8f22",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
-      "id": "8c0f73b2-ca69-484e-953e-407dd83099a4",
-      "company": "GE Aerospace",
-      "title": "Artificial Intelligence Intern",
-      "locations": [
-        "Abu Dhabi, UAE",
-        "Remote"
-      ],
-      "cities": [
-        "Abu Dhabi"
-      ],
-      "countries": [
-        "United Arab Emirates"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.geaerospace.com/global/en/job/R5042294/Artificial-Intelligence-Intern",
-      "url": "https://trueinterview.io/jobs/ge-aerospace-artificial-intelligence-intern-8c0f73b2ca69",
       "postedAt": "2026-11-02T06:00:00.000Z",
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
@@ -79833,29 +79775,6 @@
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
     {
-      "id": "9f5d4477-2ddf-4f65-8083-40991147c1db",
-      "company": "Snowflake",
-      "title": "Product Management Intern (Summer 2027)",
-      "locations": [
-        "ישראל"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Software",
-      "role": "Product Manager",
-      "seniority": "senior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.snowflake.com/us/en/job/SNCOUSE832421F219C4250B0AB2357605ACAD2EXTERNALENUS88D996F408DB407C8859CA7912E59FBC",
-      "url": "https://trueinterview.io/jobs/snowflake-product-management-intern-summer-2027-9f5d44772ddf",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
       "id": "37794521-8428-418b-ac16-ef74ee46302f",
       "company": "Survalent",
       "title": "Quality and Infrastructure, Co-op SmartVu Developer",
@@ -79908,31 +79827,6 @@
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
     {
-      "id": "46b02aef-b20c-47ef-bf38-05f6b8172393",
-      "company": "Zimmer Biomet",
-      "title": "2027 Spring Co-Op, Software Developer",
-      "locations": [
-        "Montréal, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.zimmerbiomet.com/us/en/job/ZBUZBRUS13309EXTERNALENUS/2027-Spring-Co-Op-Software-Developer",
-      "url": "https://trueinterview.io/jobs/zimmer-biomet-2027-spring-co-op-software-developer-46b02aefb20c",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
       "id": "31c620f9-0f72-42ac-a63a-59cbaea21727",
       "company": "SOCOTEC Group",
       "title": "CFD Engineer Intern",
@@ -79957,31 +79851,6 @@
       "url": "https://trueinterview.io/jobs/socotec-group-cfd-engineer-intern-31c620f90f72",
       "postedAt": "2026-11-02T02:09:39.000Z",
       "updatedAt": "2026-11-02T02:09:39.000Z"
-    },
-    {
-      "id": "630911b9-4da8-412c-ae28-ca2966d81f62",
-      "company": "7-Eleven",
-      "title": "Development Analyst Intern",
-      "locations": [
-        "Irving, Texas, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://my7elevenhr.wd12.myworkdayjobs.com/Careers/job/SSC-Irving-TX/Development-Analyst-Intern_R26_6319",
-      "url": "https://trueinterview.io/jobs/7-eleven-development-analyst-intern-630911b94da8",
-      "postedAt": "2026-11-02T00:00:00.000Z",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
     },
     {
       "id": "ebcf9fe4-ecab-46d6-b9fa-1df4a22d58c5",
@@ -80080,81 +79949,6 @@
       "source": "ats-boards",
       "applyUrl": "https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13071",
       "url": "https://trueinterview.io/jobs/j-d-irving-limited-chemical-engineering-student-lake-utopia-paper-8-beed7efcbd5e",
-      "postedAt": "2026-11-02T00:00:00.000Z",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "id": "be5ebe88-995c-4f4a-9706-7a68996ca81c",
-      "company": "Leidos",
-      "title": "Data Science Intern",
-      "locations": [
-        "Arlington, Virginia, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://leidos.wd5.myworkdayjobs.com/External/job/Arlington-VA/Data-Science-Intern_R-00196049",
-      "url": "https://trueinterview.io/jobs/leidos-data-science-intern-be5ebe88995c",
-      "postedAt": "2026-11-02T00:00:00.000Z",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "id": "0959a49c-c778-4002-b806-53715d03360c",
-      "company": "Northrop Grumman",
-      "title": "2027 Software Engineering Intern - Colorado Springs",
-      "locations": [
-        "Colorado Springs, Colorado, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-Colorado-Colorado-Springs/XMLNAME-2027-Software-Engineering-Intern---Colorado-Springs_R10256259",
-      "url": "https://trueinterview.io/jobs/northrop-grumman-2027-software-engineering-intern-colorado-springs-0959a49cc778",
-      "postedAt": "2026-11-02T00:00:00.000Z",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "id": "53dcfc47-d433-4e8c-816b-9fc6cba30eaf",
-      "company": "RTX",
-      "title": "PW1100G-JM Program Fleet Intern (Summer 2027)",
-      "locations": [
-        "East Hartford, Connecticut, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://globalhr.wd5.myworkdayjobs.com/REC_RTX_Ext_Gateway/job/US-CT-EAST-HARTFORD-OBG--400-Main-St--BLDG-OBG/PW1100G-JM-Program-Fleet-Intern--Summer-2027-_01878283",
-      "url": "https://trueinterview.io/jobs/rtx-pw1100g-jm-program-fleet-intern-summer-2027-53dcfc47d433",
       "postedAt": "2026-11-02T00:00:00.000Z",
       "updatedAt": "2026-11-02T00:00:00.000Z"
     },
