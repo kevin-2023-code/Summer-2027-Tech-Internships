@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-09T10:11:09.434Z",
-  "count": 3506,
+  "listingsChangedAt": "2026-12-09T11:10:04.353Z",
+  "count": 3495,
   "listings": [
     {
       "id": "123e7c02-ec03-48aa-bd40-cfc39668fb08",
@@ -1277,6 +1277,31 @@
       "url": "https://trueinterview.io/jobs/tiktok-ai-product-designer-project-intern-tiktok-design-2027-start-6986ccbe51cb",
       "postedAt": "2026-12-07T11:12:00.000Z",
       "updatedAt": "2026-12-08T06:12:00.000Z"
+    },
+    {
+      "id": "08fd2361-b512-41ed-b3dc-ea2248e688a0",
+      "company": "Axcelis Technologies",
+      "title": "Data Scientist Co-op",
+      "locations": [
+        "Beverly, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://axcelis.wd1.myworkdayjobs.com/en-US/axcelis/job/Beverly-MA/Data-Scientist-Co-op_12184",
+      "url": "https://trueinterview.io/jobs/axcelis-technologies-data-scientist-co-op-08fd2361b512",
+      "postedAt": "2026-12-08T06:00:00.000Z",
+      "updatedAt": "2026-12-08T06:00:00.000Z"
     },
     {
       "id": "cd004d03-cde5-421c-8d3d-2d0f99f9ac4b",
@@ -79484,34 +79509,6 @@
       "updatedAt": "2026-11-02T16:30:00.000Z"
     },
     {
-      "id": "4c0cc9ee-f01e-410c-adca-4fe0b27035c8",
-      "company": "RoboNex 88 Technologies",
-      "title": "Software Engineer Interns",
-      "locations": [
-        "New York, NY",
-        "New York, United States"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484333273/",
-      "url": "https://trueinterview.io/jobs/robonex-88-technologies-software-engineer-interns-4c0cc9eef01e",
-      "postedAt": "2026-11-02T10:18:00.000Z",
-      "updatedAt": "2026-11-02T16:18:00.000Z"
-    },
-    {
       "id": "81fb9d1d-e0ca-402d-80f0-380a1403ec53",
       "company": "axelera-ai",
       "title": "Hardware Lab Engineer Intern",
@@ -79847,33 +79844,6 @@
       "updatedAt": "2026-11-02T12:27:00.000Z"
     },
     {
-      "id": "baa4285d-3385-4b14-8a3f-3fb6210540cc",
-      "company": "Qualcomm",
-      "title": "FY27 Intern - MSIP Digital Design Verification Engineering Internship - Canada (16 months)",
-      "locations": [
-        "Toronto, Ontario, Canada"
-      ],
-      "cities": [
-        "Toronto, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4468400152/",
-      "url": "https://trueinterview.io/jobs/qualcomm-fy27-intern-msip-digital-design-verification-engineering-baa4285d3385",
-      "postedAt": "2026-11-02T12:18:00.000Z",
-      "updatedAt": "2026-11-02T12:18:00.000Z"
-    },
-    {
       "id": "b18c47d4-88b2-4ea4-8a75-271d6d17142c",
       "company": "Rockland Trust",
       "title": "Corporate Security Intern",
@@ -79897,108 +79867,6 @@
       "url": "https://trueinterview.io/jobs/rockland-trust-corporate-security-intern-b18c47d488b2",
       "postedAt": "2026-11-02T12:06:30.000Z",
       "updatedAt": "2026-11-02T12:06:30.000Z"
-    },
-    {
-      "id": "a35980db-b4ab-48d3-b91b-01f74be395eb",
-      "company": "Alaska Airlines",
-      "title": "Intern - Software Delivery Platform (Summer 2027)",
-      "locations": [
-        "SeaTac, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://corporatejobs-alaskaair.icims.com/jobs/21508/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/alaska-airlines-intern-software-delivery-platform-summer-2027-a35980dbb4ab",
-      "postedAt": "2026-11-02T11:52:00.000Z",
-      "updatedAt": "2026-11-02T11:52:00.000Z"
-    },
-    {
-      "id": "0a661aca-7d5e-4d7b-8e68-316acd90960d",
-      "company": "Alaska Airlines",
-      "title": "Intern - Software Engineer (Summer 2027)",
-      "locations": [
-        "SeaTac, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://corporatejobs-alaskaair.icims.com/jobs/21277/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/alaska-airlines-intern-software-engineer-summer-2027-0a661aca7d5e",
-      "postedAt": "2026-11-02T11:52:00.000Z",
-      "updatedAt": "2026-11-02T11:52:00.000Z"
-    },
-    {
-      "id": "a219302e-bfe0-42a2-bdf7-8ef0354ce44b",
-      "company": "Persona AI",
-      "title": "Robotics Software Internship, Manipulation",
-      "locations": [
-        "Houston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4459438504/",
-      "url": "https://trueinterview.io/jobs/persona-ai-robotics-software-internship-manipulation-a219302ebfe0",
-      "postedAt": "2026-11-02T11:50:00.000Z",
-      "updatedAt": "2026-11-02T11:50:00.000Z"
-    },
-    {
-      "id": "d710b258-9bb5-4ae5-80b4-506439b93629",
-      "company": "Google",
-      "title": "Business Program Manager MBA Intern, 2027",
-      "locations": [
-        "London, England, United Kingdom"
-      ],
-      "cities": [
-        "London"
-      ],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4477508989/",
-      "url": "https://trueinterview.io/jobs/google-business-program-manager-mba-intern-2027-d710b2589bb5",
-      "postedAt": "2026-11-02T11:36:00.000Z",
-      "updatedAt": "2026-11-02T11:36:00.000Z"
     },
     {
       "id": "4fd9e789-e403-46b3-bcf7-2a6bb9a361c9",
@@ -80029,29 +79897,6 @@
       "updatedAt": "2026-11-02T11:22:01.000Z"
     },
     {
-      "id": "d63c3c3c-3cdf-4c25-9495-41aabb219c02",
-      "company": "Bank of America",
-      "title": "Global Technology Summer Analyst 2027 - Software Engineer and Mainframe Analyst",
-      "locations": [
-        "Greater Phoenix Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4477258436/",
-      "url": "https://trueinterview.io/jobs/bank-of-america-global-technology-summer-analyst-2027-software-d63c3c3c3cdf",
-      "postedAt": "2026-11-02T11:09:00.000Z",
-      "updatedAt": "2026-11-02T11:09:00.000Z"
-    },
-    {
       "id": "0ccd9dc7-8875-4b8d-a65e-6a9e93dfb774",
       "company": "The Nuclear Company",
       "title": "Summer 2027 Software Engineering Intern",
@@ -80077,83 +79922,6 @@
       "url": "https://trueinterview.io/jobs/the-nuclear-company-summer-2027-software-engineering-intern-0ccd9dc78875",
       "postedAt": "2026-11-02T11:05:00.000Z",
       "updatedAt": "2026-11-02T11:05:00.000Z"
-    },
-    {
-      "id": "6898ab6e-8813-4b32-879f-9128d14cd3ca",
-      "company": "Federal Reserve Board",
-      "title": "Graduate Intern, UX/UI Design",
-      "locations": [
-        "Washington, DC"
-      ],
-      "cities": [
-        "Washington, DC"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486132726/",
-      "url": "https://trueinterview.io/jobs/federal-reserve-board-graduate-intern-ux-ui-design-6898ab6e8813",
-      "postedAt": "2026-11-02T10:16:00.000Z",
-      "updatedAt": "2026-11-02T10:16:00.000Z"
-    },
-    {
-      "id": "505f862b-93b0-4387-b6a7-1d232900bf64",
-      "company": "NielsenIQ",
-      "title": "NIQ Early Career Program: Data and Client Operations Intern (English and German)",
-      "locations": [
-        "Warszawa, Poland"
-      ],
-      "cities": [],
-      "countries": [
-        "Poland"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.smartrecruiters.com/NielsenIQ/744000159096313-niq-early-career-program-data-and-client-operations-intern-spanish-and-english-",
-      "url": "https://trueinterview.io/jobs/nielseniq-niq-early-career-program-data-and-client-operations-505f862b93b0",
-      "postedAt": "2026-11-02T10:11:47.000Z",
-      "updatedAt": "2026-11-02T10:13:57.000Z"
-    },
-    {
-      "id": "08c6ac07-f1ea-4887-9d33-e19518a4e87b",
-      "company": "Amway",
-      "title": "Software Engineer Intern – MyBiz, Summer 2027 (REQ#43551)",
-      "locations": [
-        "Ada, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4478300807/",
-      "url": "https://trueinterview.io/jobs/amway-software-engineer-intern-mybiz-summer-2027-req-43551-08c6ac07f1ea",
-      "postedAt": "2026-11-02T09:15:15.000Z",
-      "updatedAt": "2026-11-02T09:15:15.000Z"
     },
     {
       "id": "6ba404b9-6c0c-4ccc-b03e-d95f45e9c953",
@@ -81341,31 +81109,6 @@
       "updatedAt": "2026-11-02T00:00:00.000Z"
     },
     {
-      "id": "672e79b7-db9d-4ca8-bf72-e9ba72e1ad4f",
-      "company": "Bank of America",
-      "title": "Quantitative Data Analytics Summer Analyst Program - 2027",
-      "locations": [
-        "Atlanta, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4477249887/",
-      "url": "https://trueinterview.io/jobs/bank-of-america-quantitative-data-analytics-summer-analyst-program-672e79b7db9d",
-      "postedAt": "2026-11-02T00:00:00.000Z",
-      "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
       "id": "d786011d-8907-46bc-97cf-1746da3bcf73",
       "company": "Bank of America",
       "title": "Quantitative Strategies & Data Group Summer Associate Program - 2027",
@@ -81879,31 +81622,6 @@
       "url": "https://trueinterview.io/jobs/signet-jewelers-data-analytics-intern-671223789564",
       "postedAt": "2026-11-02T00:00:00.000Z",
       "updatedAt": "2026-11-02T00:00:00.000Z"
-    },
-    {
-      "id": "e80f52c8-bfdd-43d0-ada3-838025d7ace4",
-      "company": "European Space Agency",
-      "title": "Intern in the Human Exploration Science Office - Human Research Project Management",
-      "locations": [
-        "Noordwijk, Netherlands"
-      ],
-      "cities": [],
-      "countries": [
-        "Netherlands"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.esa.int/job/Noordwijk-Intern-in-the-Human-Exploration-Science-Office-Human-Research-Project-Management/1452990933/",
-      "url": "https://trueinterview.io/jobs/european-space-agency-intern-in-the-human-exploration-science-e80f52c8bfdd",
-      "postedAt": "2026-11-01T05:00:00.000Z",
-      "updatedAt": "2026-11-01T05:00:00.000Z"
     },
     {
       "id": "9babd20f-37fe-4313-936c-cd3c9c1949f8",
