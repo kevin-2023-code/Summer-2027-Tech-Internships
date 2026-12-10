@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-10T17:09:32.032Z",
-  "count": 2883,
+  "listingsChangedAt": "2026-12-10T18:12:31.069Z",
+  "count": 2873,
   "listings": [
     {
       "id": "0535e075-9fc0-4299-b0b7-b4b6545880d5",
@@ -57746,31 +57746,6 @@
       "updatedAt": "2026-11-10T12:43:19.000Z"
     },
     {
-      "id": "6d4a778e-3bc9-4808-b88d-9c5ec948e238",
-      "company": "The Campbell's Company",
-      "title": "Data Engineer - Operational Support (Co-op)",
-      "locations": [
-        "Camden, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4428143266/",
-      "url": "https://trueinterview.io/jobs/the-campbell-s-company-data-engineer-operational-support-co-op-6d4a778e3bc9",
-      "postedAt": "2026-11-10T12:40:00.000Z",
-      "updatedAt": "2026-11-10T12:40:00.000Z"
-    },
-    {
       "id": "fe4114d9-25f6-478f-a67d-a734568bc2da",
       "company": "ByteDance",
       "title": "Software Engineer Intern (Applied Machine Learning-Enterprise) - 2026 Start (PhD)",
@@ -62410,31 +62385,6 @@
       "updatedAt": "2026-11-07T10:21:00.000Z"
     },
     {
-      "id": "44eb14c1-6752-44ca-9339-25fd5ae60f92",
-      "company": "Leidos",
-      "title": "AI/Automation Development Intern - Assessment & Authorization",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486610741/",
-      "url": "https://trueinterview.io/jobs/leidos-ai-automation-development-intern-assessment-44eb14c16752",
-      "postedAt": "2026-11-07T05:06:00.000Z",
-      "updatedAt": "2026-11-07T05:06:00.000Z"
-    },
-    {
       "id": "487541b2-8ea6-4381-84ea-2fb5cdf0d58f",
       "company": "Parspec",
       "title": "Applied AI Engineer Intern",
@@ -62514,33 +62464,6 @@
       "updatedAt": "2026-11-07T04:10:00.000Z"
     },
     {
-      "id": "575c38aa-519a-419b-a8f9-bbcee50f3417",
-      "company": "Apple",
-      "title": "Intern - Software Automation Engineer",
-      "locations": [
-        "Cork, County Cork, Ireland"
-      ],
-      "cities": [
-        "Cork"
-      ],
-      "countries": [
-        "Ireland"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://jobs.apple.com/en-us/details/200693668/intern-software-automation-engineer",
-      "url": "https://trueinterview.io/jobs/apple-intern-software-automation-engineer-575c38aa519a",
-      "postedAt": "2026-11-07T04:03:00.000Z",
-      "updatedAt": "2026-11-07T04:03:00.000Z"
-    },
-    {
       "id": "e7b36a8f-7779-44f0-a503-6aa6d850445b",
       "company": "Morgan 6",
       "title": "Business Intelligence Analyst Intern",
@@ -62590,60 +62513,6 @@
       "url": "https://trueinterview.io/jobs/international-foundation-of-employee-benefit-plans-onsite-e201af0f2637",
       "postedAt": "2026-11-07T02:11:06.000Z",
       "updatedAt": "2026-11-07T02:11:06.000Z"
-    },
-    {
-      "id": "3a46145d-a145-4b1f-ad9c-eb599500bf5d",
-      "company": "Tesla",
-      "title": "Internship, Data Analyst, People Products (Winter/Spring 2027)",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "cities": [
-        "Palo Alto, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488472217/",
-      "url": "https://trueinterview.io/jobs/tesla-internship-data-analyst-people-products-winter-spring-2027-3a46145da145",
-      "postedAt": "2026-11-07T00:35:00.000Z",
-      "updatedAt": "2026-11-07T00:35:00.000Z"
-    },
-    {
-      "id": "dba2a470-4760-44ab-983d-7dce6c781d3c",
-      "company": "Tesla",
-      "title": "Internship, Software Integration Engineer, High Voltage Systems (Winter/Spring 2027)",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "cities": [
-        "Palo Alto, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488469370/",
-      "url": "https://trueinterview.io/jobs/tesla-internship-software-integration-engineer-high-voltage-systems-dba2a4704760",
-      "postedAt": "2026-11-07T00:35:00.000Z",
-      "updatedAt": "2026-11-07T00:35:00.000Z"
     },
     {
       "id": "50c4a947-d81e-4d22-8d13-d4ccaf5a3753",
@@ -63586,31 +63455,6 @@
       "updatedAt": "2026-11-06T06:00:00.000Z"
     },
     {
-      "id": "19ece388-b416-4c40-a6c7-379f05881326",
-      "company": "Draper",
-      "title": "GNC Systems Engineering Co-Op (Spring 2027)",
-      "locations": [
-        "Cambridge, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://draper.wd5.myworkdayjobs.com/Draper_Careers/job/Cambridge-MA/GNC-Systems-Engineering-Co-Op--Spring-2027-_JR003131",
-      "url": "https://trueinterview.io/jobs/draper-gnc-systems-engineering-co-op-spring-2027-19ece388b416",
-      "postedAt": "2026-11-06T06:00:00.000Z",
-      "updatedAt": "2026-11-06T06:00:00.000Z"
-    },
-    {
       "id": "df013ba3-cce5-40fc-9901-6073184a5934",
       "company": "Hitachi Energy",
       "title": "Full Stack Developer Intern",
@@ -63657,81 +63501,6 @@
       "source": "indeed",
       "applyUrl": "https://llbean.wd1.myworkdayjobs.com/en-US/LLBean_Careers/job/Freeport-ME/Software-Developer-Intern--Summer-2027-_JR11274-1",
       "url": "https://trueinterview.io/jobs/l-l-bean-inc-software-developer-intern-summer-2027-fa9c49893778",
-      "postedAt": "2026-11-06T06:00:00.000Z",
-      "updatedAt": "2026-11-06T06:00:00.000Z"
-    },
-    {
-      "id": "b2f6bde8-b006-4214-9f1c-4feb5fdb7b0d",
-      "company": "MIT Lincoln Laboratory",
-      "title": "Human Health and Performance Systems Co-op (June - December 2027) - Group 02-24",
-      "locations": [
-        "Lexington, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.ll.mit.edu/job/Lexington-Human-Health-and-Performance-Systems-Co-op-%28June-December-2027%29-Group-02-24-MA-02420/1448624200/",
-      "url": "https://trueinterview.io/jobs/mit-lincoln-laboratory-human-health-and-performance-systems-co-op-b2f6bde8b006",
-      "postedAt": "2026-11-06T06:00:00.000Z",
-      "updatedAt": "2026-11-06T06:00:00.000Z"
-    },
-    {
-      "id": "3b845783-11a0-4754-89d0-b663e1f5c65a",
-      "company": "RTX",
-      "title": "Enterprise Services Engineering Co-Op (Spring/Summer 2027)",
-      "locations": [
-        "East Hartford, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.rtx.com/global/en/job/01884910",
-      "url": "https://trueinterview.io/jobs/rtx-enterprise-services-engineering-co-op-spring-summer-2027-3b84578311a0",
-      "postedAt": "2026-11-06T06:00:00.000Z",
-      "updatedAt": "2026-11-06T06:00:00.000Z"
-    },
-    {
-      "id": "ff8fe6e9-f600-4ed9-b7cc-911f30304739",
-      "company": "SSOE Group",
-      "title": "Electrical Engineering Co-Op - Summer 2027",
-      "locations": [
-        "Toledo, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers-ssoe.icims.com/jobs/4002/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/ssoe-group-electrical-engineering-co-op-summer-2027-ff8fe6e9f600",
       "postedAt": "2026-11-06T06:00:00.000Z",
       "updatedAt": "2026-11-06T06:00:00.000Z"
     },
@@ -64483,31 +64252,6 @@
       "source": "indeed",
       "applyUrl": "https://www.metacareers.com/jobs/1161973130109332/",
       "url": "https://trueinterview.io/jobs/meta-battery-algorithms-engineering-intern-c6d705394bfd",
-      "postedAt": "2026-11-05T06:00:00.000Z",
-      "updatedAt": "2026-11-05T06:00:00.000Z"
-    },
-    {
-      "id": "18b4b5fd-f3e4-475a-b9fd-6aa41a936621",
-      "company": "Raytheon",
-      "title": "System Engineering Co-op (Remote)",
-      "locations": [
-        "Aurora, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.rtx.com/global/en/job/01868902",
-      "url": "https://trueinterview.io/jobs/raytheon-system-engineering-co-op-remote-18b4b5fdf3e4",
       "postedAt": "2026-11-05T06:00:00.000Z",
       "updatedAt": "2026-11-05T06:00:00.000Z"
     },
