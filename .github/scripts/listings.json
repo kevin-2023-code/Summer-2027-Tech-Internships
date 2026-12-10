@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-10T18:12:31.069Z",
-  "count": 2873,
+  "listingsChangedAt": "2026-12-10T19:09:32.907Z",
+  "count": 2860,
   "listings": [
     {
       "id": "0535e075-9fc0-4299-b0b7-b4b6545880d5",
@@ -57798,33 +57798,6 @@
       "updatedAt": "2026-11-10T12:16:00.000Z"
     },
     {
-      "id": "08ee1dad-9e85-4794-b09f-a51f3aea0e1c",
-      "company": "Qualcomm",
-      "title": "FY27 Intern - Software Engineering Internship 2027 - 6 months, Cork",
-      "locations": [
-        "Cork, County Cork, Ireland"
-      ],
-      "cities": [
-        "Cork"
-      ],
-      "countries": [
-        "Ireland"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4417144574/",
-      "url": "https://trueinterview.io/jobs/qualcomm-fy27-intern-software-engineering-internship-2027-6-months-08ee1dad9e85",
-      "postedAt": "2026-11-10T12:09:00.000Z",
-      "updatedAt": "2026-11-10T12:09:00.000Z"
-    },
-    {
       "id": "a37da5e1-6b82-4f2c-84bd-19c1ac890cdb",
       "company": "Charta Health",
       "title": "Software Engineer (FDE / Platform) - Intern",
@@ -61320,39 +61293,6 @@
       "updatedAt": "2026-11-08T00:00:00.000Z"
     },
     {
-      "id": "ed795113-2879-42d8-82fd-98fda8867026",
-      "company": "DoorDash",
-      "title": "Machine Learning Intern (Masters) - Summer 2027",
-      "locations": [
-        "Seattle, WA",
-        "Sunnyvale, CA",
-        "New York, NY",
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "Seattle, WA",
-        "Sunnyvale, CA",
-        "New York, NY",
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4470193563/",
-      "url": "https://trueinterview.io/jobs/doordash-machine-learning-intern-masters-summer-2027-ed7951132879",
-      "postedAt": "2026-11-07T12:18:00.000Z",
-      "updatedAt": "2026-11-08T00:00:00.000Z"
-    },
-    {
       "id": "a40dce79-30b5-4e7b-b06c-9a67e9609b98",
       "company": "Expedition Technology",
       "title": "Summer 2027 Internship in AI/Machine Learning and Computer Vision - Secret Clearance Required",
@@ -62019,83 +61959,6 @@
       "updatedAt": "2026-11-07T13:20:00.000Z"
     },
     {
-      "id": "fe82decb-0552-4711-b430-c9bf6ba4c7a4",
-      "company": "Hidden Level",
-      "title": "Full Stack Software Engineering Intern – Summer 2027",
-      "locations": [
-        "Syracuse, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4471682514/",
-      "url": "https://trueinterview.io/jobs/hidden-level-full-stack-software-engineering-intern-summer-2027-fe82decb0552",
-      "postedAt": "2026-11-07T12:29:03.000Z",
-      "updatedAt": "2026-11-07T12:29:03.000Z"
-    },
-    {
-      "id": "129f2791-eb2f-49c6-840f-cfc554291197",
-      "company": "Morgan 6 LLC",
-      "title": "Data Analyst / Data Scientist Intern",
-      "locations": [
-        "Tampa, FL",
-        "Tampa, FL, 33621, US",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4648500?listingId=da205a94-89fa-46b5-8413-9f03a13cf3a8",
-      "url": "https://trueinterview.io/jobs/morgan-6-llc-data-analyst-data-scientist-intern-129f2791eb2f",
-      "postedAt": "2026-11-07T12:27:00.000Z",
-      "updatedAt": "2026-11-07T12:27:00.000Z"
-    },
-    {
-      "id": "691b029e-d37d-42d0-b31c-8410595369ad",
-      "company": "Entrust",
-      "title": "Software Engineering Co-op",
-      "locations": [
-        "Shakopee, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4480553742/",
-      "url": "https://trueinterview.io/jobs/entrust-software-engineering-co-op-691b029ed37d",
-      "postedAt": "2026-11-07T12:19:00.000Z",
-      "updatedAt": "2026-11-07T12:19:00.000Z"
-    },
-    {
       "id": "858f5421-9ce8-48ed-864a-1a351bb9c72d",
       "company": "Mach Industries",
       "title": "Summer 2027 Engineering Internship, Software/GNC",
@@ -62123,133 +61986,6 @@
       "url": "https://trueinterview.io/jobs/mach-industries-summer-2027-engineering-internship-software-gnc-858f54219ce8",
       "postedAt": "2026-11-07T12:19:00.000Z",
       "updatedAt": "2026-11-07T12:19:00.000Z"
-    },
-    {
-      "id": "b18e619f-6040-4eaf-b1dc-84c1c0dce01c",
-      "company": "Torentify",
-      "title": "Full Stack Developer - Intern (Remote)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488492958/",
-      "url": "https://trueinterview.io/jobs/torentify-full-stack-developer-intern-remote-b18e619f6040",
-      "postedAt": "2026-11-07T12:06:00.000Z",
-      "updatedAt": "2026-11-07T12:06:00.000Z"
-    },
-    {
-      "id": "d705f70c-2fb6-4e17-8fc6-8bc51c6af747",
-      "company": "Mill",
-      "title": "Computer Vision Intern, Fall/Winter 2026",
-      "locations": [
-        "San Bruno, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4471614931/",
-      "url": "https://trueinterview.io/jobs/mill-computer-vision-intern-fall-winter-2026-d705f70c2fb6",
-      "postedAt": "2026-11-07T11:46:00.000Z",
-      "updatedAt": "2026-11-07T11:46:00.000Z"
-    },
-    {
-      "id": "99649f86-d895-4807-a778-8c882d13981c",
-      "company": "Zurn Elkay Water Solutions",
-      "title": "Intern – UI/UX Designer (Summer 2027)",
-      "locations": [
-        "Downers Grove, IL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4470732115/",
-      "url": "https://trueinterview.io/jobs/zurn-elkay-water-solutions-intern-ui-ux-designer-summer-2027-99649f86d895",
-      "postedAt": "2026-11-07T11:34:00.000Z",
-      "updatedAt": "2026-11-07T11:34:00.000Z"
-    },
-    {
-      "id": "54805d2c-803f-4b01-86c2-560a4d0d61d3",
-      "company": "Teli Labs",
-      "title": "Co-op, AI for Protein Design",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487601491/",
-      "url": "https://trueinterview.io/jobs/teli-labs-co-op-ai-for-protein-design-54805d2c803f",
-      "postedAt": "2026-11-07T11:30:00.000Z",
-      "updatedAt": "2026-11-07T11:30:00.000Z"
-    },
-    {
-      "id": "d01233d0-acbd-44d9-8099-31cff2af91f2",
-      "company": "DriveTime",
-      "title": "Software Engineering Intern (Summer 2027)",
-      "locations": [
-        "Tempe, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4461928502/",
-      "url": "https://trueinterview.io/jobs/drivetime-software-engineering-intern-summer-2027-d01233d0acbd",
-      "postedAt": "2026-11-07T11:29:00.000Z",
-      "updatedAt": "2026-11-07T11:29:00.000Z"
     },
     {
       "id": "9e8cc3ec-d5d1-4172-85f2-46659936038e",
@@ -62302,87 +62038,6 @@
       "url": "https://trueinterview.io/jobs/optiver-2027-shanghai-software-developer-summer-internship-274f761ed024",
       "postedAt": "2026-11-07T10:32:00.000Z",
       "updatedAt": "2026-11-07T10:32:00.000Z"
-    },
-    {
-      "id": "fe1893af-29de-4a8e-a8f0-feacb03f5305",
-      "company": "Georgia Tech Research Institute",
-      "title": "Embedded Systems Hardware Co-op - Spring 2027 - Applied Embedded Systems Division/ELSYS",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4480563295/",
-      "url": "https://trueinterview.io/jobs/georgia-tech-research-institute-embedded-systems-hardware-co-op-fe1893af29de",
-      "postedAt": "2026-11-07T10:26:00.000Z",
-      "updatedAt": "2026-11-07T10:26:00.000Z"
-    },
-    {
-      "id": "165a4d32-589d-4b97-a6ca-244cdac1dbcd",
-      "company": "TikTok",
-      "title": "Business Data Analyst Project Intern (GBS) - 2026 Start",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4470771410/",
-      "url": "https://trueinterview.io/jobs/tiktok-business-data-analyst-project-intern-gbs-2026-start-165a4d32589d",
-      "postedAt": "2026-11-07T10:21:00.000Z",
-      "updatedAt": "2026-11-07T10:21:00.000Z"
-    },
-    {
-      "id": "c5128000-1c3c-4ce1-8f1e-bf1f92968cbf",
-      "company": "TikTok",
-      "title": "Video Moderation & Platform Responsibility Product Manager Project Intern (TikTok-Platform Responsibility-Feed Safety) - 2026 Start",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4479659776/",
-      "url": "https://trueinterview.io/jobs/tiktok-video-moderation-and-platform-responsibility-product-manager-c51280001c3c",
-      "postedAt": "2026-11-07T10:21:00.000Z",
-      "updatedAt": "2026-11-07T10:21:00.000Z"
     },
     {
       "id": "487541b2-8ea6-4381-84ea-2fb5cdf0d58f",
