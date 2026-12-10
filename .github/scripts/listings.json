@@ -5,9 +5,86 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-10T20:09:58.635Z",
-  "count": 2846,
+  "listingsChangedAt": "2026-12-10T21:09:48.870Z",
+  "count": 2845,
   "listings": [
+    {
+      "id": "2c64cee8-a815-43f3-b1c2-a063fde5cc18",
+      "company": "SEKISUI KYDEX",
+      "title": "IT Programmer Analyst Intern SUMMER",
+      "locations": [
+        "Bloomsburg, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501029733/",
+      "url": "https://trueinterview.io/jobs/sekisui-kydex-it-programmer-analyst-intern-summer-2c64cee8a815",
+      "postedAt": "2026-12-10T20:18:00.000Z",
+      "updatedAt": "2026-12-10T20:18:00.000Z"
+    },
+    {
+      "id": "c94844bc-1d20-44a9-ab6e-e67fab6a6902",
+      "company": "Oakwood PMS",
+      "title": "UI/UX Engineer Intern – Front-End Design",
+      "locations": [
+        "Pennsylvania, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501011323/",
+      "url": "https://trueinterview.io/jobs/oakwood-pms-ui-ux-engineer-intern-front-end-design-c94844bc1d20",
+      "postedAt": "2026-12-10T19:54:00.000Z",
+      "updatedAt": "2026-12-10T19:54:00.000Z"
+    },
+    {
+      "id": "f835f44a-2036-4ce5-9c90-fe26a1dc2f3d",
+      "company": "Sage",
+      "title": "Software Engineering Intern - San Jose",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4492235408/",
+      "url": "https://trueinterview.io/jobs/sage-software-engineering-intern-san-jose-f835f44a2036",
+      "postedAt": "2026-12-10T19:37:00.000Z",
+      "updatedAt": "2026-12-10T19:37:00.000Z"
+    },
     {
       "id": "2c88d906-f484-421e-ad7b-2a5a8d574809",
       "company": "G-ED UP ENTERTAINMENT",
@@ -31,6 +108,31 @@
       "url": "https://trueinterview.io/jobs/g-ed-up-entertainment-html5-game-developer-intern-2c88d906f484",
       "postedAt": "2026-12-10T18:43:57.000Z",
       "updatedAt": "2026-12-10T18:43:57.000Z"
+    },
+    {
+      "id": "dee5d152-fa14-460a-a0d8-7856c586e386",
+      "company": "FormFactor Inc.",
+      "title": "Intern, Automation Software Engineer",
+      "locations": [
+        "Livermore, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Intern--Automation-Software-Engineer_JR101588",
+      "url": "https://trueinterview.io/jobs/formfactor-inc-intern-automation-software-engineer-dee5d152fa14",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T18:22:00.000Z"
     },
     {
       "id": "0535e075-9fc0-4299-b0b7-b4b6545880d5",
@@ -442,31 +544,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.lever.co/clearedge/7e922129-1aa9-4ef9-a92e-e65c0971fb98",
       "url": "https://trueinterview.io/jobs/clearedge-software-engineering-intern-ai-ml-summer-ed2f23e31543",
-      "postedAt": "2026-12-10T06:00:00.000Z",
-      "updatedAt": "2026-12-10T06:00:00.000Z"
-    },
-    {
-      "id": "dee5d152-fa14-460a-a0d8-7856c586e386",
-      "company": "FormFactor, Inc.",
-      "title": "Intern, Automation Software Engineer",
-      "locations": [
-        "Livermore, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Intern--Automation-Software-Engineer_JR101588",
-      "url": "https://trueinterview.io/jobs/formfactor-inc-intern-automation-software-engineer-dee5d152fa14",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -1012,6 +1089,31 @@
       "url": "https://trueinterview.io/jobs/boys-and-girls-clubs-of-the-midlands-it-support-specialist-intern-88a860e868c8",
       "postedAt": "2026-12-09T20:05:14.000Z",
       "updatedAt": "2026-12-09T20:05:14.000Z"
+    },
+    {
+      "id": "7f946980-c924-498d-80e0-340c57f45dd8",
+      "company": "Systems Planning & Analysis",
+      "title": "Full Stack AI Developer Intern",
+      "locations": [
+        "Alexandria, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://talent.spa.com/jobs/25121/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/systems-planning-and-analysis-full-stack-ai-developer-intern-7f946980c924",
+      "postedAt": "2026-12-09T06:00:00.000Z",
+      "updatedAt": "2026-12-09T19:48:00.000Z"
     },
     {
       "id": "76379c64-f24b-4568-b935-117693d1eac0",
@@ -1992,27 +2094,27 @@
       "updatedAt": "2026-12-09T06:00:00.000Z"
     },
     {
-      "id": "7f946980-c924-498d-80e0-340c57f45dd8",
-      "company": "Systems Planning and Analysis, Inc. (SPA)",
-      "title": "Full Stack AI Developer Intern",
+      "id": "38c7702c-50c3-4134-b28b-c6a7fcbfe157",
+      "company": "Teradyne",
+      "title": "Factory Applications Engineering Co-Op, Spring 2027,",
       "locations": [
-        "Alexandria, VA"
+        "North Reading, MA"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
       "source": "indeed",
-      "applyUrl": "https://talent.spa.com/jobs/25121/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/systems-planning-and-analysis-inc-spa-full-stack-ai-developer-7f946980c924",
+      "applyUrl": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Factory-Applications-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1457375200/",
+      "url": "https://trueinterview.io/jobs/teradyne-factory-applications-engineering-co-op-spring-2027-38c7702c50c3",
       "postedAt": "2026-12-09T06:00:00.000Z",
       "updatedAt": "2026-12-09T06:00:00.000Z"
     },
@@ -34113,33 +34215,6 @@
       "updatedAt": "2026-11-19T13:19:00.000Z"
     },
     {
-      "id": "7a303f2e-807b-4f2d-8a5b-435f7ed1a372",
-      "company": "Sage",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://sagehr.my.salesforce-sites.com/careers/fRecruit__ApplyJob?vacancyNo=VN44480",
-      "url": "https://trueinterview.io/jobs/sage-software-engineering-intern-7a303f2e807b",
-      "postedAt": "2026-11-19T13:15:06.000Z",
-      "updatedAt": "2026-11-19T13:15:06.000Z"
-    },
-    {
       "id": "963461b4-e89d-4a9e-a059-1e1b0430011f",
       "company": "State Street",
       "title": "Agentic AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
@@ -61792,56 +61867,6 @@
       "updatedAt": "2026-11-08T04:19:00.000Z"
     },
     {
-      "id": "60011eb3-133a-463a-9e15-0a18cb157eac",
-      "company": "Appian",
-      "title": "Product Manager Intern",
-      "locations": [
-        "McLean, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4444709477/",
-      "url": "https://trueinterview.io/jobs/appian-product-manager-intern-60011eb3133a",
-      "postedAt": "2026-11-08T02:52:00.000Z",
-      "updatedAt": "2026-11-08T02:52:00.000Z"
-    },
-    {
-      "id": "f60ca086-79fa-4435-ba08-89896feabdca",
-      "company": "Spira AI",
-      "title": "AI Design Intern",
-      "locations": [
-        "San Francisco Bay Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487637129/",
-      "url": "https://trueinterview.io/jobs/spira-ai-ai-design-intern-f60ca08679fa",
-      "postedAt": "2026-11-08T00:38:00.000Z",
-      "updatedAt": "2026-11-08T00:38:00.000Z"
-    },
-    {
       "id": "c0982202-c541-4808-9905-04482e689c5d",
       "company": "ADM",
       "title": "Data Analyst Intern, Nutrition - Erlanger, KY",
@@ -61942,58 +61967,6 @@
       "url": "https://trueinterview.io/jobs/two-sigma-quantitative-researcher-intern-2027-summer-b259d7d5dbff",
       "postedAt": "2026-11-08T00:00:00.000Z",
       "updatedAt": "2026-11-08T00:00:00.000Z"
-    },
-    {
-      "id": "7d8e1b3a-adf7-457c-b553-ffe5043e801c",
-      "company": "IMC Trading",
-      "title": "Quantitative Research Intern 2027",
-      "locations": [
-        "Hong Kong, Hong Kong SAR"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Researcher",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4452913205/",
-      "url": "https://trueinterview.io/jobs/imc-trading-quantitative-research-intern-2027-7d8e1b3aadf7",
-      "postedAt": "2026-11-07T21:32:00.000Z",
-      "updatedAt": "2026-11-07T21:32:00.000Z"
-    },
-    {
-      "id": "a3f4373b-c08e-48dd-8126-ea38a48b9d65",
-      "company": "📸 Lianna's Lens | Prev. LXN Photography — Lianna Xiaokui Nakashima 📸",
-      "title": "🎨 UI + UX (Web Design) Intern (Unpaid, Professional Development, Portrait Headshots)",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486561900/",
-      "url": "https://trueinterview.io/jobs/lianna-s-lens-prev-lxn-photography-lianna-xiaokui-nakashima-ui-ux-a3f4373bc08e",
-      "postedAt": "2026-11-07T17:52:00.000Z",
-      "updatedAt": "2026-11-07T17:52:00.000Z"
     },
     {
       "id": "8da7f1b9-8623-4fd8-bac4-24def9e71c07",
