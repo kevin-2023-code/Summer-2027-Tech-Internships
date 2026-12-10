@@ -5,9 +5,40 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-10T22:10:08.258Z",
-  "count": 2824,
+  "listingsChangedAt": "2026-12-10T23:09:55.971Z",
+  "count": 2810,
   "listings": [
+    {
+      "id": "665ac152-f009-43f4-b5d0-8a47cd1a7b6f",
+      "company": "Asana",
+      "title": "Software Engineer Intern",
+      "locations": [
+        "Reykjavík, Capital Region, Iceland",
+        "Warsaw, Mazowieckie, Poland",
+        "Vancouver, British Columbia, Canada"
+      ],
+      "cities": [
+        "Warsaw",
+        "Vancouver, BC"
+      ],
+      "countries": [
+        "Poland",
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4498790406/",
+      "url": "https://trueinterview.io/jobs/asana-software-engineer-intern-665ac152f009",
+      "postedAt": "2026-12-10T22:50:00.000Z",
+      "updatedAt": "2026-12-10T22:50:00.000Z"
+    },
     {
       "id": "2c64cee8-a815-43f3-b1c2-a063fde5cc18",
       "company": "SEKISUI KYDEX",
@@ -60144,31 +60175,6 @@
       "updatedAt": "2026-11-09T18:31:16.000Z"
     },
     {
-      "id": "1dac813e-b900-4b6b-baed-a73709ade332",
-      "company": "Cedonix",
-      "title": "Cybersecurity Intern",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488788761/",
-      "url": "https://trueinterview.io/jobs/cedonix-cybersecurity-intern-1dac813eb900",
-      "postedAt": "2026-11-08T18:57:00.000Z",
-      "updatedAt": "2026-11-09T18:03:00.000Z"
-    },
-    {
       "id": "2a7c4e68-81b9-4da9-9cd5-6127b94e51b3",
       "company": "Biodesix, Inc.",
       "title": "Software Development & AI Internship (Undergrad/Graduate)",
@@ -61114,114 +61120,6 @@
       "updatedAt": "2026-11-09T03:30:01.000Z"
     },
     {
-      "id": "359b4f89-1c6a-4be4-a881-5ba7d433a578",
-      "company": "GenPark",
-      "title": "Backend Developer Intern",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487672333/",
-      "url": "https://trueinterview.io/jobs/genpark-backend-developer-intern-359b4f891c6a",
-      "postedAt": "2026-11-09T01:00:00.000Z",
-      "updatedAt": "2026-11-09T01:00:00.000Z"
-    },
-    {
-      "id": "7c6b00a8-a766-4965-8d19-73f749662ad1",
-      "company": "Tesla",
-      "title": "Internship, SI Software Engineer, Core Infrastructure (Winter/Spring 2027)",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "cities": [
-        "Palo Alto, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488815430/",
-      "url": "https://trueinterview.io/jobs/tesla-internship-si-software-engineer-core-infrastructure-winter-7c6b00a8a766",
-      "postedAt": "2026-11-09T00:24:00.000Z",
-      "updatedAt": "2026-11-09T00:24:00.000Z"
-    },
-    {
-      "id": "08ff9b17-24c8-463e-96d6-7d0d08dc70eb",
-      "company": "Tesla",
-      "title": "Internship, SoC Firmware Engineer, SI Hardware Infrastructure (Winter/Spring 2027)",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488801842/",
-      "url": "https://trueinterview.io/jobs/tesla-internship-soc-firmware-engineer-si-hardware-infrastructure-08ff9b1724c8",
-      "postedAt": "2026-11-09T00:24:00.000Z",
-      "updatedAt": "2026-11-09T00:24:00.000Z"
-    },
-    {
-      "id": "cf9cf5cd-17c2-4c06-af52-ae7a8049bcb9",
-      "company": "Hoost",
-      "title": "Software Engineer Intern",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488814382/",
-      "url": "https://trueinterview.io/jobs/hoost-software-engineer-intern-cf9cf5cd17c2",
-      "postedAt": "2026-11-09T00:06:00.000Z",
-      "updatedAt": "2026-11-09T00:06:00.000Z"
-    },
-    {
       "id": "e9369538-e035-4cb5-8223-84491b5065ef",
       "company": "J.D. Irving, Limited",
       "title": "Engineering Co-Op Student Summer 2027",
@@ -61302,186 +61200,6 @@
       "updatedAt": "2026-11-09T00:00:00.000Z"
     },
     {
-      "id": "1c0fc4c2-f902-4148-a843-5e409e1fb481",
-      "company": "Visionary Solutions of Virginia",
-      "title": "AI Intern – Claude AI Specialist (Unpaid)",
-      "locations": [
-        "Vienna, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488811108/",
-      "url": "https://trueinterview.io/jobs/visionary-solutions-of-virginia-ai-intern-claude-ai-specialist-1c0fc4c2f902",
-      "postedAt": "2026-11-08T19:46:00.000Z",
-      "updatedAt": "2026-11-08T19:46:00.000Z"
-    },
-    {
-      "id": "e7c4a409-b359-4708-8d71-0049759019b0",
-      "company": "NVIDIA",
-      "title": "Compute System Arch AI Infra Intern - 2027",
-      "locations": [
-        "Shanghai, Shanghai, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Hardware & Engineering",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4462655354/",
-      "url": "https://trueinterview.io/jobs/nvidia-compute-system-arch-ai-infra-intern-2027-e7c4a409b359",
-      "postedAt": "2026-11-08T19:34:00.000Z",
-      "updatedAt": "2026-11-08T19:34:00.000Z"
-    },
-    {
-      "id": "41e7b8f4-7371-4ff2-9997-74cac92fe364",
-      "company": "MediaTek",
-      "title": "Deep Learning Internship",
-      "locations": [
-        "Taipei, Taipei City, Taiwan"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4405127940/",
-      "url": "https://trueinterview.io/jobs/mediatek-deep-learning-internship-41e7b8f47371",
-      "postedAt": "2026-11-08T17:23:00.000Z",
-      "updatedAt": "2026-11-08T17:23:00.000Z"
-    },
-    {
-      "id": "a274de52-4dfe-4cc7-b74b-fe9d8f19c6d9",
-      "company": "IBM",
-      "title": "Intern Data Engineer - Data Services - 2027",
-      "locations": [
-        "Baton Rouge, LA",
-        "Monroe, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4451257884/",
-      "url": "https://trueinterview.io/jobs/ibm-intern-data-engineer-data-services-2027-a274de524dfe",
-      "postedAt": "2026-11-08T16:01:00.000Z",
-      "updatedAt": "2026-11-08T16:03:00.000Z"
-    },
-    {
-      "id": "f9085db9-c1ae-494b-8bda-65642714af5b",
-      "company": "IBM",
-      "title": "Intern Application Developer 2027 – DPE",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4451264816/",
-      "url": "https://trueinterview.io/jobs/ibm-intern-application-developer-2027-dpe-f9085db9c1ae",
-      "postedAt": "2026-11-08T15:42:00.000Z",
-      "updatedAt": "2026-11-08T15:42:00.000Z"
-    },
-    {
-      "id": "13940705-1dcf-41ee-9a6d-0a7bccfdcd0f",
-      "company": "IBM",
-      "title": "Intern Developer – Adobe 2027",
-      "locations": [
-        "New York, United States"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4451254860/",
-      "url": "https://trueinterview.io/jobs/ibm-intern-developer-adobe-2027-139407051dcf",
-      "postedAt": "2026-11-08T15:39:00.000Z",
-      "updatedAt": "2026-11-08T15:39:00.000Z"
-    },
-    {
-      "id": "c564233e-2311-4e0c-bb04-5b2f9e6a5efe",
-      "company": "IBM",
-      "title": "Intern Data Engineers - AI & Analytics - 2027",
-      "locations": [
-        "Baton Rouge, LA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4451280746/",
-      "url": "https://trueinterview.io/jobs/ibm-intern-data-engineers-ai-and-analytics-2027-c564233e2311",
-      "postedAt": "2026-11-08T15:33:00.000Z",
-      "updatedAt": "2026-11-08T15:33:00.000Z"
-    },
-    {
       "id": "4f32f529-c6d0-4489-b7c1-f0ae8f1e9600",
       "company": "Optiver",
       "title": "Quantitative Research Internship, Bachelor or Master (Summer 2027 - Shanghai)",
@@ -61506,58 +61224,6 @@
       "url": "https://trueinterview.io/jobs/optiver-quantitative-research-internship-bachelor-or-master-summer-4f32f529c6d0",
       "postedAt": "2026-11-08T10:21:00.000Z",
       "updatedAt": "2026-11-08T10:21:00.000Z"
-    },
-    {
-      "id": "c0982202-c541-4808-9905-04482e689c5d",
-      "company": "ADM",
-      "title": "Data Analyst Intern, Nutrition - Erlanger, KY",
-      "locations": [
-        "Erlanger, KY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4476390660/",
-      "url": "https://trueinterview.io/jobs/adm-data-analyst-intern-nutrition-erlanger-ky-c0982202c541",
-      "postedAt": "2026-11-08T00:00:00.000Z",
-      "updatedAt": "2026-11-08T00:00:00.000Z"
-    },
-    {
-      "id": "b259d7d5-dbff-4f1c-b090-11e9e0222478",
-      "company": "Two Sigma",
-      "title": "Quantitative Researcher - Intern [2027 Summer]",
-      "locations": [
-        "New York, United States"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Researcher",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4432737369/",
-      "url": "https://trueinterview.io/jobs/two-sigma-quantitative-researcher-intern-2027-summer-b259d7d5dbff",
-      "postedAt": "2026-11-08T00:00:00.000Z",
-      "updatedAt": "2026-11-08T00:00:00.000Z"
     },
     {
       "id": "9e8cc3ec-d5d1-4172-85f2-46659936038e",
@@ -63106,31 +62772,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.hearst.com/jobs/software-engineering-intern-carmel-in-4466334009-jobs--commercial-product-development--",
       "url": "https://trueinterview.io/jobs/homecare-homebase-software-engineering-intern-377aa1a2f6c1",
-      "postedAt": "2026-11-05T06:00:00.000Z",
-      "updatedAt": "2026-11-05T06:00:00.000Z"
-    },
-    {
-      "id": "c6d70539-4bfd-4e3c-81e3-c55cf939ced8",
-      "company": "Meta",
-      "title": "Battery Algorithms Engineering Intern",
-      "locations": [
-        "Redmond, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.metacareers.com/jobs/1161973130109332/",
-      "url": "https://trueinterview.io/jobs/meta-battery-algorithms-engineering-intern-c6d705394bfd",
       "postedAt": "2026-11-05T06:00:00.000Z",
       "updatedAt": "2026-11-05T06:00:00.000Z"
     },
