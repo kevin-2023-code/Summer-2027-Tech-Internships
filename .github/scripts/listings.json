@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-10T11:10:49.930Z",
-  "count": 3004,
+  "listingsChangedAt": "2026-12-10T12:15:51.106Z",
+  "count": 2983,
   "listings": [
     {
       "id": "6a609568-3334-45fa-9b9f-9e2dfbacc48f",
@@ -66199,31 +66199,6 @@
       "updatedAt": "2026-11-06T00:32:00.000Z"
     },
     {
-      "id": "af5fbbf4-ca1b-40d6-a8a8-f0c19e9190e8",
-      "company": "Riverside Research",
-      "title": "Software Applications Intern",
-      "locations": [
-        "Fairborn, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers-riversideresearch.icims.com/jobs/4461/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/riverside-research-software-applications-intern-af5fbbf4ca1b",
-      "postedAt": "2026-11-06T00:20:35.000Z",
-      "updatedAt": "2026-11-06T00:20:35.000Z"
-    },
-    {
       "id": "9d664c2e-c6a2-4721-87cd-de5cb213b1bb",
       "company": "Federal Reserve Bank of New York",
       "title": "2027 Summer Internship Program - Statistics Intern",
@@ -66437,31 +66412,6 @@
       "updatedAt": "2026-11-05T23:02:30.000Z"
     },
     {
-      "id": "72a54163-a4ae-4a14-acb0-3c82b2fcff10",
-      "company": "DwyerOmega",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "Westerville, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488056688/",
-      "url": "https://trueinterview.io/jobs/dwyeromega-software-engineering-intern-72a54163a4ae",
-      "postedAt": "2026-11-05T22:51:00.000Z",
-      "updatedAt": "2026-11-05T22:51:00.000Z"
-    },
-    {
       "id": "b63b965b-2ff9-4a3e-b20c-dafb55de7ea2",
       "company": "Apex",
       "title": "Software Engineering Internship, Embedded Systems (Spring or Summer 2027)",
@@ -66488,31 +66438,6 @@
       "url": "https://trueinterview.io/jobs/apex-software-engineering-internship-embedded-systems-spring-b63b965b2ff9",
       "postedAt": "2026-11-05T22:47:00.000Z",
       "updatedAt": "2026-11-05T22:47:00.000Z"
-    },
-    {
-      "id": "86397898-514e-401d-b4aa-4cdc3be62d9e",
-      "company": "Sierra Nevada Corporation",
-      "title": "Firmware Engineer Intern (Summer 2027)",
-      "locations": [
-        "Sparks, NV"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://snc.wd1.myworkdayjobs.com/en-US/SNC_External_Career_Site/job/Sparks-NV/Firmware-Engineer-Intern--Summer-2027-_R0031233",
-      "url": "https://trueinterview.io/jobs/sierra-nevada-corporation-firmware-engineer-intern-summer-2027-86397898514e",
-      "postedAt": "2026-11-05T22:20:00.000Z",
-      "updatedAt": "2026-11-05T22:20:00.000Z"
     },
     {
       "id": "9d7a44c7-03f5-4953-9a7b-a93cd879d67b",
@@ -66545,31 +66470,6 @@
       "updatedAt": "2026-11-05T22:14:43.000Z"
     },
     {
-      "id": "d9b1ff6f-08c4-40c7-a942-f99f4e269e25",
-      "company": "Red Wing Shoe Company",
-      "title": "Data and Analytics Internship - Summer 2027",
-      "locations": [
-        "Red Wing, Minnesota, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.smartrecruiters.com/RedWingShoeCompany/744000159979648-data-and-analytics-internship-summer-2027",
-      "url": "https://trueinterview.io/jobs/red-wing-shoe-company-data-and-analytics-internship-summer-2027-d9b1ff6f08c4",
-      "postedAt": "2026-11-05T21:51:08.000Z",
-      "updatedAt": "2026-11-05T21:51:08.000Z"
-    },
-    {
       "id": "15d3c16e-2891-4a41-9d69-457d3075d212",
       "company": "toyota-research-institute",
       "title": "Robotics Intern, Mechanical Engineering",
@@ -66593,86 +66493,6 @@
       "url": "https://trueinterview.io/jobs/toyota-research-institute-robotics-intern-mechanical-engineering-15d3c16e2891",
       "postedAt": "2026-11-05T21:50:47.000Z",
       "updatedAt": "2026-11-05T21:50:47.000Z"
-    },
-    {
-      "id": "58536b1b-e544-4c58-9502-efc5cb1901fa",
-      "company": "Raytheon",
-      "title": "Internship – Raytheon Systems Security Engineer -Onsite",
-      "locations": [
-        "Tewksbury, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487785897/",
-      "url": "https://trueinterview.io/jobs/raytheon-internship-raytheon-systems-security-engineer-onsite-58536b1be544",
-      "postedAt": "2026-11-05T20:42:00.000Z",
-      "updatedAt": "2026-11-05T20:42:00.000Z"
-    },
-    {
-      "id": "eaec6c85-7cda-465c-9aef-aab687f2df7a",
-      "company": "HP",
-      "title": "Software Product Management Intern",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487576021/",
-      "url": "https://trueinterview.io/jobs/hp-software-product-management-intern-eaec6c857cda",
-      "postedAt": "2026-11-05T20:34:00.000Z",
-      "updatedAt": "2026-11-05T20:34:00.000Z"
-    },
-    {
-      "id": "3dfbf680-3879-42d6-9d88-f3750df0f791",
-      "company": "InterSystems",
-      "title": "Summer Internship 2027",
-      "locations": [
-        "Boston, Massachusetts, United States",
-        "Boston, MA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://job-boards.greenhouse.io/intersystems/jobs/8083103003",
-      "url": "https://trueinterview.io/jobs/intersystems-summer-internship-2027-3dfbf6803879",
-      "postedAt": "2026-11-05T20:12:57.000Z",
-      "updatedAt": "2026-11-05T20:12:57.000Z"
     },
     {
       "id": "c5042bf0-9c17-4423-b6c9-7e05d4dcec93",
@@ -66703,136 +66523,6 @@
       "updatedAt": "2026-11-05T19:59:00.000Z"
     },
     {
-      "id": "72a7e120-b017-409e-91d4-c9528dd2f75e",
-      "company": "GM Financial",
-      "title": "Intern - Operations Analyst",
-      "locations": [
-        "Fort Worth, Texas, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261259",
-      "url": "https://trueinterview.io/jobs/gm-financial-intern-operations-analyst-72a7e120b017",
-      "postedAt": "2026-11-05T19:18:42.000Z",
-      "updatedAt": "2026-11-05T19:18:42.000Z"
-    },
-    {
-      "id": "11f4b141-c52f-4c8b-acb3-37a4af444131",
-      "company": "Tencent",
-      "title": "AI Product Manager Intern, Game Development",
-      "locations": [
-        "Amsterdam, North Holland, Netherlands"
-      ],
-      "cities": [
-        "Amsterdam"
-      ],
-      "countries": [
-        "Netherlands"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4479828651/",
-      "url": "https://trueinterview.io/jobs/tencent-ai-product-manager-intern-game-development-11f4b141c52f",
-      "postedAt": "2026-11-05T19:12:00.000Z",
-      "updatedAt": "2026-11-05T19:12:00.000Z"
-    },
-    {
-      "id": "d7f29a7e-f088-4840-a39f-5a4cc01a9365",
-      "company": "Shure",
-      "title": "User Experience Design (UX) Intern",
-      "locations": [
-        "Niles, IL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4461387753/",
-      "url": "https://trueinterview.io/jobs/shure-user-experience-design-ux-intern-d7f29a7ef088",
-      "postedAt": "2026-11-05T19:04:00.000Z",
-      "updatedAt": "2026-11-05T19:04:00.000Z"
-    },
-    {
-      "id": "ba938976-623d-4a7f-a5e4-fa96e54c6712",
-      "company": "Ballotpedia",
-      "title": "GIS Analyst Spring 2027 Internship (Paid/Remote)",
-      "locations": [
-        "United States",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.workable.com/view/cZZbcdpzJNGSpwX3BWdMpz/gis-analyst-spring-2027-internship-(paid%2Fremote)-in-united-states-at-ballotpedia",
-      "url": "https://trueinterview.io/jobs/ballotpedia-gis-analyst-spring-2027-internship-paid-remote-ba938976623d",
-      "postedAt": "2026-11-05T18:59:25.000Z",
-      "updatedAt": "2026-11-05T18:59:25.000Z"
-    },
-    {
-      "id": "2829cf1f-cf01-4114-a275-cf79cf512542",
-      "company": "Tencent",
-      "title": "Product Manager Intern",
-      "locations": [
-        "Amsterdam, North Holland, Netherlands"
-      ],
-      "cities": [
-        "Amsterdam"
-      ],
-      "countries": [
-        "Netherlands"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4479832552/",
-      "url": "https://trueinterview.io/jobs/tencent-product-manager-intern-2829cf1fcf01",
-      "postedAt": "2026-11-05T18:12:00.000Z",
-      "updatedAt": "2026-11-05T18:12:00.000Z"
-    },
-    {
       "id": "c63bdc8d-0ccd-45b7-a4bc-224d0473bfee",
       "company": "Coffman Engineers",
       "title": "Mechanical Engineering Intern",
@@ -66856,33 +66546,6 @@
       "url": "https://trueinterview.io/jobs/coffman-engineers-mechanical-engineering-intern-c63bdc8d0ccd",
       "postedAt": "2026-11-05T18:04:53.000Z",
       "updatedAt": "2026-11-05T18:04:53.000Z"
-    },
-    {
-      "id": "f8b7698c-c6ad-448f-8b7c-4faecaa07bd4",
-      "company": "LSEG",
-      "title": "Intern - Quantitative Services",
-      "locations": [
-        "Boston, MA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Developer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4478473726/",
-      "url": "https://trueinterview.io/jobs/lseg-intern-quantitative-services-f8b7698cc6ad",
-      "postedAt": "2026-11-05T17:29:00.000Z",
-      "updatedAt": "2026-11-05T17:29:00.000Z"
     },
     {
       "id": "ea549f29-4341-4c2f-b726-1d7378c06078",
@@ -67447,128 +67110,6 @@
       "updatedAt": "2026-11-05T00:56:44.000Z"
     },
     {
-      "id": "37945772-2d79-4ab6-9473-6e4d34be5ed8",
-      "company": "CareSource",
-      "title": "2027 Summer Internship Program - Data Analyst",
-      "locations": [
-        "Dayton, Ohio, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://caresource.wd1.myworkdayjobs.com/CareSource/job/Remote/XMLNAME-2027-Summer-Internship-Program---Data-Analyst_R14356",
-      "url": "https://trueinterview.io/jobs/caresource-2027-summer-internship-program-data-analyst-379457722d79",
-      "postedAt": "2026-11-05T00:00:00.000Z",
-      "updatedAt": "2026-11-05T00:00:00.000Z"
-    },
-    {
-      "id": "dd2e9579-e7d2-4eb7-b8e2-fbd8a54abe98",
-      "company": "Centene Corporation",
-      "title": "Workforce Analytics Graduate Summer Intern",
-      "locations": [
-        "Alabama, United States",
-        "Alaska, United States",
-        "Arizona, United States",
-        "Arkansas, United States",
-        "California, United States",
-        "Colorado, United States",
-        "Connecticut, United States",
-        "Delaware, United States",
-        "District of Columbia, United States",
-        "Florida, United States",
-        "Georgia, United States",
-        "Hawaii, United States",
-        "Idaho, United States",
-        "Illinois, United States",
-        "Indiana, United States",
-        "Iowa, United States",
-        "Kansas, United States",
-        "Kentucky, United States",
-        "Louisiana, United States",
-        "Maine, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://centene.wd5.myworkdayjobs.com/Centene_External/job/Remote-MO/Workforce-Analytics-Graduate-Summer-Intern_1667777",
-      "url": "https://trueinterview.io/jobs/centene-corporation-workforce-analytics-graduate-summer-intern-dd2e9579e7d2",
-      "postedAt": "2026-11-05T00:00:00.000Z",
-      "updatedAt": "2026-11-05T00:00:00.000Z"
-    },
-    {
-      "id": "f2a4015e-6b47-4080-a384-37a05f540459",
-      "company": "Copart",
-      "title": "Strategic Analyst Intern",
-      "locations": [
-        "Dallas, Texas, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://copart.wd12.myworkdayjobs.com/Copart/job/Dallas-TX---Headquarters/Strategic-Analyst-Intern_JR104599-1",
-      "url": "https://trueinterview.io/jobs/copart-strategic-analyst-intern-f2a4015e6b47",
-      "postedAt": "2026-11-05T00:00:00.000Z",
-      "updatedAt": "2026-11-05T00:00:00.000Z"
-    },
-    {
-      "id": "448648ac-dc7f-4d00-9d1c-2514139dba32",
-      "company": "CrowdStrike",
-      "title": "Sales Data Analytics Intern",
-      "locations": [
-        "Sunnyvale, California, United States",
-        "Arlington, Virginia, United States"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://crowdstrike.wd5.myworkdayjobs.com/crowdstrikecareers/job/USA---Sunnyvale-CA/Sales-Data-Analytics-Intern_R30801",
-      "url": "https://trueinterview.io/jobs/crowdstrike-sales-data-analytics-intern-448648acdc7f",
-      "postedAt": "2026-11-05T00:00:00.000Z",
-      "updatedAt": "2026-11-05T00:00:00.000Z"
-    },
-    {
       "id": "647327d5-70bb-44c4-b780-1b6d6772489e",
       "company": "Idaho National Laboratory",
       "title": "AI-Enhanced Automation Intern - Summer 2027",
@@ -67590,31 +67131,6 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4481829957/",
       "url": "https://trueinterview.io/jobs/idaho-national-laboratory-ai-enhanced-automation-intern-summer-2027-647327d570bb",
-      "postedAt": "2026-11-05T00:00:00.000Z",
-      "updatedAt": "2026-11-05T00:00:00.000Z"
-    },
-    {
-      "id": "c502e405-6ed2-4352-b86b-05185591a4a9",
-      "company": "JM&A Group",
-      "title": "Data Engineering Intern",
-      "locations": [
-        "Deerfield Beach, Florida, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jmfamily.wd1.myworkdayjobs.com/JMFamily_External/job/Florida---Deerfield-Beach/Data-Engineering-Intern_JR105086",
-      "url": "https://trueinterview.io/jobs/jm-and-a-group-data-engineering-intern-c502e4056ed2",
       "postedAt": "2026-11-05T00:00:00.000Z",
       "updatedAt": "2026-11-05T00:00:00.000Z"
     },
@@ -67693,84 +67209,6 @@
       "source": "ats-boards",
       "applyUrl": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25013093",
       "url": "https://trueinterview.io/jobs/texas-instruments-project-management-and-product-engineering-intern-270f7012808e",
-      "postedAt": "2026-11-05T00:00:00.000Z",
-      "updatedAt": "2026-11-05T00:00:00.000Z"
-    },
-    {
-      "id": "ce5e4eb7-f66c-4b6d-89df-6c065c2c31a1",
-      "company": "The J.M. Smucker Co.",
-      "title": "Data Science Intern, Summer 2027",
-      "locations": [
-        "United States",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://smucker.wd5.myworkdayjobs.com/US_External_Careers/job/Working-Remote-USA/Data-Science-Intern--Summer-2027_116118",
-      "url": "https://trueinterview.io/jobs/the-j-m-smucker-co-data-science-intern-summer-2027-ce5e4eb7f66c",
-      "postedAt": "2026-11-05T00:00:00.000Z",
-      "updatedAt": "2026-11-05T00:00:00.000Z"
-    },
-    {
-      "id": "7c8c1a96-767e-41d0-9e1f-3f6f3ba9a99c",
-      "company": "Vizient",
-      "title": "2027 Summer Internship - Product Operations Metrics & Reporting",
-      "locations": [
-        "Irving, Texas, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Irving-TX-75062-Vizient-Corporate-HQ/XMLNAME-2027-Summer-Internship---Product-Operations-Metrics---Reporting_36053R-1",
-      "url": "https://trueinterview.io/jobs/vizient-2027-summer-internship-product-operations-metrics-7c8c1a96767e",
-      "postedAt": "2026-11-05T00:00:00.000Z",
-      "updatedAt": "2026-11-05T00:00:00.000Z"
-    },
-    {
-      "id": "7a301032-c038-44db-8a28-06899299545d",
-      "company": "Vizient",
-      "title": "2027 Summer Internship - Research Analytics & Insights",
-      "locations": [
-        "Chicago, Illinois, United States"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://vizient.wd1.myworkdayjobs.com/Vizient_Careers/job/Chicago-IL-60607/XMLNAME-2027-Summer-Internship---Research-Analytics---Insights_36064R-2",
-      "url": "https://trueinterview.io/jobs/vizient-2027-summer-internship-research-analytics-and-insights-7a301032c038",
       "postedAt": "2026-11-05T00:00:00.000Z",
       "updatedAt": "2026-11-05T00:00:00.000Z"
     },
