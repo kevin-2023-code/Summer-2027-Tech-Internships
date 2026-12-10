@@ -5,9 +5,63 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-10T12:15:51.106Z",
-  "count": 2983,
+  "listingsChangedAt": "2026-12-10T13:11:26.086Z",
+  "count": 2974,
   "listings": [
+    {
+      "id": "a582d68a-2f12-4d97-a624-cac72ca2cfea",
+      "company": "PTC",
+      "title": "Full-Stack Engineering Intern, Cloud Data Management (CAD)",
+      "locations": [
+        "Boston, MA"
+      ],
+      "cities": [
+        "Boston, MA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4492407759/",
+      "url": "https://trueinterview.io/jobs/ptc-full-stack-engineering-intern-cloud-data-management-cad-a582d68a2f12",
+      "postedAt": "2026-12-10T12:15:00.000Z",
+      "updatedAt": "2026-12-10T12:15:00.000Z"
+    },
+    {
+      "id": "a5d9b609-8d39-47e7-8243-529dc0c1a49d",
+      "company": "Monolithic Power Systems",
+      "title": "AI Developer Intern",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4458532704/",
+      "url": "https://trueinterview.io/jobs/monolithic-power-systems-ai-developer-intern-a5d9b6098d39",
+      "postedAt": "2026-12-10T10:16:00.000Z",
+      "updatedAt": "2026-12-10T10:16:00.000Z"
+    },
     {
       "id": "6a609568-3334-45fa-9b9f-9e2dfbacc48f",
       "company": "Shopee",
@@ -33625,31 +33679,6 @@
       "updatedAt": "2026-11-19T12:43:00.000Z"
     },
     {
-      "id": "9a4d7d5b-c7d6-440d-83ce-5c73322efcbb",
-      "company": "Mytra",
-      "title": "Software Engineer Intern",
-      "locations": [
-        "Brisbane, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://ats.rippling.com/mytra/jobs/5e479468-c622-4d2b-8789-89fbc14f3292?jobSite=Indeed",
-      "url": "https://trueinterview.io/jobs/mytra-software-engineer-intern-9a4d7d5bc7d6",
-      "postedAt": "2026-11-19T12:41:00.000Z",
-      "updatedAt": "2026-11-19T12:41:00.000Z"
-    },
-    {
       "id": "26012917-53ed-4442-adf0-d6673c5e845a",
       "company": "BAE Systems, Inc.",
       "title": "Software Developer Intern III, Summer 2027 (Onsite)",
@@ -64806,40 +64835,6 @@
       "updatedAt": "2026-11-06T12:59:00.000Z"
     },
     {
-      "id": "954bc900-2cbf-4186-9b1f-1cf1f9bdd077",
-      "company": "State Farm",
-      "title": "Summer 2027 Intern-P&C Actuarial & Underwriting Modeling - Data Scientist",
-      "locations": [
-        "Tempe, Arizona, United States",
-        "Dunwoody, Georgia, United States",
-        "Bloomington, Illinois, United States",
-        "Richardson, Texas, United States",
-        "Richardson, TX",
-        "Bloomington, IL",
-        "Tempe, AZ",
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.statefarm.com/main/jobs/46227",
-      "url": "https://trueinterview.io/jobs/state-farm-summer-2027-intern-p-and-c-actuarial-and-underwriting-954bc9002cbf",
-      "postedAt": "2026-11-05T22:25:00.000Z",
-      "updatedAt": "2026-11-06T12:55:00.000Z"
-    },
-    {
       "id": "f975c3cf-4403-4ec1-9eff-5a0a57b5d6cc",
       "company": "Nissan Motor Corporation",
       "title": "Machine Learning Research Intern - Spring 2027 - Santa Clara, CA",
@@ -66014,81 +66009,6 @@
       "updatedAt": "2026-11-06T01:31:57.000Z"
     },
     {
-      "id": "88b2cbae-e0ef-4a67-9aa0-0412ea764e76",
-      "company": "Nationwide",
-      "title": "Summer 2027 Generative AI Internship",
-      "locations": [
-        "Columbus, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485867448/",
-      "url": "https://trueinterview.io/jobs/nationwide-summer-2027-generative-ai-internship-88b2cbaee0ef",
-      "postedAt": "2026-11-06T00:58:57.000Z",
-      "updatedAt": "2026-11-06T00:58:57.000Z"
-    },
-    {
-      "id": "7e64e3ef-5ec0-41e5-8268-b63aff0656f7",
-      "company": "V2X Inc",
-      "title": "AI Intern - Junior",
-      "locations": [
-        "Indianapolis, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486925934/",
-      "url": "https://trueinterview.io/jobs/v2x-inc-ai-intern-junior-7e64e3ef5ec0",
-      "postedAt": "2026-11-06T00:53:00.000Z",
-      "updatedAt": "2026-11-06T00:53:00.000Z"
-    },
-    {
-      "id": "15a81a1a-0b71-4a0f-ab76-137e92b3b438",
-      "company": "V2X Inc",
-      "title": "AI Intern - Senior",
-      "locations": [
-        "Indianapolis, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486937323/",
-      "url": "https://trueinterview.io/jobs/v2x-inc-ai-intern-senior-15a81a1a0b71",
-      "postedAt": "2026-11-06T00:53:00.000Z",
-      "updatedAt": "2026-11-06T00:53:00.000Z"
-    },
-    {
       "id": "7b3905b2-a932-47e7-9f9e-97cf2df4a862",
       "company": "raft-company-website",
       "title": "Data Engineering Intern - Summer 2027",
@@ -66112,91 +66032,6 @@
       "url": "https://trueinterview.io/jobs/raft-company-website-data-engineering-intern-summer-2027-7b3905b2a932",
       "postedAt": "2026-11-06T00:44:02.000Z",
       "updatedAt": "2026-11-06T00:44:02.000Z"
-    },
-    {
-      "id": "2719cbb4-1d2d-45cc-aea2-fa5e74f8642d",
-      "company": "Trinzic",
-      "title": "Defense & Intel (D&I) - Software Engineering Internship",
-      "locations": [
-        "Orlando, FL",
-        "Lexington, MA",
-        "Kihei, HI",
-        "King of Prussia, PA",
-        "Huntsville, AL",
-        "Colorado Springs, CO",
-        "El Segundo, CA",
-        "Ann Arbor, MI",
-        "Chantilly, VA",
-        "Beavercreek, OH",
-        "Lexington Park, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.trinzic.com/us/en/job/R3001235",
-      "url": "https://trueinterview.io/jobs/trinzic-defense-and-intel-d-and-i-software-engineering-internship-2719cbb41d2d",
-      "postedAt": "2026-11-06T00:40:00.000Z",
-      "updatedAt": "2026-11-06T00:40:00.000Z"
-    },
-    {
-      "id": "3571327a-e26d-4ee8-8b0f-c6cd69396128",
-      "company": "GALLO",
-      "title": "Winegrowing Research Data Analyst Internship 2027",
-      "locations": [
-        "Modesto, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4462936616/",
-      "url": "https://trueinterview.io/jobs/gallo-winegrowing-research-data-analyst-internship-2027-3571327ae26d",
-      "postedAt": "2026-11-06T00:38:00.000Z",
-      "updatedAt": "2026-11-06T00:38:00.000Z"
-    },
-    {
-      "id": "ea65a2a9-35ba-4c30-8f46-759abc008e76",
-      "company": "Johns Hopkins Applied Physics Laboratory",
-      "title": "2027 Internship - Maritime Software Development - Ocean Systems and Engineering",
-      "locations": [
-        "Laurel, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485885257/",
-      "url": "https://trueinterview.io/jobs/johns-hopkins-applied-physics-laboratory-2027-internship-maritime-ea65a2a935ba",
-      "postedAt": "2026-11-06T00:32:00.000Z",
-      "updatedAt": "2026-11-06T00:32:00.000Z"
     },
     {
       "id": "9d664c2e-c6a2-4721-87cd-de5cb213b1bb",
@@ -66249,32 +66084,6 @@
       "url": "https://trueinterview.io/jobs/trimble-is-help-desk-intern-990115796e4e",
       "postedAt": "2026-11-06T00:00:00.000Z",
       "updatedAt": "2026-11-06T00:00:00.000Z"
-    },
-    {
-      "id": "3f05fc3e-950c-4de9-b83e-95119b96b5d2",
-      "company": "IBM",
-      "title": "Applied Scientist – R&D Internship – 2027",
-      "locations": [
-        "Cambridge, MA",
-        "Yorktown Heights, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4485870539/",
-      "url": "https://trueinterview.io/jobs/ibm-applied-scientist-r-and-d-internship-2027-3f05fc3e950c",
-      "postedAt": "2026-11-05T23:46:00.000Z",
-      "updatedAt": "2026-11-05T23:46:00.000Z"
     },
     {
       "id": "92eee9b9-a859-43cd-9250-11b14b85450d",
@@ -66385,31 +66194,6 @@
       "url": "https://trueinterview.io/jobs/nooks-software-engineer-intern-bc5fffdc8e55",
       "postedAt": "2026-11-05T00:00:00.000Z",
       "updatedAt": "2026-11-05T23:05:00.000Z"
-    },
-    {
-      "id": "98145c12-4c25-4149-9428-9119fe6d0973",
-      "company": "DWYER INSTRUMENTS, LLC",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "Westerville, Ohio, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4640548",
-      "url": "https://trueinterview.io/jobs/dwyer-instruments-llc-software-engineering-intern-98145c124c25",
-      "postedAt": "2026-11-05T23:02:30.000Z",
-      "updatedAt": "2026-11-05T23:02:30.000Z"
     },
     {
       "id": "b63b965b-2ff9-4a3e-b20c-dafb55de7ea2",
@@ -67108,31 +66892,6 @@
       "url": "https://trueinterview.io/jobs/sk-hynix-memory-solutions-america-inc-software-engineer-intern-6894f9169e2f",
       "postedAt": "2026-11-05T00:56:44.000Z",
       "updatedAt": "2026-11-05T00:56:44.000Z"
-    },
-    {
-      "id": "647327d5-70bb-44c4-b780-1b6d6772489e",
-      "company": "Idaho National Laboratory",
-      "title": "AI-Enhanced Automation Intern - Summer 2027",
-      "locations": [
-        "Idaho Falls, ID"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481829957/",
-      "url": "https://trueinterview.io/jobs/idaho-national-laboratory-ai-enhanced-automation-intern-summer-2027-647327d570bb",
-      "postedAt": "2026-11-05T00:00:00.000Z",
-      "updatedAt": "2026-11-05T00:00:00.000Z"
     },
     {
       "id": "0779a64e-2067-404e-88b1-8429a86aed94",
