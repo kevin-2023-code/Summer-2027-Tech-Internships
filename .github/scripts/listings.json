@@ -5,9 +5,323 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-10T00:24:37.513Z",
-  "count": 3279,
+  "listingsChangedAt": "2026-12-10T01:16:52.471Z",
+  "count": 3278,
   "listings": [
+    {
+      "id": "184ab03c-f089-4656-a650-d66fdb9de1ba",
+      "company": "State Street",
+      "title": "AI Engineering Intern - Full-time Internship (Jan - June 2027)",
+      "locations": [
+        "Cambridge, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4492077255/",
+      "url": "https://trueinterview.io/jobs/state-street-ai-engineering-intern-full-time-internship-jan-june-184ab03cf089",
+      "postedAt": "2026-12-10T00:34:00.000Z",
+      "updatedAt": "2026-12-10T00:34:00.000Z"
+    },
+    {
+      "id": "6e353c08-dd59-475c-ab28-0eb320f3cf75",
+      "company": "Bose Corporation",
+      "title": "Audio Machine Learning Research Intern | Summer 2027",
+      "locations": [
+        "Framingham, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500499096/",
+      "url": "https://trueinterview.io/jobs/bose-corporation-audio-machine-learning-research-intern-summer-2027-6e353c08dd59",
+      "postedAt": "2026-12-09T23:58:00.000Z",
+      "updatedAt": "2026-12-09T23:58:00.000Z"
+    },
+    {
+      "id": "cd569bd2-32e4-4801-801b-e144122a4355",
+      "company": "IBM",
+      "title": "Software Developer Intern 2027 SVL",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4498327281/",
+      "url": "https://trueinterview.io/jobs/ibm-software-developer-intern-2027-svl-cd569bd232e4",
+      "postedAt": "2026-12-09T23:56:00.000Z",
+      "updatedAt": "2026-12-09T23:56:00.000Z"
+    },
+    {
+      "id": "d9f02b84-16a6-4444-93e2-a8b054f2fbad",
+      "company": "Goaly AI",
+      "title": "Applied AI Engineer Intern — Summer 2027",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500480396/",
+      "url": "https://trueinterview.io/jobs/goaly-ai-applied-ai-engineer-intern-summer-2027-d9f02b8416a6",
+      "postedAt": "2026-12-09T23:51:00.000Z",
+      "updatedAt": "2026-12-09T23:51:00.000Z"
+    },
+    {
+      "id": "ef1ad811-d7da-4b83-a991-a205ba4cb247",
+      "company": "Enterprise",
+      "title": "Intern - Software Engineer, Summer 2027",
+      "locations": [
+        "St Louis, MO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499615048/",
+      "url": "https://trueinterview.io/jobs/enterprise-intern-software-engineer-summer-2027-ef1ad811d7da",
+      "postedAt": "2026-12-09T23:50:00.000Z",
+      "updatedAt": "2026-12-09T23:50:00.000Z"
+    },
+    {
+      "id": "e6baf3c9-a2f6-47a1-bd4c-7a6ce5634816",
+      "company": "Intuitive Machines",
+      "title": "Intern, Flight Software Engineering",
+      "locations": [
+        "Palo Alto, CA",
+        "San Jose, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA",
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500492473/",
+      "url": "https://trueinterview.io/jobs/intuitive-machines-intern-flight-software-engineering-e6baf3c9a2f6",
+      "postedAt": "2026-12-09T23:39:00.000Z",
+      "updatedAt": "2026-12-09T23:44:00.000Z"
+    },
+    {
+      "id": "02aa6a7f-1231-4ae1-bd21-fe0fa6baafbe",
+      "company": "Waymo",
+      "title": "2027 Summer Intern, BS, Infrastructure Software Engineer, Simulation",
+      "locations": [
+        "Mountain View, CA"
+      ],
+      "cities": [
+        "Mountain View, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499628376/",
+      "url": "https://trueinterview.io/jobs/waymo-2027-summer-intern-bs-infrastructure-software-engineer-02aa6a7f1231",
+      "postedAt": "2026-12-09T23:38:00.000Z",
+      "updatedAt": "2026-12-09T23:38:00.000Z"
+    },
+    {
+      "id": "378008cd-cf19-489d-9446-a02f6b5560cf",
+      "company": "General Dynamics Mission Systems",
+      "title": "Software Engineering Intern",
+      "locations": [
+        "Dedham, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499633269/",
+      "url": "https://trueinterview.io/jobs/general-dynamics-mission-systems-software-engineering-intern-378008cdcf19",
+      "postedAt": "2026-12-09T23:35:00.000Z",
+      "updatedAt": "2026-12-09T23:35:00.000Z"
+    },
+    {
+      "id": "35f7190a-0954-42e2-a761-617ff0ba20f3",
+      "company": "Enterprise",
+      "title": "Intern - Data Engineer (EFM IT), Summer 2027",
+      "locations": [
+        "St Louis, MO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499603628/",
+      "url": "https://trueinterview.io/jobs/enterprise-intern-data-engineer-efm-it-summer-2027-35f7190a0954",
+      "postedAt": "2026-12-09T23:25:00.000Z",
+      "updatedAt": "2026-12-09T23:25:00.000Z"
+    },
+    {
+      "id": "edb4ae38-9c71-49da-856b-c755b361223f",
+      "company": "Motorola Solutions",
+      "title": "Audio Software Engineering Intern (Summer 2027)",
+      "locations": [
+        "Plantation, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500467766/",
+      "url": "https://trueinterview.io/jobs/motorola-solutions-audio-software-engineering-intern-summer-2027-edb4ae389c71",
+      "postedAt": "2026-12-09T23:25:00.000Z",
+      "updatedAt": "2026-12-09T23:25:00.000Z"
+    },
+    {
+      "id": "d921830b-cac8-45a7-814c-6f8d11e1fc5f",
+      "company": "Peri",
+      "title": "Software Engineer Intern",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500482477/",
+      "url": "https://trueinterview.io/jobs/peri-software-engineer-intern-d921830bcac8",
+      "postedAt": "2026-12-09T23:25:00.000Z",
+      "updatedAt": "2026-12-09T23:25:00.000Z"
+    },
+    {
+      "id": "cfd0f9ba-5a55-4381-8efc-25abea6072d5",
+      "company": "Goaly AI",
+      "title": "AI Research Scientist Intern - Summer 2027 (PHD/MS)",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500472793/",
+      "url": "https://trueinterview.io/jobs/goaly-ai-ai-research-scientist-intern-summer-2027-phd-ms-cfd0f9ba5a55",
+      "postedAt": "2026-12-09T22:58:00.000Z",
+      "updatedAt": "2026-12-09T22:58:00.000Z"
+    },
     {
       "id": "34263e64-99e0-4a34-8dc9-4616672bbba1",
       "company": "Wealthspire",
@@ -7813,32 +8127,6 @@
       "updatedAt": "2026-12-04T06:00:00.000Z"
     },
     {
-      "id": "8389cad6-ad35-46ff-8b40-2ec6fa4c6b16",
-      "company": "Keysight Technologies",
-      "title": "Machine Learning Engineer - Internship",
-      "locations": [
-        "Loveland, CO",
-        "Santa Rosa, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://jobs.keysight.com/jobs/60404/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/keysight-technologies-machine-learning-engineer-internship-8389cad6ad35",
-      "postedAt": "2026-12-04T04:40:00.000Z",
-      "updatedAt": "2026-12-04T06:00:00.000Z"
-    },
-    {
       "id": "6de4a73b-defb-4d23-bb20-015474fb18e1",
       "company": "Labcorp",
       "title": "Intern - Associate Data Analyst",
@@ -7860,6 +8148,31 @@
       "source": "indeed",
       "applyUrl": "https://careers.labcorp.com/intern-associate-data-analyst/job/2638244",
       "url": "https://trueinterview.io/jobs/labcorp-intern-associate-data-analyst-6de4a73bdefb",
+      "postedAt": "2026-12-04T06:00:00.000Z",
+      "updatedAt": "2026-12-04T06:00:00.000Z"
+    },
+    {
+      "id": "35a8ece1-3eaa-431d-9a00-ce944fadf3a7",
+      "company": "NanoPath",
+      "title": "Diagnostics R&D Engineering Co-op (Jan '27 Start)",
+      "locations": [
+        "Cambridge, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/fdsdp8jd5us",
+      "url": "https://trueinterview.io/jobs/nanopath-diagnostics-r-and-d-engineering-co-op-jan-27-start-35a8ece13eaa",
       "postedAt": "2026-12-04T06:00:00.000Z",
       "updatedAt": "2026-12-04T06:00:00.000Z"
     },
@@ -71526,32 +71839,6 @@
       "updatedAt": "2026-11-04T20:05:00.000Z"
     },
     {
-      "id": "85c58ce9-ebea-48d5-9889-733bf9c04caa",
-      "company": "Smith+Nephew",
-      "title": "Intern Robotics Software Engineering",
-      "locations": [
-        "Pittsburgh, PA",
-        "Pittsburgh, Pennsylvania, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://smithnephew.wd5.myworkdayjobs.com/External/job/US---Pittsburgh-PA/Intern-Robotics-Software-Engineering_R92482",
-      "url": "https://trueinterview.io/jobs/smith-nephew-intern-robotics-software-engineering-85c58ce9ebea",
-      "postedAt": "2026-11-04T20:02:00.000Z",
-      "updatedAt": "2026-11-04T20:02:00.000Z"
-    },
-    {
       "id": "1009746d-446a-4313-94e2-07b20b54fc2c",
       "company": "BCG X",
       "title": "Forward Deployed AI Engineer, Internship, Campus, United States - BCG X",
@@ -74111,241 +74398,6 @@
       "updatedAt": "2026-11-04T05:33:14.000Z"
     },
     {
-      "id": "649453f0-6973-49f0-8cc6-8074167d4402",
-      "company": "Sony",
-      "title": "Internship - AI Application Engineer",
-      "locations": [
-        "Tokyo, Japan"
-      ],
-      "cities": [
-        "Tokyo"
-      ],
-      "countries": [
-        "Japan"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "senior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486336493/",
-      "url": "https://trueinterview.io/jobs/sony-internship-ai-application-engineer-649453f06973",
-      "postedAt": "2026-11-04T05:01:00.000Z",
-      "updatedAt": "2026-11-04T05:01:00.000Z"
-    },
-    {
-      "id": "2c39b0ff-7edd-4777-9fc7-740a594bc871",
-      "company": "Sony",
-      "title": "Internship - Research Engineer for Speech/Audio Signal Processing",
-      "locations": [
-        "Tokyo, Japan"
-      ],
-      "cities": [
-        "Tokyo"
-      ],
-      "countries": [
-        "Japan"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486338431/",
-      "url": "https://trueinterview.io/jobs/sony-internship-research-engineer-for-speech-audio-signal-2c39b0ff7edd",
-      "postedAt": "2026-11-04T04:56:00.000Z",
-      "updatedAt": "2026-11-04T04:56:00.000Z"
-    },
-    {
-      "id": "13d1faae-e98c-4a91-b3f1-65ad1cb1a350",
-      "company": "Sony",
-      "title": "Internship - Research engineer for data science and machine learning",
-      "locations": [
-        "Tokyo, Japan"
-      ],
-      "cities": [
-        "Tokyo"
-      ],
-      "countries": [
-        "Japan"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486330586/",
-      "url": "https://trueinterview.io/jobs/sony-internship-research-engineer-for-data-science-and-machine-13d1faaee98c",
-      "postedAt": "2026-11-04T04:46:00.000Z",
-      "updatedAt": "2026-11-04T04:46:00.000Z"
-    },
-    {
-      "id": "83751e66-884d-4738-be51-5c6656eb4795",
-      "company": "JM Family Enterprises, Inc.",
-      "title": "AI Center of Excellence (COE) Delivery Team Intern",
-      "locations": [
-        "Miami-Fort Lauderdale Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487207415/",
-      "url": "https://trueinterview.io/jobs/jm-family-enterprises-inc-ai-center-of-excellence-coe-delivery-team-83751e66884d",
-      "postedAt": "2026-11-04T04:40:00.000Z",
-      "updatedAt": "2026-11-04T04:40:00.000Z"
-    },
-    {
-      "id": "bd22b881-ae1a-4e4b-9043-5f2336bd4cd0",
-      "company": "Sony",
-      "title": "Internship - Audio-Visual AI Research Scientist",
-      "locations": [
-        "Tokyo, Japan"
-      ],
-      "cities": [
-        "Tokyo"
-      ],
-      "countries": [
-        "Japan"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4454244460/",
-      "url": "https://trueinterview.io/jobs/sony-internship-audio-visual-ai-research-scientist-bd22b881ae1a",
-      "postedAt": "2026-11-04T04:31:00.000Z",
-      "updatedAt": "2026-11-04T04:31:00.000Z"
-    },
-    {
-      "id": "643ec76c-7a7a-4dda-a495-e07c187df99a",
-      "company": "Sony",
-      "title": "Internship - Research Engineer for Natural Language Processing",
-      "locations": [
-        "Tokyo, Japan"
-      ],
-      "cities": [
-        "Tokyo"
-      ],
-      "countries": [
-        "Japan"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4454243488/",
-      "url": "https://trueinterview.io/jobs/sony-internship-research-engineer-for-natural-language-processing-643ec76c7a7a",
-      "postedAt": "2026-11-04T04:31:00.000Z",
-      "updatedAt": "2026-11-04T04:31:00.000Z"
-    },
-    {
-      "id": "57e6cb6d-9a3b-4515-8712-d894c9a54d6e",
-      "company": "Sony",
-      "title": "Internship - Researcher / Natural Language Processing (NLP) for Multimodal Machine Learning",
-      "locations": [
-        "Tokyo, Japan"
-      ],
-      "cities": [
-        "Tokyo"
-      ],
-      "countries": [
-        "Japan"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4454257388/",
-      "url": "https://trueinterview.io/jobs/sony-internship-researcher-natural-language-processing-nlp-57e6cb6d9a3b",
-      "postedAt": "2026-11-04T04:31:00.000Z",
-      "updatedAt": "2026-11-04T04:31:00.000Z"
-    },
-    {
-      "id": "f684ddeb-7a34-41ae-8033-42053f0f1c9e",
-      "company": "targetjobs UK",
-      "title": "Software Engineering Internship",
-      "locations": [
-        "Dundee, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4486341076/",
-      "url": "https://trueinterview.io/jobs/targetjobs-uk-software-engineering-internship-f684ddeb7a34",
-      "postedAt": "2026-11-04T03:40:00.000Z",
-      "updatedAt": "2026-11-04T03:40:00.000Z"
-    },
-    {
-      "id": "30058373-b075-47da-8abe-e28d292a1cab",
-      "company": "ASML",
-      "title": "Internship- Business Systems AI",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487200173/",
-      "url": "https://trueinterview.io/jobs/asml-internship-business-systems-ai-30058373b075",
-      "postedAt": "2026-11-04T02:57:00.000Z",
-      "updatedAt": "2026-11-04T02:57:00.000Z"
-    },
-    {
       "id": "de79c6d4-f6be-4b42-bd49-19e41f5e0282",
       "company": "AECOM",
       "title": "Highway Engineering Intern - Hiring Event with AECOM - Arlington, VA",
@@ -75443,31 +75495,6 @@
       "updatedAt": "2026-11-03T06:00:00.000Z"
     },
     {
-      "id": "7a27c632-abf7-4b5c-8198-4938dd6765fd",
-      "company": "Fives",
-      "title": "Co-Op: Electrical Engineering",
-      "locations": [
-        "Hebron, KY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://career.fivesgroup.com/career?company=fives&career_ns=job_listing&career_job_req_id=6504&lang=en_US",
-      "url": "https://trueinterview.io/jobs/fives-co-op-electrical-engineering-7a27c632abf7",
-      "postedAt": "2026-11-03T06:00:00.000Z",
-      "updatedAt": "2026-11-03T06:00:00.000Z"
-    },
-    {
       "id": "807bb13b-02ca-4806-b187-4081909e3ba0",
       "company": "Hitachi Energy",
       "title": "Intern Safety Specialist (Fall 2027, 8-12 months)",
@@ -75780,31 +75807,6 @@
       "source": "ats-boards",
       "applyUrl": "https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10006003",
       "url": "https://trueinterview.io/jobs/bhe-berkshire-hathaway-energy-intern-gas-engineering-6c93b97f075b",
-      "postedAt": "2026-11-03T00:00:00.000Z",
-      "updatedAt": "2026-11-03T00:00:00.000Z"
-    },
-    {
-      "id": "ff32d7f9-2c68-490c-8bb8-8c53295fb85a",
-      "company": "Itron, Inc.",
-      "title": "Intern - Data Analytics and Automation, Finance",
-      "locations": [
-        "Liberty Lake, Washington, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://itron.wd5.myworkdayjobs.com/Itron/job/United-States-of-America-Washington-Liberty-Lake/Intern---Data-Analytics-and-Automation--Finance_JR103020-1",
-      "url": "https://trueinterview.io/jobs/itron-inc-intern-data-analytics-and-automation-finance-ff32d7f92c68",
       "postedAt": "2026-11-03T00:00:00.000Z",
       "updatedAt": "2026-11-03T00:00:00.000Z"
     },
@@ -76190,31 +76192,6 @@
       "source": "indeed",
       "applyUrl": "https://lockheedmartin.eightfold.ai/careers/job/996477721195?domain=lockheedmartin.com",
       "url": "https://trueinterview.io/jobs/lockheed-martin-it-infrastructure-intern-summer-2027-9a17df679c88",
-      "postedAt": "2026-11-02T06:00:00.000Z",
-      "updatedAt": "2026-11-02T06:00:00.000Z"
-    },
-    {
-      "id": "cfbff48b-70b7-4265-812e-83bfe232a945",
-      "company": "Merck",
-      "title": "2027 Future Talent Program - Patient Data Learning - Co-op",
-      "locations": [
-        "Cambridge, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.merck.com/us/en/job/R424526",
-      "url": "https://trueinterview.io/jobs/merck-2027-future-talent-program-patient-data-learning-co-op-cfbff48b70b7",
       "postedAt": "2026-11-02T06:00:00.000Z",
       "updatedAt": "2026-11-02T06:00:00.000Z"
     },
