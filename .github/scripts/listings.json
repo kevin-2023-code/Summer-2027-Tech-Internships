@@ -5,9 +5,35 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T13:11:09.297Z",
-  "count": 2639,
+  "listingsChangedAt": "2026-12-11T14:11:44.245Z",
+  "count": 2638,
   "listings": [
+    {
+      "id": "30bc33b4-244c-4b3e-8591-b539cd0de6fa",
+      "company": "Siemens Digital Industries Software",
+      "title": "Internship - Smart Factory Web Developer - Strategic Student Program",
+      "locations": [
+        "Genoa, Liguria, Italy",
+        "Turin, Piedmont, Italy"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Frontend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500107385/",
+      "url": "https://trueinterview.io/jobs/siemens-digital-industries-software-internship-smart-factory-web-30bc33b4244c",
+      "postedAt": "2026-12-11T13:14:00.000Z",
+      "updatedAt": "2026-12-11T13:14:00.000Z"
+    },
     {
       "id": "8f04f7b3-f9ea-4100-9211-543210221d39",
       "company": "Forward",
@@ -59,6 +85,33 @@
       "url": "https://trueinterview.io/jobs/neogen-corporation-software-or-firmware-engineer-intern-70df7db920de",
       "postedAt": "2026-12-11T11:26:00.000Z",
       "updatedAt": "2026-12-11T11:26:00.000Z"
+    },
+    {
+      "id": "c112d1e2-8160-4441-92a0-5fc910f3146d",
+      "company": "Siemens Healthineers",
+      "title": "Embedded Software Developer Co-Op",
+      "locations": [
+        "Ottawa, Ontario, Canada"
+      ],
+      "cities": [
+        "Ottawa, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499147306/",
+      "url": "https://trueinterview.io/jobs/siemens-healthineers-embedded-software-developer-co-op-c112d1e28160",
+      "postedAt": "2026-12-11T11:21:00.000Z",
+      "updatedAt": "2026-12-11T11:21:00.000Z"
     },
     {
       "id": "48cb8e31-7c0e-4360-873b-65f4d1d78640",
@@ -478,7 +531,12 @@
       "company": "Seagate Technology",
       "title": "Software Engineering Summer 2027 Intern - Edge Engineering Client Software",
       "locations": [
-        "Fremont, CA"
+        "Fremont, CA",
+        "Fremont USA Research Center",
+        "Longmont, United States",
+        "Normandale, United States",
+        "Remote United States",
+        "Shakopee, United States"
       ],
       "cities": [
         "Fremont, CA"
@@ -495,7 +553,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499103080/",
+      "applyUrl": "https://career41.sapsf.com/career?career_ns=job_listing&company=seagatetec&rcm_site_locale=en_US&career_job_req_id=15480",
       "url": "https://trueinterview.io/jobs/seagate-technology-software-engineering-summer-2027-intern-edge-58e3d2a2daa7",
       "postedAt": "2026-12-11T00:26:04.000Z",
       "updatedAt": "2026-12-11T00:26:04.000Z"
@@ -1017,6 +1075,31 @@
       "url": "https://trueinterview.io/jobs/asana-software-engineer-intern-665ac152f009",
       "postedAt": "2026-12-10T22:50:00.000Z",
       "updatedAt": "2026-12-10T22:50:00.000Z"
+    },
+    {
+      "id": "a559eb1e-fc93-42c8-ae9f-cfdc182ebb33",
+      "company": "PACCAR",
+      "title": "Summer Internship 2027 - Vehicle Software and Diagnostics Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://career5.successfactors.eu/career?career_ns=job_listing&company=paccarinc&rcm_site_locale=en_US&career_job_req_id=74272",
+      "url": "https://trueinterview.io/jobs/paccar-summer-internship-2027-vehicle-software-and-diagnostics-a559eb1efc93",
+      "postedAt": "2026-12-10T20:52:28.000Z",
+      "updatedAt": "2026-12-10T20:52:28.000Z"
     },
     {
       "id": "2c64cee8-a815-43f3-b1c2-a063fde5cc18",
@@ -4222,31 +4305,6 @@
       "updatedAt": "2026-12-08T07:23:00.000Z"
     },
     {
-      "id": "2328676d-b1fa-444b-ba53-21cd8d6ada3a",
-      "company": "BMW (UK) Limited",
-      "title": "Dimensional Quality Engineering Co-Op (Summer 2027)",
-      "locations": [
-        "Spartanburg, SC, USA,"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://career5.successfactors.eu/career?career_ns=job_listing&company=bmwag&rcm_site_locale=en_US&career_job_req_id=195681",
-      "url": "https://trueinterview.io/jobs/bmw-uk-limited-dimensional-quality-engineering-co-op-summer-2027-2328676db1fa",
-      "postedAt": "2026-12-08T07:01:17.000Z",
-      "updatedAt": "2026-12-08T07:01:17.000Z"
-    },
-    {
       "id": "6986ccbe-51cb-4bc1-808e-85d00088be80",
       "company": "TikTok",
       "title": "AI Product Designer - Project Intern (TikTok Design) - 2027 Start",
@@ -4347,31 +4405,6 @@
       "source": "indeed",
       "applyUrl": "https://apply-v3.jobsync.io/indeed/r-app/3745cc6d118be45189222cb7bace7513f61d48910155d28dc2c04c27/",
       "url": "https://trueinterview.io/jobs/davey-tree-software-engineering-intern-026b38597212",
-      "postedAt": "2026-12-08T06:00:00.000Z",
-      "updatedAt": "2026-12-08T06:00:00.000Z"
-    },
-    {
-      "id": "2459d809-9f11-4424-8d57-1be71193370b",
-      "company": "Eaton",
-      "title": "Manufacturing Quality Engineer Co-op",
-      "locations": [
-        "Rumford, RI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79348&lang=en_US&jobPipeline=Indeed",
-      "url": "https://trueinterview.io/jobs/eaton-manufacturing-quality-engineer-co-op-2459d8099f11",
       "postedAt": "2026-12-08T06:00:00.000Z",
       "updatedAt": "2026-12-08T06:00:00.000Z"
     },
@@ -11870,6 +11903,31 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/8m6jlfxt7us",
       "url": "https://trueinterview.io/jobs/anduril-2027-software-engineer-intern-67b56e70c6d9",
+      "postedAt": "2026-12-03T06:00:00.000Z",
+      "updatedAt": "2026-12-03T06:00:00.000Z"
+    },
+    {
+      "id": "57674d63-c6a0-4cac-8f8d-b382a3031be2",
+      "company": "Anduril",
+      "title": "Fall 2027 Manufacturing Engineer Co-op",
+      "locations": [
+        "Santa Ana, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/35asixyk7us",
+      "url": "https://trueinterview.io/jobs/anduril-fall-2027-manufacturing-engineer-co-op-57674d63c6a0",
       "postedAt": "2026-12-03T06:00:00.000Z",
       "updatedAt": "2026-12-03T06:00:00.000Z"
     },
@@ -36720,31 +36778,6 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/utvt7whf8us",
       "url": "https://trueinterview.io/jobs/scout-space-embedded-firmware-engineering-intern-cd4769645bdc",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "e2638d1c-0587-415d-a725-dce2ceae332e",
-      "company": "Tenet Healthcare",
-      "title": "Cloud Engineer Intern – Summer 2027 – Onsite in Dallas, TX",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.tenethealth.com/job/-/-/1127/103501022144",
-      "url": "https://trueinterview.io/jobs/tenet-healthcare-cloud-engineer-intern-summer-2027-onsite-in-dallas-e2638d1c0587",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -68277,56 +68310,6 @@
       "url": "https://trueinterview.io/jobs/hex-ai-engineer-intern-f77d5495c54b",
       "postedAt": "2026-10-12T22:39:24.000Z",
       "updatedAt": "2026-10-12T22:39:24.000Z"
-    },
-    {
-      "id": "021a7b61-f472-4ac6-acb2-da536124a6b8",
-      "company": "Meta",
-      "title": "Research Scientist Intern, Audio-Visual Conversation Scene Generation (PhD)",
-      "locations": [
-        "Redmond, WA, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.metacareers.com/profile/job_details/3364701000388712/",
-      "url": "https://trueinterview.io/jobs/meta-research-scientist-intern-audio-visual-conversation-scene-021a7b61f472",
-      "postedAt": "2026-10-12T14:06:54.000Z",
-      "updatedAt": "2026-10-12T14:06:54.000Z"
-    },
-    {
-      "id": "0c7f6798-d605-4b72-b548-685ded76b6fb",
-      "company": "CapTech Consulting",
-      "title": "Consulting Internship: Data Analysis/Data Engineering (Summer 2027)",
-      "locations": [
-        "Richmond, Virginia, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/CapTechConsulting/744000155023169-consulting-internship-data-analysis-data-engineering-summer-2027-",
-      "url": "https://trueinterview.io/jobs/captech-consulting-consulting-internship-data-analysis-data-0c7f6798d605",
-      "postedAt": "2026-10-12T13:27:42.000Z",
-      "updatedAt": "2026-10-12T13:27:42.000Z"
     }
   ]
 }
