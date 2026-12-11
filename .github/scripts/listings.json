@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T01:15:55.358Z",
-  "count": 2769,
+  "listingsChangedAt": "2026-12-11T02:14:58.621Z",
+  "count": 2761,
   "listings": [
     {
       "id": "58e3d2a2-daa7-4204-a8b4-3c254bdff4f1",
@@ -190,6 +190,85 @@
       "updatedAt": "2026-12-11T00:03:00.000Z"
     },
     {
+      "id": "4c360931-1066-40da-8433-6601ecb107ab",
+      "company": "General Dynamics Information Technology",
+      "title": "2027 Summer Intern - Defense Angencies (AI/ML)",
+      "locations": [
+        "Falls Church, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501067385/",
+      "url": "https://trueinterview.io/jobs/general-dynamics-information-technology-2027-summer-intern-defense-4c3609311066",
+      "postedAt": "2026-12-11T00:02:00.000Z",
+      "updatedAt": "2026-12-11T00:02:00.000Z"
+    },
+    {
+      "id": "258419fb-8351-4d40-9e06-e3f2db603e2e",
+      "company": "Lifetime Benefit Solutions, Inc.",
+      "title": "College Intern - Spring 2027 - AI Engineering (Multiple Openings Available)",
+      "locations": [
+        "DeWitt, NY",
+        "Albany, NY",
+        "Buffalo, NY",
+        "Rochester, NY",
+        "Utica, NY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501057928/",
+      "url": "https://trueinterview.io/jobs/lifetime-benefit-solutions-inc-college-intern-spring-2027-ai-258419fb8351",
+      "postedAt": "2026-12-10T23:41:00.000Z",
+      "updatedAt": "2026-12-11T00:02:00.000Z"
+    },
+    {
+      "id": "e810d585-65c2-41fb-b729-6bc5c3c7d462",
+      "company": "Menasha Corporation",
+      "title": "Data Analyst Intern",
+      "locations": [
+        "Neenah, WI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501069085/",
+      "url": "https://trueinterview.io/jobs/menasha-corporation-data-analyst-intern-e810d58565c2",
+      "postedAt": "2026-12-11T00:02:00.000Z",
+      "updatedAt": "2026-12-11T00:02:00.000Z"
+    },
+    {
       "id": "2da0818a-18c6-460d-91e8-c790de3a977f",
       "company": "Viasat",
       "title": "System Test Automation Engineer Intern",
@@ -290,32 +369,6 @@
       "url": "https://trueinterview.io/jobs/enfos-software-engineer-intern-summer-2027-eb7f68238d75",
       "postedAt": "2026-12-10T23:46:00.000Z",
       "updatedAt": "2026-12-10T23:46:00.000Z"
-    },
-    {
-      "id": "258419fb-8351-4d40-9e06-e3f2db603e2e",
-      "company": "Lifetime Benefit Solutions, Inc.",
-      "title": "College Intern - Spring 2027 - AI Engineering (Multiple Openings Available)",
-      "locations": [
-        "DeWitt, NY",
-        "Albany, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501057928/",
-      "url": "https://trueinterview.io/jobs/lifetime-benefit-solutions-inc-college-intern-spring-2027-ai-258419fb8351",
-      "postedAt": "2026-12-10T23:41:00.000Z",
-      "updatedAt": "2026-12-10T23:41:00.000Z"
     },
     {
       "id": "f91430de-8199-46f8-8c5d-146b814f1569",
@@ -35335,33 +35388,6 @@
       "updatedAt": "2026-11-19T07:15:00.000Z"
     },
     {
-      "id": "747fdfbe-ac81-49c0-b771-ab9684a9d6d0",
-      "company": "Tencent",
-      "title": "WXG - Data Scientist Intern (Safety Strategies)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Data Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492286176/",
-      "url": "https://trueinterview.io/jobs/tencent-wxg-data-scientist-intern-safety-strategies-747fdfbeac81",
-      "postedAt": "2026-11-19T06:15:00.000Z",
-      "updatedAt": "2026-11-19T06:15:00.000Z"
-    },
-    {
       "id": "efe8e5c1-c80a-402e-87cf-f33236dffb60",
       "company": "St. Luke's Health System",
       "title": "Intern-Identity and Access Management - 158255",
@@ -52768,60 +52794,6 @@
       "updatedAt": "2026-11-12T06:13:00.000Z"
     },
     {
-      "id": "6fcdbbba-d893-4a05-a887-de3ffc7f426d",
-      "company": "Astranis",
-      "title": "Software Engineer - Enterprise Systems Intern (Summer 2027)",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/51v66abl6us",
-      "url": "https://trueinterview.io/jobs/astranis-software-engineer-enterprise-systems-intern-summer-2027-6fcdbbbad893",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
-      "id": "7b8c66bb-a7f9-4a7c-992f-3b28905f4a23",
-      "company": "Astranis",
-      "title": "Software Engineer Backend Intern (Summer 2027)",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/b6yo9etc6us",
-      "url": "https://trueinterview.io/jobs/astranis-software-engineer-backend-intern-summer-2027-7b8c66bba7f9",
-      "postedAt": "2026-11-12T06:00:00.000Z",
-      "updatedAt": "2026-11-12T06:00:00.000Z"
-    },
-    {
       "id": "9c814ed8-2482-4853-9e10-7c50000dcdb8",
       "company": "Atalanta",
       "title": "Forward Deployed Engineer Intern",
@@ -59253,81 +59225,6 @@
       "updatedAt": "2026-11-10T06:00:00.000Z"
     },
     {
-      "id": "bcf88a23-6db7-478c-8863-a41d1029abc6",
-      "company": "Trimble",
-      "title": "Software Engineer Intern",
-      "locations": [
-        "Lake Oswego, OR"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OR-Lake-Oswego/Software-Engineer-Intern_R58171",
-      "url": "https://trueinterview.io/jobs/trimble-software-engineer-intern-bcf88a236db7",
-      "postedAt": "2026-11-10T05:04:00.000Z",
-      "updatedAt": "2026-11-10T06:00:00.000Z"
-    },
-    {
-      "id": "e7f1cdd8-7b0e-461a-b262-c304501a99e1",
-      "company": "onsemi",
-      "title": "Spring 2027 - AI & Data Analytics Intern",
-      "locations": [
-        "Scottsdale, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489416248/",
-      "url": "https://trueinterview.io/jobs/onsemi-spring-2027-ai-and-data-analytics-intern-e7f1cdd87b0e",
-      "postedAt": "2026-11-10T05:32:00.000Z",
-      "updatedAt": "2026-11-10T05:32:00.000Z"
-    },
-    {
-      "id": "f5cca3dc-a444-4104-b17b-4a7c7ab2656a",
-      "company": "ASML",
-      "title": "Internship-Co-Op: AI Engineer",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489185656/",
-      "url": "https://trueinterview.io/jobs/asml-internship-co-op-ai-engineer-f5cca3dca444",
-      "postedAt": "2026-11-10T00:40:00.000Z",
-      "updatedAt": "2026-11-10T05:11:00.000Z"
-    },
-    {
       "id": "0f82e65d-36bd-4f57-944d-a8dbcbd855d1",
       "company": "Epic Games",
       "title": "AI Programmer Intern",
@@ -59555,107 +59452,6 @@
       "url": "https://trueinterview.io/jobs/regent-systems-engineering-intern-summer-35526e02d42f",
       "postedAt": "2026-11-10T01:00:31.000Z",
       "updatedAt": "2026-11-10T01:00:31.000Z"
-    },
-    {
-      "id": "2cdd15df-af16-490d-a6fe-cec335ec44b7",
-      "company": "Kiewit",
-      "title": "Machine Learning Intern - Kiewit Data Services (Summer 2027)",
-      "locations": [
-        "Omaha, NE"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487989117/",
-      "url": "https://trueinterview.io/jobs/kiewit-machine-learning-intern-kiewit-data-services-summer-2027-2cdd15dfaf16",
-      "postedAt": "2026-11-10T00:47:00.000Z",
-      "updatedAt": "2026-11-10T00:47:00.000Z"
-    },
-    {
-      "id": "67856ad7-eb98-4942-a07c-7abeec52dd16",
-      "company": "PennEngineering®",
-      "title": "AI & Data Intern",
-      "locations": [
-        "Danboro, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489151744/",
-      "url": "https://trueinterview.io/jobs/pennengineering-ai-and-data-intern-67856ad7eb98",
-      "postedAt": "2026-11-10T00:38:00.000Z",
-      "updatedAt": "2026-11-10T00:38:00.000Z"
-    },
-    {
-      "id": "57d2edf1-56ea-4e3f-923f-0a5ed5f9fe4d",
-      "company": "Tonic.ai",
-      "title": "Forward Deployed Engineer, Data De-Identification (Co-op)",
-      "locations": [
-        "United States",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Data Engineer",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://jobs.ashbyhq.com/TonicAI/e632d472-fbd2-475a-9878-536c0eacb5e9",
-      "url": "https://trueinterview.io/jobs/tonic-ai-forward-deployed-engineer-data-de-identification-co-op-57d2edf156ea",
-      "postedAt": "2026-11-10T00:14:00.000Z",
-      "updatedAt": "2026-11-10T00:14:00.000Z"
-    },
-    {
-      "id": "e9df295d-736d-4699-a9b4-f0048a57e5f1",
-      "company": "FormFactor Inc.",
-      "title": "Software Engineer Intern",
-      "locations": [
-        "Livermore, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://formfactor.wd1.myworkdayjobs.com/FFI-Careers/job/Livermore-CA/Software-Engineer-Intern_JR101288",
-      "url": "https://trueinterview.io/jobs/formfactor-inc-software-engineer-intern-e9df295d736d",
-      "postedAt": "2026-11-10T00:05:00.000Z",
-      "updatedAt": "2026-11-10T00:05:00.000Z"
     },
     {
       "id": "146e5e71-2294-422d-8162-3293bb08ee52",
