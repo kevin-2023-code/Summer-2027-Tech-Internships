@@ -5,9 +5,113 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T08:13:54.125Z",
-  "count": 2671,
+  "listingsChangedAt": "2026-12-11T09:11:47.935Z",
+  "count": 2662,
   "listings": [
+    {
+      "id": "ba0ec6e8-d5b4-47fc-b2c1-3fd46312048a",
+      "company": "Planet",
+      "title": "Intern, Software Engineer - Enterprise AI",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501322181/",
+      "url": "https://trueinterview.io/jobs/planet-intern-software-engineer-enterprise-ai-ba0ec6e8d5b4",
+      "postedAt": "2026-12-11T08:19:00.000Z",
+      "updatedAt": "2026-12-11T08:19:00.000Z"
+    },
+    {
+      "id": "0806b530-7d03-4ef3-9743-6b25720ab0c5",
+      "company": "GE Vernova",
+      "title": "GE Vernova GridOS Software Test Engineer - Intern - Summer 2027",
+      "locations": [
+        "Bellevue, WA"
+      ],
+      "cities": [
+        "Bellevue, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499798630/",
+      "url": "https://trueinterview.io/jobs/ge-vernova-gridos-software-test-engineer-intern-summer-2027-0806b5307d03",
+      "postedAt": "2026-12-11T08:14:00.000Z",
+      "updatedAt": "2026-12-11T08:14:00.000Z"
+    },
+    {
+      "id": "fbf8e003-f43a-4dc5-83ab-51501f781365",
+      "company": "Siemens EDA (Siemens Digital Industries Software)",
+      "title": "Strategic Student Program: Software & Quality Assurance Intern (Summer 2027; EBS)",
+      "locations": [
+        "Huntsville, AL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500110265/",
+      "url": "https://trueinterview.io/jobs/siemens-eda-siemens-digital-industries-software-strategic-student-fbf8e003f43a",
+      "postedAt": "2026-12-11T08:12:00.000Z",
+      "updatedAt": "2026-12-11T08:12:00.000Z"
+    },
+    {
+      "id": "61d64591-c76e-4585-978b-3ceb4c02ae1b",
+      "company": "Hologic, Inc.",
+      "title": "Co-op, Software Engineer",
+      "locations": [
+        "Marlborough, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4498795595/",
+      "url": "https://trueinterview.io/jobs/hologic-inc-co-op-software-engineer-61d64591c76e",
+      "postedAt": "2026-12-11T01:24:00.000Z",
+      "updatedAt": "2026-12-11T07:20:00.000Z"
+    },
     {
       "id": "1a49091d-3d07-43b5-a05f-002301addeb2",
       "company": "Oracle",
@@ -32,6 +136,31 @@
       "url": "https://trueinterview.io/jobs/oracle-intern-conversion-applied-scientist-1a49091d3d07",
       "postedAt": "2026-12-11T06:49:00.000Z",
       "updatedAt": "2026-12-11T06:49:00.000Z"
+    },
+    {
+      "id": "d3a5ad80-244e-4754-8ffc-6ae7344ac1a2",
+      "company": "Capgemini Engineering",
+      "title": "Software Developer Intern",
+      "locations": [
+        "Massachusetts, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501310629/",
+      "url": "https://trueinterview.io/jobs/capgemini-engineering-software-developer-intern-d3a5ad80244e",
+      "postedAt": "2026-12-11T06:20:00.000Z",
+      "updatedAt": "2026-12-11T06:20:00.000Z"
     },
     {
       "id": "6677ab45-eee2-4823-b368-6be6b2c5b0d4",
@@ -186,31 +315,6 @@
       "url": "https://trueinterview.io/jobs/trimble-inc-software-testing-engineer-intern-5233afc008ca",
       "postedAt": "2026-12-11T04:21:00.000Z",
       "updatedAt": "2026-12-11T04:21:00.000Z"
-    },
-    {
-      "id": "61d64591-c76e-4585-978b-3ceb4c02ae1b",
-      "company": "Hologic, Inc.",
-      "title": "Co-op, Software Engineer",
-      "locations": [
-        "Marlborough, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4498795595/",
-      "url": "https://trueinterview.io/jobs/hologic-inc-co-op-software-engineer-61d64591c76e",
-      "postedAt": "2026-12-11T01:24:00.000Z",
-      "updatedAt": "2026-12-11T01:24:00.000Z"
     },
     {
       "id": "58e3d2a2-daa7-4204-a8b4-3c254bdff4f1",
@@ -46161,33 +46265,6 @@
       "updatedAt": "2026-11-14T11:24:00.000Z"
     },
     {
-      "id": "1733b805-2b8f-4595-8725-fddeb855d85e",
-      "company": "ByteDance",
-      "title": "Network Software Development Engineer Intern(Network Observation) - 2027 Summer",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474551542/",
-      "url": "https://trueinterview.io/jobs/bytedance-network-software-development-engineer-intern-network-1733b8052b8f",
-      "postedAt": "2026-11-13T10:52:00.000Z",
-      "updatedAt": "2026-11-14T10:43:00.000Z"
-    },
-    {
       "id": "5f2c95a9-345f-4e45-b988-af2841ea942e",
       "company": "ByteDance",
       "title": "Software Development Engineer Intern (Network Automation) - 2027 Summer",
@@ -56336,31 +56413,6 @@
       "updatedAt": "2026-11-11T08:47:25.000Z"
     },
     {
-      "id": "5ea2a5cd-aad3-4efc-9262-0dbdd5d3a1dd",
-      "company": "AeroVironment",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "Lawrence, KS"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Lawrence-KS/Software-Engineering-Intern_9360",
-      "url": "https://trueinterview.io/jobs/aerovironment-software-engineering-intern-5ea2a5cdaad3",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
       "id": "0ec1f31f-8787-4fe5-943e-286a43f4ca71",
       "company": "Amazon.com",
       "title": "Software Development Engineer Intern - Artificial General Intelligence (Summer 2027)",
@@ -56411,185 +56463,6 @@
       "applyUrl": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013238",
       "url": "https://trueinterview.io/jobs/emerson-rf-engineering-co-op-jul-dec-2027-b3ec45e282bb",
       "postedAt": "2026-11-11T00:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "77d628cc-469b-4b51-bd55-4b6662b331cd",
-      "company": "Encore Global",
-      "title": "IT Intern, Oracle ERP – Summer 2027",
-      "locations": [
-        "Schiller Park, IL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.encoreglobal.com/job/-/-/6228/103160643136",
-      "url": "https://trueinterview.io/jobs/encore-global-it-intern-oracle-erp-summer-2027-77d628cc469b",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "6fc53db4-ffb3-4d70-9b51-3a54a6fe3062",
-      "company": "LyondellBasell",
-      "title": "National Society of Black Engineers - Digital Technology Intern 2027",
-      "locations": [
-        "Houston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.lyondellbasell.com/job/Houston-National-Society-of-Black-Engineers-Digital-Technology-Intern-2027-TX-77056/1449913800/",
-      "url": "https://trueinterview.io/jobs/lyondellbasell-national-society-of-black-engineers-digital-6fc53db4ffb3",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "6bd227e6-268e-4750-9865-1c29ab80734c",
-      "company": "PTC",
-      "title": "Creo Core Geometry Intern (Summer 2027)",
-      "locations": [
-        "Boston, MA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ptc.wd1.myworkdayjobs.com/en-US/PTC/job/Boston-MA-USA/Creo-Core-Geometry-Intern--Summer-2027-_JR112959",
-      "url": "https://trueinterview.io/jobs/ptc-creo-core-geometry-intern-summer-2027-6bd227e6268e",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "a4de77e0-b67b-41ec-9437-30909ea0fde5",
-      "company": "PTC",
-      "title": "Creo Graphics Engineering Intern (Summer 2027)",
-      "locations": [
-        "Boston, MA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ptc.wd1.myworkdayjobs.com/en-US/PTC/job/Boston-MA-USA/Creo-Graphics-Engineering-Intern--Summer-2027-_JR112970",
-      "url": "https://trueinterview.io/jobs/ptc-creo-graphics-engineering-intern-summer-2027-a4de77e0b67b",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "b8d339c6-38bf-4685-ad70-04154636fda9",
-      "company": "Punch Through",
-      "title": "Cloud Software Engineer Hybrid Internship",
-      "locations": [
-        "Minneapolis, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.punchthrough.com/cloud-software-engineer-intern-hybrid/en",
-      "url": "https://trueinterview.io/jobs/punch-through-cloud-software-engineer-hybrid-internship-b8d339c638bf",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "2f1ec8c6-0f60-4d60-a51d-23338a479415",
-      "company": "Sanmina",
-      "title": "Platform Engineering Intern",
-      "locations": [
-        "Huntsville, AL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.talemetry.com/sanmina/jobs/apply?job_list_id=10303&tj_id=18472616&tm_company=96474&tm_job=201906&tm_event=view",
-      "url": "https://trueinterview.io/jobs/sanmina-platform-engineering-intern-2f1ec8c60f60",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "dd8aa566-7127-4c88-a7b7-743aff23f06a",
-      "company": "SecurityMetrics",
-      "title": "Intern - Software Engineer",
-      "locations": [
-        "Orem, UT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://securitymetrics.bamboohr.com/careers/215?postedDate=2026-11-11",
-      "url": "https://trueinterview.io/jobs/securitymetrics-intern-software-engineer-dd8aa5667127",
-      "postedAt": "2026-11-11T06:00:00.000Z",
       "updatedAt": "2026-11-11T06:00:00.000Z"
     },
     {
@@ -69060,102 +68933,6 @@
       "url": "https://trueinterview.io/jobs/doctolib-software-engineer-intern-fullstack-x-f-m-amsterdam-3c697149f5d6",
       "postedAt": "2026-10-12T09:11:57.000Z",
       "updatedAt": "2026-10-12T09:11:57.000Z"
-    },
-    {
-      "id": "63af327d-f42b-42a1-a8de-7a1cfe98217c",
-      "company": "Doctolib",
-      "title": "Software Engineer Intern - Fullstack (x/f/m) - Milano",
-      "locations": [
-        "Milan"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/doctolib/19f389f4-1374-4c61-ae03-aae839f65bf4",
-      "url": "https://trueinterview.io/jobs/doctolib-software-engineer-intern-fullstack-x-f-m-milano-63af327df42b",
-      "postedAt": "2026-10-12T08:41:03.000Z",
-      "updatedAt": "2026-10-12T08:41:03.000Z"
-    },
-    {
-      "id": "196351f1-1097-4d6f-8573-a32ecc2b388f",
-      "company": "Doctolib",
-      "title": "Software Engineering Intern - Fullstack (x/f/m) - Niort",
-      "locations": [
-        "Niort"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/doctolib/0ec84e52-5047-440c-9a67-e0d0898c9783",
-      "url": "https://trueinterview.io/jobs/doctolib-software-engineering-intern-fullstack-x-f-m-niort-196351f11097",
-      "postedAt": "2026-10-12T08:40:25.000Z",
-      "updatedAt": "2026-10-12T08:40:25.000Z"
-    },
-    {
-      "id": "3cabe319-92a1-4348-8ebf-3369ec944472",
-      "company": "Doctolib",
-      "title": "Software Engineering intern - Fullstack (x/f/m) - Nantes",
-      "locations": [
-        "Nantes"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/doctolib/b651081d-d5eb-4ffb-93e0-643b81bcfa1f",
-      "url": "https://trueinterview.io/jobs/doctolib-software-engineering-intern-fullstack-x-f-m-nantes-3cabe31992a1",
-      "postedAt": "2026-10-12T08:39:53.000Z",
-      "updatedAt": "2026-10-12T08:39:53.000Z"
-    },
-    {
-      "id": "9e3c28ba-79df-46e3-80d7-fc8e213dad5f",
-      "company": "Doctolib",
-      "title": "Software Engineering Intern - Fullstack (x/f/m) - Paris",
-      "locations": [
-        "Paris"
-      ],
-      "cities": [
-        "Paris"
-      ],
-      "countries": [
-        "France"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/doctolib/89f0374d-48e3-4774-8a46-edfeb0657e8a",
-      "url": "https://trueinterview.io/jobs/doctolib-software-engineering-intern-fullstack-x-f-m-paris-9e3c28ba79df",
-      "postedAt": "2026-10-12T08:39:10.000Z",
-      "updatedAt": "2026-10-12T08:39:10.000Z"
     }
   ]
 }
