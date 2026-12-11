@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T10:11:09.916Z",
-  "count": 2661,
+  "listingsChangedAt": "2026-12-11T11:10:00.568Z",
+  "count": 2658,
   "listings": [
     {
       "id": "e902e487-7026-49eb-8e28-0ebde6bea5d8",
@@ -123,7 +123,7 @@
       "countries": [
         "Japan"
       ],
-      "remote": "onsite",
+      "remote": "hybrid",
       "category": "Other",
       "family": "Product & Design",
       "role": "Other",
@@ -1526,6 +1526,31 @@
       "applyUrl": "https://parkercareers.ttcportals.com/jobs/18564223-intern-embedded-software-engineer?tm_job=70704-1A&tm_event=view&tm_company=1147",
       "url": "https://trueinterview.io/jobs/parker-hannifin-intern-embedded-software-engineer-8cf6f9ac4ba1",
       "postedAt": "2026-12-10T04:38:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "8cab3d16-b1e9-4108-9f6d-1e12aa9e75a4",
+      "company": "RE Build",
+      "title": "Wire Harness Design Engineer Co-Op (Spring-Summer 2027)",
+      "locations": [
+        "Rochester, NY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/ozbdz73n5us",
+      "url": "https://trueinterview.io/jobs/re-build-wire-harness-design-engineer-co-op-spring-summer-2027-8cab3d16b1e9",
+      "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
     {
@@ -56258,110 +56283,6 @@
       "url": "https://trueinterview.io/jobs/ibm-data-scientist-advanced-analytics-intern-874da8d4a25c",
       "postedAt": "2026-11-11T11:04:00.000Z",
       "updatedAt": "2026-11-11T11:04:00.000Z"
-    },
-    {
-      "id": "dc54f1fd-3363-4549-a534-9ec48f7cf4d2",
-      "company": "Intel",
-      "title": "Intern System Software Development Engineer",
-      "locations": [
-        "Taman Pulau Pinang, Penang, Malaysia"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488687073/",
-      "url": "https://trueinterview.io/jobs/intel-intern-system-software-development-engineer-dc54f1fd3363",
-      "postedAt": "2026-11-11T10:50:00.000Z",
-      "updatedAt": "2026-11-11T10:50:00.000Z"
-    },
-    {
-      "id": "f1de26f9-babe-4d58-a9e4-ffc990afda32",
-      "company": "Intel",
-      "title": "Middleware Software Engineering Intern",
-      "locations": [
-        "Gdańsk, Pomorskie, Poland"
-      ],
-      "cities": [],
-      "countries": [
-        "Poland"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4480724151/",
-      "url": "https://trueinterview.io/jobs/intel-middleware-software-engineering-intern-f1de26f9babe",
-      "postedAt": "2026-11-11T10:39:00.000Z",
-      "updatedAt": "2026-11-11T10:39:00.000Z"
-    },
-    {
-      "id": "2999fd08-3cc8-4feb-9fb4-ba0682a6732c",
-      "company": "TikTok",
-      "title": "AI Product Designer Project Intern (TikTok-Design-UX) - 2026 Start (BS/MS)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4405993593/",
-      "url": "https://trueinterview.io/jobs/tiktok-ai-product-designer-project-intern-tiktok-design-ux-2026-2999fd083cc8",
-      "postedAt": "2026-11-11T10:14:00.000Z",
-      "updatedAt": "2026-11-11T10:14:00.000Z"
-    },
-    {
-      "id": "629ad882-086d-427c-b06d-1b8b2daa8d48",
-      "company": "JPMorganChase",
-      "title": "2027 Data & AI Program - Summer Internship - Analyst - United States",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4455131498/",
-      "url": "https://trueinterview.io/jobs/jpmorganchase-2027-data-and-ai-program-summer-internship-analyst-629ad882086d",
-      "postedAt": "2026-11-11T10:13:00.000Z",
-      "updatedAt": "2026-11-11T10:13:00.000Z"
     },
     {
       "id": "ee88c224-550b-4b20-b5ea-7ebae302eb31",
