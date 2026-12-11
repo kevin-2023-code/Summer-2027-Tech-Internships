@@ -5,9 +5,136 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T20:10:57.247Z",
-  "count": 2612,
+  "listingsChangedAt": "2026-12-11T21:09:31.516Z",
+  "count": 2614,
   "listings": [
+    {
+      "id": "22d6f1db-e608-4398-9ee2-8ec9bf70af8c",
+      "company": "IBM",
+      "title": "Data Science and AI Intern - Austin 2027",
+      "locations": [
+        "Austin, TX"
+      ],
+      "cities": [
+        "Austin, TX"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499184218/",
+      "url": "https://trueinterview.io/jobs/ibm-data-science-and-ai-intern-austin-2027-22d6f1dbe608",
+      "postedAt": "2026-12-11T20:33:00.000Z",
+      "updatedAt": "2026-12-11T20:33:00.000Z"
+    },
+    {
+      "id": "2986dade-6832-4071-b382-69b974b2047b",
+      "company": "The Home Depot",
+      "title": "2027 Summer Internship - Software Engineering",
+      "locations": [
+        "Atlanta, GA"
+      ],
+      "cities": [
+        "Atlanta, GA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500184649/",
+      "url": "https://trueinterview.io/jobs/the-home-depot-2027-summer-internship-software-engineering-2986dade6832",
+      "postedAt": "2026-12-11T20:06:00.000Z",
+      "updatedAt": "2026-12-11T20:06:00.000Z"
+    },
+    {
+      "id": "8abb4100-a3e2-4b7e-a8d9-e4f3035f3db7",
+      "company": "CarMax",
+      "title": "Software Engineering & AI Intern",
+      "locations": [
+        "Richmond, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447",
+      "url": "https://trueinterview.io/jobs/carmax-software-engineering-and-ai-intern-8abb4100a3e2",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T20:00:00.000Z"
+    },
+    {
+      "id": "40bcb1b0-69c9-45b9-aed0-26bd6ba1e172",
+      "company": "CarMax",
+      "title": "Software Engineering Intern - Pay Platform",
+      "locations": [
+        "Richmond, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---Pay-Platform_JR-191446",
+      "url": "https://trueinterview.io/jobs/carmax-software-engineering-intern-pay-platform-40bcb1b069c9",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T19:54:00.000Z"
+    },
+    {
+      "id": "502b566c-44d5-48bd-a466-4077c19ae3fd",
+      "company": "Entrust",
+      "title": "AI Developer Intern - Hybrid, Minnesota",
+      "locations": [
+        "Greater Minneapolis-St. Paul Area"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4467542840/",
+      "url": "https://trueinterview.io/jobs/entrust-ai-developer-intern-hybrid-minnesota-502b566c44d5",
+      "postedAt": "2026-12-11T19:46:00.000Z",
+      "updatedAt": "2026-12-11T19:46:00.000Z"
+    },
     {
       "id": "42e909b6-2d86-46d2-b11c-16bd88e985ba",
       "company": "apexanalytix",
@@ -32,6 +159,31 @@
       "url": "https://trueinterview.io/jobs/apexanalytix-application-developer-internship-42e909b62d86",
       "postedAt": "2026-12-11T18:54:00.000Z",
       "updatedAt": "2026-12-11T18:54:00.000Z"
+    },
+    {
+      "id": "6c19c719-c0ed-4495-866d-62e8091b0ea9",
+      "company": "Robynex Automation",
+      "title": "Firmware and Software Test Intern",
+      "locations": [
+        "Mequon, WI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "QA Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499195041/",
+      "url": "https://trueinterview.io/jobs/robynex-automation-firmware-and-software-test-intern-6c19c719c0ed",
+      "postedAt": "2026-12-11T18:22:00.000Z",
+      "updatedAt": "2026-12-11T18:22:00.000Z"
     },
     {
       "id": "7f591697-6128-4b90-a31a-3094acc85b41",
@@ -581,56 +733,6 @@
       "url": "https://trueinterview.io/jobs/proofpoint-technical-program-manager-intern-6677ab45eee2",
       "postedAt": "2026-12-11T06:14:00.000Z",
       "updatedAt": "2026-12-11T06:14:00.000Z"
-    },
-    {
-      "id": "8abb4100-a3e2-4b7e-a8d9-e4f3035f3db7",
-      "company": "CarMax",
-      "title": "Software Engineering & AI Intern",
-      "locations": [
-        "Richmond, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering---AI-Intern_JR-191447",
-      "url": "https://trueinterview.io/jobs/carmax-software-engineering-and-ai-intern-8abb4100a3e2",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
-      "id": "40bcb1b0-69c9-45b9-aed0-26bd6ba1e172",
-      "company": "CarMax",
-      "title": "Software Engineering Intern - Pay Platform",
-      "locations": [
-        "Richmond, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://carmax.wd1.myworkdayjobs.com/External/job/Corporate---Richmond/Software-Engineering-Intern---Pay-Platform_JR-191446",
-      "url": "https://trueinterview.io/jobs/carmax-software-engineering-intern-pay-platform-40bcb1b069c9",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
       "id": "a4d1d136-b4fa-4fae-bd66-d6c796b5c265",
@@ -55103,32 +55205,6 @@
       "updatedAt": "2026-11-11T20:53:35.000Z"
     },
     {
-      "id": "840fd08c-a8ae-43bd-b805-7af9957bbb0c",
-      "company": "Bask Health",
-      "title": "Product Engineering Intern",
-      "locations": [
-        "United States",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://apply.workable.com/j/4B6FCDB473",
-      "url": "https://trueinterview.io/jobs/bask-health-product-engineering-intern-840fd08ca8ae",
-      "postedAt": "2026-11-11T20:28:25.000Z",
-      "updatedAt": "2026-11-11T20:28:25.000Z"
-    },
-    {
       "id": "026f877d-9e80-46e9-9f94-cf065fca9b52",
       "company": "Riot Games",
       "title": "Technical Game Design Intern, League of Legends and Teamfight Tactics - Summer 2027",
@@ -61195,34 +61271,6 @@
       "url": "https://trueinterview.io/jobs/hut-8-electrical-engineering-intern-data-center-infrastructure-d8f3b1cf2b5f",
       "postedAt": "2026-10-29T17:51:19.000Z",
       "updatedAt": "2026-10-29T17:51:19.000Z"
-    },
-    {
-      "id": "a196228f-b2d6-48e3-8c18-b5c5122492f1",
-      "company": "Etched",
-      "title": "Core Engineering Intern",
-      "locations": [
-        "San Jose, CA",
-        "San Jose"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://jobs.ashbyhq.com/Etched/494546ec-de37-46a2-b450-692c23b7b0c8",
-      "url": "https://trueinterview.io/jobs/etched-core-engineering-intern-a196228fb2d6",
-      "postedAt": "2026-10-29T17:37:00.000Z",
-      "updatedAt": "2026-10-29T17:37:00.000Z"
     },
     {
       "id": "6c338bec-7041-49ce-8fc6-a7496d8a3f48",
