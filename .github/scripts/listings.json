@@ -5,9 +5,61 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T07:11:55.352Z",
-  "count": 2678,
+  "listingsChangedAt": "2026-12-11T08:13:54.125Z",
+  "count": 2671,
   "listings": [
+    {
+      "id": "1a49091d-3d07-43b5-a05f-002301addeb2",
+      "company": "Oracle",
+      "title": "Intern Conversion - Applied Scientist",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499128097/",
+      "url": "https://trueinterview.io/jobs/oracle-intern-conversion-applied-scientist-1a49091d3d07",
+      "postedAt": "2026-12-11T06:49:00.000Z",
+      "updatedAt": "2026-12-11T06:49:00.000Z"
+    },
+    {
+      "id": "6677ab45-eee2-4823-b368-6be6b2c5b0d4",
+      "company": "Proofpoint",
+      "title": "Technical Program Manager Intern",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Software",
+      "role": "Product Manager",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501314456/",
+      "url": "https://trueinterview.io/jobs/proofpoint-technical-program-manager-intern-6677ab45eee2",
+      "postedAt": "2026-12-11T06:14:00.000Z",
+      "updatedAt": "2026-12-11T06:14:00.000Z"
+    },
     {
       "id": "1c48595b-effa-4ae8-83fc-b0efa5e122b2",
       "company": "Collins Aerospace",
@@ -56284,58 +56336,6 @@
       "updatedAt": "2026-11-11T08:47:25.000Z"
     },
     {
-      "id": "8916cae3-df73-42be-8bc9-5ec16a149778",
-      "company": "Elire",
-      "title": "Summer 2027 AI Full Stack Developer Consulting Intern",
-      "locations": [
-        "Minneapolis, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489908353/",
-      "url": "https://trueinterview.io/jobs/elire-summer-2027-ai-full-stack-developer-consulting-intern-8916cae3df73",
-      "postedAt": "2026-11-11T07:39:00.000Z",
-      "updatedAt": "2026-11-11T07:39:00.000Z"
-    },
-    {
-      "id": "c81ad91d-64b4-407e-94a7-66efed3bc899",
-      "company": "NVIDIA",
-      "title": "AI Operations Intern, AI Clouds - Summer 2027",
-      "locations": [
-        "Santa Clara, CA"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/US-CA-Santa-Clara/AI-Operations-Intern--AI-Clouds---Summer-2027_JR2029119-1",
-      "url": "https://trueinterview.io/jobs/nvidia-ai-operations-intern-ai-clouds-summer-2027-c81ad91d64b4",
-      "postedAt": "2026-11-11T07:34:00.000Z",
-      "updatedAt": "2026-11-11T07:34:00.000Z"
-    },
-    {
       "id": "5ea2a5cd-aad3-4efc-9262-0dbdd5d3a1dd",
       "company": "AeroVironment",
       "title": "Software Engineering Intern",
@@ -56435,31 +56435,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.encoreglobal.com/job/-/-/6228/103160643136",
       "url": "https://trueinterview.io/jobs/encore-global-it-intern-oracle-erp-summer-2027-77d628cc469b",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
-    },
-    {
-      "id": "963d7d11-d153-40a3-bf4f-c977fd62bb8c",
-      "company": "Entrust Corporation",
-      "title": "Electrical Engineer Co-op",
-      "locations": [
-        "Shakopee, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://entrust.wd1.myworkdayjobs.com/en-US/EntrustCareers/job/United-States---Shakopee-MN-GHQ/Electrical-Engineer-Co-op_R004413",
-      "url": "https://trueinterview.io/jobs/entrust-corporation-electrical-engineer-co-op-963d7d11d153",
       "postedAt": "2026-11-11T06:00:00.000Z",
       "updatedAt": "2026-11-11T06:00:00.000Z"
     },
@@ -56771,33 +56746,6 @@
       "url": "https://trueinterview.io/jobs/regent-aerodynamics-engineering-intern-24702ac3e366",
       "postedAt": "2026-11-10T23:44:18.000Z",
       "updatedAt": "2026-11-10T23:44:18.000Z"
-    },
-    {
-      "id": "c6be24bf-d16f-4734-aaec-fe8753fcafad",
-      "company": "General Motors",
-      "title": "2027 Summer Intern - Machine Learning Engineer, Embodied AI",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://generalmotors.wd5.myworkdayjobs.com/en-US/Careers_GM/job/Sunnyvale-California-United-States-of-America/XMLNAME-2027-Summer-Intern---Machine-Learning-Engineer--Embodied-AI_JR-202624034",
-      "url": "https://trueinterview.io/jobs/general-motors-2027-summer-intern-machine-learning-engineer-c6be24bfd16f",
-      "postedAt": "2026-11-10T06:00:00.000Z",
-      "updatedAt": "2026-11-10T23:43:00.000Z"
     },
     {
       "id": "e0667480-612d-4e5b-8f62-552e53020630",
@@ -57405,106 +57353,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.kula.ai/crossbeam/66928",
       "url": "https://trueinterview.io/jobs/crossbeam-ai-operations-engineer-intern-m-f-x-f57040601fd2",
-      "postedAt": "2026-11-10T06:00:00.000Z",
-      "updatedAt": "2026-11-10T06:00:00.000Z"
-    },
-    {
-      "id": "b4064129-23db-4b96-9c62-b2ba36212bf8",
-      "company": "Hunt Energy",
-      "title": "Application Developer Intern - Summer 2027",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://fa-eqcd-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/1104",
-      "url": "https://trueinterview.io/jobs/hunt-energy-application-developer-intern-summer-2027-b406412923db",
-      "postedAt": "2026-11-10T06:00:00.000Z",
-      "updatedAt": "2026-11-10T06:00:00.000Z"
-    },
-    {
-      "id": "450109f0-adbc-4c5d-8d1e-979a955e2b77",
-      "company": "JMP Statistical Discovery",
-      "title": "JMP 2027 Summer Internship; C++ Software Development",
-      "locations": [
-        "Cary, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jmp-sas.icims.com/jobs/46960/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/jmp-statistical-discovery-jmp-2027-summer-internship-cpp-software-450109f0adbc",
-      "postedAt": "2026-11-10T06:00:00.000Z",
-      "updatedAt": "2026-11-10T06:00:00.000Z"
-    },
-    {
-      "id": "5dc6c691-59eb-456c-aa5c-172e0e7c6a4c",
-      "company": "Liebherr Group",
-      "title": "Software Development Intern",
-      "locations": [
-        "Newport News, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.liebherr.com/job/Newport-News%2C-VA-Software-Development-Intern-VA-23601/1456197633/?feedId=335501",
-      "url": "https://trueinterview.io/jobs/liebherr-group-software-development-intern-5dc6c69159eb",
-      "postedAt": "2026-11-10T06:00:00.000Z",
-      "updatedAt": "2026-11-10T06:00:00.000Z"
-    },
-    {
-      "id": "b8faf9af-ceaf-4014-aaa5-f592c6cc6631",
-      "company": "Lockheed Martin",
-      "title": "CICD Systems Engineering Intern",
-      "locations": [
-        "Manassas, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://lockheedmartin.eightfold.ai/careers/job/996477866991?domain=lockheedmartin.com",
-      "url": "https://trueinterview.io/jobs/lockheed-martin-cicd-systems-engineering-intern-b8faf9afceaf",
       "postedAt": "2026-11-10T06:00:00.000Z",
       "updatedAt": "2026-11-10T06:00:00.000Z"
     },
@@ -58239,33 +58087,6 @@
       "url": "https://trueinterview.io/jobs/bosch-extracurricular-internship-data-engineering-cloud-platform-f-831a0b75a875",
       "postedAt": "2026-11-09T12:13:30.000Z",
       "updatedAt": "2026-11-09T12:13:30.000Z"
-    },
-    {
-      "id": "e274cd07-58c9-420c-89fc-580382d66a99",
-      "company": "MT",
-      "title": "Summer 2027 Intern - Embedded Software Engineering (Oakland, CA)",
-      "locations": [
-        "Oakland, CA"
-      ],
-      "cities": [
-        "Oakland, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.mt.com/en/job/oakland/summer-2027-intern-embedded-software-engineering-oakland-ca/36870/103074580208",
-      "url": "https://trueinterview.io/jobs/mt-summer-2027-intern-embedded-software-engineering-oakland-ca-e274cd0758c9",
-      "postedAt": "2026-11-09T06:00:00.000Z",
-      "updatedAt": "2026-11-09T06:00:00.000Z"
     },
     {
       "id": "0b616848-8d45-4011-b56d-e6aac9babb8c",
