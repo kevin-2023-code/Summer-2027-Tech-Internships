@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T09:11:47.935Z",
-  "count": 2662,
+  "listingsChangedAt": "2026-12-11T10:11:09.916Z",
+  "count": 2661,
   "listings": [
+    {
+      "id": "e902e487-7026-49eb-8e28-0ebde6bea5d8",
+      "company": "MetaTaaraka™ AI Innovations Pvt.Ltd",
+      "title": "AI & Enterprise Solutions Engineer (Intern)",
+      "locations": [
+        "New York City Metropolitan Area"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4498742256/",
+      "url": "https://trueinterview.io/jobs/metataarakatm-ai-innovations-pvt-ltd-ai-and-enterprise-solutions-e902e4877026",
+      "postedAt": "2026-12-11T08:59:00.000Z",
+      "updatedAt": "2026-12-11T08:59:00.000Z"
+    },
     {
       "id": "ba0ec6e8-d5b4-47fc-b2c1-3fd46312048a",
       "company": "Planet",
@@ -86,6 +111,31 @@
       "url": "https://trueinterview.io/jobs/siemens-eda-siemens-digital-industries-software-strategic-student-fbf8e003f43a",
       "postedAt": "2026-12-11T08:12:00.000Z",
       "updatedAt": "2026-12-11T08:12:00.000Z"
+    },
+    {
+      "id": "38e1c0ec-6964-47b4-b703-081d71f2dd41",
+      "company": "Mercari, Inc.",
+      "title": "【Class of 2028, 28卒対象】Mercari UI/UX Designer 11-Day Internship",
+      "locations": [
+        "Minato, Tokyo, Japan"
+      ],
+      "cities": [],
+      "countries": [
+        "Japan"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501308539/",
+      "url": "https://trueinterview.io/jobs/mercari-inc-class-of-2028-28-mercari-ui-ux-designer-11-day-38e1c0ec6964",
+      "postedAt": "2026-12-11T07:53:00.000Z",
+      "updatedAt": "2026-12-11T07:53:00.000Z"
     },
     {
       "id": "61d64591-c76e-4585-978b-3ceb4c02ae1b",
@@ -315,6 +365,34 @@
       "url": "https://trueinterview.io/jobs/trimble-inc-software-testing-engineer-intern-5233afc008ca",
       "postedAt": "2026-12-11T04:21:00.000Z",
       "updatedAt": "2026-12-11T04:21:00.000Z"
+    },
+    {
+      "id": "30c25ca3-8e63-4179-988f-16e165cc3efd",
+      "company": "Salesforce",
+      "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
+      "locations": [
+        "San Francisco, CA",
+        "Bellevue, WA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
+      "url": "https://trueinterview.io/jobs/salesforce-summer-2027-intern-devops-engineer-security-30c25ca38e63",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-11T02:32:00.000Z"
     },
     {
       "id": "58e3d2a2-daa7-4204-a8b4-3c254bdff4f1",
@@ -1448,33 +1526,6 @@
       "applyUrl": "https://parkercareers.ttcportals.com/jobs/18564223-intern-embedded-software-engineer?tm_job=70704-1A&tm_event=view&tm_company=1147",
       "url": "https://trueinterview.io/jobs/parker-hannifin-intern-embedded-software-engineer-8cf6f9ac4ba1",
       "postedAt": "2026-12-10T04:38:00.000Z",
-      "updatedAt": "2026-12-10T06:00:00.000Z"
-    },
-    {
-      "id": "30c25ca3-8e63-4179-988f-16e165cc3efd",
-      "company": "Salesforce",
-      "title": "Summer 2027 Intern - DevOps Engineer - Security & Government",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---DevOps-Engineer---Security---Government_JR364927-2",
-      "url": "https://trueinterview.io/jobs/salesforce-summer-2027-intern-devops-engineer-security-30c25ca38e63",
-      "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
     {
@@ -56338,56 +56389,6 @@
       "updatedAt": "2026-11-11T09:51:46.000Z"
     },
     {
-      "id": "761a67d3-9a70-449a-a86b-dced5e0b6f30",
-      "company": "Aptiv",
-      "title": "AI Product Analyst Intern",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482037203/",
-      "url": "https://trueinterview.io/jobs/aptiv-ai-product-analyst-intern-761a67d39a70",
-      "postedAt": "2026-11-11T09:21:00.000Z",
-      "updatedAt": "2026-11-11T09:21:00.000Z"
-    },
-    {
-      "id": "8babbe58-f775-44d1-a141-93413763d3ad",
-      "company": "3M Vietnam",
-      "title": "Internship - 2027 Undergraduate 3M UX/UI Design Intern - Safety & Industrial Business Group (SIBG)",
-      "locations": [
-        "Minnesota, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489919500/",
-      "url": "https://trueinterview.io/jobs/3m-vietnam-internship-2027-undergraduate-3m-ux-ui-design-intern-8babbe58f775",
-      "postedAt": "2026-11-11T09:12:00.000Z",
-      "updatedAt": "2026-11-11T09:12:00.000Z"
-    },
-    {
       "id": "1f225a07-1996-4570-9e17-45bc64d2fabe",
       "company": "Sopra Steria",
       "title": "IT Resilience & Development Internship",
@@ -68906,33 +68907,6 @@
       "url": "https://trueinterview.io/jobs/captech-consulting-consulting-internship-data-analysis-data-0c7f6798d605",
       "postedAt": "2026-10-12T13:27:42.000Z",
       "updatedAt": "2026-10-12T13:27:42.000Z"
-    },
-    {
-      "id": "3c697149-f5d6-411a-994f-fa111ae30257",
-      "company": "Doctolib",
-      "title": "Software Engineer Intern - Fullstack (x/f/m) - Amsterdam",
-      "locations": [
-        "Amsterdam"
-      ],
-      "cities": [
-        "Amsterdam"
-      ],
-      "countries": [
-        "Netherlands"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/doctolib/f3605428-4d4f-414c-88d1-787b55518e1c",
-      "url": "https://trueinterview.io/jobs/doctolib-software-engineer-intern-fullstack-x-f-m-amsterdam-3c697149f5d6",
-      "postedAt": "2026-10-12T09:11:57.000Z",
-      "updatedAt": "2026-10-12T09:11:57.000Z"
     }
   ]
 }
