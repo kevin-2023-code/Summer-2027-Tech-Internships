@@ -5,9 +5,61 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T12:14:52.173Z",
-  "count": 2644,
+  "listingsChangedAt": "2026-12-11T13:11:09.297Z",
+  "count": 2639,
   "listings": [
+    {
+      "id": "8f04f7b3-f9ea-4100-9211-543210221d39",
+      "company": "Forward",
+      "title": "AI Engineering Intern",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500425812/",
+      "url": "https://trueinterview.io/jobs/forward-ai-engineering-intern-8f04f7b3f9ea",
+      "postedAt": "2026-12-11T12:23:00.000Z",
+      "updatedAt": "2026-12-11T12:23:00.000Z"
+    },
+    {
+      "id": "70df7db9-20de-497a-8474-1ce80a4f580f",
+      "company": "Neogen Corporation",
+      "title": "Software or Firmware Engineer Intern",
+      "locations": [
+        "Oakdale, MN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4492503719/",
+      "url": "https://trueinterview.io/jobs/neogen-corporation-software-or-firmware-engineer-intern-70df7db920de",
+      "postedAt": "2026-12-11T11:26:00.000Z",
+      "updatedAt": "2026-12-11T11:26:00.000Z"
+    },
     {
       "id": "48cb8e31-7c0e-4360-873b-65f4d1d78640",
       "company": "Autodesk",
@@ -21,7 +73,7 @@
       "countries": [
         "Canada"
       ],
-      "remote": "onsite",
+      "remote": "hybrid",
       "category": "Software",
       "family": "Software",
       "role": "Software Engineer",
@@ -184,7 +236,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4498795595/",
+      "applyUrl": "https://careers.hologic.com/search/300000498553376/co-op-software-engineer",
       "url": "https://trueinterview.io/jobs/hologic-inc-co-op-software-engineer-61d64591c76e",
       "postedAt": "2026-12-11T01:24:00.000Z",
       "updatedAt": "2026-12-11T07:20:00.000Z"
@@ -55733,59 +55785,6 @@
       "updatedAt": "2026-11-11T14:25:00.000Z"
     },
     {
-      "id": "43d5b7ac-e0f4-44c5-adbc-38300c701877",
-      "company": "TikTok",
-      "title": "Content Understanding LLM Algorithm Engineer Intern (Global E-Commerce) - 2027 Start (PhD)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4447676718/",
-      "url": "https://trueinterview.io/jobs/tiktok-content-understanding-llm-algorithm-engineer-intern-global-e-43d5b7ace0f4",
-      "postedAt": "2026-11-11T12:52:00.000Z",
-      "updatedAt": "2026-11-11T12:52:00.000Z"
-    },
-    {
-      "id": "1737ce30-4c2a-45bf-8f67-99af28a99b60",
-      "company": "Daimler Truck North America",
-      "title": "Cybersecurity Intern: Governance, Risk, and Compliance (GRC) Analyst",
-      "locations": [
-        "Detroit, MI US",
-        "Detroit, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Security Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://dtna.wd5.myworkdayjobs.com/DTNA_external/job/Detroit-MI-US/Cybersecurity-Intern--Governance--Risk--and-Compliance--GRC--Analyst_DT-20656",
-      "url": "https://trueinterview.io/jobs/daimler-truck-north-america-cybersecurity-intern-governance-risk-1737ce304c2a",
-      "postedAt": "2026-11-11T00:00:00.000Z",
-      "updatedAt": "2026-11-11T12:32:00.000Z"
-    },
-    {
       "id": "4a8da347-d06d-465e-84fd-4858150231f7",
       "company": "Skydio",
       "title": "Middleware Software Engineer Intern - Summer 2027",
@@ -55814,58 +55813,6 @@
       "updatedAt": "2026-11-11T12:20:00.000Z"
     },
     {
-      "id": "f4fa0f8c-1651-433e-b57a-7e1bd2e94bef",
-      "company": "A Igreja de Jesus Cristo dos Santos dos Últimos Dias",
-      "title": "AI Paid Intern ( full time or part time)",
-      "locations": [
-        "Salt Lake City, UT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489697088/",
-      "url": "https://trueinterview.io/jobs/a-igreja-de-jesus-cristo-dos-santos-dos-ultimos-dias-ai-paid-intern-f4fa0f8c1651",
-      "postedAt": "2026-11-11T12:18:00.000Z",
-      "updatedAt": "2026-11-11T12:18:00.000Z"
-    },
-    {
-      "id": "c9295d5f-e825-408b-9984-3878b5c8ecfb",
-      "company": "TikTok",
-      "title": "Search Security Strategy Operations Intern (TikTok-Platform Responsibility-Search) - 2027 Summer",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4452407941/",
-      "url": "https://trueinterview.io/jobs/tiktok-search-security-strategy-operations-intern-tiktok-platform-c9295d5fe825",
-      "postedAt": "2026-11-11T12:14:00.000Z",
-      "updatedAt": "2026-11-11T12:14:00.000Z"
-    },
-    {
       "id": "213fae6a-0c6c-41f2-9bca-aa61633882fd",
       "company": "Snowflake",
       "title": "Software Engineering Intern – Data Ingestion & Platform Infrastructure (Warsaw, Summer 2027)",
@@ -55891,56 +55838,6 @@
       "updatedAt": "2026-11-11T12:07:22.000Z"
     },
     {
-      "id": "c3c201d9-01ed-40fe-8c9a-7864f467da82",
-      "company": "International",
-      "title": "AI/ML Intern",
-      "locations": [
-        "Lisle, IL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487885622/",
-      "url": "https://trueinterview.io/jobs/international-ai-ml-intern-c3c201d901ed",
-      "postedAt": "2026-11-11T12:06:00.000Z",
-      "updatedAt": "2026-11-11T12:06:00.000Z"
-    },
-    {
-      "id": "12628dd5-945f-4c01-8100-8066161c0e43",
-      "company": "Jobverse.io",
-      "title": "AI/ML Engineering Intern",
-      "locations": [
-        "Sunnyvale, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489680407/",
-      "url": "https://trueinterview.io/jobs/jobverse-io-ai-ml-engineering-intern-12628dd5945f",
-      "postedAt": "2026-11-11T12:06:00.000Z",
-      "updatedAt": "2026-11-11T12:06:00.000Z"
-    },
-    {
       "id": "d7454d14-a4b6-4701-a6b7-4dddfaf07be5",
       "company": "Snowflake",
       "title": "Software Engineering Intern – Developer Platform (Warsaw, Summer 2027)",
@@ -55964,35 +55861,6 @@
       "url": "https://trueinterview.io/jobs/snowflake-software-engineering-intern-developer-platform-warsaw-d7454d14a4b6",
       "postedAt": "2026-11-11T12:04:01.000Z",
       "updatedAt": "2026-11-11T12:04:01.000Z"
-    },
-    {
-      "id": "ccc5ec15-54df-4155-9dab-4a29491b5308",
-      "company": "Siemens",
-      "title": "Building X Software Developer Internship",
-      "locations": [
-        "Buffalo Grove, IL",
-        "Chicago, IL",
-        "Buffalo Grove - Illinois - United States of America Chicago - Illinois - United States of America"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://jobs.siemens.com/en_US/externaljobs/JobDetail/529063",
-      "url": "https://trueinterview.io/jobs/siemens-building-x-software-developer-internship-ccc5ec1554df",
-      "postedAt": "2026-11-11T12:02:00.000Z",
-      "updatedAt": "2026-11-11T12:02:00.000Z"
     },
     {
       "id": "ee88c224-550b-4b20-b5ea-7ebae302eb31",
