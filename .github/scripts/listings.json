@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T15:11:08.175Z",
-  "count": 2635,
+  "listingsChangedAt": "2026-12-11T16:12:09.118Z",
+  "count": 2627,
   "listings": [
     {
       "id": "30bc33b4-244c-4b3e-8591-b539cd0de6fa",
@@ -840,6 +840,33 @@
       "url": "https://trueinterview.io/jobs/viasat-system-test-automation-engineer-intern-2da0818a18c6",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-11T00:01:00.000Z"
+    },
+    {
+      "id": "520578c4-2b69-4bea-9cd2-f9154b6abc85",
+      "company": "Meta",
+      "title": "UX Research Intern, Quantitative (Summer 2027)",
+      "locations": [
+        "Menlo Park, CA"
+      ],
+      "cities": [
+        "Menlo Park, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4491908602/",
+      "url": "https://trueinterview.io/jobs/meta-ux-research-intern-quantitative-summer-2027-520578c42b69",
+      "postedAt": "2026-12-11T00:00:00.000Z",
+      "updatedAt": "2026-12-11T00:00:00.000Z"
     },
     {
       "id": "388edd07-d72e-45bd-9ead-215d71363043",
@@ -55506,33 +55533,6 @@
       "updatedAt": "2026-11-11T15:50:00.000Z"
     },
     {
-      "id": "9284c576-d6f0-4ccd-b76f-8c70597d1b00",
-      "company": "NeuroSpark AI",
-      "title": "AI Inference & Training Framework Engineer Intern",
-      "locations": [
-        "Santa Clara, CA"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://ats.rippling.com/neurospark/jobs/349c061d-1b7b-4876-acf0-57f53c7263ea",
-      "url": "https://trueinterview.io/jobs/neurospark-ai-ai-inference-and-training-framework-engineer-intern-9284c576d6f0",
-      "postedAt": "2026-11-10T23:17:01.000Z",
-      "updatedAt": "2026-11-11T15:24:00.000Z"
-    },
-    {
       "id": "fe09fe30-24e0-4ed8-983c-30441f2fab29",
       "company": "Regent",
       "title": "Composite Structures Engineering Intern",
@@ -55556,183 +55556,6 @@
       "url": "https://trueinterview.io/jobs/regent-composite-structures-engineering-intern-fe09fe3024e0",
       "postedAt": "2026-11-11T15:13:18.000Z",
       "updatedAt": "2026-11-11T15:13:18.000Z"
-    },
-    {
-      "id": "e9b033fa-fb86-466b-a6cb-2e4a4d88b87e",
-      "company": "Johnson & Johnson MedTech",
-      "title": "Software Engineering Co-Op",
-      "locations": [
-        "Danvers, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4471839705/",
-      "url": "https://trueinterview.io/jobs/johnson-and-johnson-medtech-software-engineering-co-op-e9b033fafb86",
-      "postedAt": "2026-11-11T15:09:00.000Z",
-      "updatedAt": "2026-11-11T15:09:00.000Z"
-    },
-    {
-      "id": "db7714f4-11e4-43bf-9668-a371eae0c9ff",
-      "company": "Clarios",
-      "title": "IT Digital/AI Intern (Summer 2027)",
-      "locations": [
-        "Glendale, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4462062028/",
-      "url": "https://trueinterview.io/jobs/clarios-it-digital-ai-intern-summer-2027-db7714f411e4",
-      "postedAt": "2026-11-11T14:59:00.000Z",
-      "updatedAt": "2026-11-11T14:59:00.000Z"
-    },
-    {
-      "id": "d3f24bf4-3448-46d1-9bda-bd650b309a43",
-      "company": "Oceaneering",
-      "title": "AI Governance Intern",
-      "locations": [
-        "Houston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4473513140/",
-      "url": "https://trueinterview.io/jobs/oceaneering-ai-governance-intern-d3f24bf43448",
-      "postedAt": "2026-11-11T14:58:00.000Z",
-      "updatedAt": "2026-11-11T14:58:00.000Z"
-    },
-    {
-      "id": "7fa5c0c9-b331-4b62-ab46-541d30ee17e8",
-      "company": "Smith+Nephew",
-      "title": "Intern Agentic AI Software Engineering",
-      "locations": [
-        "Andover, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4480763722/",
-      "url": "https://trueinterview.io/jobs/smith-nephew-intern-agentic-ai-software-engineering-7fa5c0c9b331",
-      "postedAt": "2026-11-11T14:51:00.000Z",
-      "updatedAt": "2026-11-11T14:51:00.000Z"
-    },
-    {
-      "id": "4b57c418-c7e5-49f6-abcf-b05fafe62922",
-      "company": "Celestica",
-      "title": "Student Intern, Software Testing",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4480491236/",
-      "url": "https://trueinterview.io/jobs/celestica-student-intern-software-testing-4b57c418c7e5",
-      "postedAt": "2026-11-11T14:50:00.000Z",
-      "updatedAt": "2026-11-11T14:50:00.000Z"
-    },
-    {
-      "id": "c9b918a6-9840-48c6-8dca-96f216f7865e",
-      "company": "Vontier",
-      "title": "Engineering Intern - Software Quality Assurance Engineering (Summer 2027)",
-      "locations": [
-        "Greensboro, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482035296/",
-      "url": "https://trueinterview.io/jobs/vontier-engineering-intern-software-quality-assurance-engineering-c9b918a69840",
-      "postedAt": "2026-11-11T14:50:00.000Z",
-      "updatedAt": "2026-11-11T14:50:00.000Z"
-    },
-    {
-      "id": "d41c70a7-7a59-4c98-a405-920788e2d578",
-      "company": "Honeywell Technologies",
-      "title": "Spring 2027 Software Engineering Co-op",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4473296746/",
-      "url": "https://trueinterview.io/jobs/honeywell-technologies-spring-2027-software-engineering-co-op-d41c70a77a59",
-      "postedAt": "2026-11-11T14:47:00.000Z",
-      "updatedAt": "2026-11-11T14:47:00.000Z"
     },
     {
       "id": "0b8fdc8a-0d6a-4ea6-9e5c-1cba224f8b1a",
@@ -64344,33 +64167,6 @@
       "url": "https://trueinterview.io/jobs/brelle-engineering-internship-co-op-ed1d1232ca2a",
       "postedAt": "2026-10-21T23:17:57.000Z",
       "updatedAt": "2026-10-21T23:17:57.000Z"
-    },
-    {
-      "id": "ac824665-2cbc-44d9-98e2-e2b284c51efd",
-      "company": "Meta",
-      "title": "Research Scientist Intern, Foundational Models for Robotics Research (PhD)",
-      "locations": [
-        "Menlo Park, CA, United States"
-      ],
-      "cities": [
-        "Menlo Park, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.metacareers.com/profile/job_details/1078644001656413/",
-      "url": "https://trueinterview.io/jobs/meta-research-scientist-intern-foundational-models-for-robotics-ac8246652cbc",
-      "postedAt": "2026-10-21T18:57:23.000Z",
-      "updatedAt": "2026-10-21T18:57:23.000Z"
     },
     {
       "id": "e012ee71-c0db-4567-9d25-ad11d16bcac8",
