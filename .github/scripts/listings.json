@@ -5,9 +5,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T11:10:00.568Z",
-  "count": 2658,
+  "listingsChangedAt": "2026-12-11T12:14:52.173Z",
+  "count": 2644,
   "listings": [
+    {
+      "id": "48cb8e31-7c0e-4360-873b-65f4d1d78640",
+      "company": "Autodesk",
+      "title": "Stagiaire en Développement Cloud/ Intern, Cloud Developer",
+      "locations": [
+        "Montreal, Quebec, Canada"
+      ],
+      "cities": [
+        "Montreal, QC"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4489510163/",
+      "url": "https://trueinterview.io/jobs/autodesk-stagiaire-en-developpement-cloud-intern-cloud-developer-48cb8e317c0e",
+      "postedAt": "2026-12-11T09:56:00.000Z",
+      "updatedAt": "2026-12-11T09:56:00.000Z"
+    },
     {
       "id": "e902e487-7026-49eb-8e28-0ebde6bea5d8",
       "company": "MetaTaaraka™ AI Innovations Pvt.Ltd",
@@ -1541,7 +1568,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -55968,323 +55995,6 @@
       "updatedAt": "2026-11-11T12:02:00.000Z"
     },
     {
-      "id": "1a35075f-44c6-4378-adf4-4bd3ec0fc448",
-      "company": "Acuity",
-      "title": "Finance AI Engineering Intern - Onsite",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4471955532/",
-      "url": "https://trueinterview.io/jobs/acuity-finance-ai-engineering-intern-onsite-1a35075f44c6",
-      "postedAt": "2026-11-11T11:46:00.000Z",
-      "updatedAt": "2026-11-11T11:46:00.000Z"
-    },
-    {
-      "id": "fcc43917-0bc7-420e-a206-5b15e7bea975",
-      "company": "Sandisk",
-      "title": "GenAI & AI/ML Engineering Summer Intern",
-      "locations": [
-        "Milpitas, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482022677/",
-      "url": "https://trueinterview.io/jobs/sandisk-genai-and-ai-ml-engineering-summer-intern-fcc439170bc7",
-      "postedAt": "2026-11-11T11:40:00.000Z",
-      "updatedAt": "2026-11-11T11:40:00.000Z"
-    },
-    {
-      "id": "1ee2e1f9-e748-4c36-9678-4c66668ebe59",
-      "company": "Amca",
-      "title": "Software Engineering Internship (Summer 2027)",
-      "locations": [
-        "El Segundo, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4471790539/",
-      "url": "https://trueinterview.io/jobs/amca-software-engineering-internship-summer-2027-1ee2e1f9e748",
-      "postedAt": "2026-11-11T11:25:00.000Z",
-      "updatedAt": "2026-11-11T11:25:00.000Z"
-    },
-    {
-      "id": "41ff100b-b589-4f6f-a697-036897c9947f",
-      "company": "Amperesand",
-      "title": "AI/ML Engineering Intern",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481984608/",
-      "url": "https://trueinterview.io/jobs/amperesand-ai-ml-engineering-intern-41ff100bb589",
-      "postedAt": "2026-11-11T11:25:00.000Z",
-      "updatedAt": "2026-11-11T11:25:00.000Z"
-    },
-    {
-      "id": "cc36ab8b-4fe7-4b2f-9907-502a3c33b179",
-      "company": "Elire",
-      "title": "Summer 2027 AI Data Science Consulting Internship",
-      "locations": [
-        "Minneapolis, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489676301/",
-      "url": "https://trueinterview.io/jobs/elire-summer-2027-ai-data-science-consulting-internship-cc36ab8b4fe7",
-      "postedAt": "2026-11-11T11:25:00.000Z",
-      "updatedAt": "2026-11-11T11:25:00.000Z"
-    },
-    {
-      "id": "09ffc0cf-032b-48d0-9d0a-ae8a10ee7179",
-      "company": "TikTok",
-      "title": "Software Engineer Project Intern (Global E-Commerce Search Infrastructure) - 2026 Start",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4448713024/",
-      "url": "https://trueinterview.io/jobs/tiktok-software-engineer-project-intern-global-e-commerce-search-09ffc0cf032b",
-      "postedAt": "2026-11-11T11:25:00.000Z",
-      "updatedAt": "2026-11-11T11:25:00.000Z"
-    },
-    {
-      "id": "8f1c1e2a-10dd-4dc5-8f2a-343a4bd34a69",
-      "company": "TikTok",
-      "title": "Big Data Engineer Project Intern (Global Monetization Product and Technology) - 2026 Start (BS/MS)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4280764342/",
-      "url": "https://trueinterview.io/jobs/tiktok-big-data-engineer-project-intern-global-monetization-product-8f1c1e2a10dd",
-      "postedAt": "2026-11-11T11:14:00.000Z",
-      "updatedAt": "2026-11-11T11:14:00.000Z"
-    },
-    {
-      "id": "e79a3d1c-9785-45a1-90f1-e08aef11727b",
-      "company": "TikTok",
-      "title": "Data Scientist Project Intern (Data Acquisition) - 2026 Start (BS/MS)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4410499818/",
-      "url": "https://trueinterview.io/jobs/tiktok-data-scientist-project-intern-data-acquisition-2026-start-bs-e79a3d1c9785",
-      "postedAt": "2026-11-11T11:14:00.000Z",
-      "updatedAt": "2026-11-11T11:14:00.000Z"
-    },
-    {
-      "id": "a6c4648f-1ddd-4e45-9784-a72aa4eaa150",
-      "company": "TikTok",
-      "title": "Logistics Risk Data Analyst Project Intern (TikTok Shop) - 2026 Start",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4448507996/",
-      "url": "https://trueinterview.io/jobs/tiktok-logistics-risk-data-analyst-project-intern-tiktok-shop-2026-a6c4648f1ddd",
-      "postedAt": "2026-11-11T11:14:00.000Z",
-      "updatedAt": "2026-11-11T11:14:00.000Z"
-    },
-    {
-      "id": "bec49522-7daa-47f9-97d5-e078b52b2224",
-      "company": "TikTok",
-      "title": "Machine Learning Engineer Intern, Data Trust & Safety (Australia) - 2026 Start",
-      "locations": [
-        "Sydney, New South Wales, Australia"
-      ],
-      "cities": [
-        "Sydney"
-      ],
-      "countries": [
-        "United Kingdom",
-        "Australia"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4262549092/",
-      "url": "https://trueinterview.io/jobs/tiktok-machine-learning-engineer-intern-data-trust-and-safety-bec495227daa",
-      "postedAt": "2026-11-11T11:14:00.000Z",
-      "updatedAt": "2026-11-11T11:14:00.000Z"
-    },
-    {
-      "id": "edc1f447-3573-4531-8454-21457b227504",
-      "company": "TikTok",
-      "title": "Research Scientist Intern – TikTok Search / Generative AI (LLM) - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4402376626/",
-      "url": "https://trueinterview.io/jobs/tiktok-research-scientist-intern-tiktok-search-generative-ai-llm-edc1f4473573",
-      "postedAt": "2026-11-11T11:13:00.000Z",
-      "updatedAt": "2026-11-11T11:13:00.000Z"
-    },
-    {
-      "id": "874da8d4-a25c-41f2-b7de-6cc9eb13ce6b",
-      "company": "IBM",
-      "title": "Data Scientist-Advanced Analytics Intern",
-      "locations": [
-        "Petaling Jaya, Selangor, Malaysia"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488209479/",
-      "url": "https://trueinterview.io/jobs/ibm-data-scientist-advanced-analytics-intern-874da8d4a25c",
-      "postedAt": "2026-11-11T11:04:00.000Z",
-      "updatedAt": "2026-11-11T11:04:00.000Z"
-    },
-    {
       "id": "ee88c224-550b-4b20-b5ea-7ebae302eb31",
       "company": "Bosch",
       "title": "Mandatory Internship AI Agent for Automated Machine Diagnostics and Root-Cause Analysis",
@@ -56333,33 +56043,6 @@
       "url": "https://trueinterview.io/jobs/sopra-steria-it-resilience-and-development-internship-1f225a071996",
       "postedAt": "2026-11-11T08:47:25.000Z",
       "updatedAt": "2026-11-11T08:47:25.000Z"
-    },
-    {
-      "id": "0ec1f31f-8787-4fe5-943e-286a43f4ca71",
-      "company": "Amazon.com",
-      "title": "Software Development Engineer Intern - Artificial General Intelligence (Summer 2027)",
-      "locations": [
-        "Boston, MA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.amazon.jobs/jobs/10606968/software-development-engineer-intern--artificial-general-intelligence-summer-?cmpid=DA_INAD200785B",
-      "url": "https://trueinterview.io/jobs/amazon-com-software-development-engineer-intern-artificial-general-0ec1f31f8787",
-      "postedAt": "2026-11-11T06:00:00.000Z",
-      "updatedAt": "2026-11-11T06:00:00.000Z"
     },
     {
       "id": "b3ec45e2-82bb-4132-93c7-242fdaa272f1",
@@ -57123,33 +56806,6 @@
       "url": "https://trueinterview.io/jobs/sap-it-business-systeme-sap-china-ixp-intern-hana-cloud-200e25492f7a",
       "postedAt": "2026-11-10T08:13:28.000Z",
       "updatedAt": "2026-11-10T08:13:28.000Z"
-    },
-    {
-      "id": "f5704060-1fd2-4b96-9751-a1e7ac62ca46",
-      "company": "Crossbeam",
-      "title": "AI Operations Engineer Intern (M/F/X)",
-      "locations": [
-        "Paris, France"
-      ],
-      "cities": [
-        "Paris"
-      ],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.kula.ai/crossbeam/66928",
-      "url": "https://trueinterview.io/jobs/crossbeam-ai-operations-engineer-intern-m-f-x-f57040601fd2",
-      "postedAt": "2026-11-10T06:00:00.000Z",
-      "updatedAt": "2026-11-10T06:00:00.000Z"
     },
     {
       "id": "0f82e65d-36bd-4f57-944d-a8dbcbd855d1",
@@ -59486,31 +59142,6 @@
       "url": "https://trueinterview.io/jobs/bosch-emn-mechanical-engineer-intern-6-month-fulltime-internship-a8e55784088c",
       "postedAt": "2026-11-05T09:07:57.000Z",
       "updatedAt": "2026-11-05T09:07:57.000Z"
-    },
-    {
-      "id": "377aa1a2-f6c1-4080-a127-af38b69d19a7",
-      "company": "Homecare Homebase",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "Carmel, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.hearst.com/jobs/software-engineering-intern-carmel-in-4466334009-jobs--commercial-product-development--",
-      "url": "https://trueinterview.io/jobs/homecare-homebase-software-engineering-intern-377aa1a2f6c1",
-      "postedAt": "2026-11-05T06:00:00.000Z",
-      "updatedAt": "2026-11-05T06:00:00.000Z"
     },
     {
       "id": "5f421082-7f85-4a37-aa05-b93620c27b4d",
