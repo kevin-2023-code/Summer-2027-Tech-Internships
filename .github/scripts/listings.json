@@ -5,9 +5,61 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T16:12:09.118Z",
-  "count": 2627,
+  "listingsChangedAt": "2026-12-11T17:09:43.835Z",
+  "count": 2616,
   "listings": [
+    {
+      "id": "6e4f771e-4135-483d-baa9-51b9044b2678",
+      "company": "Amazon",
+      "title": "2027 Applied Scientist Intern, PhD Student Science Recruiting",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "cities": [
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501338950/",
+      "url": "https://trueinterview.io/jobs/amazon-2027-applied-scientist-intern-phd-student-science-recruiting-6e4f771e4135",
+      "postedAt": "2026-12-11T16:48:00.000Z",
+      "updatedAt": "2026-12-11T16:48:00.000Z"
+    },
+    {
+      "id": "1ed379a8-8fff-49d2-8f8d-0fcbe431e69c",
+      "company": "AstraZeneca",
+      "title": "Process Development AI & Data Science Engineering Intern",
+      "locations": [
+        "Santa Monica, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500174146/",
+      "url": "https://trueinterview.io/jobs/astrazeneca-process-development-ai-and-data-science-engineering-1ed379a88fff",
+      "postedAt": "2026-12-11T16:42:00.000Z",
+      "updatedAt": "2026-12-11T16:42:00.000Z"
+    },
     {
       "id": "30bc33b4-244c-4b3e-8591-b539cd0de6fa",
       "company": "Siemens Digital Industries Software",
@@ -33,6 +85,31 @@
       "url": "https://trueinterview.io/jobs/siemens-digital-industries-software-internship-smart-factory-web-30bc33b4244c",
       "postedAt": "2026-12-11T13:14:00.000Z",
       "updatedAt": "2026-12-11T13:14:00.000Z"
+    },
+    {
+      "id": "5100f291-0a76-4a43-a9fa-2a045359485b",
+      "company": "Meta",
+      "title": "Research Scientist Intern, Machine Learning for Robotics (PhD)",
+      "locations": [
+        "Burlingame, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4491911524/",
+      "url": "https://trueinterview.io/jobs/meta-research-scientist-intern-machine-learning-for-robotics-phd-5100f2910a76",
+      "postedAt": "2026-12-11T13:00:00.000Z",
+      "updatedAt": "2026-12-11T13:00:00.000Z"
     },
     {
       "id": "8f04f7b3-f9ea-4100-9211-543210221d39",
@@ -840,33 +917,6 @@
       "url": "https://trueinterview.io/jobs/viasat-system-test-automation-engineer-intern-2da0818a18c6",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-11T00:01:00.000Z"
-    },
-    {
-      "id": "520578c4-2b69-4bea-9cd2-f9154b6abc85",
-      "company": "Meta",
-      "title": "UX Research Intern, Quantitative (Summer 2027)",
-      "locations": [
-        "Menlo Park, CA"
-      ],
-      "cities": [
-        "Menlo Park, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491908602/",
-      "url": "https://trueinterview.io/jobs/meta-ux-research-intern-quantitative-summer-2027-520578c42b69",
-      "postedAt": "2026-12-11T00:00:00.000Z",
-      "updatedAt": "2026-12-11T00:00:00.000Z"
     },
     {
       "id": "388edd07-d72e-45bd-9ead-215d71363043",
@@ -51020,35 +51070,6 @@
       "updatedAt": "2026-11-12T23:06:27.000Z"
     },
     {
-      "id": "1d7b458f-4c9a-4829-967a-eb55b9e61dbe",
-      "company": "Lightmatter",
-      "title": "Electrical Engineering Intern – Summer 2027",
-      "locations": [
-        "Boston, MA",
-        "Mountain View, CA"
-      ],
-      "cities": [
-        "Boston, MA",
-        "Mountain View, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://boards.greenhouse.io/lightmatter/jobs/5473816008?gh_jid=5473816008",
-      "url": "https://trueinterview.io/jobs/lightmatter-electrical-engineering-intern-summer-2027-1d7b458f4c9a",
-      "postedAt": "2026-11-12T22:48:39.000Z",
-      "updatedAt": "2026-11-12T22:53:55.000Z"
-    },
-    {
       "id": "0f0898f6-a59f-4429-b250-625b5745f65b",
       "company": "Intermountain Health",
       "title": "AI/ML Engineer Intern",
@@ -54709,35 +54730,6 @@
       "updatedAt": "2026-11-11T22:33:00.000Z"
     },
     {
-      "id": "ec3f8899-697c-47c4-97ee-caa6805c6084",
-      "company": "Lightmatter",
-      "title": "Analog Engineering Intern - Summer 2027",
-      "locations": [
-        "Mountain View, CA",
-        "Boston, MA"
-      ],
-      "cities": [
-        "Mountain View, CA",
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://boards.greenhouse.io/lightmatter/jobs/5473774008?gh_jid=5473774008",
-      "url": "https://trueinterview.io/jobs/lightmatter-analog-engineering-intern-summer-2027-ec3f8899697c",
-      "postedAt": "2026-11-11T18:27:35.000Z",
-      "updatedAt": "2026-11-11T22:01:46.000Z"
-    },
-    {
       "id": "c71cecc1-ba69-49d1-804b-4986ad35a111",
       "company": "Labconco",
       "title": "IT Internship - Paid",
@@ -55024,33 +55016,6 @@
       "updatedAt": "2026-11-11T19:17:51.000Z"
     },
     {
-      "id": "35007cc7-e9e3-483f-a8c6-18439b293030",
-      "company": "Lightmatter",
-      "title": "Systems Engineering, Intern Summer 2027",
-      "locations": [
-        "Mountain View, CA"
-      ],
-      "cities": [
-        "Mountain View, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://boards.greenhouse.io/lightmatter/jobs/5473822008?gh_jid=5473822008",
-      "url": "https://trueinterview.io/jobs/lightmatter-systems-engineering-intern-summer-2027-35007cc7e9e3",
-      "postedAt": "2026-11-11T19:16:44.000Z",
-      "updatedAt": "2026-11-11T19:16:44.000Z"
-    },
-    {
       "id": "79e21a8d-fd18-41c5-b5b4-84bebd8ea348",
       "company": "ICF",
       "title": "2027 Summer Intern, AI Engineer (Master's Degree, Reston, VA)",
@@ -55074,33 +55039,6 @@
       "url": "https://trueinterview.io/jobs/icf-2027-summer-intern-ai-engineer-master-s-degree-reston-va-79e21a8dfd18",
       "postedAt": "2026-11-11T19:07:00.000Z",
       "updatedAt": "2026-11-11T19:07:00.000Z"
-    },
-    {
-      "id": "7780fc41-300d-42e6-8f6d-54a3fd21fb96",
-      "company": "Lightmatter",
-      "title": "IT and Security Intern – Summer 2027",
-      "locations": [
-        "Boston, MA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://boards.greenhouse.io/lightmatter/jobs/5473539008?gh_jid=5473539008",
-      "url": "https://trueinterview.io/jobs/lightmatter-it-and-security-intern-summer-2027-7780fc41300d",
-      "postedAt": "2026-11-11T18:55:20.000Z",
-      "updatedAt": "2026-11-11T18:55:20.000Z"
     },
     {
       "id": "0da88028-3701-4e8b-8cef-04fa3ab0fd18",
@@ -55282,81 +55220,6 @@
       "updatedAt": "2026-11-11T16:49:00.000Z"
     },
     {
-      "id": "23b24c9e-4311-403b-9cdc-a74a032b690a",
-      "company": "Unisys",
-      "title": "Software Engineer Intern",
-      "locations": [
-        "Eagan, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://unisys.wd5.myworkdayjobs.com/en-US/External/job/Eagan-MN-United-States-of-America/Software-Engineer-Intern_REQ575421",
-      "url": "https://trueinterview.io/jobs/unisys-software-engineer-intern-23b24c9e4311",
-      "postedAt": "2026-11-11T16:43:00.000Z",
-      "updatedAt": "2026-11-11T16:43:00.000Z"
-    },
-    {
-      "id": "6fd79f72-8fcd-4fbb-96e3-3ef547028ca8",
-      "company": "Vontier",
-      "title": "Engineering Intern - Software Engineering (Summer 2027)",
-      "locations": [
-        "Simsbury, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482037239/",
-      "url": "https://trueinterview.io/jobs/vontier-engineering-intern-software-engineering-summer-2027-6fd79f728fcd",
-      "postedAt": "2026-11-11T16:40:00.000Z",
-      "updatedAt": "2026-11-11T16:40:00.000Z"
-    },
-    {
-      "id": "e2b92c39-69b5-40bd-a3f9-446dc921f1e4",
-      "company": "Cryptic Vector",
-      "title": "Winter/Spring 2027 Full Stack Developer Internship",
-      "locations": [
-        "Liberty Township, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481737201/",
-      "url": "https://trueinterview.io/jobs/cryptic-vector-winter-spring-2027-full-stack-developer-internship-e2b92c3969b5",
-      "postedAt": "2026-11-11T16:30:00.000Z",
-      "updatedAt": "2026-11-11T16:30:00.000Z"
-    },
-    {
       "id": "ea823f5b-3973-4ba5-892a-7d533bda4582",
       "company": "Schonfeld Strategic Advisors",
       "title": "2027 Software Engineering Intern",
@@ -55406,131 +55269,6 @@
       "url": "https://trueinterview.io/jobs/neura-robotics-intern-quality-engineer-human-4bc12ed95450",
       "postedAt": "2026-11-11T16:17:07.000Z",
       "updatedAt": "2026-11-11T16:17:07.000Z"
-    },
-    {
-      "id": "76586f6d-5266-4209-a951-97805aef24a2",
-      "company": "Vontier",
-      "title": "Engineering Intern - DevOps (Summer 2027)",
-      "locations": [
-        "Simsbury, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482026494/",
-      "url": "https://trueinterview.io/jobs/vontier-engineering-intern-devops-summer-2027-76586f6d5266",
-      "postedAt": "2026-11-11T16:16:00.000Z",
-      "updatedAt": "2026-11-11T16:16:00.000Z"
-    },
-    {
-      "id": "0462f4fc-759a-4843-bba2-99953fb5083e",
-      "company": "Anderon",
-      "title": "AI deployment and foundry enablement engineering Intern 2027",
-      "locations": [
-        "Albany, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4478956449/",
-      "url": "https://trueinterview.io/jobs/anderon-ai-deployment-and-foundry-enablement-engineering-intern-0462f4fc759a",
-      "postedAt": "2026-11-11T16:15:00.000Z",
-      "updatedAt": "2026-11-11T16:15:00.000Z"
-    },
-    {
-      "id": "6133a9b7-2121-49be-b391-1d6a863972f4",
-      "company": "Greystone",
-      "title": "Full Stack Engineer Intern - Summer 2027",
-      "locations": [
-        "Warrenton, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481586861/",
-      "url": "https://trueinterview.io/jobs/greystone-full-stack-engineer-intern-summer-2027-6133a9b72121",
-      "postedAt": "2026-11-11T16:05:00.000Z",
-      "updatedAt": "2026-11-11T16:05:00.000Z"
-    },
-    {
-      "id": "a6274984-9383-4ce3-862f-107bf3f35fc4",
-      "company": "ATS Traffic",
-      "title": "IT Support Technician - Co-op Student",
-      "locations": [
-        "Edmonton, AB, T6P0C9, CAN"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://recruiting.ultipro.ca/ATS5000ATST/JobBoard/03d98946-77ea-45a1-9048-411ce7965d53/OpportunityDetail?opportunityId=b0ed39a7-7b68-4466-a65e-2a33c0d37c6a",
-      "url": "https://trueinterview.io/jobs/ats-traffic-it-support-technician-co-op-student-a62749849383",
-      "postedAt": "2026-11-11T16:04:12.000Z",
-      "updatedAt": "2026-11-11T16:04:12.000Z"
-    },
-    {
-      "id": "7f13d84a-e691-479f-a6ec-286948cb0848",
-      "company": "Smith+Nephew",
-      "title": "Co-Op Embedded Software Engineering",
-      "locations": [
-        "Andover, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4480753907/",
-      "url": "https://trueinterview.io/jobs/smith-nephew-co-op-embedded-software-engineering-7f13d84ae691",
-      "postedAt": "2026-11-11T15:50:00.000Z",
-      "updatedAt": "2026-11-11T15:50:00.000Z"
     },
     {
       "id": "fe09fe30-24e0-4ed8-983c-30441f2fab29",
@@ -62989,33 +62727,6 @@
       "source": "bigtech-careers",
       "applyUrl": "https://careers.appliedmaterials.com/careers/job/790318930657",
       "url": "https://trueinterview.io/jobs/applied-materials-2027-summer-electrical-engineering-intern-bs-5cf2e828e70c",
-      "postedAt": "2026-10-26T00:00:00.000Z",
-      "updatedAt": "2026-10-26T00:00:00.000Z"
-    },
-    {
-      "id": "ae34e8e0-d3d2-4770-8c09-79ebda8b7353",
-      "company": "Marvell Technology",
-      "title": "Signal and Power Integrity Intern, MS - Summer 2027",
-      "locations": [
-        "Santa Clara, CA, United States of America"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Signal-and-Power-Integrity-Intern--MS---Summer-2027_2603858",
-      "url": "https://trueinterview.io/jobs/marvell-technology-signal-and-power-integrity-intern-ms-summer-2027-ae34e8e0d3d2",
       "postedAt": "2026-10-26T00:00:00.000Z",
       "updatedAt": "2026-10-26T00:00:00.000Z"
     },
