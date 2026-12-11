@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-11T03:13:36.396Z",
-  "count": 2749,
+  "listingsChangedAt": "2026-12-11T04:12:43.394Z",
+  "count": 2735,
   "listings": [
     {
       "id": "58e3d2a2-daa7-4204-a8b4-3c254bdff4f1",
@@ -58296,31 +58296,6 @@
       "updatedAt": "2026-11-10T16:15:00.000Z"
     },
     {
-      "id": "3ac6eb33-f698-4a88-a102-50d1ac4fa516",
-      "company": "Marketeq Talent",
-      "title": "AI Product Software Engineering Intern (U.S.A Only)",
-      "locations": [
-        "Miami, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489488724/",
-      "url": "https://trueinterview.io/jobs/marketeq-talent-ai-product-software-engineering-intern-u-s-a-only-3ac6eb33f698",
-      "postedAt": "2026-11-10T16:06:00.000Z",
-      "updatedAt": "2026-11-10T16:06:00.000Z"
-    },
-    {
       "id": "ffd4672d-9645-450f-9cff-180d64c9516c",
       "company": "Navy Federal Credit Union",
       "title": "Intern - Year Round (AI Engineering)",
@@ -58424,31 +58399,6 @@
       "updatedAt": "2026-11-10T15:34:25.000Z"
     },
     {
-      "id": "0e87ff90-16f4-4308-ba9f-da486464df57",
-      "company": "Akoncagua AI",
-      "title": "AI Researcher Intern – Winter / Spring 2027 (PhD)",
-      "locations": [
-        "Lakeland, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489491288/",
-      "url": "https://trueinterview.io/jobs/akoncagua-ai-ai-researcher-intern-winter-spring-2027-phd-0e87ff9016f4",
-      "postedAt": "2026-11-10T15:28:00.000Z",
-      "updatedAt": "2026-11-10T15:28:00.000Z"
-    },
-    {
       "id": "9490dfcd-fbd8-4586-8408-a1c8d861f08d",
       "company": "Loft Orbital Solutions",
       "title": "AI/ML Engineering Intern: System 1 Models for Reactive Space Operations",
@@ -58474,82 +58424,6 @@
       "url": "https://trueinterview.io/jobs/loft-orbital-solutions-ai-ml-engineering-intern-system-1-models-9490dfcdfbd8",
       "postedAt": "2026-11-10T15:07:35.000Z",
       "updatedAt": "2026-11-10T15:07:35.000Z"
-    },
-    {
-      "id": "c64ec06d-34fe-4eb8-be6d-c61f5927fd34",
-      "company": "Scale",
-      "title": "Machine Learning Research Intern (Summer 2027)",
-      "locations": [
-        "San Francisco Bay Area",
-        "New York City Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481290867/",
-      "url": "https://trueinterview.io/jobs/scale-machine-learning-research-intern-summer-2027-c64ec06d34fe",
-      "postedAt": "2026-11-10T15:05:00.000Z",
-      "updatedAt": "2026-11-10T15:05:00.000Z"
-    },
-    {
-      "id": "84fd02a6-307e-4209-9def-43f825f9d3f2",
-      "company": "SBS CORP",
-      "title": "Software & Product Intern",
-      "locations": [
-        "Houston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487489482/",
-      "url": "https://trueinterview.io/jobs/sbs-corp-software-and-product-intern-84fd02a6307e",
-      "postedAt": "2026-11-10T14:58:00.000Z",
-      "updatedAt": "2026-11-10T14:58:00.000Z"
-    },
-    {
-      "id": "9145ef88-907e-43cc-bfeb-32fe6e64625c",
-      "company": "The Campbell's Company",
-      "title": "Data Engineer – Agentic AI & ML Ops (Co-op)",
-      "locations": [
-        "Camden, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4428137441/",
-      "url": "https://trueinterview.io/jobs/the-campbell-s-company-data-engineer-agentic-ai-and-ml-ops-co-op-9145ef88907e",
-      "postedAt": "2026-11-10T14:41:00.000Z",
-      "updatedAt": "2026-11-10T14:41:00.000Z"
     },
     {
       "id": "7d966fef-d1dc-4c3f-88b9-a770365c48e6",
@@ -58602,81 +58476,6 @@
       "updatedAt": "2026-11-10T14:37:00.000Z"
     },
     {
-      "id": "0a17abc9-a9d7-4d2f-8396-2382bcd5c4e1",
-      "company": "Johns Hopkins Applied Physics Laboratory",
-      "title": "2027 Internship - AI & Data Science - Analytic Capabilities",
-      "locations": [
-        "Laurel, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4487483657/",
-      "url": "https://trueinterview.io/jobs/johns-hopkins-applied-physics-laboratory-2027-internship-ai-0a17abc9a9d7",
-      "postedAt": "2026-11-10T14:35:00.000Z",
-      "updatedAt": "2026-11-10T14:35:00.000Z"
-    },
-    {
-      "id": "55107433-9a9b-48ba-8b1c-6285350d0c67",
-      "company": "Artmac",
-      "title": "Agentic AI Engineering Intern",
-      "locations": [
-        "Prosper, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489459655/",
-      "url": "https://trueinterview.io/jobs/artmac-agentic-ai-engineering-intern-551074339a9b",
-      "postedAt": "2026-11-10T14:29:00.000Z",
-      "updatedAt": "2026-11-10T14:29:00.000Z"
-    },
-    {
-      "id": "2504e5fe-b6b0-4fbf-9010-f49c6e4391ea",
-      "company": "Nissan Motor Corporation",
-      "title": "Applied AI & Business Innovation Intern - Summer 2027 - Franklin, TN",
-      "locations": [
-        "Franklin, TN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481575928/",
-      "url": "https://trueinterview.io/jobs/nissan-motor-corporation-applied-ai-and-business-innovation-intern-2504e5feb6b0",
-      "postedAt": "2026-11-10T14:28:00.000Z",
-      "updatedAt": "2026-11-10T14:28:00.000Z"
-    },
-    {
       "id": "d1cef2ba-be33-41e1-9161-34d65e2e11c2",
       "company": "Renesas",
       "title": "Intern, Applications Engineering",
@@ -58703,31 +58502,6 @@
       "url": "https://trueinterview.io/jobs/renesas-intern-applications-engineering-d1cef2babe33",
       "postedAt": "2026-11-10T14:26:55.000Z",
       "updatedAt": "2026-11-10T14:26:56.000Z"
-    },
-    {
-      "id": "12f735d7-9bc0-4058-b144-aca2c47e09dd",
-      "company": "Groupe Managem",
-      "title": "Internship Offer - Data Finance Engineer",
-      "locations": [
-        "Massachusetts, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4223499576/",
-      "url": "https://trueinterview.io/jobs/groupe-managem-internship-offer-data-finance-engineer-12f735d79bc0",
-      "postedAt": "2026-11-10T14:19:00.000Z",
-      "updatedAt": "2026-11-10T14:19:00.000Z"
     },
     {
       "id": "92352a63-2f29-4490-823b-fa28175cec87",
@@ -58761,31 +58535,6 @@
       "updatedAt": "2026-11-10T13:50:23.000Z"
     },
     {
-      "id": "29483ff2-ec26-482f-ad3c-c2c2fc997d85",
-      "company": "Artmac",
-      "title": "Computer Vision Engineering Intern",
-      "locations": [
-        "Prosper, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489469337/",
-      "url": "https://trueinterview.io/jobs/artmac-computer-vision-engineering-intern-29483ff2ec26",
-      "postedAt": "2026-11-10T13:19:00.000Z",
-      "updatedAt": "2026-11-10T13:19:00.000Z"
-    },
-    {
       "id": "4b5015be-c94b-493f-b719-6231d1e04947",
       "company": "SAP IT Business Systeme",
       "title": "SAP iXP Intern Developer in Cloud Lifecycle Engeneering",
@@ -58809,33 +58558,6 @@
       "url": "https://trueinterview.io/jobs/sap-it-business-systeme-sap-ixp-intern-developer-in-cloud-lifecycle-4b5015bec94b",
       "postedAt": "2026-11-10T12:43:19.000Z",
       "updatedAt": "2026-11-10T12:43:19.000Z"
-    },
-    {
-      "id": "fe4114d9-25f6-478f-a67d-a734568bc2da",
-      "company": "ByteDance",
-      "title": "Software Engineer Intern (Applied Machine Learning-Enterprise) - 2026 Start (PhD)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4472770882/",
-      "url": "https://trueinterview.io/jobs/bytedance-software-engineer-intern-applied-machine-learning-fe4114d925f6",
-      "postedAt": "2026-11-10T12:17:00.000Z",
-      "updatedAt": "2026-11-10T12:17:00.000Z"
     },
     {
       "id": "e9198bd3-b508-44a7-be9b-fdd8872a691f",
@@ -59148,31 +58870,6 @@
       "url": "https://trueinterview.io/jobs/maxinsights-machine-learning-engineer-intern-video-foundation-bb6f3924d081",
       "postedAt": "2026-11-09T21:28:42.000Z",
       "updatedAt": "2026-11-10T04:46:00.000Z"
-    },
-    {
-      "id": "e945cf2d-50b0-49a3-86db-c29eec0880da",
-      "company": "KU Endowment",
-      "title": "Information Systems Student Intern",
-      "locations": [
-        "1891 Constant Ave, Lawrence, KS, 66047, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4653720?listingId=a266bbd7-f7d6-4175-a0c0-f09a89930550",
-      "url": "https://trueinterview.io/jobs/ku-endowment-information-systems-student-intern-e945cf2d50b0",
-      "postedAt": "2026-11-10T04:24:52.000Z",
-      "updatedAt": "2026-11-10T04:24:52.000Z"
     },
     {
       "id": "72ba3d6a-9213-4bcd-b57e-7a6f94a2b098",
@@ -59516,31 +59213,6 @@
       "updatedAt": "2026-11-09T23:15:11.000Z"
     },
     {
-      "id": "ea7f35bc-ce32-4c56-aecd-18f9babc1a6e",
-      "company": "GasTech Engineering",
-      "title": "OSU IT Internship",
-      "locations": [
-        "2110 Industrial Road, Sapulpa, OK, 74066, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4651244?listingId=5dbd672f-e99f-4071-9d3c-69c1e0e29a18",
-      "url": "https://trueinterview.io/jobs/gastech-engineering-osu-it-internship-ea7f35bcce32",
-      "postedAt": "2026-11-09T22:22:39.000Z",
-      "updatedAt": "2026-11-09T22:22:39.000Z"
-    },
-    {
       "id": "bae42d71-c503-44d9-aac7-036dcb1bbd13",
       "company": "Veolia",
       "title": "Project Engineering & Archival Intern -Water Technologies",
@@ -59851,31 +59523,6 @@
       "url": "https://trueinterview.io/jobs/bosch-extracurricular-internship-data-engineering-cloud-platform-f-831a0b75a875",
       "postedAt": "2026-11-09T12:13:30.000Z",
       "updatedAt": "2026-11-09T12:13:30.000Z"
-    },
-    {
-      "id": "8019058e-dcc0-419a-af93-fec756f5bd1f",
-      "company": "Applied Materials",
-      "title": "2027 Spring Quality Engineering Co-op (Billerica, MA)",
-      "locations": [
-        "Billerica, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.appliedmaterials.com/careers/job/790319424978",
-      "url": "https://trueinterview.io/jobs/applied-materials-2027-spring-quality-engineering-co-op-billerica-8019058edcc0",
-      "postedAt": "2026-11-09T06:00:00.000Z",
-      "updatedAt": "2026-11-09T06:00:00.000Z"
     },
     {
       "id": "54e63acd-ddb5-45bc-aabf-eb14c057acee",
