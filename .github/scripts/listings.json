@@ -5,9 +5,86 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T01:14:22.152Z",
-  "count": 2576,
+  "listingsChangedAt": "2026-12-12T02:14:30.150Z",
+  "count": 2579,
   "listings": [
+    {
+      "id": "b07e19c0-47ce-4c90-aef3-0d833f33d266",
+      "company": "ACR (AmerCareRoyal)",
+      "title": "AI & Machine Learning Engineering Intern",
+      "locations": [
+        "Exton, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501534576/",
+      "url": "https://trueinterview.io/jobs/acr-amercareroyal-ai-and-machine-learning-engineering-intern-b07e19c047ce",
+      "postedAt": "2026-12-12T00:56:00.000Z",
+      "updatedAt": "2026-12-12T00:56:00.000Z"
+    },
+    {
+      "id": "2c8abde9-4beb-4982-8fb8-06c5ea7c72ca",
+      "company": "Omnidya",
+      "title": "Full Stack Software Engineer Internship",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "cities": [
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500520897/",
+      "url": "https://trueinterview.io/jobs/omnidya-full-stack-software-engineer-internship-2c8abde94beb",
+      "postedAt": "2026-12-12T00:55:00.000Z",
+      "updatedAt": "2026-12-12T00:55:00.000Z"
+    },
+    {
+      "id": "c422df00-d3ef-41c7-997c-b2eb8d2cae76",
+      "company": "Jefferson Health",
+      "title": "Cybersecurity Intern",
+      "locations": [
+        "Fort Washington, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500534047/",
+      "url": "https://trueinterview.io/jobs/jefferson-health-cybersecurity-intern-c422df00d3ef",
+      "postedAt": "2026-12-12T00:18:00.000Z",
+      "updatedAt": "2026-12-12T00:18:00.000Z"
+    },
     {
       "id": "7acb8ba8-7f9d-4b10-8f6d-57ab8500f9c8",
       "company": "Rescale",
@@ -82,6 +159,33 @@
       "url": "https://trueinterview.io/jobs/apexanalytix-application-developer-internship-42e909b62d86",
       "postedAt": "2026-12-11T18:54:00.000Z",
       "updatedAt": "2026-12-11T23:35:00.000Z"
+    },
+    {
+      "id": "9a15e009-4f42-4038-9867-087aab896fe5",
+      "company": "Huawei Canada",
+      "title": "Intern Engineer - ML Infrastructure",
+      "locations": [
+        "Waterloo, Ontario, Canada"
+      ],
+      "cities": [
+        "Waterloo, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501501484/",
+      "url": "https://trueinterview.io/jobs/huawei-canada-intern-engineer-ml-infrastructure-9a15e0094f42",
+      "postedAt": "2026-12-11T23:34:00.000Z",
+      "updatedAt": "2026-12-11T23:34:00.000Z"
     },
     {
       "id": "c2a1e844-2764-421d-8aaa-6bd3d966e484",
@@ -54640,31 +54744,6 @@
       "url": "https://trueinterview.io/jobs/servicenow-assoc-ai-engineering-cloud-security-automation-intern-ec728ddc83ac",
       "postedAt": "2026-11-12T01:55:01.000Z",
       "updatedAt": "2026-11-12T01:55:01.000Z"
-    },
-    {
-      "id": "af8e1b38-93b9-425d-8e3c-94f4ae43b685",
-      "company": "New Vision Co-op",
-      "title": "Information Technology Intern",
-      "locations": [
-        "38438 210th Street, Brewster, MN, 56119, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4659227?listingId=8105d05f-7a2c-42c1-8490-f60a7c37db80",
-      "url": "https://trueinterview.io/jobs/new-vision-co-op-information-technology-intern-af8e1b3893b9",
-      "postedAt": "2026-11-12T01:24:28.000Z",
-      "updatedAt": "2026-11-12T01:24:28.000Z"
     },
     {
       "id": "0e479779-7138-40a0-8613-879f99039e6d",
