@@ -5,9 +5,59 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T11:08:59.911Z",
-  "count": 2525,
+  "listingsChangedAt": "2026-12-12T12:13:55.245Z",
+  "count": 2520,
   "listings": [
+    {
+      "id": "5fd218b8-e63d-4391-b36f-aac7ad137bd9",
+      "company": "PLAKOSTECH LLC",
+      "title": "Junior Software Developer / Engineering Intern",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499198683/",
+      "url": "https://trueinterview.io/jobs/plakostech-llc-junior-software-developer-engineering-intern-5fd218b8e63d",
+      "postedAt": "2026-12-12T11:12:00.000Z",
+      "updatedAt": "2026-12-12T11:12:00.000Z"
+    },
+    {
+      "id": "137ab0bd-f6de-4287-adbb-b8f36e0e31f4",
+      "company": "Toyota Automated Logistics",
+      "title": "Software QA Intern (Summer 2027)",
+      "locations": [
+        "Louisville, KY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501701767/",
+      "url": "https://trueinterview.io/jobs/toyota-automated-logistics-software-qa-intern-summer-2027-137ab0bdf6de",
+      "postedAt": "2026-12-12T10:47:00.000Z",
+      "updatedAt": "2026-12-12T10:47:00.000Z"
+    },
     {
       "id": "83569466-f869-4e3b-8f33-13d0886dc3e2",
       "company": "General Dynamics Information Technology",
@@ -1363,8 +1413,8 @@
       "updatedAt": "2026-12-11T00:26:04.000Z"
     },
     {
-      "id": "bb5ee55d-3b65-4ae1-80d6-3a841ec4097b",
-      "company": "Samsung Research America (SRA)",
+      "id": "022cbe7a-4c70-4d12-9070-41e56a7e4f33",
+      "company": "Samsung Research America",
       "title": "2027 Summer Intern, Software Engineer, Knox Security",
       "locations": [
         "Mountain View, CA"
@@ -1383,10 +1433,10 @@
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499765974/",
-      "url": "https://trueinterview.io/jobs/samsung-research-america-sra-2027-summer-intern-software-engineer-bb5ee55d3b65",
-      "postedAt": "2026-12-11T00:24:00.000Z",
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/q0jdl3ms2us",
+      "url": "https://trueinterview.io/jobs/samsung-research-america-2027-summer-intern-software-engineer-knox-022cbe7a4c70",
+      "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-11T00:24:00.000Z"
     },
     {
@@ -2591,33 +2641,6 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/ozbdz73n5us",
       "url": "https://trueinterview.io/jobs/re-build-wire-harness-design-engineer-co-op-spring-summer-2027-8cab3d16b1e9",
-      "postedAt": "2026-12-10T06:00:00.000Z",
-      "updatedAt": "2026-12-10T06:00:00.000Z"
-    },
-    {
-      "id": "022cbe7a-4c70-4d12-9070-41e56a7e4f33",
-      "company": "Samsung Research America",
-      "title": "2027 Summer Intern, Software Engineer, Knox Security",
-      "locations": [
-        "Mountain View, CA"
-      ],
-      "cities": [
-        "Mountain View, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/q0jdl3ms2us",
-      "url": "https://trueinterview.io/jobs/samsung-research-america-2027-summer-intern-software-engineer-knox-022cbe7a4c70",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -4759,32 +4782,6 @@
       "applyUrl": "https://recruiting.adp.com/srccsh/public/RTI.home?r=5001242070400&c=2175507&d=ExternalCareerSite&rb=INDEED&idUnique=5001242070400",
       "url": "https://trueinterview.io/jobs/brady-corporation-firmware-engineer-intern-964c49bf85f4",
       "postedAt": "2026-12-08T15:16:00.000Z",
-      "updatedAt": "2026-12-08T17:20:00.000Z"
-    },
-    {
-      "id": "f657de26-fc97-4f79-8f5c-1254234344c2",
-      "company": "Brady Corporation",
-      "title": "Software Quality Assurance Intern",
-      "locations": [
-        "Plymouth, MN",
-        "Milwaukee, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4497463203/",
-      "url": "https://trueinterview.io/jobs/brady-corporation-software-quality-assurance-intern-f657de26fc97",
-      "postedAt": "2026-12-08T17:20:00.000Z",
       "updatedAt": "2026-12-08T17:20:00.000Z"
     },
     {
@@ -32488,31 +32485,6 @@
       "updatedAt": "2026-11-20T18:44:00.000Z"
     },
     {
-      "id": "204ee646-69ce-49f7-8aa9-73c45340d9e5",
-      "company": "Toyota Research Institute",
-      "title": "Robotics Intern, UX Design",
-      "locations": [
-        "Los Altos, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/tri/2d9833d5-a940-4862-b13b-a1ecc9378fea",
-      "url": "https://trueinterview.io/jobs/toyota-research-institute-robotics-intern-ux-design-204ee64669ce",
-      "postedAt": "2026-11-20T17:57:36.000Z",
-      "updatedAt": "2026-11-20T18:41:00.000Z"
-    },
-    {
       "id": "5ba8cb87-ffe5-4d12-a594-fcfa39654cab",
       "company": "Symbotic",
       "title": "Intern- Machine Learning Ops",
@@ -53103,87 +53075,6 @@
       "updatedAt": "2026-11-12T12:18:00.000Z"
     },
     {
-      "id": "1582cccb-c014-4696-93e1-1c11ce5c107f",
-      "company": "TikTok",
-      "title": "AI Automation Project Intern (TnS-OPS-Automation & Business Insights) - 2026 Start",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4442699476/",
-      "url": "https://trueinterview.io/jobs/tiktok-ai-automation-project-intern-tns-ops-automation-and-business-1582cccbc014",
-      "postedAt": "2026-11-12T11:18:00.000Z",
-      "updatedAt": "2026-11-12T11:18:00.000Z"
-    },
-    {
-      "id": "3ce9d011-b207-4ed8-bb64-e38bd788130b",
-      "company": "TikTok",
-      "title": "Machine Learning Engineer Project Intern (MultiModal ML Direction) - 2026 Start (BS/MS)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4359224652/",
-      "url": "https://trueinterview.io/jobs/tiktok-machine-learning-engineer-project-intern-multimodal-ml-3ce9d011b207",
-      "postedAt": "2026-11-12T11:18:00.000Z",
-      "updatedAt": "2026-11-12T11:18:00.000Z"
-    },
-    {
-      "id": "08453364-e8da-4c18-a773-6abea81aa6b5",
-      "company": "TikTok",
-      "title": "Product Manager Shop Ads Creative Project Intern (Ads Interface and Platform) - 2026 Start (BS/MS)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Software",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4421486327/",
-      "url": "https://trueinterview.io/jobs/tiktok-product-manager-shop-ads-creative-project-intern-ads-08453364e8da",
-      "postedAt": "2026-11-12T11:18:00.000Z",
-      "updatedAt": "2026-11-12T11:18:00.000Z"
-    },
-    {
       "id": "9272ac0a-c456-4be1-9966-58423bfddb3f",
       "company": "Bosch",
       "title": "Extracurricular Internship: Mechanical Development and Testing Engineer (f/m/div.)",
@@ -65347,31 +65238,6 @@
       "url": "https://trueinterview.io/jobs/parallel-wireless-phy-sw-engineer-12-month-internship-july-2027-9f9fc40bc766",
       "postedAt": "2026-10-13T13:43:07.000Z",
       "updatedAt": "2026-10-13T13:43:07.000Z"
-    },
-    {
-      "id": "d9fdc132-a1d1-423d-855d-c8c5fd3596db",
-      "company": "SAP IT Business Systeme",
-      "title": "SAP iXp Intern - Solution Support Engineer - Customer Data Solutions",
-      "locations": [
-        "Budapest, Hungary"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000155236009-sap-ixp-intern-solution-support-engineer-customer-data-solutions",
-      "url": "https://trueinterview.io/jobs/sap-it-business-systeme-sap-ixp-intern-solution-support-engineer-d9fdc132a1d1",
-      "postedAt": "2026-10-13T11:38:43.000Z",
-      "updatedAt": "2026-10-13T11:38:43.000Z"
     }
   ]
 }
