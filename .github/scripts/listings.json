@@ -5,7 +5,7 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T19:09:06.218Z",
+  "listingsChangedAt": "2026-12-12T20:09:31.277Z",
   "count": 2483,
   "listings": [
     {
@@ -53,7 +53,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499565182/",
+      "applyUrl": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353769",
       "url": "https://trueinterview.io/jobs/oracle-intern-conversion-application-software-engineer-6a5511d37800",
       "postedAt": "2026-12-12T12:03:00.000Z",
       "updatedAt": "2026-12-12T12:03:00.000Z"
@@ -78,7 +78,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4499564202/",
+      "applyUrl": "https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353768",
       "url": "https://trueinterview.io/jobs/oracle-intern-conversion-platform-software-engineer-7d462832317c",
       "postedAt": "2026-12-12T12:03:00.000Z",
       "updatedAt": "2026-12-12T12:03:00.000Z"
@@ -209,6 +209,31 @@
       "url": "https://trueinterview.io/jobs/pinterest-product-manager-intern-2027-usa-512f560a8752",
       "postedAt": "2026-12-12T06:59:00.000Z",
       "updatedAt": "2026-12-12T06:59:00.000Z"
+    },
+    {
+      "id": "97118cb9-ef43-4c18-b0a8-48b44678aa3c",
+      "company": "Carrier",
+      "title": "Building Automation Systems Engineer Intern - Summer",
+      "locations": [
+        "Lisle, IL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.carrier.com/job/-/-/29289/104484802992",
+      "url": "https://trueinterview.io/jobs/carrier-building-automation-systems-engineer-intern-summer-97118cb9ef43",
+      "postedAt": "2026-12-12T06:00:00.000Z",
+      "updatedAt": "2026-12-12T06:00:00.000Z"
     },
     {
       "id": "b07e19c0-47ce-4c90-aef3-0d833f33d266",
@@ -1376,6 +1401,31 @@
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
+      "id": "42bf219a-f8da-48d7-af2f-6967757c1b2d",
+      "company": "Eulerity",
+      "title": "Web Development Engineer Intern",
+      "locations": [
+        "Jersey City, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/u4m7pyou6us",
+      "url": "https://trueinterview.io/jobs/eulerity-web-development-engineer-intern-42bf219af8da",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
       "id": "735720f8-bac5-461b-978b-825f065ec6bf",
       "company": "Nokia",
       "title": "Optical Sensing Hardware Dev Co-Op",
@@ -1447,6 +1497,31 @@
       "source": "indeed",
       "applyUrl": "https://careers.skyworksinc.com/job/SummerFall-Co-Op-Applications-Engineering/79208-en_US",
       "url": "https://trueinterview.io/jobs/skyworks-solutions-summer-fall-co-op-applications-engineering-1c70d389bfa0",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "e80cae23-ee90-4f52-96c8-42cb9355966c",
+      "company": "T-Mobile",
+      "title": "Summer 2027 FinTech Platforms Software Engineer Internship",
+      "locations": [
+        "Frisco, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.t-mobile.com/summer-2027-fintech-platforms-software-engineer-internship/job/9BF4B9F66F66BB8E27FD39213CAD49D4",
+      "url": "https://trueinterview.io/jobs/t-mobile-summer-2027-fintech-platforms-software-engineer-internship-e80cae23ee90",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -8872,32 +8947,6 @@
       "updatedAt": "2026-12-05T23:48:00.000Z"
     },
     {
-      "id": "08a0d90c-c067-4e52-8fdb-a222045691a2",
-      "company": "Clera",
-      "title": "Product Engineer Intern, Mobile",
-      "locations": [
-        "United States",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Mobile Engineer",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/Clera/ddc1ed01-e5b9-4952-9823-8a1d5cb6aacc",
-      "url": "https://trueinterview.io/jobs/clera-product-engineer-intern-mobile-08a0d90cc067",
-      "postedAt": "2026-12-05T22:25:31.000Z",
-      "updatedAt": "2026-12-05T22:25:31.000Z"
-    },
-    {
       "id": "89f51e0e-b010-4ab4-ae59-6d6fb4c4fd20",
       "company": "MediaTek",
       "title": "[2027 Internship] CPV AI Integration Engineer Intern",
@@ -15120,7 +15169,8 @@
         "Menlo Park, California, United States",
         "Seattle, Washington, United States",
         "Menlo Park, CA",
-        "Seattle, WA"
+        "Seattle, WA",
+        "San Francisco, CA"
       ],
       "cities": [
         "Menlo Park, CA",
@@ -52068,31 +52118,6 @@
       "updatedAt": "2026-11-12T20:14:04.000Z"
     },
     {
-      "id": "95f575d6-c421-43cd-960d-fe4db2e94b53",
-      "company": "Keesler Federal Credit Union",
-      "title": "Systems Analyst Internship – Start Your IT Career Now",
-      "locations": [
-        "Biloxi, MS, 39531"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://recruiting2.ultipro.com/KEE1000KFCU/JobBoard/30091111-70d0-4a3f-9e5f-153e09cc9faa/OpportunityDetail?opportunityId=d97b2620-85e3-4d1b-8844-959a9afb6bae",
-      "url": "https://trueinterview.io/jobs/keesler-federal-credit-union-systems-analyst-internship-start-your-95f575d6c421",
-      "postedAt": "2026-11-12T19:43:30.000Z",
-      "updatedAt": "2026-11-12T19:43:30.000Z"
-    },
-    {
       "id": "255fa8c9-212e-4c51-8fde-8109077a0b5a",
       "company": "Zoox",
       "title": "Systems & Safety Engineering Intern [Summer 2027]",
@@ -52141,31 +52166,6 @@
       "url": "https://trueinterview.io/jobs/zoox-service-designer-intern-summer-2027-892be69e6a20",
       "postedAt": "2026-11-12T18:58:54.000Z",
       "updatedAt": "2026-11-12T18:58:54.000Z"
-    },
-    {
-      "id": "19108cf8-d8b6-4fa7-b3b6-29507b511ddf",
-      "company": "TotalEnergies",
-      "title": "Power Performance Quantitative Intern",
-      "locations": [
-        "Houston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Developer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4478709349/",
-      "url": "https://trueinterview.io/jobs/totalenergies-power-performance-quantitative-intern-19108cf8d8b6",
-      "postedAt": "2026-11-12T18:50:00.000Z",
-      "updatedAt": "2026-11-12T18:50:00.000Z"
     },
     {
       "id": "53b5331e-a577-4cbb-8f60-edc1159c68e1",
