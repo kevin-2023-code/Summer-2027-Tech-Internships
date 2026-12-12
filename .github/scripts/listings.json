@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T20:09:31.277Z",
-  "count": 2483,
+  "listingsChangedAt": "2026-12-12T21:09:02.315Z",
+  "count": 2482,
   "listings": [
+    {
+      "id": "bfca800e-cd61-49d2-a58a-38682b4c679b",
+      "company": "AgileGrid Solutions",
+      "title": "Software Engineer Intern",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501721914/",
+      "url": "https://trueinterview.io/jobs/agilegrid-solutions-software-engineer-intern-bfca800ecd61",
+      "postedAt": "2026-12-12T19:50:00.000Z",
+      "updatedAt": "2026-12-12T19:50:00.000Z"
+    },
     {
       "id": "059c2c23-5bed-4f88-800e-bd3ab0097749",
       "company": "StructaLink Group",
@@ -32707,31 +32732,6 @@
       "updatedAt": "2026-11-20T18:44:00.000Z"
     },
     {
-      "id": "5ba8cb87-ffe5-4d12-a594-fcfa39654cab",
-      "company": "Symbotic",
-      "title": "Intern- Machine Learning Ops",
-      "locations": [
-        "Wilmington, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4477480333/",
-      "url": "https://trueinterview.io/jobs/symbotic-intern-machine-learning-ops-5ba8cb87ffe5",
-      "postedAt": "2026-11-20T17:58:00.000Z",
-      "updatedAt": "2026-11-20T17:58:00.000Z"
-    },
-    {
       "id": "ebb07c15-a0f4-4eb0-876f-139e9636672e",
       "company": "G&W Electric",
       "title": "Intern - Manufacturing Application Development",
@@ -35038,31 +35038,6 @@
       "source": "ats-boards",
       "applyUrl": "https://edel.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/24976",
       "url": "https://trueinterview.io/jobs/fortinet-systems-engineer-intern-london-uk-f731bb99bafc",
-      "postedAt": "2026-11-20T00:00:00.000Z",
-      "updatedAt": "2026-11-20T00:00:00.000Z"
-    },
-    {
-      "id": "4e740b5d-846e-4e0d-a7f3-8c5f643f8994",
-      "company": "NOV",
-      "title": "Forward Deployed Engineer Intern",
-      "locations": [
-        "Houston, TX, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/45321",
-      "url": "https://trueinterview.io/jobs/nov-forward-deployed-engineer-intern-4e740b5d846e",
       "postedAt": "2026-11-20T00:00:00.000Z",
       "updatedAt": "2026-11-20T00:00:00.000Z"
     },
