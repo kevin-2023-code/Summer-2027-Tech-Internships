@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T09:10:55.571Z",
-  "count": 2544,
+  "listingsChangedAt": "2026-12-12T10:09:17.729Z",
+  "count": 2536,
   "listings": [
+    {
+      "id": "83569466-f869-4e3b-8f33-13d0886dc3e2",
+      "company": "General Dynamics Information Technology",
+      "title": "Summer 2026 Artificial Intelligence/Machine Learning Associate Internship",
+      "locations": [
+        "Falls Church, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501595192/",
+      "url": "https://trueinterview.io/jobs/general-dynamics-information-technology-summer-2026-artificial-83569466f869",
+      "postedAt": "2026-12-12T09:00:00.000Z",
+      "updatedAt": "2026-12-12T09:00:00.000Z"
+    },
     {
       "id": "a34354bc-4669-4abd-85a4-158075a9e5aa",
       "company": "NirApad9",
@@ -32,6 +57,33 @@
       "url": "https://trueinterview.io/jobs/nirapad9-front-end-developer-internship-a34354bc4669",
       "postedAt": "2026-12-12T07:54:00.000Z",
       "updatedAt": "2026-12-12T07:54:00.000Z"
+    },
+    {
+      "id": "512f560a-8752-4ea2-9d1b-c6bba1576b59",
+      "company": "Pinterest",
+      "title": "Product Manager Intern 2027 (USA)",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501592501/",
+      "url": "https://trueinterview.io/jobs/pinterest-product-manager-intern-2027-usa-512f560a8752",
+      "postedAt": "2026-12-12T06:59:00.000Z",
+      "updatedAt": "2026-12-12T06:59:00.000Z"
     },
     {
       "id": "b07e19c0-47ce-4c90-aef3-0d833f33d266",
@@ -1723,10 +1775,11 @@
       "updatedAt": "2026-12-10T23:26:00.000Z"
     },
     {
-      "id": "d500f7d3-5462-4cd7-bebd-48d9c31f779b",
+      "id": "a559eb1e-fc93-42c8-ae9f-cfdc182ebb33",
       "company": "PACCAR Technical Center",
       "title": "Summer Internship 2027 - Vehicle Software and Diagnostics Engineer",
       "locations": [
+        "United States",
         "Mount Vernon, WA"
       ],
       "cities": [],
@@ -1741,10 +1794,10 @@
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501058450/",
-      "url": "https://trueinterview.io/jobs/paccar-technical-center-summer-internship-2027-vehicle-software-d500f7d35462",
-      "postedAt": "2026-12-10T23:26:00.000Z",
+      "source": "career-sites",
+      "applyUrl": "https://career5.successfactors.eu/career?career_ns=job_listing&company=paccarinc&rcm_site_locale=en_US&career_job_req_id=74272",
+      "url": "https://trueinterview.io/jobs/paccar-technical-center-summer-internship-2027-vehicle-software-a559eb1efc93",
+      "postedAt": "2026-12-10T20:52:28.000Z",
       "updatedAt": "2026-12-10T23:26:00.000Z"
     },
     {
@@ -1771,32 +1824,6 @@
       "url": "https://trueinterview.io/jobs/textron-fall-2027-co-op-software-engineer-uncrewed-land-and-air-f383f894c5c2",
       "postedAt": "2026-12-10T23:26:00.000Z",
       "updatedAt": "2026-12-10T23:26:00.000Z"
-    },
-    {
-      "id": "a559eb1e-fc93-42c8-ae9f-cfdc182ebb33",
-      "company": "PACCAR",
-      "title": "Summer Internship 2027 - Vehicle Software and Diagnostics Engineer",
-      "locations": [
-        "United States",
-        "Mount Vernon, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://career5.successfactors.eu/career?career_ns=job_listing&company=paccarinc&rcm_site_locale=en_US&career_job_req_id=74272",
-      "url": "https://trueinterview.io/jobs/paccar-summer-internship-2027-vehicle-software-and-diagnostics-a559eb1efc93",
-      "postedAt": "2026-12-10T20:52:28.000Z",
-      "updatedAt": "2026-12-10T20:52:28.000Z"
     },
     {
       "id": "2c64cee8-a815-43f3-b1c2-a063fde5cc18",
@@ -53504,231 +53531,6 @@
       "url": "https://trueinterview.io/jobs/tiktok-security-software-engineer-project-intern-product-security-2d0b8b238059",
       "postedAt": "2026-11-12T09:46:00.000Z",
       "updatedAt": "2026-11-12T09:46:00.000Z"
-    },
-    {
-      "id": "ac666995-269c-4f1c-9564-b060021e9264",
-      "company": "Aptiv",
-      "title": "Software Development Intern",
-      "locations": [
-        "Troy, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482448673/",
-      "url": "https://trueinterview.io/jobs/aptiv-software-development-intern-ac666995269c",
-      "postedAt": "2026-11-12T09:25:00.000Z",
-      "updatedAt": "2026-11-12T09:25:00.000Z"
-    },
-    {
-      "id": "33479222-81fe-4b63-be57-1a6948062e26",
-      "company": "The Toro Company",
-      "title": "Electrical/software Co-Op - BOSS Snowplow",
-      "locations": [
-        "Dickinson County, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4472153925/",
-      "url": "https://trueinterview.io/jobs/the-toro-company-electrical-software-co-op-boss-snowplow-3347922281fe",
-      "postedAt": "2026-11-12T09:25:00.000Z",
-      "updatedAt": "2026-11-12T09:25:00.000Z"
-    },
-    {
-      "id": "7e9d0e88-4c82-46cc-8bb2-08d289e5cc04",
-      "company": "Spectrum",
-      "title": "2027 Summer Intern: Associate DevOps Engineer (Customer Operations)",
-      "locations": [
-        "Maryland Heights, MO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4463334291/",
-      "url": "https://trueinterview.io/jobs/spectrum-2027-summer-intern-associate-devops-engineer-customer-7e9d0e884c82",
-      "postedAt": "2026-11-12T09:23:00.000Z",
-      "updatedAt": "2026-11-12T09:23:00.000Z"
-    },
-    {
-      "id": "b7a6da8b-8f2e-4460-aaaa-1384fddd8161",
-      "company": "The Toro Company",
-      "title": "Cloud Software Development Intern - The Toro Company",
-      "locations": [
-        "Frederick, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482078929/",
-      "url": "https://trueinterview.io/jobs/the-toro-company-cloud-software-development-intern-the-toro-company-b7a6da8b8f2e",
-      "postedAt": "2026-11-12T09:20:00.000Z",
-      "updatedAt": "2026-11-12T09:20:00.000Z"
-    },
-    {
-      "id": "64f1a40e-05b6-4fda-8a9b-c26901df095f",
-      "company": "Trimble Inc.",
-      "title": "Hardware/Software Testing Intern",
-      "locations": [
-        "Westminster, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "QA Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481140842/",
-      "url": "https://trueinterview.io/jobs/trimble-inc-hardware-software-testing-intern-64f1a40e05b6",
-      "postedAt": "2026-11-12T09:13:00.000Z",
-      "updatedAt": "2026-11-12T09:13:00.000Z"
-    },
-    {
-      "id": "a8e8f532-034b-4765-9d4f-7aa83cf9586a",
-      "company": "CNH",
-      "title": "Data Engineer Intern - Python",
-      "locations": [
-        "New Holland, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4464915925/",
-      "url": "https://trueinterview.io/jobs/cnh-data-engineer-intern-python-a8e8f532034b",
-      "postedAt": "2026-11-12T09:12:00.000Z",
-      "updatedAt": "2026-11-12T09:12:00.000Z"
-    },
-    {
-      "id": "be24aba2-f4b5-4f39-b08e-ddfa13cdacea",
-      "company": "CNH",
-      "title": "Software Test Engineer Intern",
-      "locations": [
-        "Oak Brook, IL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "QA Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4465055466/",
-      "url": "https://trueinterview.io/jobs/cnh-software-test-engineer-intern-be24aba2f4b5",
-      "postedAt": "2026-11-12T09:12:00.000Z",
-      "updatedAt": "2026-11-12T09:12:00.000Z"
-    },
-    {
-      "id": "3fea7c63-b7c4-4f7d-8ffe-83fa753aab2c",
-      "company": "CNH",
-      "title": "Data Scientist Intern - Python",
-      "locations": [
-        "New Holland, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4464934255/",
-      "url": "https://trueinterview.io/jobs/cnh-data-scientist-intern-python-3fea7c63b7c4",
-      "postedAt": "2026-11-12T09:10:00.000Z",
-      "updatedAt": "2026-11-12T09:10:00.000Z"
-    },
-    {
-      "id": "c13a3112-c177-4c19-b15d-4f45ec5056bb",
-      "company": "CNH",
-      "title": "Software Engineer Intern - Python",
-      "locations": [
-        "New Holland, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4464921854/",
-      "url": "https://trueinterview.io/jobs/cnh-software-engineer-intern-python-c13a3112c177",
-      "postedAt": "2026-11-12T09:10:00.000Z",
-      "updatedAt": "2026-11-12T09:10:00.000Z"
     },
     {
       "id": "08536767-cd17-4642-b580-297bf1846bf0",
