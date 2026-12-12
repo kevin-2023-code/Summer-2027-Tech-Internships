@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T10:09:17.729Z",
-  "count": 2536,
+  "listingsChangedAt": "2026-12-12T11:08:59.911Z",
+  "count": 2525,
   "listings": [
     {
       "id": "83569466-f869-4e3b-8f33-13d0886dc3e2",
@@ -71,7 +71,7 @@
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
+      "remote": "hybrid",
       "category": "Product & Design",
       "family": "Product & Design",
       "role": "Product Manager",
@@ -1095,6 +1095,31 @@
       "source": "indeed",
       "applyUrl": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/42217",
       "url": "https://trueinterview.io/jobs/nokia-optical-sensing-hardware-dev-co-op-735720f8bac5",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "1c70d389-bfa0-445c-ada6-0bf4f4e87c0b",
+      "company": "Skyworks Solutions",
+      "title": "Summer/Fall Co-Op Applications Engineering",
+      "locations": [
+        "Woburn, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.skyworksinc.com/job/SummerFall-Co-Op-Applications-Engineering/79208-en_US",
+      "url": "https://trueinterview.io/jobs/skyworks-solutions-summer-fall-co-op-applications-engineering-1c70d389bfa0",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -53207,330 +53232,6 @@
       "url": "https://trueinterview.io/jobs/bosch-internship-digitalization-and-ai-for-wiper-blade-testing-108590f683cb",
       "postedAt": "2026-11-12T10:27:36.000Z",
       "updatedAt": "2026-11-12T10:27:36.000Z"
-    },
-    {
-      "id": "af1c2e20-f3b5-4a6f-9c08-ce3c36723545",
-      "company": "TikTok",
-      "title": "(General Hire) Designer Project Intern (TikTok-Design) - 2026 Start (BS/MS)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4387327666/",
-      "url": "https://trueinterview.io/jobs/tiktok-general-hire-designer-project-intern-tiktok-design-2026-af1c2e20f3b5",
-      "postedAt": "2026-11-12T10:18:00.000Z",
-      "updatedAt": "2026-11-12T10:18:00.000Z"
-    },
-    {
-      "id": "616bb078-2ee4-4d9d-8f68-a70044aa5d73",
-      "company": "TikTok",
-      "title": "AI Product Manager Project Intern (TikTok LIVE-Ecosystem Governance) - 2026 Start (BS/MS)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4430816044/",
-      "url": "https://trueinterview.io/jobs/tiktok-ai-product-manager-project-intern-tiktok-live-ecosystem-616bb0782ee4",
-      "postedAt": "2026-11-12T10:18:00.000Z",
-      "updatedAt": "2026-11-12T10:18:00.000Z"
-    },
-    {
-      "id": "000d6625-2b63-4d8c-93a1-6068546c1933",
-      "company": "TikTok",
-      "title": "AI Product Operations Project Intern (TikTok-Platform Responsibility-Teen Experience) - 2026 Start (BS/MS)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4379143336/",
-      "url": "https://trueinterview.io/jobs/tiktok-ai-product-operations-project-intern-tiktok-platform-000d66252b63",
-      "postedAt": "2026-11-12T10:18:00.000Z",
-      "updatedAt": "2026-11-12T10:18:00.000Z"
-    },
-    {
-      "id": "92214bf6-e470-42e0-ac0b-59b9a6fa97dd",
-      "company": "TikTok",
-      "title": "AI software Engineer Project Intern (Transaction Platform) - 2026 Start (BS/MS)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4425842745/",
-      "url": "https://trueinterview.io/jobs/tiktok-ai-software-engineer-project-intern-transaction-platform-92214bf6e470",
-      "postedAt": "2026-11-12T10:18:00.000Z",
-      "updatedAt": "2026-11-12T10:18:00.000Z"
-    },
-    {
-      "id": "a56aa766-3095-4285-8ca5-deb634e536c9",
-      "company": "TikTok",
-      "title": "Applied Scientist Intern (Recommendation AI Lab) - 2026 Start (PhD)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4436529600/",
-      "url": "https://trueinterview.io/jobs/tiktok-applied-scientist-intern-recommendation-ai-lab-2026-start-a56aa7663095",
-      "postedAt": "2026-11-12T10:18:00.000Z",
-      "updatedAt": "2026-11-12T10:18:00.000Z"
-    },
-    {
-      "id": "70d43e6f-14b5-4f62-bcae-c7f64f8715c4",
-      "company": "TikTok",
-      "title": "Data Scientist Intern (TikTok Shop Business Product DS) - 2026 Start (PhD)",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4280360638/",
-      "url": "https://trueinterview.io/jobs/tiktok-data-scientist-intern-tiktok-shop-business-product-ds-2026-70d43e6f14b5",
-      "postedAt": "2026-11-11T11:13:00.000Z",
-      "updatedAt": "2026-11-12T10:18:00.000Z"
-    },
-    {
-      "id": "ab65609c-a852-4fc5-8c97-5c87eac7e3c8",
-      "company": "TikTok",
-      "title": "Data Scientist Project Intern (TikTok Integrity and Safety) - 2026 Start",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4443165435/",
-      "url": "https://trueinterview.io/jobs/tiktok-data-scientist-project-intern-tiktok-integrity-and-safety-ab65609ca852",
-      "postedAt": "2026-11-12T10:18:00.000Z",
-      "updatedAt": "2026-11-12T10:18:00.000Z"
-    },
-    {
-      "id": "915ddc55-3de5-4fbf-a833-55039a53a0a5",
-      "company": "TikTok",
-      "title": "Frontend Engineer Intern (TikTok Shop by Tokopedia) - 2027 Start",
-      "locations": [
-        "Jakarta, Jakarta, Indonesia"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4454776280/",
-      "url": "https://trueinterview.io/jobs/tiktok-frontend-engineer-intern-tiktok-shop-by-tokopedia-2027-start-915ddc553de5",
-      "postedAt": "2026-11-12T10:18:00.000Z",
-      "updatedAt": "2026-11-12T10:18:00.000Z"
-    },
-    {
-      "id": "60e98dc3-8165-4dd5-9311-c74326d1bf18",
-      "company": "TikTok",
-      "title": "Product-Led-Growth Product Manager Project Intern (Product Lead Growth) - 2026 Start (BS/MS)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481180737/",
-      "url": "https://trueinterview.io/jobs/tiktok-product-led-growth-product-manager-project-intern-product-60e98dc38165",
-      "postedAt": "2026-11-12T10:18:00.000Z",
-      "updatedAt": "2026-11-12T10:18:00.000Z"
-    },
-    {
-      "id": "ac20d792-03f7-48bd-a35c-599a984cea58",
-      "company": "TikTok",
-      "title": "Research Scientist Intern – TikTok Recommendation(NextGen LLM) - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4447463852/",
-      "url": "https://trueinterview.io/jobs/tiktok-research-scientist-intern-tiktok-recommendation-nextgen-llm-ac20d79203f7",
-      "postedAt": "2026-11-12T10:18:00.000Z",
-      "updatedAt": "2026-11-12T10:18:00.000Z"
-    },
-    {
-      "id": "343d6de0-459b-4869-8b9f-06ccc48a1d61",
-      "company": "TikTok",
-      "title": "Researcher Intern (Intelligent Creation-Vision and Graphics) - 2026 Start (PhD)",
-      "locations": [
-        "Seattle, WA",
-        "San Jose, CA"
-      ],
-      "cities": [
-        "Seattle, WA",
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4323683597/",
-      "url": "https://trueinterview.io/jobs/tiktok-researcher-intern-intelligent-creation-vision-and-graphics-343d6de0459b",
-      "postedAt": "2026-11-12T10:18:00.000Z",
-      "updatedAt": "2026-11-12T10:18:00.000Z"
-    },
-    {
-      "id": "2d0b8b23-8059-4f82-8034-0645a17bbd04",
-      "company": "TikTok",
-      "title": "Security Software Engineer Project Intern (Product Security) - 2026 Start (BS/MS)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4366561915/",
-      "url": "https://trueinterview.io/jobs/tiktok-security-software-engineer-project-intern-product-security-2d0b8b238059",
-      "postedAt": "2026-11-12T09:46:00.000Z",
-      "updatedAt": "2026-11-12T09:46:00.000Z"
     },
     {
       "id": "08536767-cd17-4642-b580-297bf1846bf0",
