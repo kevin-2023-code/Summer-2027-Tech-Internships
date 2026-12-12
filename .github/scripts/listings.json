@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T08:13:00.348Z",
-  "count": 2545,
+  "listingsChangedAt": "2026-12-12T09:10:55.571Z",
+  "count": 2544,
   "listings": [
+    {
+      "id": "a34354bc-4669-4abd-85a4-158075a9e5aa",
+      "company": "NirApad9",
+      "title": "Front End Developer - Internship",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Frontend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499542287/",
+      "url": "https://trueinterview.io/jobs/nirapad9-front-end-developer-internship-a34354bc4669",
+      "postedAt": "2026-12-12T07:54:00.000Z",
+      "updatedAt": "2026-12-12T07:54:00.000Z"
+    },
     {
       "id": "b07e19c0-47ce-4c90-aef3-0d833f33d266",
       "company": "ACR (AmerCareRoyal)",
@@ -53731,58 +53756,6 @@
       "url": "https://trueinterview.io/jobs/shopback-it-support-intern-08536767cd17",
       "postedAt": "2026-11-12T08:18:15.000Z",
       "updatedAt": "2026-11-12T08:18:15.000Z"
-    },
-    {
-      "id": "d3cab7af-71d9-4f4d-9ac4-a6ac1910fbaa",
-      "company": "L3Harris Technologies",
-      "title": "FPGA Software Tool Developer Co-Op (Waterdown, CAN)",
-      "locations": [
-        "Waterdown, ON, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States",
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.l3harris.com/job/Waterdown-FPGA-Software-Tool-Developer-Co-Op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1430127100/",
-      "url": "https://trueinterview.io/jobs/l3harris-technologies-fpga-software-tool-developer-co-op-waterdown-d3cab7af71d9",
-      "postedAt": "2026-11-12T08:00:00.000Z",
-      "updatedAt": "2026-11-12T08:00:00.000Z"
-    },
-    {
-      "id": "58369eba-9efe-4db2-bac2-4172d7dc9a9b",
-      "company": "L3Harris Technologies",
-      "title": "Software Engineering Co-Op (Waterdown, CAN)",
-      "locations": [
-        "Waterdown, ON, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States",
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.l3harris.com/job/Waterdown-Software-Engineering-Co-Op-%28Waterdown%2C-CAN%29-ON-L9H-0C5/1430129400/",
-      "url": "https://trueinterview.io/jobs/l3harris-technologies-software-engineering-co-op-waterdown-can-58369eba9efe",
-      "postedAt": "2026-11-12T08:00:00.000Z",
-      "updatedAt": "2026-11-12T08:00:00.000Z"
     },
     {
       "id": "5b6fa66a-d4d6-468e-9127-669e719bb812",
