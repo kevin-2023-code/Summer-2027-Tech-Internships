@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T17:08:49.662Z",
-  "count": 2495,
+  "listingsChangedAt": "2026-12-12T18:11:38.415Z",
+  "count": 2488,
   "listings": [
     {
       "id": "059c2c23-5bed-4f88-800e-bd3ab0097749",
@@ -52297,85 +52297,6 @@
       "updatedAt": "2026-11-12T18:01:00.000Z"
     },
     {
-      "id": "4d55276e-271b-4b5c-a0c6-9c91c94f239d",
-      "company": "Siemens",
-      "title": "Machine Learning Engineering Intern - Summer 2027",
-      "locations": [
-        "Raleigh, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481390055/",
-      "url": "https://trueinterview.io/jobs/siemens-machine-learning-engineering-intern-summer-2027-4d55276e271b",
-      "postedAt": "2026-11-12T17:41:00.000Z",
-      "updatedAt": "2026-11-12T17:41:00.000Z"
-    },
-    {
-      "id": "0ff3c70c-73ef-46bf-be55-224115e90033",
-      "company": "SAP",
-      "title": "SAP iXp Intern - AI Scientist",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "cities": [
-        "Palo Alto, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488538580/",
-      "url": "https://trueinterview.io/jobs/sap-ixp-intern-ai-scientist-0ff3c70c73ef",
-      "postedAt": "2026-11-12T17:25:00.000Z",
-      "updatedAt": "2026-11-12T17:25:00.000Z"
-    },
-    {
-      "id": "2a3b978f-4df3-4547-9275-e97854550c0b",
-      "company": "SAP",
-      "title": "SAP iXp Intern - Agentic AI Research PhD Associate",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "cities": [
-        "Palo Alto, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488544226/",
-      "url": "https://trueinterview.io/jobs/sap-ixp-intern-agentic-ai-research-phd-associate-2a3b978f4df3",
-      "postedAt": "2026-11-12T17:23:00.000Z",
-      "updatedAt": "2026-11-12T17:23:00.000Z"
-    },
-    {
       "id": "38ad2db6-c63d-47ee-a24e-66406aa5f22b",
       "company": "Ursa Major",
       "title": "2027 Summer IT Operations & Asset Management Intern",
@@ -52424,58 +52345,6 @@
       "url": "https://trueinterview.io/jobs/wabtec-transducer-manufacturing-engineering-co-op-221f453ae627",
       "postedAt": "2026-11-12T17:06:54.000Z",
       "updatedAt": "2026-11-12T17:06:54.000Z"
-    },
-    {
-      "id": "c19ec927-48b1-4c30-a281-e2763d70da8a",
-      "company": "Two Sigma",
-      "title": "Software Engineering Internship (Summer 2027)",
-      "locations": [
-        "New York, United States"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4462537751/",
-      "url": "https://trueinterview.io/jobs/two-sigma-software-engineering-internship-summer-2027-c19ec92748b1",
-      "postedAt": "2026-11-12T16:48:00.000Z",
-      "updatedAt": "2026-11-12T16:48:00.000Z"
-    },
-    {
-      "id": "bb1501ee-7b8c-4121-9fe9-3c7e27206437",
-      "company": "Entegris",
-      "title": "Embedded Software Engineering Intern",
-      "locations": [
-        "Bloomington, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://entegris.wd1.myworkdayjobs.com/en-US/EntegrisCareers/job/Bloomington-MN/Embedded-Software-Engineering-Intern_REQ-15870",
-      "url": "https://trueinterview.io/jobs/entegris-embedded-software-engineering-intern-bb1501ee7b8c",
-      "postedAt": "2026-11-12T16:46:00.000Z",
-      "updatedAt": "2026-11-12T16:46:00.000Z"
     },
     {
       "id": "849558f3-0135-4990-adc0-597d9d9f4579",
@@ -64503,60 +64372,6 @@
       "url": "https://trueinterview.io/jobs/meta-research-scientist-intern-robotics-hardware-phd-76ca107c1e69",
       "postedAt": "2026-10-13T18:14:30.000Z",
       "updatedAt": "2026-10-13T18:14:30.000Z"
-    },
-    {
-      "id": "e378045f-faf1-4805-9fcc-897d5e55ac8a",
-      "company": "Apex",
-      "title": "Mission Integration Engineer Internship (Spring or Summer 2027)",
-      "locations": [
-        "Los Angeles"
-      ],
-      "cities": [
-        "Los Angeles, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/apex-technology-inc/be3c0535-d2e8-4129-855d-c79b23c0c68e",
-      "url": "https://trueinterview.io/jobs/apex-mission-integration-engineer-internship-spring-or-summer-2027-e378045ffaf1",
-      "postedAt": "2026-10-13T17:58:21.000Z",
-      "updatedAt": "2026-10-13T17:58:21.000Z"
-    },
-    {
-      "id": "25e37626-41af-4424-be24-d0d429857295",
-      "company": "Muon Space",
-      "title": "Spacecraft Test Engineering Intern (Summer 2027)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/muonspace/jobs/5256288007",
-      "url": "https://trueinterview.io/jobs/muon-space-spacecraft-test-engineering-intern-summer-2027-25e3762641af",
-      "postedAt": "2026-10-13T17:54:37.000Z",
-      "updatedAt": "2026-10-13T17:54:37.000Z"
     }
   ]
 }
