@@ -5,9 +5,59 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T12:13:55.245Z",
+  "listingsChangedAt": "2026-12-12T13:09:24.059Z",
   "count": 2520,
   "listings": [
+    {
+      "id": "6a5511d3-7800-4487-9231-f09fc6fc3b95",
+      "company": "Oracle",
+      "title": "Intern Conversion - Application Software Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499565182/",
+      "url": "https://trueinterview.io/jobs/oracle-intern-conversion-application-software-engineer-6a5511d37800",
+      "postedAt": "2026-12-12T12:03:00.000Z",
+      "updatedAt": "2026-12-12T12:03:00.000Z"
+    },
+    {
+      "id": "7d462832-317c-4b6c-bd1d-d22a318daa22",
+      "company": "Oracle",
+      "title": "Intern Conversion - Platform Software Engineer",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499564202/",
+      "url": "https://trueinterview.io/jobs/oracle-intern-conversion-platform-software-engineer-7d462832317c",
+      "postedAt": "2026-12-12T12:03:00.000Z",
+      "updatedAt": "2026-12-12T12:03:00.000Z"
+    },
     {
       "id": "5fd218b8-e63d-4391-b36f-aac7ad137bd9",
       "company": "PLAKOSTECH LLC",
@@ -3599,34 +3649,6 @@
       "updatedAt": "2026-12-09T12:21:00.000Z"
     },
     {
-      "id": "e3083480-dba3-4f6f-8ca7-7ed0ff581604",
-      "company": "Synopsys Inc",
-      "title": "Summer 2027 R&D Software Engineering Internship",
-      "locations": [
-        "Exton, PA",
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.synopsys.com/job/exton/summer-2027-r-and-d-software-engineering-internship/44408/104355756816",
-      "url": "https://trueinterview.io/jobs/synopsys-inc-summer-2027-r-and-d-software-engineering-internship-e3083480dba3",
-      "postedAt": "2026-12-09T12:20:00.000Z",
-      "updatedAt": "2026-12-09T12:20:00.000Z"
-    },
-    {
       "id": "975b56f0-698f-4e5f-ad18-778876c2f3dc",
       "company": "Emerson",
       "title": "Cloud Software Engineering Intern",
@@ -4758,31 +4780,6 @@
       "url": "https://trueinterview.io/jobs/hrl-laboratories-llc-gnc-embedded-software-engineer-co-op-intern-ddf063e008d7",
       "postedAt": "2026-12-08T06:00:00.000Z",
       "updatedAt": "2026-12-08T18:20:00.000Z"
-    },
-    {
-      "id": "964c49bf-85f4-40d2-bb7c-21146f042284",
-      "company": "Brady Corporation",
-      "title": "Firmware Engineer Intern",
-      "locations": [
-        "Milwaukee, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://recruiting.adp.com/srccsh/public/RTI.home?r=5001242070400&c=2175507&d=ExternalCareerSite&rb=INDEED&idUnique=5001242070400",
-      "url": "https://trueinterview.io/jobs/brady-corporation-firmware-engineer-intern-964c49bf85f4",
-      "postedAt": "2026-12-08T15:16:00.000Z",
-      "updatedAt": "2026-12-08T17:20:00.000Z"
     },
     {
       "id": "36987b63-791e-44f1-9469-e71695e386e8",
@@ -30207,6 +30204,31 @@
       "updatedAt": "2026-11-23T06:00:00.000Z"
     },
     {
+      "id": "685527ba-c374-4329-a865-54d8b1952410",
+      "company": "Kimball International",
+      "title": "IT Intern: Integration Engineer",
+      "locations": [
+        "Jasper, IN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://recruiting.adp.com/srccsh/public/RTI.home?r=5001239907006&c=1089941&d=ExternalCareerCenter&rb=INDEED&idUnique=5001239907006",
+      "url": "https://trueinterview.io/jobs/kimball-international-it-intern-integration-engineer-685527bac374",
+      "postedAt": "2026-11-23T06:00:00.000Z",
+      "updatedAt": "2026-11-23T06:00:00.000Z"
+    },
+    {
       "id": "4db15ddf-6719-4bcb-8456-ba4830e1c777",
       "company": "Lifeway Christian Resources",
       "title": "Summer Internship | Front-End Engineer",
@@ -53048,31 +53070,6 @@
       "url": "https://trueinterview.io/jobs/tiktok-machine-learning-engineer-project-intern-tiktok-search-2026-6dbcd0e59283",
       "postedAt": "2026-11-12T12:44:00.000Z",
       "updatedAt": "2026-11-12T12:44:00.000Z"
-    },
-    {
-      "id": "0ca58f70-8e14-4527-97f4-8213be30c39e",
-      "company": "ByteDance",
-      "title": "Video/Image AI/ML Software Engineer Intern (Multimedia) - 2027 Start (PhD) - Intern (Video and Edge, Multimedia Lab) - 2027 Start (PhD)",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Hardware & Engineering",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4473987243/",
-      "url": "https://trueinterview.io/jobs/bytedance-video-image-ai-ml-software-engineer-intern-multimedia-0ca58f708e14",
-      "postedAt": "2026-11-12T12:18:00.000Z",
-      "updatedAt": "2026-11-12T12:18:00.000Z"
     },
     {
       "id": "9272ac0a-c456-4be1-9966-58423bfddb3f",
