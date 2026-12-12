@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T18:11:38.415Z",
-  "count": 2488,
+  "listingsChangedAt": "2026-12-12T19:09:06.218Z",
+  "count": 2483,
   "listings": [
     {
       "id": "059c2c23-5bed-4f88-800e-bd3ab0097749",
@@ -52168,82 +52168,6 @@
       "updatedAt": "2026-11-12T18:50:00.000Z"
     },
     {
-      "id": "27743f03-6cd8-460e-980b-1ead4ea5f684",
-      "company": "MKS Inc.",
-      "title": "2027 Spring Software Engineering Intern (R19945)",
-      "locations": [
-        "Rochester, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4463560283/",
-      "url": "https://trueinterview.io/jobs/mks-inc-2027-spring-software-engineering-intern-r19945-27743f036cd8",
-      "postedAt": "2026-11-12T18:37:00.000Z",
-      "updatedAt": "2026-11-12T18:37:00.000Z"
-    },
-    {
-      "id": "a7c9a1e8-129d-4c24-8e4f-31bad1d5de02",
-      "company": "MKS Inc.",
-      "title": "2027 Spring Software Engineering Undergraduate Intern/Co-op (R20377)",
-      "locations": [
-        "Rochester, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4463896027/",
-      "url": "https://trueinterview.io/jobs/mks-inc-2027-spring-software-engineering-undergraduate-intern-co-op-a7c9a1e8129d",
-      "postedAt": "2026-11-12T18:37:00.000Z",
-      "updatedAt": "2026-11-12T18:37:00.000Z"
-    },
-    {
-      "id": "a2fe442e-4b05-45ad-ba1f-a1b10d15f927",
-      "company": "Bask Health",
-      "title": "AI Engineering Intern",
-      "locations": [
-        "United States",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://apply.workable.com/j/D493DA5EB5",
-      "url": "https://trueinterview.io/jobs/bask-health-ai-engineering-intern-a2fe442e4b05",
-      "postedAt": "2026-11-12T18:18:03.000Z",
-      "updatedAt": "2026-11-12T18:18:03.000Z"
-    },
-    {
       "id": "53b5331e-a577-4cbb-8f60-edc1159c68e1",
       "company": "Bosch",
       "title": "AI Research Intern – Time Series Foundation Models",
@@ -52270,31 +52194,6 @@
       "url": "https://trueinterview.io/jobs/bosch-ai-research-intern-time-series-foundation-models-53b5331ea577",
       "postedAt": "2026-11-12T16:12:36.000Z",
       "updatedAt": "2026-11-12T18:09:00.000Z"
-    },
-    {
-      "id": "af8c609f-ff98-43ef-93d1-ee80f6dc49d8",
-      "company": "Honeywell Technologies",
-      "title": "Spring 2027 Artificial Intelligence/Machine Learning Co-Op",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4473515101/",
-      "url": "https://trueinterview.io/jobs/honeywell-technologies-spring-2027-artificial-intelligence-machine-af8c609fff98",
-      "postedAt": "2026-11-12T18:01:00.000Z",
-      "updatedAt": "2026-11-12T18:01:00.000Z"
     },
     {
       "id": "38ad2db6-c63d-47ee-a24e-66406aa5f22b",
@@ -64347,31 +64246,6 @@
       "url": "https://trueinterview.io/jobs/shield-ai-2027-summer-intern-hardware-test-mechanical-engineering-2020bc6d666c",
       "postedAt": "2026-10-13T21:22:36.000Z",
       "updatedAt": "2026-10-13T21:22:36.000Z"
-    },
-    {
-      "id": "76ca107c-1e69-4dbe-8e23-4383250770db",
-      "company": "Meta",
-      "title": "Research Scientist Intern, Robotics Hardware (PhD)",
-      "locations": [
-        "Redmond, WA, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Hardware & Engineering",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.metacareers.com/profile/job_details/2105411693413958/",
-      "url": "https://trueinterview.io/jobs/meta-research-scientist-intern-robotics-hardware-phd-76ca107c1e69",
-      "postedAt": "2026-10-13T18:14:30.000Z",
-      "updatedAt": "2026-10-13T18:14:30.000Z"
     }
   ]
 }
