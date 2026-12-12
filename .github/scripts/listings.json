@@ -5,33 +5,33 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T16:10:50.420Z",
-  "count": 2503,
+  "listingsChangedAt": "2026-12-12T17:08:49.662Z",
+  "count": 2495,
   "listings": [
     {
-      "id": "77dd1847-b66c-4407-9245-46e120f7ca17",
-      "company": "Walmart",
-      "title": "Summer 2027 MBA Intern: APD Product Manager - MBA",
+      "id": "059c2c23-5bed-4f88-800e-bd3ab0097749",
+      "company": "StructaLink Group",
+      "title": "Firmware and Software Test Intern",
       "locations": [
-        "Bentonville, AR"
+        "Mequon, WI"
       ],
       "cities": [],
       "countries": [
         "United States"
       ],
       "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "QA Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491967538/",
-      "url": "https://trueinterview.io/jobs/walmart-summer-2027-mba-intern-apd-product-manager-mba-77dd1847b66c",
-      "postedAt": "2026-12-12T12:58:00.000Z",
-      "updatedAt": "2026-12-12T12:58:00.000Z"
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499560541/",
+      "url": "https://trueinterview.io/jobs/structalink-group-firmware-and-software-test-intern-059c2c235bed",
+      "postedAt": "2026-12-12T14:25:00.000Z",
+      "updatedAt": "2026-12-12T14:25:00.000Z"
     },
     {
       "id": "6a5511d3-7800-4487-9231-f09fc6fc3b95",
@@ -1413,7 +1413,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -52476,214 +52476,6 @@
       "url": "https://trueinterview.io/jobs/entegris-embedded-software-engineering-intern-bb1501ee7b8c",
       "postedAt": "2026-11-12T16:46:00.000Z",
       "updatedAt": "2026-11-12T16:46:00.000Z"
-    },
-    {
-      "id": "96683513-a1e7-4d8f-ac57-c4f120ababf0",
-      "company": "Lean TECHniques",
-      "title": "Software Engineer Intern - Hybrid",
-      "locations": [
-        "Johnston, IA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490368470/",
-      "url": "https://trueinterview.io/jobs/lean-techniques-software-engineer-intern-hybrid-96683513a1e7",
-      "postedAt": "2026-11-12T16:39:00.000Z",
-      "updatedAt": "2026-11-12T16:39:00.000Z"
-    },
-    {
-      "id": "746b2c1d-3fe3-4663-950e-23dedd6fee49",
-      "company": "ModMed",
-      "title": "Software Engineer Intern",
-      "locations": [
-        "Boca Raton, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489260608/",
-      "url": "https://trueinterview.io/jobs/modmed-software-engineer-intern-746b2c1d3fe3",
-      "postedAt": "2026-11-12T16:37:00.000Z",
-      "updatedAt": "2026-11-12T16:37:00.000Z"
-    },
-    {
-      "id": "ee6f1966-558e-4d47-8ae1-0121f1e4a9d8",
-      "company": "Coherent Corp.",
-      "title": "AI Intern - Digitalization & AI team",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4473588977/",
-      "url": "https://trueinterview.io/jobs/coherent-corp-ai-intern-digitalization-and-ai-team-ee6f1966558e",
-      "postedAt": "2026-11-12T16:27:00.000Z",
-      "updatedAt": "2026-11-12T16:27:00.000Z"
-    },
-    {
-      "id": "74dabc06-a806-4e2d-bff3-9839e2dfdc18",
-      "company": "Linde Gas & Equipment",
-      "title": "Software Developer Intern",
-      "locations": [
-        "Tonawanda, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4473561454/",
-      "url": "https://trueinterview.io/jobs/linde-gas-and-equipment-software-developer-intern-74dabc06a806",
-      "postedAt": "2026-11-12T16:20:00.000Z",
-      "updatedAt": "2026-11-12T16:20:00.000Z"
-    },
-    {
-      "id": "aa17f0d7-e2eb-4453-a117-eedf1af7842f",
-      "company": "Sierra Nevada Corporation",
-      "title": "Software Engineer I (For 2026 Interns Only)",
-      "locations": [
-        "Lone Tree, CO"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://snc.wd1.myworkdayjobs.com/en-US/SNC_External_Career_Site/job/Lone-Tree-CO/Software-Engineer-I--For-2026-Interns-Only-_R0031346",
-      "url": "https://trueinterview.io/jobs/sierra-nevada-corporation-software-engineer-i-for-2026-interns-only-aa17f0d7e2eb",
-      "postedAt": "2026-11-12T16:19:00.000Z",
-      "updatedAt": "2026-11-12T16:19:00.000Z"
-    },
-    {
-      "id": "2a6cb6b9-a9f6-487b-8fe6-438c8628e33b",
-      "company": "Amazon",
-      "title": "2027 Applied Science Internship - Reinforcement Learning & Optimization (Machine Learning) - United States, PhD Student Science Recruiting",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4472185093/",
-      "url": "https://trueinterview.io/jobs/amazon-2027-applied-science-internship-reinforcement-learning-2a6cb6b9a9f6",
-      "postedAt": "2026-11-12T16:11:00.000Z",
-      "updatedAt": "2026-11-12T16:11:00.000Z"
-    },
-    {
-      "id": "abae8e98-b6c7-495b-826a-4bc6135df697",
-      "company": "Capital One",
-      "title": "Current PhD, AI Engineering Internship Program - Summer 2027",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4464985712/",
-      "url": "https://trueinterview.io/jobs/capital-one-current-phd-ai-engineering-internship-program-summer-abae8e98b6c7",
-      "postedAt": "2026-11-12T16:11:00.000Z",
-      "updatedAt": "2026-11-12T16:11:00.000Z"
-    },
-    {
-      "id": "a16fa19d-5e91-4160-8579-633fb2924112",
-      "company": "ConductorAI",
-      "title": "Software Engineer Intern",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4463542307/",
-      "url": "https://trueinterview.io/jobs/conductorai-software-engineer-intern-a16fa19d5e91",
-      "postedAt": "2026-11-12T15:50:00.000Z",
-      "updatedAt": "2026-11-12T15:50:00.000Z"
     },
     {
       "id": "849558f3-0135-4990-adc0-597d9d9f4579",
