@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T15:09:04.459Z",
-  "count": 2505,
+  "listingsChangedAt": "2026-12-12T16:10:50.420Z",
+  "count": 2503,
   "listings": [
+    {
+      "id": "77dd1847-b66c-4407-9245-46e120f7ca17",
+      "company": "Walmart",
+      "title": "Summer 2027 MBA Intern: APD Product Manager - MBA",
+      "locations": [
+        "Bentonville, AR"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4491967538/",
+      "url": "https://trueinterview.io/jobs/walmart-summer-2027-mba-intern-apd-product-manager-mba-77dd1847b66c",
+      "postedAt": "2026-12-12T12:58:00.000Z",
+      "updatedAt": "2026-12-12T12:58:00.000Z"
+    },
     {
       "id": "6a5511d3-7800-4487-9231-f09fc6fc3b95",
       "company": "Oracle",
@@ -1372,6 +1397,31 @@
       "source": "indeed",
       "applyUrl": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/42217",
       "url": "https://trueinterview.io/jobs/nokia-optical-sensing-hardware-dev-co-op-735720f8bac5",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "267c39fc-cee6-4f2c-b2e4-6d0737d54536",
+      "company": "Progress Rail",
+      "title": "Engineering Co-Op",
+      "locations": [
+        "Cleveland, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772360",
+      "url": "https://trueinterview.io/jobs/progress-rail-engineering-co-op-267c39fccee6",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -37707,31 +37757,6 @@
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
     {
-      "id": "1557f7ff-73fb-4403-98aa-6b93c7493e26",
-      "company": "Progress Rail",
-      "title": "Intern III, Student Support",
-      "locations": [
-        "Leased Office - Southlake, TX - 477, Southlake, North America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://xjobs.brassring.com/TGnewUI/Search/Home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772323",
-      "url": "https://trueinterview.io/jobs/progress-rail-intern-iii-student-support-1557f7ff73fb",
-      "postedAt": "2026-11-19T03:47:14.000Z",
-      "updatedAt": "2026-11-19T03:47:14.000Z"
-    },
-    {
       "id": "a274652e-0618-4c2b-bc8e-94dc342e8d22",
       "company": "Roblox",
       "title": "[Summer 2027 Canada] Software Engineer Intern, Engine",
@@ -52661,58 +52686,6 @@
       "updatedAt": "2026-11-12T15:50:00.000Z"
     },
     {
-      "id": "6358c930-b5df-431b-8583-2e44dd8485cd",
-      "company": "Allen Control Systems",
-      "title": "Software Engineering Intern, 2027",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4464955016/",
-      "url": "https://trueinterview.io/jobs/allen-control-systems-software-engineering-intern-2027-6358c930b5df",
-      "postedAt": "2026-11-12T14:50:00.000Z",
-      "updatedAt": "2026-11-12T14:50:00.000Z"
-    },
-    {
-      "id": "93968304-13ee-42dc-8103-82991529c6a0",
-      "company": "Insulet Corporation",
-      "title": "Co-op, Software Development Engineer in Test: January - June 2027 (Hybrid)",
-      "locations": [
-        "Acton, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4471964505/",
-      "url": "https://trueinterview.io/jobs/insulet-corporation-co-op-software-development-engineer-in-test-9396830413ee",
-      "postedAt": "2026-11-12T14:50:00.000Z",
-      "updatedAt": "2026-11-12T14:50:00.000Z"
-    },
-    {
       "id": "849558f3-0135-4990-adc0-597d9d9f4579",
       "company": "SAP IT Business Systeme",
       "title": "SAP iXp Intern - AI Scientist",
@@ -64269,33 +64242,6 @@
       "url": "https://trueinterview.io/jobs/meta-materials-engineer-intern-surface-finishing-coating-phd-0af87b00e82e",
       "postedAt": "2026-10-14T16:13:31.000Z",
       "updatedAt": "2026-10-14T16:13:31.000Z"
-    },
-    {
-      "id": "cbf50368-69db-426a-811c-fe531b26ec2f",
-      "company": "Meta",
-      "title": "ASIC Design Engineer Intern",
-      "locations": [
-        "Sunnyvale, CA, United States"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.metacareers.com/profile/job_details/1406976394946562/",
-      "url": "https://trueinterview.io/jobs/meta-asic-design-engineer-intern-cbf5036869db",
-      "postedAt": "2026-10-14T15:32:42.000Z",
-      "updatedAt": "2026-10-14T15:32:42.000Z"
     },
     {
       "id": "e6422698-11b6-442a-a0ca-9aff389a13d9",
