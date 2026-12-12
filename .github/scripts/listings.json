@@ -5,9 +5,136 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T00:25:25.358Z",
-  "count": 2577,
+  "listingsChangedAt": "2026-12-12T01:14:22.152Z",
+  "count": 2576,
   "listings": [
+    {
+      "id": "7acb8ba8-7f9d-4b10-8f6d-57ab8500f9c8",
+      "company": "Rescale",
+      "title": "Intern - Software Engineer, Agent Platform",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501531980/",
+      "url": "https://trueinterview.io/jobs/rescale-intern-software-engineer-agent-platform-7acb8ba87f9d",
+      "postedAt": "2026-12-12T00:14:00.000Z",
+      "updatedAt": "2026-12-12T00:14:00.000Z"
+    },
+    {
+      "id": "206b7406-c31f-43c3-aec7-55e62044d506",
+      "company": "Gemaire Distributors",
+      "title": "Software Engineering Intern",
+      "locations": [
+        "Deerfield Beach, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Backend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501544937/",
+      "url": "https://trueinterview.io/jobs/gemaire-distributors-software-engineering-intern-206b7406c31f",
+      "postedAt": "2026-12-11T23:57:00.000Z",
+      "updatedAt": "2026-12-11T23:57:00.000Z"
+    },
+    {
+      "id": "42e909b6-2d86-46d2-b11c-16bd88e985ba",
+      "company": "apexanalytix",
+      "title": "Application Developer Internship",
+      "locations": [
+        "Greensboro, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a?jobSite=Indeed",
+      "url": "https://trueinterview.io/jobs/apexanalytix-application-developer-internship-42e909b62d86",
+      "postedAt": "2026-12-11T18:54:00.000Z",
+      "updatedAt": "2026-12-11T23:35:00.000Z"
+    },
+    {
+      "id": "c2a1e844-2764-421d-8aaa-6bd3d966e484",
+      "company": "T-Mobile",
+      "title": "Summer 2027 Site Reliability Engineering Intern",
+      "locations": [
+        "Atlanta, GA"
+      ],
+      "cities": [
+        "Atlanta, GA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Site Reliability Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501553430/",
+      "url": "https://trueinterview.io/jobs/t-mobile-summer-2027-site-reliability-engineering-intern-c2a1e8442764",
+      "postedAt": "2026-12-11T23:32:00.000Z",
+      "updatedAt": "2026-12-11T23:32:00.000Z"
+    },
+    {
+      "id": "a4d1d136-b4fa-4fae-bd66-d6c796b5c265",
+      "company": "PassiveLogic",
+      "title": "Embedded System Engineer Intern (Wireless Product)",
+      "locations": [
+        "Holladay, UT"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://passivelogic.teamtailor.com/jobs/8871193-embedded-system-engineer-intern-wireless-product",
+      "url": "https://trueinterview.io/jobs/passivelogic-embedded-system-engineer-intern-wireless-product-a4d1d136b4fa",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T23:18:00.000Z"
+    },
     {
       "id": "665ac152-f009-43f4-b5d0-8a47cd1a7b6f",
       "company": "Asana",
@@ -165,31 +292,6 @@
       "url": "https://trueinterview.io/jobs/entrust-ai-developer-intern-hybrid-minnesota-502b566c44d5",
       "postedAt": "2026-12-11T19:46:00.000Z",
       "updatedAt": "2026-12-11T19:46:00.000Z"
-    },
-    {
-      "id": "42e909b6-2d86-46d2-b11c-16bd88e985ba",
-      "company": "apexanalytix",
-      "title": "Application Developer Internship",
-      "locations": [
-        "Greensboro, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a?jobSite=Indeed",
-      "url": "https://trueinterview.io/jobs/apexanalytix-application-developer-internship-42e909b62d86",
-      "postedAt": "2026-12-11T18:54:00.000Z",
-      "updatedAt": "2026-12-11T18:54:00.000Z"
     },
     {
       "id": "6c19c719-c0ed-4495-866d-62e8091b0ea9",
@@ -764,31 +866,6 @@
       "url": "https://trueinterview.io/jobs/proofpoint-technical-program-manager-intern-6677ab45eee2",
       "postedAt": "2026-12-11T06:14:00.000Z",
       "updatedAt": "2026-12-11T06:14:00.000Z"
-    },
-    {
-      "id": "a4d1d136-b4fa-4fae-bd66-d6c796b5c265",
-      "company": "PassiveLogic",
-      "title": "Embedded System Engineer Intern (Wireless Product)",
-      "locations": [
-        "Holladay, UT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://passivelogic.teamtailor.com/jobs/8871193-embedded-system-engineer-intern-wireless-product",
-      "url": "https://trueinterview.io/jobs/passivelogic-embedded-system-engineer-intern-wireless-product-a4d1d136b4fa",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
     },
     {
       "id": "b13bea26-8f08-4e2b-82f8-fa1c9deee2ce",
@@ -54616,114 +54693,6 @@
       "url": "https://trueinterview.io/jobs/sk-hynix-memory-solutions-america-inc-embedded-software-engineer-0e4797797138",
       "postedAt": "2026-11-12T01:15:00.000Z",
       "updatedAt": "2026-11-12T01:15:00.000Z"
-    },
-    {
-      "id": "8c4475d7-a69e-4258-b285-b1ef51e51bc6",
-      "company": "Tesla",
-      "title": "Internship, Software Engineer, SI Hardware Infrastructure (Winter/Spring 2027)",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "cities": [
-        "Palo Alto, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490060648/",
-      "url": "https://trueinterview.io/jobs/tesla-internship-software-engineer-si-hardware-infrastructure-8c4475d7a69e",
-      "postedAt": "2026-11-12T00:22:00.000Z",
-      "updatedAt": "2026-11-12T00:22:00.000Z"
-    },
-    {
-      "id": "cdd7debd-7470-4f68-9e49-df46960f1a99",
-      "company": "StepStone Group",
-      "title": "2027 AI Quant Summer Analyst",
-      "locations": [
-        "La Jolla, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Data & AI",
-      "role": "Quantitative Developer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489063098/",
-      "url": "https://trueinterview.io/jobs/stepstone-group-2027-ai-quant-summer-analyst-cdd7debd7470",
-      "postedAt": "2026-11-12T00:21:00.000Z",
-      "updatedAt": "2026-11-12T00:21:00.000Z"
-    },
-    {
-      "id": "10eb1dc9-56d4-4aaa-a0c6-68a78866c3dd",
-      "company": "Bose Corporation",
-      "title": "Data Engineer Co-Op",
-      "locations": [
-        "Framingham, MA",
-        "Bloomfield Hills, MI",
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490047992/",
-      "url": "https://trueinterview.io/jobs/bose-corporation-data-engineer-co-op-10eb1dc956d4",
-      "postedAt": "2026-11-12T00:10:00.000Z",
-      "updatedAt": "2026-11-12T00:10:00.000Z"
-    },
-    {
-      "id": "6f62e69d-6fa8-4560-bd95-2a14f294e638",
-      "company": "Bloom Energy",
-      "title": "AI Solutions Engineer Intern",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://bloomenergy.wd1.myworkdayjobs.com/en-US/BloomEnergyCareers/job/San-Jose-California/AI-Solutions-Engineer-Intern_JR-25361",
-      "url": "https://trueinterview.io/jobs/bloom-energy-ai-solutions-engineer-intern-6f62e69d6fa8",
-      "postedAt": "2026-11-12T00:07:00.000Z",
-      "updatedAt": "2026-11-12T00:07:00.000Z"
     },
     {
       "id": "93658850-ea95-463c-a4f0-b64d411d8e01",
