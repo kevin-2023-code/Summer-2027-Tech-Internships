@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T01:16:04.614Z",
-  "count": 2459,
+  "listingsChangedAt": "2026-12-13T02:15:01.224Z",
+  "count": 2458,
   "listings": [
     {
       "id": "25e43ef0-f03c-4136-8346-12af3981bc9d",
@@ -84,6 +84,106 @@
       "url": "https://trueinterview.io/jobs/agilegrid-solutions-software-engineer-intern-bfca800ecd61",
       "postedAt": "2026-12-12T19:50:00.000Z",
       "updatedAt": "2026-12-12T19:50:00.000Z"
+    },
+    {
+      "id": "f1d6c7e3-c418-4e48-ba4b-230febbe1f09",
+      "company": "NVIDIA",
+      "title": "ASIC Physical Design Engineer (RDSS Intern)",
+      "locations": [
+        "Hsinchu City, Taiwan, Taiwan"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4457656533/",
+      "url": "https://trueinterview.io/jobs/nvidia-asic-physical-design-engineer-rdss-intern-f1d6c7e3c418",
+      "postedAt": "2026-12-12T19:19:00.000Z",
+      "updatedAt": "2026-12-12T19:19:00.000Z"
+    },
+    {
+      "id": "1499d857-b0c0-4e55-a0d9-7d42f38e19e6",
+      "company": "NVIDIA",
+      "title": "GPU Firmware Intern - 2027",
+      "locations": [
+        "Taipei, Taipei City, Taiwan"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4492877436/",
+      "url": "https://trueinterview.io/jobs/nvidia-gpu-firmware-intern-2027-1499d857b0c0",
+      "postedAt": "2026-12-12T19:19:00.000Z",
+      "updatedAt": "2026-12-12T19:19:00.000Z"
+    },
+    {
+      "id": "0e258137-25df-4708-bb47-9b2cbae156c1",
+      "company": "NVIDIA",
+      "title": "Mixed Signal Analog Circuit Designer (RDSS Intern)",
+      "locations": [
+        "Taipei, Taipei City, Taiwan"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4492886203/",
+      "url": "https://trueinterview.io/jobs/nvidia-mixed-signal-analog-circuit-designer-rdss-intern-0e25813725df",
+      "postedAt": "2026-12-12T18:19:00.000Z",
+      "updatedAt": "2026-12-12T18:19:00.000Z"
+    },
+    {
+      "id": "29054256-2158-4293-b01d-f6c4735e4acd",
+      "company": "NVIDIA",
+      "title": "Silicon Validation Engineer (RDSS Intern)",
+      "locations": [
+        "Taipei, Taipei City, Taiwan"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4476240195/",
+      "url": "https://trueinterview.io/jobs/nvidia-silicon-validation-engineer-rdss-intern-290542562158",
+      "postedAt": "2026-12-12T18:19:00.000Z",
+      "updatedAt": "2026-12-12T18:19:00.000Z"
     },
     {
       "id": "059c2c23-5bed-4f88-800e-bd3ab0097749",
@@ -51348,108 +51448,6 @@
       "updatedAt": "2026-11-13T04:16:00.000Z"
     },
     {
-      "id": "924ec8ad-73b7-4f78-839e-145a885dbdc3",
-      "company": "Koch",
-      "title": "Summer 2027 - Technology Analyst Intern",
-      "locations": [
-        "Wichita, Kansas"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://koch.avature.net/en_US/CollegeRecruiting/JobDetail/Summer-2027-Technology-Analyst-Intern/197764",
-      "url": "https://trueinterview.io/jobs/koch-summer-2027-technology-analyst-intern-924ec8ad73b7",
-      "postedAt": "2026-11-13T01:47:23.000Z",
-      "updatedAt": "2026-11-13T01:47:23.000Z"
-    },
-    {
-      "id": "ac5db87d-9b19-4a6d-a477-efbbec1b3f79",
-      "company": "Frontbase Inc",
-      "title": "Rust Developer Intern",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490086075/",
-      "url": "https://trueinterview.io/jobs/frontbase-inc-rust-developer-intern-ac5db87d9b19",
-      "postedAt": "2026-11-12T02:49:00.000Z",
-      "updatedAt": "2026-11-13T01:30:00.000Z"
-    },
-    {
-      "id": "aa32c443-82dd-450e-8504-70fad14f4df3",
-      "company": "ASML",
-      "title": "Internship - Data Scientist",
-      "locations": [
-        "Wilton Center, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490558404/",
-      "url": "https://trueinterview.io/jobs/asml-internship-data-scientist-aa32c44382dd",
-      "postedAt": "2026-11-13T01:18:00.000Z",
-      "updatedAt": "2026-11-13T01:18:00.000Z"
-    },
-    {
-      "id": "a6bb5c5a-f962-49c1-8b8b-56b4bd5fe900",
-      "company": "Crest Industries",
-      "title": "Developer Intern",
-      "locations": [
-        "Pineville, LA",
-        "Ruston, LA",
-        "Lafayette, LA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490542698/",
-      "url": "https://trueinterview.io/jobs/crest-industries-developer-intern-a6bb5c5af962",
-      "postedAt": "2026-11-13T01:18:00.000Z",
-      "updatedAt": "2026-11-13T01:18:00.000Z"
-    },
-    {
       "id": "018d9cbd-141f-4fd3-bb83-dad4b0f1b7f6",
       "company": "Rockland Trust",
       "title": "IT Intern",
@@ -61851,31 +61849,6 @@
       "source": "bigtech-careers",
       "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/US-Colorado-Fort-Collins/Design-Verification-Graduate-Intern-2027_JR0287651",
       "url": "https://trueinterview.io/jobs/intel-design-verification-graduate-intern-2027-916a7d84c11c",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "da868fed-27b2-4b9f-a91c-52409189d439",
-      "company": "Intel",
-      "title": "Thin Films Module Engineering - PhD Intern",
-      "locations": [
-        "US, Oregon, Hillsboro, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Thin-Films-Module-Engineering---PhD-Intern_JR0288074",
-      "url": "https://trueinterview.io/jobs/intel-thin-films-module-engineering-phd-intern-da868fed27b2",
       "postedAt": "2026-10-20T00:00:00.000Z",
       "updatedAt": "2026-10-20T00:00:00.000Z"
     },
