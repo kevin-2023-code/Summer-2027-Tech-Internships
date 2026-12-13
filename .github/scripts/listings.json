@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T18:11:38.163Z",
-  "count": 2380,
+  "listingsChangedAt": "2026-12-13T19:08:41.401Z",
+  "count": 2374,
   "listings": [
     {
       "id": "6e90d0c6-0f35-44a7-b4f6-fb37cae86465",
@@ -49387,56 +49387,6 @@
       "updatedAt": "2026-11-13T18:33:05.000Z"
     },
     {
-      "id": "d9c9732d-a61b-4726-b642-2fc8c37f9c42",
-      "company": "NVIDIA",
-      "title": "System Software Engineer – GPU and SOC (2027 RDSS Intern)",
-      "locations": [
-        "Taipei, Taipei City, Taiwan"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4455471374/",
-      "url": "https://trueinterview.io/jobs/nvidia-system-software-engineer-gpu-and-soc-2027-rdss-intern-d9c9732da61b",
-      "postedAt": "2026-11-13T18:19:00.000Z",
-      "updatedAt": "2026-11-13T18:19:00.000Z"
-    },
-    {
-      "id": "72250852-7397-45c6-8f3c-ee57fb69c77c",
-      "company": "HP",
-      "title": "Software Product Security Engineer Intern",
-      "locations": [
-        "Spring, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490761461/",
-      "url": "https://trueinterview.io/jobs/hp-software-product-security-engineer-intern-722508527397",
-      "postedAt": "2026-11-13T18:12:00.000Z",
-      "updatedAt": "2026-11-13T18:12:00.000Z"
-    },
-    {
       "id": "6a4af132-5a57-4ebf-8a75-0c9f43834640",
       "company": "ServiceNow",
       "title": "Information Security Analyst Intern",
@@ -49460,31 +49410,6 @@
       "url": "https://trueinterview.io/jobs/servicenow-information-security-analyst-intern-6a4af1325a57",
       "postedAt": "2026-11-13T18:11:35.000Z",
       "updatedAt": "2026-11-13T18:11:35.000Z"
-    },
-    {
-      "id": "ee0c2c16-72e2-4e38-b082-6ee25989a10e",
-      "company": "Shure",
-      "title": "Application Software Engineering Intern",
-      "locations": [
-        "Niles, IL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4464149013/",
-      "url": "https://trueinterview.io/jobs/shure-application-software-engineering-intern-ee0c2c1672e2",
-      "postedAt": "2026-11-13T18:03:00.000Z",
-      "updatedAt": "2026-11-13T18:03:00.000Z"
     },
     {
       "id": "093b3085-71bf-400d-a87f-bdf46623b76e",
@@ -61500,83 +61425,6 @@
       "url": "https://trueinterview.io/jobs/sk-hynix-memory-solutions-america-inc-intern-mechanical-engineer-b108b76f2636",
       "postedAt": "2026-10-14T23:43:28.000Z",
       "updatedAt": "2026-10-14T23:43:28.000Z"
-    },
-    {
-      "id": "9db72285-bb0a-4eab-b6c9-fb58b82e3197",
-      "company": "Sharkninja",
-      "title": "Spring 2027: Mechanical Systems Engineering Co-op, Ninja (January to June)",
-      "locations": [
-        "Needham, MA, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4720169006",
-      "url": "https://trueinterview.io/jobs/sharkninja-spring-2027-mechanical-systems-engineering-co-op-ninja-9db72285bb0a",
-      "postedAt": "2026-10-14T18:23:25.000Z",
-      "updatedAt": "2026-10-14T18:23:25.000Z"
-    },
-    {
-      "id": "194abb05-f4d9-42a0-bfa3-601955e050a4",
-      "company": "Meta",
-      "title": "Research Scientist Intern, Wireless Research (PhD)",
-      "locations": [
-        "Sunnyvale, CA, United States"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Hardware & Engineering",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.metacareers.com/profile/job_details/2374839409720164/",
-      "url": "https://trueinterview.io/jobs/meta-research-scientist-intern-wireless-research-phd-194abb05f4d9",
-      "postedAt": "2026-10-14T18:18:32.000Z",
-      "updatedAt": "2026-10-14T18:18:32.000Z"
-    },
-    {
-      "id": "95c7573e-e8c7-4c2b-bc34-55731d37c441",
-      "company": "Anduril Industries",
-      "title": "2027 Flight Test Engineer Intern",
-      "locations": [
-        "Costa Mesa, California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5257709007?gh_jid=5257709007",
-      "url": "https://trueinterview.io/jobs/anduril-industries-2027-flight-test-engineer-intern-95c7573ee8c7",
-      "postedAt": "2026-10-14T18:18:04.000Z",
-      "updatedAt": "2026-10-14T18:18:04.000Z"
     }
   ]
 }
