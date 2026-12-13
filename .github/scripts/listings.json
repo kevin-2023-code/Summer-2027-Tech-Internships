@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T07:11:00.910Z",
-  "count": 2452,
+  "listingsChangedAt": "2026-12-13T08:13:05.514Z",
+  "count": 2440,
   "listings": [
+    {
+      "id": "990f409e-cc93-464d-ae28-0adde12d1204",
+      "company": "Archer",
+      "title": "Intern Conversion - Applied Scientist",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500911315/",
+      "url": "https://trueinterview.io/jobs/archer-intern-conversion-applied-scientist-990f409ecc93",
+      "postedAt": "2026-12-13T06:52:00.000Z",
+      "updatedAt": "2026-12-13T06:52:00.000Z"
+    },
     {
       "id": "8a723ee0-198a-4dff-97e3-91c04f197751",
       "company": "Northrop Grumman",
@@ -50934,164 +50959,6 @@
       "updatedAt": "2026-11-13T08:26:51.000Z"
     },
     {
-      "id": "f31a1c08-4257-4e53-9ee0-5ef4c909c52c",
-      "company": "Owl Cyber Defense",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "Columbia, MD",
-        "Fairfield County, CT",
-        "Morrisville, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://jobs.owlcyberdefense.com/careers/89333-Owl-Cyber-Defense/jobs/16873454-Software-Engineering-Intern/",
-      "url": "https://trueinterview.io/jobs/owl-cyber-defense-software-engineering-intern-f31a1c084257",
-      "postedAt": "2026-11-12T16:47:00.000Z",
-      "updatedAt": "2026-11-13T07:31:00.000Z"
-    },
-    {
-      "id": "a1511634-8455-4a50-a1e0-79f4b87a1005",
-      "company": "SWIVEL",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "San Antonio, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4464933726/",
-      "url": "https://trueinterview.io/jobs/swivel-software-engineering-intern-a15116348455",
-      "postedAt": "2026-11-13T07:22:00.000Z",
-      "updatedAt": "2026-11-13T07:22:00.000Z"
-    },
-    {
-      "id": "cba0fdd7-8c64-40dc-b62d-8b20b4623a08",
-      "company": "Acuity Insurance",
-      "title": "Software Engineer Intern",
-      "locations": [
-        "Sheboygan, WI",
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4479458119/",
-      "url": "https://trueinterview.io/jobs/acuity-insurance-software-engineer-intern-cba0fdd78c64",
-      "postedAt": "2026-11-12T16:17:00.000Z",
-      "updatedAt": "2026-11-13T07:10:00.000Z"
-    },
-    {
-      "id": "18844315-29ea-4d42-87da-355702aaafba",
-      "company": "Epsilon",
-      "title": "Software Engineering Internship - Summer 2027",
-      "locations": [
-        "Chicago, IL",
-        "Irving, TX"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4463563356/",
-      "url": "https://trueinterview.io/jobs/epsilon-software-engineering-internship-summer-2027-1884431529ea",
-      "postedAt": "2026-11-13T06:53:00.000Z",
-      "updatedAt": "2026-11-13T07:00:00.000Z"
-    },
-    {
-      "id": "07304d1b-a580-4311-bd4d-fdaba9c76b36",
-      "company": "Zillow",
-      "title": "Software Development Engineer - Intern",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482165698/",
-      "url": "https://trueinterview.io/jobs/zillow-software-development-engineer-intern-07304d1ba580",
-      "postedAt": "2026-11-13T06:57:00.000Z",
-      "updatedAt": "2026-11-13T06:57:00.000Z"
-    },
-    {
-      "id": "18baaef0-f881-4fb4-aad8-dc2158be43a6",
-      "company": "Rockwell Automation",
-      "title": "Intern, Software Engineering",
-      "locations": [
-        "Milwaukee, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489502611/",
-      "url": "https://trueinterview.io/jobs/rockwell-automation-intern-software-engineering-18baaef0f881",
-      "postedAt": "2026-11-13T06:45:00.000Z",
-      "updatedAt": "2026-11-13T06:45:00.000Z"
-    },
-    {
       "id": "52fed577-e667-45ae-81e0-c18d3c28f39a",
       "company": "Samsung Semiconductor",
       "title": "Intern, Compiler Engineer",
@@ -51117,181 +50984,6 @@
       "url": "https://trueinterview.io/jobs/samsung-semiconductor-intern-compiler-engineer-52fed577e667",
       "postedAt": "2026-11-13T06:23:34.000Z",
       "updatedAt": "2026-11-13T06:23:34.000Z"
-    },
-    {
-      "id": "7464b431-0c6e-4c9d-9574-f85e1ca7fc51",
-      "company": "Avis Budget Group",
-      "title": "Accelerate - IT Engineering Intern",
-      "locations": [
-        "Parsippany-Troy Hills, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://avisbudget.wd1.myworkdayjobs.com/ABG_Careers/job/379-Interpace-Pkwy-Parsippany-07054/Accelerate---IT-Engineering-Intern_R0190464",
-      "url": "https://trueinterview.io/jobs/avis-budget-group-accelerate-it-engineering-intern-7464b4310c6e",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "dd980830-0f87-4fe8-8fec-1f9164140975",
-      "company": "Boston Dynamics",
-      "title": "Advanced Manufacturing Engineering Co-Op",
-      "locations": [
-        "Waltham, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Advanced-Manufacturing-Engineering-Co-Op_R3380",
-      "url": "https://trueinterview.io/jobs/boston-dynamics-advanced-manufacturing-engineering-co-op-dd9808300f87",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "d0a8b722-2197-4e8a-b8b3-7b5ca5d9e301",
-      "company": "CACI International",
-      "title": "Configuration Control/Data Management Co-op - Spring & Summer 2027",
-      "locations": [
-        "Danbury, CT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://searchcareers.caci.com/careers/job/1443154113599",
-      "url": "https://trueinterview.io/jobs/caci-international-configuration-control-data-management-co-op-d0a8b7222197",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "650c3803-3761-4248-988d-8c7aff1443b2",
-      "company": "MIT Lincoln Laboratory",
-      "title": "IT CO-OP, Advanced Sensors and Techniques (January - June 2027) - Group 09-92",
-      "locations": [
-        "Lexington, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.ll.mit.edu/job/Lexington-IT-CO-OP%2C-Advanced-Sensors-and-Techniques-%28January-June-2027%29-Group-09-92-MA-02420/1450677600/",
-      "url": "https://trueinterview.io/jobs/mit-lincoln-laboratory-it-co-op-advanced-sensors-and-techniques-650c38033761",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "764d54aa-7b10-460b-9440-7cb234142be5",
-      "company": "NextEra Energy",
-      "title": "Summer Intern - Technical",
-      "locations": [
-        "Juno Beach, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.nexteraenergy.com/job/Juno-Beach-Summer-Intern-Technical-FL-33408/1450749000/",
-      "url": "https://trueinterview.io/jobs/nextera-energy-summer-intern-technical-764d54aa7b10",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "a0f1026b-15d3-489d-91f8-ce2c022b0370",
-      "company": "Princess",
-      "title": "Intern, Ecommerce Engineering",
-      "locations": [
-        "Fort Lauderdale, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://eicl.fa.em5.oraclecloud.com/hcmUI/CandidateExperience/en/job/14467",
-      "url": "https://trueinterview.io/jobs/princess-intern-ecommerce-engineering-a0f1026b15d3",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
-    },
-    {
-      "id": "ee89a9bb-4046-4613-b3ff-4a9fe580e9eb",
-      "company": "Skyworks Solutions",
-      "title": "BAW Design (Winter/Spring Co-Op)",
-      "locations": [
-        "Andover, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.skyworksinc.com/job/BAW-Design-%28WinterSpring-Co-Op%29/78509-en_US",
-      "url": "https://trueinterview.io/jobs/skyworks-solutions-baw-design-winter-spring-co-op-ee89a9bb4046",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T06:00:00.000Z"
     },
     {
       "id": "d45d90b2-5184-41e9-b23f-defbc6f8b4cb",
