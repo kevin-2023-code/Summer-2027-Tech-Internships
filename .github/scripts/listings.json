@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T12:13:59.279Z",
-  "count": 2422,
+  "listingsChangedAt": "2026-12-13T13:09:14.220Z",
+  "count": 2418,
   "listings": [
     {
       "id": "6e90d0c6-0f35-44a7-b4f6-fb37cae86465",
@@ -159,6 +159,33 @@
       "url": "https://trueinterview.io/jobs/united-imaging-north-america-ai-engineer-intern-25e43ef0f03c",
       "postedAt": "2026-12-13T00:39:00.000Z",
       "updatedAt": "2026-12-13T00:39:00.000Z"
+    },
+    {
+      "id": "6a0d59d6-fd62-4e70-b776-de094470e1d2",
+      "company": "Armadin",
+      "title": "Summer 2027 Internship - Member of Technical Staff - Agent Systems",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4470941038/",
+      "url": "https://trueinterview.io/jobs/armadin-summer-2027-internship-member-of-technical-staff-agent-6a0d59d6fd62",
+      "postedAt": "2026-12-13T00:00:00.000Z",
+      "updatedAt": "2026-12-13T00:00:00.000Z"
     },
     {
       "id": "51e27126-11b2-4fa1-aafd-8685272e01bf",
@@ -1575,31 +1602,6 @@
       "url": "https://trueinterview.io/jobs/mercari-inc-class-of-2028-28-mercari-ui-ux-designer-11-day-38e1c0ec6964",
       "postedAt": "2026-12-11T07:53:00.000Z",
       "updatedAt": "2026-12-11T07:53:00.000Z"
-    },
-    {
-      "id": "61d64591-c76e-4585-978b-3ceb4c02ae1b",
-      "company": "Hologic, Inc.",
-      "title": "Co-op, Software Engineer",
-      "locations": [
-        "Marlborough, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.hologic.com/search/300000498553376/co-op-software-engineer",
-      "url": "https://trueinterview.io/jobs/hologic-inc-co-op-software-engineer-61d64591c76e",
-      "postedAt": "2026-12-11T01:24:00.000Z",
-      "updatedAt": "2026-12-11T07:20:00.000Z"
     },
     {
       "id": "1a49091d-3d07-43b5-a05f-002301addeb2",
@@ -50428,114 +50430,6 @@
       "url": "https://trueinterview.io/jobs/bytedance-big-data-engineer-intern-data-management-suite-data-fa4552df3e66",
       "postedAt": "2026-11-13T12:52:00.000Z",
       "updatedAt": "2026-11-13T12:52:00.000Z"
-    },
-    {
-      "id": "31a30042-ac50-4e5d-89fa-71412293c17f",
-      "company": "Skydio",
-      "title": "Frontend Software Engineer Intern",
-      "locations": [
-        "San Mateo, CA"
-      ],
-      "cities": [
-        "San Mateo, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482797779/",
-      "url": "https://trueinterview.io/jobs/skydio-frontend-software-engineer-intern-31a30042ac50",
-      "postedAt": "2026-11-13T12:41:00.000Z",
-      "updatedAt": "2026-11-13T12:41:00.000Z"
-    },
-    {
-      "id": "a99331c9-55a9-4a36-bb58-638641fe4259",
-      "company": "KLA",
-      "title": "Machine Learning Engineer Intern",
-      "locations": [
-        "Milpitas, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4472600216/",
-      "url": "https://trueinterview.io/jobs/kla-machine-learning-engineer-intern-a99331c955a9",
-      "postedAt": "2026-11-13T12:38:00.000Z",
-      "updatedAt": "2026-11-13T12:38:00.000Z"
-    },
-    {
-      "id": "a3f953f3-95cc-446a-8011-5456f7207155",
-      "company": "Beckman Coulter Diagnostics",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "Chaska, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4462533638/",
-      "url": "https://trueinterview.io/jobs/beckman-coulter-diagnostics-software-engineering-intern-a3f953f395cc",
-      "postedAt": "2026-11-13T12:37:00.000Z",
-      "updatedAt": "2026-11-13T12:37:00.000Z"
-    },
-    {
-      "id": "70ecbc70-4482-4f95-a9b3-7d2fc3bc6786",
-      "company": "Nominal",
-      "title": "Software Engineer - Internship (Summer 2027)",
-      "locations": [
-        "Austin, TX",
-        "New York, NY",
-        "Los Angeles, CA"
-      ],
-      "cities": [
-        "Austin, TX",
-        "New York, NY",
-        "Los Angeles, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4463958792/",
-      "url": "https://trueinterview.io/jobs/nominal-software-engineer-internship-summer-2027-70ecbc704482",
-      "postedAt": "2026-11-13T12:16:00.000Z",
-      "updatedAt": "2026-11-13T12:16:00.000Z"
     },
     {
       "id": "ea660cba-eba3-4e88-adea-51c8feb1c98e",
