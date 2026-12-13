@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-12T23:08:50.738Z",
-  "count": 2475,
+  "listingsChangedAt": "2026-12-13T00:27:55.428Z",
+  "count": 2463,
   "listings": [
+    {
+      "id": "51e27126-11b2-4fa1-aafd-8685272e01bf",
+      "company": "SoTalent",
+      "title": "Systems Engineering & Cybersecurity Engineering Intern",
+      "locations": [
+        "Virginia, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Security Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499568754/",
+      "url": "https://trueinterview.io/jobs/sotalent-systems-engineering-and-cybersecurity-engineering-intern-51e2712611b2",
+      "postedAt": "2026-12-12T20:33:00.000Z",
+      "updatedAt": "2026-12-12T20:33:00.000Z"
+    },
     {
       "id": "bfca800e-cd61-49d2-a58a-38682b4c679b",
       "company": "AgileGrid Solutions",
@@ -51525,60 +51550,6 @@
       "updatedAt": "2026-11-13T00:21:00.000Z"
     },
     {
-      "id": "697349cd-cf38-47c6-8e5a-0ab1871f5584",
-      "company": "Allen Control Systems",
-      "title": "Android Developer Intern, 2027",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Mobile Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4472390340/",
-      "url": "https://trueinterview.io/jobs/allen-control-systems-android-developer-intern-2027-697349cdcf38",
-      "postedAt": "2026-11-13T00:00:00.000Z",
-      "updatedAt": "2026-11-13T00:00:00.000Z"
-    },
-    {
-      "id": "0637523e-72bc-4be0-8b4c-0f756a037087",
-      "company": "ByteDance",
-      "title": "Backend Software Engineer Project Intern (Corporate Service System) - 2026 Start (BS/MS)",
-      "locations": [
-        "Dubai, Dubai, United Arab Emirates"
-      ],
-      "cities": [
-        "Dubai"
-      ],
-      "countries": [
-        "United Arab Emirates"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474545761/",
-      "url": "https://trueinterview.io/jobs/bytedance-backend-software-engineer-project-intern-corporate-0637523e72bc",
-      "postedAt": "2026-11-13T00:00:00.000Z",
-      "updatedAt": "2026-11-13T00:00:00.000Z"
-    },
-    {
       "id": "018d9cbd-141f-4fd3-bb83-dad4b0f1b7f6",
       "company": "Rockland Trust",
       "title": "IT Intern",
@@ -51600,31 +51571,6 @@
       "source": "ats-boards",
       "applyUrl": "https://eehb.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/3065",
       "url": "https://trueinterview.io/jobs/rockland-trust-it-intern-018d9cbd141f",
-      "postedAt": "2026-11-13T00:00:00.000Z",
-      "updatedAt": "2026-11-13T00:00:00.000Z"
-    },
-    {
-      "id": "28d6a5da-f085-4b69-8882-a0f32d60c03b",
-      "company": "State Street",
-      "title": "Cyber Security Operations Center Analyst, Full-time Internship (Jan - June 2027)",
-      "locations": [
-        "Quincy, Massachusetts"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://statestreet.wd1.myworkdayjobs.com/Global/job/Quincy-Massachusetts/Cyber-Security-Operations-Center-Analyst--Full-time-Internship--Jan---June-2027-_R-801091",
-      "url": "https://trueinterview.io/jobs/state-street-cyber-security-operations-center-analyst-full-time-28d6a5daf085",
       "postedAt": "2026-11-13T00:00:00.000Z",
       "updatedAt": "2026-11-13T00:00:00.000Z"
     },
@@ -51759,56 +51705,6 @@
       "url": "https://trueinterview.io/jobs/wsp-mep-engineering-intern-summer-2027-1973d253ddfc",
       "postedAt": "2026-11-13T00:00:00.000Z",
       "updatedAt": "2026-11-13T00:00:00.000Z"
-    },
-    {
-      "id": "5f0778b7-8ebb-48e7-8611-b2b7a2ba5ae8",
-      "company": "Jabil",
-      "title": "IT Programmer Analyst Spring Co-Op",
-      "locations": [
-        "Florence, KY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489501575/",
-      "url": "https://trueinterview.io/jobs/jabil-it-programmer-analyst-spring-co-op-5f0778b78ebb",
-      "postedAt": "2026-11-12T23:40:00.000Z",
-      "updatedAt": "2026-11-12T23:40:00.000Z"
-    },
-    {
-      "id": "446f6336-73cb-4256-b53e-e8c2f32243c3",
-      "company": "General Dynamics Mission Systems",
-      "title": "Software/Systems Engineering Intern (Summer 2027)",
-      "locations": [
-        "Middletown, RI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers-gdms.icims.com/jobs/75808/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/general-dynamics-mission-systems-software-systems-engineering-446f633673cb",
-      "postedAt": "2026-11-12T23:37:00.000Z",
-      "updatedAt": "2026-11-12T23:37:00.000Z"
     },
     {
       "id": "5b9f5f17-8a07-4574-b309-e25f87ba6702",
@@ -62782,31 +62678,6 @@
       "updatedAt": "2026-10-19T00:00:00.000Z"
     },
     {
-      "id": "d72ce57a-2aa8-4bef-9cbb-afc59e058d11",
-      "company": "Hewlett Packard Enterprise",
-      "title": "Hardware Engineering Design Intern",
-      "locations": [
-        "Roseville, California, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Roseville-California-United-States-of-America/Hardware-Engineering-Design-Intern_1214168",
-      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-hardware-engineering-design-intern-d72ce57a2aa8",
-      "postedAt": "2026-10-19T00:00:00.000Z",
-      "updatedAt": "2026-10-19T00:00:00.000Z"
-    },
-    {
       "id": "247a9fc0-9806-440d-8340-024319d38475",
       "company": "Intel",
       "title": "Process Integ and Yield Eng PhD Intern Grade 029",
@@ -63863,187 +63734,6 @@
       "url": "https://trueinterview.io/jobs/zynga-software-engineer-intern-two-dots-c05259f87b49",
       "postedAt": "2026-10-14T10:31:38.000Z",
       "updatedAt": "2026-10-14T10:31:38.000Z"
-    },
-    {
-      "id": "fc5d4349-8080-4fa0-8834-16f24c199566",
-      "company": "Intel",
-      "title": "Module Engineer PhD Intern New 2027",
-      "locations": [
-        "US, Oregon, Hillsboro, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Module-Engineer-PhD-Intern-New-2027_JR0287951",
-      "url": "https://trueinterview.io/jobs/intel-module-engineer-phd-intern-new-2027-fc5d43498080",
-      "postedAt": "2026-10-14T00:00:00.000Z",
-      "updatedAt": "2026-10-14T00:00:00.000Z"
-    },
-    {
-      "id": "a82d8557-f7a9-427b-967d-3950499b3af7",
-      "company": "Intel",
-      "title": "Process Integration & Yield Engineering PhD Intern",
-      "locations": [
-        "US, Oregon, Hillsboro, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Process-Integration---Yield-Engineering-PhD-Intern_JR0288086",
-      "url": "https://trueinterview.io/jobs/intel-process-integration-and-yield-engineering-phd-intern-a82d8557f7a9",
-      "postedAt": "2026-10-14T00:00:00.000Z",
-      "updatedAt": "2026-10-14T00:00:00.000Z"
-    },
-    {
-      "id": "66f8fa1c-9da1-47ae-8ed3-a5d89f08c8a6",
-      "company": "Intel",
-      "title": "Process Integration and Yield Eng PhD Intern, 2027",
-      "locations": [
-        "US, Oregon, Hillsboro, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Process-Integration-and-Yield-Eng-PhD-Intern--2027_JR0288068",
-      "url": "https://trueinterview.io/jobs/intel-process-integration-and-yield-eng-phd-intern-2027-66f8fa1c9da1",
-      "postedAt": "2026-10-14T00:00:00.000Z",
-      "updatedAt": "2026-10-14T00:00:00.000Z"
-    },
-    {
-      "id": "1aa04bc2-9cab-4609-85e9-ac555ebc7771",
-      "company": "Keysight",
-      "title": "Intern, Solutions Engineer – Board Test",
-      "locations": [
-        "Novi, Michigan, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://jobs.keysight.com/external/jobs/54849?lang=en-us",
-      "url": "https://trueinterview.io/jobs/keysight-intern-solutions-engineer-board-test-1aa04bc29cab",
-      "postedAt": "2026-10-14T00:00:00.000Z",
-      "updatedAt": "2026-10-14T00:00:00.000Z"
-    },
-    {
-      "id": "4afa4f98-e4a9-4079-b15c-8b3a0e0e9074",
-      "company": "wing",
-      "title": "Aerodynamics Engineering Intern, Summer 2027",
-      "locations": [
-        "Palo Alto, California"
-      ],
-      "cities": [
-        "Palo Alto, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://wing.com/careers/8872473002?gh_jid=8872473002",
-      "url": "https://trueinterview.io/jobs/wing-aerodynamics-engineering-intern-summer-2027-4afa4f98e4a9",
-      "postedAt": "2026-10-14T00:00:00.000Z",
-      "updatedAt": "2026-10-14T00:00:00.000Z"
-    },
-    {
-      "id": "39546a61-97c7-40ed-92bd-6b49f6b311be",
-      "company": "wing",
-      "title": "Machine Learning Engineering Intern, Summer 2027",
-      "locations": [
-        "Palo Alto, California"
-      ],
-      "cities": [
-        "Palo Alto, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://wing.com/careers/8872479002?gh_jid=8872479002",
-      "url": "https://trueinterview.io/jobs/wing-machine-learning-engineering-intern-summer-2027-39546a6197c7",
-      "postedAt": "2026-10-14T00:00:00.000Z",
-      "updatedAt": "2026-10-14T00:00:00.000Z"
-    },
-    {
-      "id": "40d6a38f-a3fa-4193-afdf-3f673eaee688",
-      "company": "Wsp",
-      "title": "Plumbing Engineering Intern - Summer 2027",
-      "locations": [
-        "New York, NY, United States"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97530",
-      "url": "https://trueinterview.io/jobs/wsp-plumbing-engineering-intern-summer-2027-40d6a38fa3fa",
-      "postedAt": "2026-10-14T00:00:00.000Z",
-      "updatedAt": "2026-10-14T00:00:00.000Z"
     }
   ]
 }
