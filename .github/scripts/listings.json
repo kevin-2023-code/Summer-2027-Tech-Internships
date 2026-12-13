@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T19:08:41.401Z",
-  "count": 2374,
+  "listingsChangedAt": "2026-12-13T20:10:38.180Z",
+  "count": 2364,
   "listings": [
     {
       "id": "6e90d0c6-0f35-44a7-b4f6-fb37cae86465",
@@ -78,7 +78,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501759406/",
+      "applyUrl": "https://jobs.northropgrumman.com/careers/job/1340075847061?code=JB-17946&domain=ngc.com",
       "url": "https://trueinterview.io/jobs/northrop-grumman-2027-intern-software-engineer-8a723ee0198a",
       "postedAt": "2026-12-13T05:27:00.000Z",
       "updatedAt": "2026-12-13T05:27:00.000Z"
@@ -103,7 +103,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501761212/",
+      "applyUrl": "https://jobs.northropgrumman.com/careers/job/1340075838261?code=JB-17946&domain=ngc.com",
       "url": "https://trueinterview.io/jobs/northrop-grumman-2027-software-engineer-intern-chantilly-va-a0f652649c90",
       "postedAt": "2026-12-13T05:25:00.000Z",
       "updatedAt": "2026-12-13T05:25:00.000Z"
@@ -48998,233 +48998,6 @@
       "updatedAt": "2026-11-13T20:05:00.000Z"
     },
     {
-      "id": "b8438fc4-460c-40cb-9c49-7aec582d2183",
-      "company": "Valeo",
-      "title": "Software Engineer Intern (Year-Round)",
-      "locations": [
-        "Troy, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://valeo.wd3.myworkdayjobs.com/en-US/valeo_jobs/job/Troy-MI/Software-Engineer-Intern--Year-Round-_REQ2026081794",
-      "url": "https://trueinterview.io/jobs/valeo-software-engineer-intern-year-round-b8438fc4460c",
-      "postedAt": "2026-11-13T06:00:00.000Z",
-      "updatedAt": "2026-11-13T19:45:00.000Z"
-    },
-    {
-      "id": "8358b3b2-604f-44b6-be29-ff3a45d9fbfe",
-      "company": "InComm Payments",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "Sandy, UT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474569132/",
-      "url": "https://trueinterview.io/jobs/incomm-payments-software-engineering-intern-8358b3b2604f",
-      "postedAt": "2026-11-13T19:28:00.000Z",
-      "updatedAt": "2026-11-13T19:28:00.000Z"
-    },
-    {
-      "id": "8d88be61-3b69-45f1-bd4d-117e3cea5241",
-      "company": "Arm",
-      "title": "Machine Learning Engineering Intern (MS/PhD)",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489805345/",
-      "url": "https://trueinterview.io/jobs/arm-machine-learning-engineering-intern-ms-phd-8d88be613b69",
-      "postedAt": "2026-11-13T19:20:00.000Z",
-      "updatedAt": "2026-11-13T19:20:00.000Z"
-    },
-    {
-      "id": "ceeaf340-27f7-42c3-abeb-52dbce68c9d3",
-      "company": "Axon",
-      "title": "Artificial Intelligence / Machine Learning Internship, Dedrone",
-      "locations": [
-        "Sterling, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4418929578/",
-      "url": "https://trueinterview.io/jobs/axon-artificial-intelligence-machine-learning-internship-dedrone-ceeaf34027f7",
-      "postedAt": "2026-11-13T19:20:00.000Z",
-      "updatedAt": "2026-11-13T19:20:00.000Z"
-    },
-    {
-      "id": "d6ae2476-228b-4fd8-a1db-22e669228095",
-      "company": "NVIDIA",
-      "title": "AI Agent Engineer Intern, AI Enablement Process - 2027",
-      "locations": [
-        "Beijing, Beijing, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481616965/",
-      "url": "https://trueinterview.io/jobs/nvidia-ai-agent-engineer-intern-ai-enablement-process-2027-d6ae2476228b",
-      "postedAt": "2026-11-13T19:19:00.000Z",
-      "updatedAt": "2026-11-13T19:19:00.000Z"
-    },
-    {
-      "id": "d35877a2-0306-4175-842f-b41686742e4b",
-      "company": "NVIDIA",
-      "title": "Client System Firmware Engineer (RDSS Intern)",
-      "locations": [
-        "Taipei, Taipei City, Taiwan"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481632355/",
-      "url": "https://trueinterview.io/jobs/nvidia-client-system-firmware-engineer-rdss-intern-d35877a20306",
-      "postedAt": "2026-11-13T19:19:00.000Z",
-      "updatedAt": "2026-11-13T19:19:00.000Z"
-    },
-    {
-      "id": "132da315-40c8-42ce-9342-b76c2f1a5f57",
-      "company": "NVIDIA",
-      "title": "Enterprise System Firmware Engineer (RDSS Intern)",
-      "locations": [
-        "Taipei, Taipei City, Taiwan"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481617810/",
-      "url": "https://trueinterview.io/jobs/nvidia-enterprise-system-firmware-engineer-rdss-intern-132da31540c8",
-      "postedAt": "2026-11-13T19:19:00.000Z",
-      "updatedAt": "2026-11-13T19:19:00.000Z"
-    },
-    {
-      "id": "b005281d-c0e2-4ba9-872b-f4204b20c153",
-      "company": "NVIDIA",
-      "title": "Software QA Developer Intern - 2027",
-      "locations": [
-        "Shanghai, Shanghai, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4456069389/",
-      "url": "https://trueinterview.io/jobs/nvidia-software-qa-developer-intern-2027-b005281dc0e2",
-      "postedAt": "2026-11-13T19:19:00.000Z",
-      "updatedAt": "2026-11-13T19:19:00.000Z"
-    },
-    {
-      "id": "675078e4-075e-4077-9846-55f5e79d05a4",
-      "company": "NVIDIA",
-      "title": "System Software Intern, Video Chips - Summer 2027",
-      "locations": [
-        "Shanghai, Shanghai, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4464140617/",
-      "url": "https://trueinterview.io/jobs/nvidia-system-software-intern-video-chips-summer-2027-675078e4075e",
-      "postedAt": "2026-11-13T19:19:00.000Z",
-      "updatedAt": "2026-11-13T19:19:00.000Z"
-    },
-    {
       "id": "866f8b53-9050-44f2-a7e7-89a64c77f422",
       "company": "Samsung Semiconductor",
       "title": "Intern, SSD Firmware Development",
@@ -49250,33 +49023,6 @@
       "url": "https://trueinterview.io/jobs/samsung-semiconductor-intern-ssd-firmware-development-866f8b539050",
       "postedAt": "2026-11-13T18:59:33.000Z",
       "updatedAt": "2026-11-13T18:59:33.000Z"
-    },
-    {
-      "id": "f815fc59-c426-4115-939d-b86dc8b580df",
-      "company": "Pason Systems",
-      "title": "Software Developer Intern (Datahub)",
-      "locations": [
-        "Calgary, AB, T2H1K4, CAN"
-      ],
-      "cities": [
-        "Calgary, AB"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://recruiting.ultipro.ca/PAS5000PASON/JobBoard/736c1025-c469-4ece-a487-4884545272a7/OpportunityDetail?opportunityId=8fa0cb01-1a9f-4b41-9c7e-98649142f8e8",
-      "url": "https://trueinterview.io/jobs/pason-systems-software-developer-intern-datahub-f815fc59c426",
-      "postedAt": "2026-11-13T18:45:04.000Z",
-      "updatedAt": "2026-11-13T18:45:04.000Z"
     },
     {
       "id": "bf8efcad-84a4-4203-8d10-c086841e59a1",
