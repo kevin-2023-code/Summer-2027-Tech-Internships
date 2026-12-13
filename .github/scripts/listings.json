@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T11:09:17.010Z",
-  "count": 2421,
+  "listingsChangedAt": "2026-12-13T12:13:59.279Z",
+  "count": 2422,
   "listings": [
     {
       "id": "6e90d0c6-0f35-44a7-b4f6-fb37cae86465",
@@ -1679,6 +1679,31 @@
       "updatedAt": "2026-12-11T06:14:00.000Z"
     },
     {
+      "id": "00d5c0da-9aa4-4487-8307-e632a5ee30af",
+      "company": "AlayaCare",
+      "title": "Intern - Fullstack Developer (Python - Summer 2027)",
+      "locations": [
+        "Greater Montreal Area, Canada"
+      ],
+      "cities": [],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/h585fc8u2us",
+      "url": "https://trueinterview.io/jobs/alayacare-intern-fullstack-developer-python-summer-2027-00d5c0da9aa4",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
       "id": "4414d53a-7677-4b04-b69f-beb6e127b041",
       "company": "Chemours",
       "title": "Electrical Engineer Co-Op",
@@ -1725,6 +1750,33 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/u4m7pyou6us",
       "url": "https://trueinterview.io/jobs/eulerity-web-development-engineer-intern-42bf219af8da",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "8171cedd-33c8-4aaa-a07d-c8118abf7bf1",
+      "company": "Mastercard",
+      "title": "Software Engineer Intern, Summer 2027 - Toronto, Canada",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ca.indeed.com/viewjob?jk=b3880ef3a7aee69c",
+      "url": "https://trueinterview.io/jobs/mastercard-software-engineer-intern-summer-2027-toronto-canada-8171cedd33c8",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -3173,6 +3225,33 @@
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
     {
+      "id": "d5193078-520d-4e2a-881b-30ad0d89590c",
+      "company": "Capital One",
+      "title": "Intern, Data Analytics Engineering - Summer 2027",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.capitalonecareers.ca/job/-/-/1733/104425971776",
+      "url": "https://trueinterview.io/jobs/capital-one-intern-data-analytics-engineering-summer-2027-d5193078520d",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
       "id": "ed2f23e3-1543-4a24-b488-4bb278cfdc39",
       "company": "ClearEdge",
       "title": "Software Engineering Intern – AI/ML - Summer",
@@ -3194,6 +3273,33 @@
       "source": "indeed",
       "applyUrl": "https://jobs.lever.co/clearedge/7e922129-1aa9-4ef9-a92e-e65c0971fb98",
       "url": "https://trueinterview.io/jobs/clearedge-software-engineering-intern-ai-ml-summer-ed2f23e31543",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "b48f9a71-0d95-44c4-9076-e9b76d5f807c",
+      "company": "Deloitte",
+      "title": "Analyst Intern, Software Engineering, Innovation CoE - 2027 - Toronto",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.deloitte.ca/job/Toronto%2C-ON-Analyst-Intern%2C-Software-Engineering%2C-Innovation-CoE-2027-Toronto-ON-M5H-0A9/1457581600/?feedId=140200",
+      "url": "https://trueinterview.io/jobs/deloitte-analyst-intern-software-engineering-innovation-coe-2027-b48f9a710d95",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -3250,6 +3356,31 @@
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
     {
+      "id": "d6e8cc55-5fea-4b95-ba41-0375998829ba",
+      "company": "Mackenzie Investments",
+      "title": "Summer Intern 2027 - Data Science (Toronto Office)",
+      "locations": [
+        "Greater Toronto Area, Canada"
+      ],
+      "cities": [],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careersen-mackenzieinvestments.icims.com/jobs/6746/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/mackenzie-investments-summer-intern-2027-data-science-toronto-d6e8cc555fea",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
       "id": "8cf6f9ac-4ba1-4d77-bfb2-9eaf3e131a65",
       "company": "Parker Hannifin",
       "title": "Intern - Embedded Software Engineer",
@@ -3296,6 +3427,33 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/ozbdz73n5us",
       "url": "https://trueinterview.io/jobs/re-build-wire-harness-design-engineer-co-op-spring-summer-2027-8cab3d16b1e9",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "d829c22f-ddfa-49bc-9317-34683afdb2cc",
+      "company": "Rockwell Automation",
+      "title": "Co-op, Robotics Research – Computer Vision (Summer 2027)",
+      "locations": [
+        "Waterloo, Canada"
+      ],
+      "cities": [
+        "Waterloo, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111-1",
+      "url": "https://trueinterview.io/jobs/rockwell-automation-co-op-robotics-research-computer-vision-summer-d829c22fddfa",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -9533,32 +9691,6 @@
       "url": "https://trueinterview.io/jobs/archer-oci-intern-conversion-undergrad-software-engineer-full-time-37b6480ec41a",
       "postedAt": "2026-12-05T06:57:00.000Z",
       "updatedAt": "2026-12-05T06:57:00.000Z"
-    },
-    {
-      "id": "f790a908-71ea-4ee2-82eb-3d463f09dd76",
-      "company": "Metanoya Marketing",
-      "title": "Software Developer Intern – AI & Integrations",
-      "locations": [
-        "Remote, Canada",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ca.indeed.com/viewjob?jk=1bbcdc0c5cadcb01",
-      "url": "https://trueinterview.io/jobs/metanoya-marketing-software-developer-intern-ai-and-integrations-f790a90871ea",
-      "postedAt": "2026-12-05T06:02:31.000Z",
-      "updatedAt": "2026-12-05T06:02:31.000Z"
     },
     {
       "id": "7dbb064d-2a5d-4d09-95ac-74d09e37b133",
@@ -50406,81 +50538,6 @@
       "updatedAt": "2026-11-13T12:16:00.000Z"
     },
     {
-      "id": "00907e3f-8ce3-481f-aa51-9d20966f3f5b",
-      "company": "AMETEK",
-      "title": "AI Automation Intern",
-      "locations": [
-        "Orange, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4455954638/",
-      "url": "https://trueinterview.io/jobs/ametek-ai-automation-intern-00907e3f8ce3",
-      "postedAt": "2026-11-13T11:39:00.000Z",
-      "updatedAt": "2026-11-13T11:39:00.000Z"
-    },
-    {
-      "id": "2d0230c0-0abc-46df-a62e-cf2309005436",
-      "company": "Leidos",
-      "title": "Junior Software Engineer / Data Scientist Intern",
-      "locations": [
-        "Tucson, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.leidos.com/jobs/18478663-junior-software-engineer-slash-data-scientist-intern?tm_job=R-00196510&tm_event=view&tm_company=2502",
-      "url": "https://trueinterview.io/jobs/leidos-junior-software-engineer-data-scientist-intern-2d0230c00abc",
-      "postedAt": "2026-11-13T11:39:00.000Z",
-      "updatedAt": "2026-11-13T11:39:00.000Z"
-    },
-    {
-      "id": "3dbdf6ca-69a8-4cf4-a4b1-8af67a6f91df",
-      "company": "Thomson Reuters",
-      "title": "Software Engineer Co-Op",
-      "locations": [
-        "Rochester, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4464804440/",
-      "url": "https://trueinterview.io/jobs/thomson-reuters-software-engineer-co-op-3dbdf6ca69a8",
-      "postedAt": "2026-11-13T11:11:00.000Z",
-      "updatedAt": "2026-11-13T11:11:00.000Z"
-    },
-    {
       "id": "ea660cba-eba3-4e88-adea-51c8feb1c98e",
       "company": "Renesas",
       "title": "Mechanical Engineering Intern",
@@ -62605,31 +62662,6 @@
       "url": "https://trueinterview.io/jobs/eqt-corporation-civil-engineering-services-intern-17b5ed233a70",
       "postedAt": "2026-10-14T13:44:36.000Z",
       "updatedAt": "2026-10-14T13:44:36.000Z"
-    },
-    {
-      "id": "a8cff64d-c2d8-4f48-b524-fcac1cd29d0e",
-      "company": "Taktile",
-      "title": "Software Engineer Internship for HPI Students",
-      "locations": [
-        "Berlin Office"
-      ],
-      "cities": [],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/taktile/e8f17427-9dbf-49ae-9401-bcd0f3e13f4a",
-      "url": "https://trueinterview.io/jobs/taktile-software-engineer-internship-for-hpi-students-a8cff64dc2d8",
-      "postedAt": "2026-10-14T12:13:27.000Z",
-      "updatedAt": "2026-10-14T12:13:27.000Z"
     }
   ]
 }
