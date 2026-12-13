@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T22:09:33.151Z",
-  "count": 2356,
+  "listingsChangedAt": "2026-12-13T23:09:06.093Z",
+  "count": 2353,
   "listings": [
+    {
+      "id": "fb4383e7-bf82-4341-853c-90c525ea21ee",
+      "company": "Mercury Systems",
+      "title": "2027 RF Engineering Intern",
+      "locations": [
+        "Peachtree Corners, GA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4467594805/",
+      "url": "https://trueinterview.io/jobs/mercury-systems-2027-rf-engineering-intern-fb4383e7bf82",
+      "postedAt": "2026-12-13T17:51:00.000Z",
+      "updatedAt": "2026-12-13T17:51:00.000Z"
+    },
     {
       "id": "6e90d0c6-0f35-44a7-b4f6-fb37cae86465",
       "company": "Taopai Labs",
@@ -48719,83 +48744,6 @@
       "updatedAt": "2026-11-13T22:56:00.000Z"
     },
     {
-      "id": "6b7604f2-78c3-47de-946f-9941afefa9e5",
-      "company": "FieldPulse",
-      "title": "AI Internship",
-      "locations": [
-        "Dallas, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://ats.rippling.com/fieldpulse/jobs/bfade8ef-2509-4042-b400-019fe3a84a7d",
-      "url": "https://trueinterview.io/jobs/fieldpulse-ai-internship-6b7604f278c3",
-      "postedAt": "2026-11-13T22:32:48.000Z",
-      "updatedAt": "2026-11-13T22:32:48.000Z"
-    },
-    {
-      "id": "649b1eae-ec54-4e6f-8bd3-e6d2e4fcdc37",
-      "company": "Verisk",
-      "title": "Data Science/AI Intern | 2027 Summer Internship Program",
-      "locations": [
-        "Lehi, UT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490765518/",
-      "url": "https://trueinterview.io/jobs/verisk-data-science-ai-intern-2027-summer-internship-program-649b1eaeec54",
-      "postedAt": "2026-11-13T22:20:00.000Z",
-      "updatedAt": "2026-11-13T22:20:00.000Z"
-    },
-    {
-      "id": "e95c5eb1-01e9-43ae-bb34-934f100d67ed",
-      "company": "Tencent",
-      "title": "SRE Intern",
-      "locations": [
-        "Amsterdam, North Holland, Netherlands"
-      ],
-      "cities": [
-        "Amsterdam"
-      ],
-      "countries": [
-        "Netherlands"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482886283/",
-      "url": "https://trueinterview.io/jobs/tencent-sre-intern-e95c5eb101e9",
-      "postedAt": "2026-11-13T22:12:00.000Z",
-      "updatedAt": "2026-11-13T22:12:00.000Z"
-    },
-    {
       "id": "2a4527d7-c1b2-4cd2-9c12-b6ff8e16c6eb",
       "company": "ExodusPoint Capital",
       "title": "Quantitative Internship – Hong Kong",
@@ -60407,33 +60355,6 @@
       "source": "bigtech-careers",
       "applyUrl": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Mechanical-Engineer_20261465",
       "url": "https://trueinterview.io/jobs/lumentum-internship-mechanical-engineer-75c12133ce95",
-      "postedAt": "2026-10-19T00:00:00.000Z",
-      "updatedAt": "2026-10-19T00:00:00.000Z"
-    },
-    {
-      "id": "f4d3b9ee-049a-4744-a7b0-cd49f6b2c928",
-      "company": "Marvell Technology",
-      "title": "AI Data Science Intern, MS - Summer 2027",
-      "locations": [
-        "Santa Clara, CA, United States of America"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/AI-Data-Science-Intern--MS---Summer-2027_2603846-1",
-      "url": "https://trueinterview.io/jobs/marvell-technology-ai-data-science-intern-ms-summer-2027-f4d3b9ee049a",
       "postedAt": "2026-10-19T00:00:00.000Z",
       "updatedAt": "2026-10-19T00:00:00.000Z"
     },
