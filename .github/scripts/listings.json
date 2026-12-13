@@ -5,9 +5,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T00:27:55.428Z",
-  "count": 2463,
+  "listingsChangedAt": "2026-12-13T01:16:04.614Z",
+  "count": 2459,
   "listings": [
+    {
+      "id": "25e43ef0-f03c-4136-8346-12af3981bc9d",
+      "company": "United Imaging - North America",
+      "title": "AI Engineer Intern",
+      "locations": [
+        "Bellevue, WA"
+      ],
+      "cities": [
+        "Bellevue, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501741645/",
+      "url": "https://trueinterview.io/jobs/united-imaging-north-america-ai-engineer-intern-25e43ef0f03c",
+      "postedAt": "2026-12-13T00:39:00.000Z",
+      "updatedAt": "2026-12-13T00:39:00.000Z"
+    },
     {
       "id": "51e27126-11b2-4fa1-aafd-8685272e01bf",
       "company": "SoTalent",
@@ -51421,133 +51448,6 @@
       "url": "https://trueinterview.io/jobs/crest-industries-developer-intern-a6bb5c5af962",
       "postedAt": "2026-11-13T01:18:00.000Z",
       "updatedAt": "2026-11-13T01:18:00.000Z"
-    },
-    {
-      "id": "e9989d0b-da24-40b3-b523-322a8632c567",
-      "company": "Vital Lyfe",
-      "title": "Software Engineering Internship - Summer 2027",
-      "locations": [
-        "Los Angeles Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4488577452/",
-      "url": "https://trueinterview.io/jobs/vital-lyfe-software-engineering-internship-summer-2027-e9989d0bda24",
-      "postedAt": "2026-11-13T00:36:00.000Z",
-      "updatedAt": "2026-11-13T00:36:00.000Z"
-    },
-    {
-      "id": "ec1f66fa-7fbb-4d44-9a38-c65829f8f523",
-      "company": "Amazon Web Services (AWS)",
-      "title": "2027 Software Dev Engineer Intern - Finland",
-      "locations": [
-        "Tampere Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490552341/",
-      "url": "https://trueinterview.io/jobs/amazon-web-services-aws-2027-software-dev-engineer-intern-finland-ec1f66fa7fbb",
-      "postedAt": "2026-11-13T00:29:00.000Z",
-      "updatedAt": "2026-11-13T00:29:00.000Z"
-    },
-    {
-      "id": "955f241d-bb64-48ed-bc80-7e0069bae169",
-      "company": "Tesla",
-      "title": "Internship, SI Chip Thermal Design Engineer, SI Hardware (Winter/Spring 2027)",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "cities": [
-        "Palo Alto, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490558105/",
-      "url": "https://trueinterview.io/jobs/tesla-internship-si-chip-thermal-design-engineer-si-hardware-winter-955f241dbb64",
-      "postedAt": "2026-11-13T00:25:00.000Z",
-      "updatedAt": "2026-11-13T00:25:00.000Z"
-    },
-    {
-      "id": "2a7f7f87-6764-43ba-8926-26521f66a3bb",
-      "company": "Tesla",
-      "title": "Internship, Software Engineer, SI Reinforcement Learning (Summer 2027)",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "cities": [
-        "Palo Alto, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490545485/",
-      "url": "https://trueinterview.io/jobs/tesla-internship-software-engineer-si-reinforcement-learning-summer-2a7f7f876764",
-      "postedAt": "2026-11-13T00:23:00.000Z",
-      "updatedAt": "2026-11-13T00:23:00.000Z"
-    },
-    {
-      "id": "40dad874-ef0d-4307-a344-be84d4013731",
-      "company": "E2 Consulting Engineers, LP",
-      "title": "Data Analyst Intern",
-      "locations": [
-        "San Diego, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490551094/",
-      "url": "https://trueinterview.io/jobs/e2-consulting-engineers-lp-data-analyst-intern-40dad874ef0d",
-      "postedAt": "2026-11-13T00:21:00.000Z",
-      "updatedAt": "2026-11-13T00:21:00.000Z"
     },
     {
       "id": "018d9cbd-141f-4fd3-bb83-dad4b0f1b7f6",
