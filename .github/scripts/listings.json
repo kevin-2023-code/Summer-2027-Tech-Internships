@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T08:13:05.514Z",
+  "listingsChangedAt": "2026-12-13T09:10:46.798Z",
   "count": 2440,
   "listings": [
+    {
+      "id": "6e90d0c6-0f35-44a7-b4f6-fb37cae86465",
+      "company": "Taopai Labs",
+      "title": "AI Engineer Intern (Remote, Spring 2027 Cohort)",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501326200/",
+      "url": "https://trueinterview.io/jobs/taopai-labs-ai-engineer-intern-remote-spring-2027-cohort-6e90d0c60f35",
+      "postedAt": "2026-12-13T08:17:00.000Z",
+      "updatedAt": "2026-12-13T08:17:00.000Z"
+    },
     {
       "id": "990f409e-cc93-464d-ae28-0adde12d1204",
       "company": "Archer",
@@ -58783,31 +58808,6 @@
       "url": "https://trueinterview.io/jobs/skydio-autonomy-engineer-intern-simulation-and-robotics-2027-hq-217e1d51b6d1",
       "postedAt": "2026-10-27T00:00:00.000Z",
       "updatedAt": "2026-10-27T00:00:00.000Z"
-    },
-    {
-      "id": "e2bb6785-bac1-4451-9a04-6046984c89c5",
-      "company": "Meta",
-      "title": "Research Scientist Intern, Efficient World Foundation Models (PhD)",
-      "locations": [
-        "Burlingame, CA, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.metacareers.com/profile/job_details/1423049949381658/",
-      "url": "https://trueinterview.io/jobs/meta-research-scientist-intern-efficient-world-foundation-models-e2bb6785bac1",
-      "postedAt": "2026-10-26T22:32:38.000Z",
-      "updatedAt": "2026-10-26T22:32:38.000Z"
     },
     {
       "id": "8409ef8f-56ff-4e2b-9c96-78e10b5ea849",
