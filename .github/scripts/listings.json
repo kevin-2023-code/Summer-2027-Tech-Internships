@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-13T16:11:04.397Z",
-  "count": 2399,
+  "listingsChangedAt": "2026-12-13T17:09:30.161Z",
+  "count": 2395,
   "listings": [
     {
       "id": "6e90d0c6-0f35-44a7-b4f6-fb37cae86465",
@@ -49947,56 +49947,6 @@
       "updatedAt": "2026-11-13T16:36:39.000Z"
     },
     {
-      "id": "7a8f07bf-5429-49f0-93ce-e7116093d512",
-      "company": "Range",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "McLean, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4472993673/",
-      "url": "https://trueinterview.io/jobs/range-software-engineering-intern-7a8f07bf5429",
-      "postedAt": "2026-11-13T16:32:00.000Z",
-      "updatedAt": "2026-11-13T16:32:00.000Z"
-    },
-    {
-      "id": "a1ae83ca-ccd1-4a4d-8ec3-7b27728865e1",
-      "company": "BAE Systems, Inc.",
-      "title": "Embedded Software Engineering Co-Op II (Summer/Fall 2027) , Navigation and Sensor Systems",
-      "locations": [
-        "Cedar Rapids, IA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4463047391/",
-      "url": "https://trueinterview.io/jobs/bae-systems-inc-embedded-software-engineering-co-op-ii-summer-fall-a1ae83caccd1",
-      "postedAt": "2026-11-13T16:29:00.000Z",
-      "updatedAt": "2026-11-13T16:29:00.000Z"
-    },
-    {
       "id": "b9909c90-1b85-4297-ab69-907a712fafb5",
       "company": "Trace3",
       "title": "Security Intern",
@@ -50020,31 +49970,6 @@
       "url": "https://trueinterview.io/jobs/trace3-security-intern-b9909c901b85",
       "postedAt": "2026-11-13T16:22:25.000Z",
       "updatedAt": "2026-11-13T16:22:25.000Z"
-    },
-    {
-      "id": "0f7800bd-6fd3-4739-b4c0-191bbe169f9c",
-      "company": "Envita Solutions",
-      "title": "Software Engineering Intern, Applied AI",
-      "locations": [
-        "Indianapolis, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4465894784/",
-      "url": "https://trueinterview.io/jobs/envita-solutions-software-engineering-intern-applied-ai-0f7800bd6fd3",
-      "postedAt": "2026-11-13T16:14:00.000Z",
-      "updatedAt": "2026-11-13T16:14:00.000Z"
     },
     {
       "id": "df8ef95a-fc76-4b4f-91fa-eec1a81adc42",
@@ -62035,33 +61960,6 @@
       "url": "https://trueinterview.io/jobs/meta-computer-vision-engineer-intern-advanced-manufacturing-reality-02bf2ffc6c9d",
       "postedAt": "2026-10-14T17:25:55.000Z",
       "updatedAt": "2026-10-14T17:25:55.000Z"
-    },
-    {
-      "id": "0af87b00-e82e-4625-8b1f-1c1c33e91735",
-      "company": "Meta",
-      "title": "Materials Engineer Intern- Surface Finishing, Coating (PhD)",
-      "locations": [
-        "Sunnyvale, CA, United States"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.metacareers.com/profile/job_details/1128496099859192/",
-      "url": "https://trueinterview.io/jobs/meta-materials-engineer-intern-surface-finishing-coating-phd-0af87b00e82e",
-      "postedAt": "2026-10-14T16:13:31.000Z",
-      "updatedAt": "2026-10-14T16:13:31.000Z"
     }
   ]
 }
