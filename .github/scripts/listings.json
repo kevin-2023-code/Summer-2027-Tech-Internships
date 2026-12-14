@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T11:11:18.189Z",
-  "count": 2307,
+  "listingsChangedAt": "2026-12-14T12:15:52.798Z",
+  "count": 2305,
   "listings": [
+    {
+      "id": "baca8f3a-8b43-4ef1-97b3-ed0784ec3340",
+      "company": "Veris Global",
+      "title": "Software Developer Intern",
+      "locations": [
+        "Lafayette, Louisiana Metropolitan Area"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501938209/",
+      "url": "https://trueinterview.io/jobs/veris-global-software-developer-intern-baca8f3a8b43",
+      "postedAt": "2026-12-14T11:26:00.000Z",
+      "updatedAt": "2026-12-14T11:26:00.000Z"
+    },
     {
       "id": "cef8ba34-e942-46aa-9f24-ffa3a9ce1cd5",
       "company": "DrewFeig",
@@ -1856,6 +1881,31 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/h585fc8u2us",
       "url": "https://trueinterview.io/jobs/alayacare-intern-fullstack-developer-python-summer-2027-00d5c0da9aa4",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "19a5299d-2e5f-485a-a2f6-bea844d4e734",
+      "company": "Capgemini Engineering",
+      "title": "Intern Mechanical Engineer",
+      "locations": [
+        "Zaragoza, Spain"
+      ],
+      "cities": [],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.capgemini.com/jobs/614599-es_ES_SAPBTP/",
+      "url": "https://trueinterview.io/jobs/capgemini-engineering-intern-mechanical-engineer-19a5299d2e5f",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -47736,87 +47786,6 @@
       "updatedAt": "2026-11-14T12:24:00.000Z"
     },
     {
-      "id": "c1b80eb9-c841-4b54-b912-9f87e83b64de",
-      "company": "ByteDance",
-      "title": "AI Agent Machine Learning Engineer Intern (Global E-Commerce, Supply Chain and Logistics) - 2027 Start (PhD)",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475065102/",
-      "url": "https://trueinterview.io/jobs/bytedance-ai-agent-machine-learning-engineer-intern-global-e-c1b80eb9c841",
-      "postedAt": "2026-11-14T11:24:00.000Z",
-      "updatedAt": "2026-11-14T11:24:00.000Z"
-    },
-    {
-      "id": "5eec8a13-585d-4cb7-8918-01507cff7d3b",
-      "company": "ByteDance",
-      "title": "Android Engineer Intern (Global Payment) - 2027 Start",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Mobile Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475067010/",
-      "url": "https://trueinterview.io/jobs/bytedance-android-engineer-intern-global-payment-2027-start-5eec8a13585d",
-      "postedAt": "2026-11-14T11:24:00.000Z",
-      "updatedAt": "2026-11-14T11:24:00.000Z"
-    },
-    {
-      "id": "e4e20383-e97f-4e87-8d7c-399e7935434e",
-      "company": "ByteDance",
-      "title": "Site Reliability Engineer Intern, System - System Service Global (Infrastructure Engineering), 2027 Start",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474545815/",
-      "url": "https://trueinterview.io/jobs/bytedance-site-reliability-engineer-intern-system-system-service-e4e20383e97f",
-      "postedAt": "2026-11-14T11:24:00.000Z",
-      "updatedAt": "2026-11-14T11:24:00.000Z"
-    },
-    {
       "id": "cde7d6fb-2028-4684-bc6e-70d345029599",
       "company": "Shield",
       "title": "June 2027 Co-op - Reliability Engineering #5953",
@@ -58598,31 +58567,6 @@
       "source": "1point3acres",
       "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5268752007?gh_jid=5268752007",
       "url": "https://trueinterview.io/jobs/anduril-2027-low-observables-engineer-intern-e488d69d29c3",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "06001a10-14ec-40bd-acbc-df8d32951e4d",
-      "company": "Garmin",
-      "title": "Industrial Designer Intern (Spring 2027)",
-      "locations": [
-        "Olathe, Kansas, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://careers.garmin.com/jobs/20385?lang=en-us",
-      "url": "https://trueinterview.io/jobs/garmin-industrial-designer-intern-spring-2027-06001a1014ec",
       "postedAt": "2026-10-20T00:00:00.000Z",
       "updatedAt": "2026-10-20T00:00:00.000Z"
     },
