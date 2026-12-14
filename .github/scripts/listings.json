@@ -5,9 +5,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T17:10:11.515Z",
-  "count": 2290,
+  "listingsChangedAt": "2026-12-14T18:11:57.431Z",
+  "count": 2284,
   "listings": [
+    {
+      "id": "972b0359-2d95-42a7-947b-43ff919deabb",
+      "company": "Tencent",
+      "title": "Cloud Engineer Intern (Singapore)",
+      "locations": [
+        "Singapore, Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Site Reliability Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500965807/",
+      "url": "https://trueinterview.io/jobs/tencent-cloud-engineer-intern-singapore-972b03592d95",
+      "postedAt": "2026-12-14T16:56:00.000Z",
+      "updatedAt": "2026-12-14T16:56:00.000Z"
+    },
     {
       "id": "851a6e94-644c-4061-84c8-d44b5cb54b57",
       "company": "Syska Hennessy Group",
@@ -86,6 +113,110 @@
       "url": "https://trueinterview.io/jobs/sage-technical-product-manager-intern-san-jose-763987fe22de",
       "postedAt": "2026-12-14T13:42:00.000Z",
       "updatedAt": "2026-12-14T13:42:00.000Z"
+    },
+    {
+      "id": "b4af357f-7f97-4991-8d7b-920859f60866",
+      "company": "Tencent Games",
+      "title": "Cloud Engineer Intern (Kuala Lumpur)",
+      "locations": [
+        "Federal Territory of Kuala Lumpur, Malaysia"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Site Reliability Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500979226/",
+      "url": "https://trueinterview.io/jobs/tencent-games-cloud-engineer-intern-kuala-lumpur-b4af357f7f97",
+      "postedAt": "2026-12-14T13:32:00.000Z",
+      "updatedAt": "2026-12-14T13:32:00.000Z"
+    },
+    {
+      "id": "395dbbaa-aac6-4896-97f3-aeaa91c49b33",
+      "company": "AGM Global Services LLP",
+      "title": "Python Developer Intern",
+      "locations": [
+        "India"
+      ],
+      "cities": [],
+      "countries": [
+        "India"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://in.indeed.com/viewjob?jk=6a12cae0bb045d99",
+      "url": "https://trueinterview.io/jobs/agm-global-services-llp-python-developer-intern-395dbbaaaac6",
+      "postedAt": "2026-12-14T13:30:05.000Z",
+      "updatedAt": "2026-12-14T13:30:05.000Z"
+    },
+    {
+      "id": "327b866f-e6c3-4a0f-805d-6a310e03a170",
+      "company": "Tesla",
+      "title": "Intern, Data Analyst - London",
+      "locations": [
+        "London, England, United Kingdom"
+      ],
+      "cities": [
+        "London"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501966341/",
+      "url": "https://trueinterview.io/jobs/tesla-intern-data-analyst-london-327b866fe6c3",
+      "postedAt": "2026-12-14T13:26:00.000Z",
+      "updatedAt": "2026-12-14T13:26:00.000Z"
+    },
+    {
+      "id": "6270af86-c66b-4744-b6c7-2be87ecabc43",
+      "company": "Tesla",
+      "title": "Intern, Software Engineer - London",
+      "locations": [
+        "London, England, United Kingdom"
+      ],
+      "cities": [
+        "London"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501969271/",
+      "url": "https://trueinterview.io/jobs/tesla-intern-software-engineer-london-6270af86c66b",
+      "postedAt": "2026-12-14T13:26:00.000Z",
+      "updatedAt": "2026-12-14T13:26:00.000Z"
     },
     {
       "id": "18d469d3-dee1-4ca2-af46-47402610e721",
@@ -269,6 +400,59 @@
       "url": "https://trueinterview.io/jobs/jobsapp-limited-full-stack-developer-ai-native-internship-3f9dbced6c25",
       "postedAt": "2026-12-14T07:23:17.000Z",
       "updatedAt": "2026-12-14T07:23:17.000Z"
+    },
+    {
+      "id": "208268a2-02fe-4123-9802-233a071a5c2b",
+      "company": "Bending Spoons",
+      "title": "Product manager, summer intern, Madrid",
+      "locations": [
+        "Madrid, Spain"
+      ],
+      "cities": [
+        "Madrid"
+      ],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.bendingspoons.com/positions/6b1ffc86629bf572ca702979",
+      "url": "https://trueinterview.io/jobs/bending-spoons-product-manager-summer-intern-madrid-208268a202fe",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "c725e7c4-d700-42d6-acd4-eac377e5bdd7",
+      "company": "Borg Suite",
+      "title": "INTERN Full Stack Developer",
+      "locations": [
+        "India",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [
+        "India"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://borgerp.com/career-with-borg.html",
+      "url": "https://trueinterview.io/jobs/borg-suite-intern-full-stack-developer-c725e7c4d700",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
     },
     {
       "id": "3972c8c7-df38-41f9-a67d-2a68fbdea3e9",
@@ -8830,31 +9014,6 @@
       "url": "https://trueinterview.io/jobs/bytedance-cloud-site-relibility-engineer-intern-dcs-2027-start-cb6af9f337c8",
       "postedAt": "2026-12-07T12:12:00.000Z",
       "updatedAt": "2026-12-07T12:12:00.000Z"
-    },
-    {
-      "id": "ba46f862-6e3c-45c3-94c9-b13427ed13c9",
-      "company": "Bootcoding Pvt. LTD.",
-      "title": "QA Tester Intern",
-      "locations": [
-        "India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://in.indeed.com/viewjob?jk=93bf386dafd36d3c",
-      "url": "https://trueinterview.io/jobs/bootcoding-pvt-ltd-qa-tester-intern-ba46f8626e3c",
-      "postedAt": "2026-12-07T11:47:56.000Z",
-      "updatedAt": "2026-12-07T11:47:56.000Z"
     },
     {
       "id": "e21639b0-fc73-4ebb-94f7-a24e9e659996",
@@ -47214,324 +47373,6 @@
       "url": "https://trueinterview.io/jobs/nvidia-system-software-engineer-intern-embedded-2027-c8c6a426b83a",
       "postedAt": "2026-11-14T18:09:00.000Z",
       "updatedAt": "2026-11-14T18:09:00.000Z"
-    },
-    {
-      "id": "b6dfc7cc-1b70-439b-b3fa-3c7ee18b7603",
-      "company": "ICE",
-      "title": "Summer Internship Program 2027 - Software Development Engineer in Test Intern",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483182353/",
-      "url": "https://trueinterview.io/jobs/ice-summer-internship-program-2027-software-development-engineer-b6dfc7cc1b70",
-      "postedAt": "2026-11-14T17:31:00.000Z",
-      "updatedAt": "2026-11-14T17:31:00.000Z"
-    },
-    {
-      "id": "51dcca64-836c-4185-81c5-3e90e5aac472",
-      "company": "Merck",
-      "title": "2027 Future Talent Program - Data, AI, and Genome Sciences - Intern",
-      "locations": [
-        "Cambridge, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483190381/",
-      "url": "https://trueinterview.io/jobs/merck-2027-future-talent-program-data-ai-and-genome-sciences-intern-51dcca64836c",
-      "postedAt": "2026-11-14T17:21:00.000Z",
-      "updatedAt": "2026-11-14T17:21:00.000Z"
-    },
-    {
-      "id": "8846546f-bd38-4fa6-a29c-28318af27802",
-      "company": "Tractian",
-      "title": "Generative AI Engineering Intern",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4472840492/",
-      "url": "https://trueinterview.io/jobs/tractian-generative-ai-engineering-intern-8846546fbd38",
-      "postedAt": "2026-11-14T17:18:00.000Z",
-      "updatedAt": "2026-11-14T17:18:00.000Z"
-    },
-    {
-      "id": "02ae4796-73ad-4187-8fb6-441a4ced23e4",
-      "company": "Docusign",
-      "title": "Agentic AI Engineer Intern",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481930370/",
-      "url": "https://trueinterview.io/jobs/docusign-agentic-ai-engineer-intern-02ae479673ad",
-      "postedAt": "2026-11-14T17:17:00.000Z",
-      "updatedAt": "2026-11-14T17:17:00.000Z"
-    },
-    {
-      "id": "a1f7af4e-c12f-4620-bd72-8787161d90a5",
-      "company": "ICE",
-      "title": "Summer Internship Program 2027 - Quantitative Engineer Intern",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Developer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483171631/",
-      "url": "https://trueinterview.io/jobs/ice-summer-internship-program-2027-quantitative-engineer-intern-a1f7af4ec12f",
-      "postedAt": "2026-11-14T17:16:00.000Z",
-      "updatedAt": "2026-11-14T17:16:00.000Z"
-    },
-    {
-      "id": "82b1eb42-fa4e-40b6-919c-58e1f00b1d93",
-      "company": "ICE",
-      "title": "Summer Internship Program 2027 - Quantitative Financial Analytics Intern",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Data & AI",
-      "role": "Quantitative Developer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483183249/",
-      "url": "https://trueinterview.io/jobs/ice-summer-internship-program-2027-quantitative-financial-analytics-82b1eb42fa4e",
-      "postedAt": "2026-11-14T17:16:00.000Z",
-      "updatedAt": "2026-11-14T17:16:00.000Z"
-    },
-    {
-      "id": "0d9bfe28-6dec-45ae-9d3f-8d55d6525797",
-      "company": "ICE",
-      "title": "Summer Internship Program 2027 - Agentic AI Data Science Intern",
-      "locations": [
-        "Jacksonville, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483180328/",
-      "url": "https://trueinterview.io/jobs/ice-summer-internship-program-2027-agentic-ai-data-science-intern-0d9bfe286dec",
-      "postedAt": "2026-11-14T17:13:00.000Z",
-      "updatedAt": "2026-11-14T17:13:00.000Z"
-    },
-    {
-      "id": "7d121a08-2f72-4a10-aad9-faec0c1723ea",
-      "company": "IBM",
-      "title": "Software Developer Intern-Rochester, MN",
-      "locations": [
-        "Rochester, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4456531060/",
-      "url": "https://trueinterview.io/jobs/ibm-software-developer-intern-rochester-mn-7d121a082f72",
-      "postedAt": "2026-11-14T17:09:00.000Z",
-      "updatedAt": "2026-11-14T17:09:00.000Z"
-    },
-    {
-      "id": "56a04d93-7a6e-4b54-b09e-b650301ecc52",
-      "company": "ASML",
-      "title": "Internship - Application Software QA Engineer",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483177440/",
-      "url": "https://trueinterview.io/jobs/asml-internship-application-software-qa-engineer-56a04d937a6e",
-      "postedAt": "2026-11-14T17:05:00.000Z",
-      "updatedAt": "2026-11-14T17:05:00.000Z"
-    },
-    {
-      "id": "b70a9873-e263-45c3-b2c8-8ad66f177b43",
-      "company": "ASML",
-      "title": "Internship - Software Engineer In Test (MOD)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483141021/",
-      "url": "https://trueinterview.io/jobs/asml-internship-software-engineer-in-test-mod-b70a9873e263",
-      "postedAt": "2026-11-14T17:05:00.000Z",
-      "updatedAt": "2026-11-14T17:05:00.000Z"
-    },
-    {
-      "id": "61a2fbd7-e5bb-4e3d-86c8-955f7fff9ec6",
-      "company": "Docusign",
-      "title": "AI Platform Engineer Intern",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481936292/",
-      "url": "https://trueinterview.io/jobs/docusign-ai-platform-engineer-intern-61a2fbd7e5bb",
-      "postedAt": "2026-11-14T17:03:00.000Z",
-      "updatedAt": "2026-11-14T17:03:00.000Z"
-    },
-    {
-      "id": "4f9b4396-b98c-4da9-bd40-8ef661e78983",
-      "company": "ASML",
-      "title": "Internship- Platform Software Engineer In Test",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483188122/",
-      "url": "https://trueinterview.io/jobs/asml-internship-platform-software-engineer-in-test-4f9b4396b98c",
-      "postedAt": "2026-11-14T16:57:00.000Z",
-      "updatedAt": "2026-11-14T16:57:00.000Z"
     },
     {
       "id": "cde7d6fb-2028-4684-bc6e-70d345029599",
