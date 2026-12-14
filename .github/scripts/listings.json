@@ -5,9 +5,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T05:13:03.898Z",
-  "count": 2333,
+  "listingsChangedAt": "2026-12-14T06:24:28.993Z",
+  "count": 2334,
   "listings": [
+    {
+      "id": "3972c8c7-df38-41f9-a67d-2a68fbdea3e9",
+      "company": "Siemens Healthineers",
+      "title": "Application Software Developer Co-Op",
+      "locations": [
+        "Ottawa, Ontario, Canada"
+      ],
+      "cities": [
+        "Ottawa, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499935568/",
+      "url": "https://trueinterview.io/jobs/siemens-healthineers-application-software-developer-co-op-3972c8c7df38",
+      "postedAt": "2026-12-14T04:55:00.000Z",
+      "updatedAt": "2026-12-14T04:55:00.000Z"
+    },
     {
       "id": "fb4383e7-bf82-4341-853c-90c525ea21ee",
       "company": "Mercury Systems",
@@ -1906,6 +1933,60 @@
       "source": "indeed",
       "applyUrl": "https://careers.newscorp.com/barcelona-esp/spring-2027-internship-program-machine-learning-engineer-intern/38C03687A3604D038454DB9E76962FB9/job/",
       "url": "https://trueinterview.io/jobs/news-corp-spring-2027-internship-program-machine-learning-engineer-3e2f74c0ed6c",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "451b3f4b-f56a-4b65-87fe-6668a8385db9",
+      "company": "News Corp",
+      "title": "Spring 2027 Internship Program - Product Designer Intern",
+      "locations": [
+        "Barcelona, Spain"
+      ],
+      "cities": [
+        "Barcelona"
+      ],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.newscorp.com/barcelona-esp/spring-2027-internship-program-product-designer-intern/ED3EE15D473944909609EF2404DD2961/job/",
+      "url": "https://trueinterview.io/jobs/news-corp-spring-2027-internship-program-product-designer-intern-451b3f4bf56a",
+      "postedAt": "2026-12-11T06:00:00.000Z",
+      "updatedAt": "2026-12-11T06:00:00.000Z"
+    },
+    {
+      "id": "9ecc1a83-5e13-4dc1-9bd9-c33ea1e6899a",
+      "company": "News Corp",
+      "title": "Spring 2027 Internship Program - Software Engineering Intern",
+      "locations": [
+        "Barcelona, Spain"
+      ],
+      "cities": [
+        "Barcelona"
+      ],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.newscorp.com/barcelona-esp/spring-2027-internship-program-software-engineering-intern/5305460B8D18466DA03C90F494D5A32E/job/",
+      "url": "https://trueinterview.io/jobs/news-corp-spring-2027-internship-program-software-engineering-9ecc1a835e13",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -48403,31 +48484,6 @@
       "updatedAt": "2026-11-14T06:00:00.000Z"
     },
     {
-      "id": "5ce8e5ae-6f84-4707-92c3-e7999ed923c0",
-      "company": "International",
-      "title": "Digital & AI Intern for Service Solutions",
-      "locations": [
-        "Lisle, IL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489321135/",
-      "url": "https://trueinterview.io/jobs/international-digital-and-ai-intern-for-service-solutions-5ce8e5ae6f84",
-      "postedAt": "2026-11-14T05:11:00.000Z",
-      "updatedAt": "2026-11-14T05:11:00.000Z"
-    },
-    {
       "id": "15d0b949-89fd-4a03-8ddb-f490ea80ec15",
       "company": "ServiceNow",
       "title": "AI Identity Intern",
@@ -58871,36 +58927,6 @@
       "url": "https://trueinterview.io/jobs/matic-electrical-design-engineer-intern-8c64725af41d",
       "postedAt": "2026-10-20T18:53:20.000Z",
       "updatedAt": "2026-10-20T18:53:20.000Z"
-    },
-    {
-      "id": "ffa2840a-81f9-495a-a647-291b4155bd74",
-      "company": "Meta",
-      "title": "Research Scientist Intern, AI-Driven Neural Interfaces (PhD)",
-      "locations": [
-        "Menlo Park, CA, United States",
-        "Burlingame, CA, United States",
-        "New York, NY, United States"
-      ],
-      "cities": [
-        "Menlo Park, CA",
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.metacareers.com/profile/job_details/1436615821934863/",
-      "url": "https://trueinterview.io/jobs/meta-research-scientist-intern-ai-driven-neural-interfaces-phd-ffa2840a81f9",
-      "postedAt": "2026-10-20T18:40:20.000Z",
-      "updatedAt": "2026-10-20T18:40:20.000Z"
     },
     {
       "id": "9afe2e82-9f2f-410b-a584-30c2b64222f0",
