@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T10:11:15.693Z",
-  "count": 2313,
+  "listingsChangedAt": "2026-12-14T11:11:18.189Z",
+  "count": 2307,
   "listings": [
     {
       "id": "cef8ba34-e942-46aa-9f24-ffa3a9ce1cd5",
@@ -50,7 +50,7 @@
       "category": "Software",
       "family": "Software",
       "role": "Backend Engineer",
-      "seniority": "intern",
+      "seniority": "new-grad",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -59,33 +59,6 @@
       "url": "https://trueinterview.io/jobs/shopee-backend-engineer-intern-agent-harness-spring-2027-0d47e9241b27",
       "postedAt": "2026-12-14T08:54:00.000Z",
       "updatedAt": "2026-12-14T08:54:00.000Z"
-    },
-    {
-      "id": "91c11e69-6010-46cb-af94-9f58d68d99fa",
-      "company": "Shopee",
-      "title": "Product Manager Intern, Short Drama Recommendation Strategy (Spring 2027)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500945350/",
-      "url": "https://trueinterview.io/jobs/shopee-product-manager-intern-short-drama-recommendation-strategy-91c11e696010",
-      "postedAt": "2026-12-14T08:52:00.000Z",
-      "updatedAt": "2026-12-14T08:52:00.000Z"
     },
     {
       "id": "3972c8c7-df38-41f9-a67d-2a68fbdea3e9",
@@ -47842,143 +47815,6 @@
       "url": "https://trueinterview.io/jobs/bytedance-site-reliability-engineer-intern-system-system-service-e4e20383e97f",
       "postedAt": "2026-11-14T11:24:00.000Z",
       "updatedAt": "2026-11-14T11:24:00.000Z"
-    },
-    {
-      "id": "5f2c95a9-345f-4e45-b988-af2841ea942e",
-      "company": "ByteDance",
-      "title": "Software Development Engineer Intern (Network Automation) - 2027 Summer",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475064143/",
-      "url": "https://trueinterview.io/jobs/bytedance-software-development-engineer-intern-network-automation-5f2c95a9345f",
-      "postedAt": "2026-11-14T10:43:00.000Z",
-      "updatedAt": "2026-11-14T10:43:00.000Z"
-    },
-    {
-      "id": "9a869d71-54a0-4f15-9fdb-92b7d23eb99a",
-      "company": "ByteDance",
-      "title": "Multi-Cloud CDN Scheduling Platform Engineer Intern (CDN Platform) - 2027 Summer",
-      "locations": [
-        "Seattle, WA",
-        "San Jose, CA"
-      ],
-      "cities": [
-        "Seattle, WA",
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Platform Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475058356/",
-      "url": "https://trueinterview.io/jobs/bytedance-multi-cloud-cdn-scheduling-platform-engineer-intern-cdn-9a869d7154a0",
-      "postedAt": "2026-11-14T10:24:00.000Z",
-      "updatedAt": "2026-11-14T10:24:00.000Z"
-    },
-    {
-      "id": "cdbf2a0e-00de-41f4-b2fc-0b973f9b08f9",
-      "company": "ByteDance",
-      "title": "Security Engineering Project Intern (Watermark) - 2026 Start (BS/MS)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474561093/",
-      "url": "https://trueinterview.io/jobs/bytedance-security-engineering-project-intern-watermark-2026-start-cdbf2a0e00de",
-      "postedAt": "2026-11-14T10:24:00.000Z",
-      "updatedAt": "2026-11-14T10:24:00.000Z"
-    },
-    {
-      "id": "aa1e40a0-6a9c-4d7b-a176-9aeb6bde0d4f",
-      "company": "ByteDance",
-      "title": "Software Engineer Project Intern (AI Infrastructure) - 2026 Start (PhD)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475066037/",
-      "url": "https://trueinterview.io/jobs/bytedance-software-engineer-project-intern-ai-infrastructure-2026-aa1e40a06a9c",
-      "postedAt": "2026-11-14T10:24:00.000Z",
-      "updatedAt": "2026-11-14T10:24:00.000Z"
-    },
-    {
-      "id": "2dd84617-8ee7-4e0e-828c-c7b4332fe8df",
-      "company": "ByteDance",
-      "title": "Network Security Software Engineer Intern (Security Engineering) - 2027 Fall",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475063172/",
-      "url": "https://trueinterview.io/jobs/bytedance-network-security-software-engineer-intern-security-2dd846178ee7",
-      "postedAt": "2026-11-14T10:05:00.000Z",
-      "updatedAt": "2026-11-14T10:05:00.000Z"
     },
     {
       "id": "cde7d6fb-2028-4684-bc6e-70d345029599",
