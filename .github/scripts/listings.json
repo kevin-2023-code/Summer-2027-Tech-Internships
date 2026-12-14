@@ -5,9 +5,88 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T08:15:33.298Z",
-  "count": 2326,
+  "listingsChangedAt": "2026-12-14T10:11:15.693Z",
+  "count": 2313,
   "listings": [
+    {
+      "id": "cef8ba34-e942-46aa-9f24-ffa3a9ce1cd5",
+      "company": "DrewFeig",
+      "title": "Data Analyst Intern",
+      "locations": [
+        "Waller, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4499952809/",
+      "url": "https://trueinterview.io/jobs/drewfeig-data-analyst-intern-cef8ba34e942",
+      "postedAt": "2026-12-14T09:29:00.000Z",
+      "updatedAt": "2026-12-14T09:29:00.000Z"
+    },
+    {
+      "id": "0d47e924-1b27-449e-b5cc-b1472749d42f",
+      "company": "Shopee",
+      "title": "Backend Engineer Intern, Agent Harness (Spring 2027)",
+      "locations": [
+        "Singapore, Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Backend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500945349/",
+      "url": "https://trueinterview.io/jobs/shopee-backend-engineer-intern-agent-harness-spring-2027-0d47e9241b27",
+      "postedAt": "2026-12-14T08:54:00.000Z",
+      "updatedAt": "2026-12-14T08:54:00.000Z"
+    },
+    {
+      "id": "91c11e69-6010-46cb-af94-9f58d68d99fa",
+      "company": "Shopee",
+      "title": "Product Manager Intern, Short Drama Recommendation Strategy (Spring 2027)",
+      "locations": [
+        "Singapore, Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500945350/",
+      "url": "https://trueinterview.io/jobs/shopee-product-manager-intern-short-drama-recommendation-strategy-91c11e696010",
+      "postedAt": "2026-12-14T08:52:00.000Z",
+      "updatedAt": "2026-12-14T08:52:00.000Z"
+    },
     {
       "id": "3972c8c7-df38-41f9-a67d-2a68fbdea3e9",
       "company": "Siemens Healthineers",
@@ -15258,33 +15337,6 @@
       "url": "https://trueinterview.io/jobs/graphcore-cloud-software-engineering-intern-77fc5dd5d26a",
       "postedAt": "2026-12-02T09:20:25.000Z",
       "updatedAt": "2026-12-02T09:20:25.000Z"
-    },
-    {
-      "id": "5650f158-b00c-497e-afdf-3e27f8fb6ffd",
-      "company": "Tencent",
-      "title": "Research Engineer Intern",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4495173289/",
-      "url": "https://trueinterview.io/jobs/tencent-research-engineer-intern-5650f158b00c",
-      "postedAt": "2026-12-02T09:00:00.000Z",
-      "updatedAt": "2026-12-02T09:00:00.000Z"
     },
     {
       "id": "4dc5fbab-de35-4549-a813-c8622e4b4d4f",
@@ -47927,383 +47979,6 @@
       "url": "https://trueinterview.io/jobs/bytedance-network-security-software-engineer-intern-security-2dd846178ee7",
       "postedAt": "2026-11-14T10:05:00.000Z",
       "updatedAt": "2026-11-14T10:05:00.000Z"
-    },
-    {
-      "id": "fc83ebad-228a-4e2c-9de2-05f272c23229",
-      "company": "Mercari, Inc.",
-      "title": "【28卒対象】 Data Analyst / データアナリスト - Mercari Group (Internship)",
-      "locations": [
-        "Minato, Tokyo, Japan"
-      ],
-      "cities": [],
-      "countries": [
-        "Japan"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4389461593/",
-      "url": "https://trueinterview.io/jobs/mercari-inc-28-data-analyst-mercari-group-internship-fc83ebad228a",
-      "postedAt": "2026-11-14T09:41:00.000Z",
-      "updatedAt": "2026-11-14T09:41:00.000Z"
-    },
-    {
-      "id": "8c53c299-da06-455d-b592-52c4467afb45",
-      "company": "VAYLIX",
-      "title": "Frontend Intern",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Frontend Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489313312/",
-      "url": "https://trueinterview.io/jobs/vaylix-frontend-intern-8c53c299da06",
-      "postedAt": "2026-11-14T09:26:00.000Z",
-      "updatedAt": "2026-11-14T09:26:00.000Z"
-    },
-    {
-      "id": "5e0d948a-2ea4-4f40-8cf0-4d9aecd05c06",
-      "company": "Union Home Mortgage Corp.",
-      "title": "AI Software Engineering Intern",
-      "locations": [
-        "Strongsville, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4472846105/",
-      "url": "https://trueinterview.io/jobs/union-home-mortgage-corp-ai-software-engineering-intern-5e0d948a2ea4",
-      "postedAt": "2026-11-14T09:23:00.000Z",
-      "updatedAt": "2026-11-14T09:23:00.000Z"
-    },
-    {
-      "id": "4c32b6b3-2e99-40be-931d-a61baba77005",
-      "company": "The Toro Company",
-      "title": "Hardware and Software Engineering Intern - Ditch Witch",
-      "locations": [
-        "Noble County, OK"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4466450589/",
-      "url": "https://trueinterview.io/jobs/the-toro-company-hardware-and-software-engineering-intern-ditch-4c32b6b32e99",
-      "postedAt": "2026-11-14T09:19:00.000Z",
-      "updatedAt": "2026-11-14T09:19:00.000Z"
-    },
-    {
-      "id": "38c008ee-e91c-4a26-95c9-161cc79a25ee",
-      "company": "TTM Technologies",
-      "title": "Software Engineering Internship",
-      "locations": [
-        "Farmingdale, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4465099573/",
-      "url": "https://trueinterview.io/jobs/ttm-technologies-software-engineering-internship-38c008eee91c",
-      "postedAt": "2026-11-14T09:18:00.000Z",
-      "updatedAt": "2026-11-14T09:18:00.000Z"
-    },
-    {
-      "id": "517f4cc3-97d8-40f8-b445-85a9736a73cf",
-      "company": "Union Home Mortgage Corp.",
-      "title": "UX/UI Design Intern",
-      "locations": [
-        "Strongsville, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4456013814/",
-      "url": "https://trueinterview.io/jobs/union-home-mortgage-corp-ux-ui-design-intern-517f4cc397d8",
-      "postedAt": "2026-11-14T09:18:00.000Z",
-      "updatedAt": "2026-11-14T09:18:00.000Z"
-    },
-    {
-      "id": "79797e57-0506-4899-a0ac-859b5fff9cc4",
-      "company": "Amway",
-      "title": "Cloud Data Engineer Intern, Summer 2027 (REQ#43424)",
-      "locations": [
-        "Ada, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4465341796/",
-      "url": "https://trueinterview.io/jobs/amway-cloud-data-engineer-intern-summer-2027-req-43424-79797e570506",
-      "postedAt": "2026-11-14T09:15:00.000Z",
-      "updatedAt": "2026-11-14T09:15:00.000Z"
-    },
-    {
-      "id": "329b6074-c2ca-4a71-a46e-5ffa862d1f48",
-      "company": "Newport News Shipbuilding, A Division of HII",
-      "title": "NUMERICAL CONTROL PROGRAMMER SKILLBRIDGE INTERN",
-      "locations": [
-        "Newport News, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4288253330/",
-      "url": "https://trueinterview.io/jobs/newport-news-shipbuilding-a-division-of-hii-numerical-control-329b6074c2ca",
-      "postedAt": "2026-11-14T09:13:00.000Z",
-      "updatedAt": "2026-11-14T09:13:00.000Z"
-    },
-    {
-      "id": "7b5c369b-c260-4ce2-a61f-367af7493f4b",
-      "company": "Booz Allen Hamilton",
-      "title": "University - 2027 Summer Games Data Scientist Intern - Ft. Walton Beach, FL",
-      "locations": [
-        "Fort Walton Beach, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474325756/",
-      "url": "https://trueinterview.io/jobs/booz-allen-hamilton-university-2027-summer-games-data-scientist-7b5c369bc260",
-      "postedAt": "2026-11-14T09:12:00.000Z",
-      "updatedAt": "2026-11-14T09:12:00.000Z"
-    },
-    {
-      "id": "3b34571e-0fd0-49ac-b3ad-8ce8cb42c23a",
-      "company": "Booz Allen Hamilton",
-      "title": "University - 2027 Summer Games Software Developer Intern - Honolulu, HI",
-      "locations": [
-        "Honolulu, HI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474324770/",
-      "url": "https://trueinterview.io/jobs/booz-allen-hamilton-university-2027-summer-games-software-developer-3b34571e0fd0",
-      "postedAt": "2026-11-14T09:12:00.000Z",
-      "updatedAt": "2026-11-14T09:12:00.000Z"
-    },
-    {
-      "id": "045f0709-cede-4c5b-9f1b-7c640c6fbec9",
-      "company": "Booz Allen Hamilton",
-      "title": "University - 2027 Summer Games Software Developer Intern - Annapolis Junction, MD",
-      "locations": [
-        "Annapolis Junction, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474323820/",
-      "url": "https://trueinterview.io/jobs/booz-allen-hamilton-university-2027-summer-games-software-developer-045f0709cede",
-      "postedAt": "2026-11-14T09:11:00.000Z",
-      "updatedAt": "2026-11-14T09:11:00.000Z"
-    },
-    {
-      "id": "bd84c6ad-2aa3-4b14-849e-af6deb327d1f",
-      "company": "Booz Allen Hamilton",
-      "title": "University - 2027 Summer Games Software Developer Intern - Huntsville, AL",
-      "locations": [
-        "Huntsville, AL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474319860/",
-      "url": "https://trueinterview.io/jobs/booz-allen-hamilton-university-2027-summer-games-software-developer-bd84c6ad2aa3",
-      "postedAt": "2026-11-14T09:11:00.000Z",
-      "updatedAt": "2026-11-14T09:11:00.000Z"
-    },
-    {
-      "id": "1a330915-44d0-4507-9d20-9ddca389c138",
-      "company": "Booz Allen Hamilton",
-      "title": "University - 2027 Summer Games Data Scientist Intern - Huntsville, AL",
-      "locations": [
-        "Huntsville, AL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474338017/",
-      "url": "https://trueinterview.io/jobs/booz-allen-hamilton-university-2027-summer-games-data-scientist-1a33091544d0",
-      "postedAt": "2026-11-14T09:10:00.000Z",
-      "updatedAt": "2026-11-14T09:10:00.000Z"
-    },
-    {
-      "id": "c6e193cc-fdd5-4083-a556-2cd6d8ab57bb",
-      "company": "Aurora",
-      "title": "Embedded Software Engineer Intern — Lidar",
-      "locations": [
-        "Bozeman, MT"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491010536/",
-      "url": "https://trueinterview.io/jobs/aurora-embedded-software-engineer-intern-lidar-c6e193ccfdd5",
-      "postedAt": "2026-11-14T09:09:00.000Z",
-      "updatedAt": "2026-11-14T09:09:00.000Z"
-    },
-    {
-      "id": "e98cb6f6-d646-4266-a9f4-a9d2156833c3",
-      "company": "Booz Allen Hamilton",
-      "title": "University - 2027 Summer Games, Data Scientist Intern - Honolulu, HI",
-      "locations": [
-        "Honolulu, HI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474328396/",
-      "url": "https://trueinterview.io/jobs/booz-allen-hamilton-university-2027-summer-games-data-scientist-e98cb6f6d646",
-      "postedAt": "2026-11-14T09:06:22.000Z",
-      "updatedAt": "2026-11-14T09:06:22.000Z"
     },
     {
       "id": "cde7d6fb-2028-4684-bc6e-70d345029599",
