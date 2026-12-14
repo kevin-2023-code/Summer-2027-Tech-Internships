@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T13:12:02.214Z",
-  "count": 2303,
+  "listingsChangedAt": "2026-12-14T14:12:01.434Z",
+  "count": 2298,
   "listings": [
     {
       "id": "309a91cc-727f-4e88-96ac-96de1ec6bfb1",
@@ -154,8 +154,8 @@
       "category": "Software",
       "family": "Software",
       "role": "Full-Stack Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
+      "seniority": "junior",
+      "level": "experienced",
       "kind": "intern",
       "sponsorship": null,
       "source": "indeed",
@@ -190,6 +190,40 @@
       "url": "https://trueinterview.io/jobs/siemens-healthineers-application-software-developer-co-op-3972c8c7df38",
       "postedAt": "2026-12-14T04:55:00.000Z",
       "updatedAt": "2026-12-14T04:55:00.000Z"
+    },
+    {
+      "id": "e0325c28-6c7d-4e4b-a992-bcb04933bae9",
+      "company": "Amazon",
+      "title": "SDE I Intern, Amazon University Talent Acquisition",
+      "locations": [
+        "Bengaluru, Karnataka, India",
+        "Hyderabad, Telangana, India",
+        "New Delhi, Delhi, India",
+        "Pune, Maharashtra, India",
+        "Chennai, Tamil Nadu, India"
+      ],
+      "cities": [
+        "Bengaluru",
+        "Hyderabad",
+        "Pune",
+        "Chennai"
+      ],
+      "countries": [
+        "India"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition",
+      "url": "https://trueinterview.io/jobs/amazon-sde-i-intern-amazon-university-talent-acquisition-e0325c286c7d",
+      "postedAt": "2026-12-14T00:00:00.000Z",
+      "updatedAt": "2026-12-14T00:00:00.000Z"
     },
     {
       "id": "fb4383e7-bf82-4341-853c-90c525ea21ee",
@@ -47600,141 +47634,6 @@
       "updatedAt": "2026-11-14T15:04:00.000Z"
     },
     {
-      "id": "8703e02d-f79c-4240-9881-9ec138aad5d9",
-      "company": "ByteDance",
-      "title": "Security Software Engineer Intern (Security Assurance) - 2027 Start",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475049711/",
-      "url": "https://trueinterview.io/jobs/bytedance-security-software-engineer-intern-security-assurance-2027-8703e02df79c",
-      "postedAt": "2026-11-14T13:18:00.000Z",
-      "updatedAt": "2026-11-14T13:18:00.000Z"
-    },
-    {
-      "id": "5a338fab-4c28-4b96-878c-dd1accc7ed77",
-      "company": "TikTok",
-      "title": "Backend Software Engineer Project Intern (Trust & Safety) - 2026 Start",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4464551264/",
-      "url": "https://trueinterview.io/jobs/tiktok-backend-software-engineer-project-intern-trust-and-safety-5a338fab4c28",
-      "postedAt": "2026-11-14T13:08:00.000Z",
-      "updatedAt": "2026-11-14T13:08:00.000Z"
-    },
-    {
-      "id": "7da433d5-4e14-4b9a-a0d7-303b8cf31067",
-      "company": "ByteDance",
-      "title": "Network Engineer Intern (Network Infrastructure) - 2027 Start",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474561055/",
-      "url": "https://trueinterview.io/jobs/bytedance-network-engineer-intern-network-infrastructure-2027-start-7da433d54e14",
-      "postedAt": "2026-11-14T13:06:00.000Z",
-      "updatedAt": "2026-11-14T13:06:00.000Z"
-    },
-    {
-      "id": "48795427-68c7-447a-a253-1e5bfb5def04",
-      "company": "ByteDance",
-      "title": "Backend Software Engineer Project Intern (Data Platform, Data Management Suite) - 2026 Start",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475053540/",
-      "url": "https://trueinterview.io/jobs/bytedance-backend-software-engineer-project-intern-data-platform-4879542768c7",
-      "postedAt": "2026-11-14T12:59:00.000Z",
-      "updatedAt": "2026-11-14T12:59:00.000Z"
-    },
-    {
-      "id": "87ff97a6-c4ff-4a03-849b-c48142e8d6e3",
-      "company": "ByteDance",
-      "title": "Fullstack Engineer - Intern (Global Payment) - 2027 Start",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482871373/",
-      "url": "https://trueinterview.io/jobs/bytedance-fullstack-engineer-intern-global-payment-2027-start-87ff97a6c4ff",
-      "postedAt": "2026-11-14T12:57:00.000Z",
-      "updatedAt": "2026-11-14T12:57:00.000Z"
-    },
-    {
       "id": "cde7d6fb-2028-4684-bc6e-70d345029599",
       "company": "Shield",
       "title": "June 2027 Co-op - Reliability Engineering #5953",
@@ -58256,35 +58155,6 @@
       "url": "https://trueinterview.io/jobs/service-wire-company-internship-engineering-04e63f77b1f5",
       "postedAt": "2026-10-20T15:58:02.000Z",
       "updatedAt": "2026-10-20T15:58:02.000Z"
-    },
-    {
-      "id": "08ddbe4d-1edf-48b8-b177-93ef4040181b",
-      "company": "Meta",
-      "title": "Enterprise Security Engineer, Intern (Summer 2027)",
-      "locations": [
-        "Menlo Park, CA, United States",
-        "New York, NY, United States"
-      ],
-      "cities": [
-        "Menlo Park, CA",
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.metacareers.com/profile/job_details/1079627324896327/",
-      "url": "https://trueinterview.io/jobs/meta-enterprise-security-engineer-intern-summer-2027-08ddbe4d1edf",
-      "postedAt": "2026-10-20T14:08:52.000Z",
-      "updatedAt": "2026-10-20T14:08:52.000Z"
     },
     {
       "id": "28861df4-794f-4d2a-99fb-6f116bbf24a2",
