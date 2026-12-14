@@ -5,9 +5,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T16:12:04.701Z",
-  "count": 2296,
+  "listingsChangedAt": "2026-12-14T17:10:11.515Z",
+  "count": 2290,
   "listings": [
+    {
+      "id": "851a6e94-644c-4061-84c8-d44b5cb54b57",
+      "company": "Syska Hennessy Group",
+      "title": "Software Developer (Innovation) Summer Intern",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501974896/",
+      "url": "https://trueinterview.io/jobs/syska-hennessy-group-software-developer-innovation-summer-intern-851a6e94644c",
+      "postedAt": "2026-12-14T16:20:44.000Z",
+      "updatedAt": "2026-12-14T16:20:44.000Z"
+    },
     {
       "id": "afa7abbe-a9b8-4fdd-9835-d141acbc4857",
       "company": "Dog Score",
@@ -46,9 +73,9 @@
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
+      "remote": "hybrid",
       "category": "Product & Design",
-      "family": "Product & Design",
+      "family": "Software",
       "role": "Product Manager",
       "seniority": "intern",
       "level": "newgrad",
@@ -73,9 +100,9 @@
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
+      "remote": "hybrid",
       "category": "Product & Design",
-      "family": "Product & Design",
+      "family": "Software",
       "role": "Product Manager",
       "seniority": "intern",
       "level": "newgrad",
@@ -2371,10 +2398,10 @@
       "cities": [],
       "countries": [],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -47507,160 +47534,6 @@
       "updatedAt": "2026-11-14T16:57:00.000Z"
     },
     {
-      "id": "36117eb6-2062-486f-96a4-ced61ada56ab",
-      "company": "Camping World",
-      "title": "Data Analyst Intern",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489338822/",
-      "url": "https://trueinterview.io/jobs/camping-world-data-analyst-intern-36117eb62062",
-      "postedAt": "2026-11-14T16:39:00.000Z",
-      "updatedAt": "2026-11-14T16:39:00.000Z"
-    },
-    {
-      "id": "f8ae2712-753d-4a0e-80fb-a75d98fcf228",
-      "company": "ASML",
-      "title": "Internship - Software Quality Assurance",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483115981/",
-      "url": "https://trueinterview.io/jobs/asml-internship-software-quality-assurance-f8ae2712753d",
-      "postedAt": "2026-11-14T16:16:00.000Z",
-      "updatedAt": "2026-11-14T16:16:00.000Z"
-    },
-    {
-      "id": "faf882e1-4336-42a6-bc38-f52f8f6f89e0",
-      "company": "IBM",
-      "title": "Microarchitecture / Software Intern 2027 - AI Accelerators Research",
-      "locations": [
-        "Yorktown Heights, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "senior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4463932655/",
-      "url": "https://trueinterview.io/jobs/ibm-microarchitecture-software-intern-2027-ai-accelerators-research-faf882e14336",
-      "postedAt": "2026-11-14T16:16:00.000Z",
-      "updatedAt": "2026-11-14T16:16:00.000Z"
-    },
-    {
-      "id": "3f63123b-e011-475b-ba3c-4b514ed14251",
-      "company": "Microsoft",
-      "title": "Software Engineer: Internship Opportunities - Ignite Program for People with Disabilities",
-      "locations": [
-        "Cairo, Cairo, Egypt"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491089342/",
-      "url": "https://trueinterview.io/jobs/microsoft-software-engineer-internship-opportunities-ignite-program-3f63123be011",
-      "postedAt": "2026-11-14T16:09:00.000Z",
-      "updatedAt": "2026-11-14T16:09:00.000Z"
-    },
-    {
-      "id": "555ad4ef-37f7-492e-aedd-26f94af9c464",
-      "company": "NVIDIA",
-      "title": "Software Engineering Intern, AI Automation Infra - 2027",
-      "locations": [
-        "Shanghai, Shanghai, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482308019/",
-      "url": "https://trueinterview.io/jobs/nvidia-software-engineering-intern-ai-automation-infra-2027-555ad4ef37f7",
-      "postedAt": "2026-11-14T16:09:00.000Z",
-      "updatedAt": "2026-11-14T16:09:00.000Z"
-    },
-    {
-      "id": "e7a8a510-8f59-4c22-ad36-103646377946",
-      "company": "NVIDIA",
-      "title": "Test Development Software Engineering Intern, Aerial - 2027",
-      "locations": [
-        "Shanghai, Shanghai, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4456066417/",
-      "url": "https://trueinterview.io/jobs/nvidia-test-development-software-engineering-intern-aerial-2027-e7a8a5108f59",
-      "postedAt": "2026-11-14T16:09:00.000Z",
-      "updatedAt": "2026-11-14T16:09:00.000Z"
-    },
-    {
       "id": "cde7d6fb-2028-4684-bc6e-70d345029599",
       "company": "Shield",
       "title": "June 2027 Co-op - Reliability Engineering #5953",
@@ -59364,33 +59237,6 @@
       "url": "https://trueinterview.io/jobs/cirrus-logic-2027-internship-systems-engineering-power-and-control-9683ff0a07c6",
       "postedAt": "2026-10-15T18:49:54.000Z",
       "updatedAt": "2026-10-15T18:49:54.000Z"
-    },
-    {
-      "id": "90d3c059-5a17-4782-b205-04d8a22ebe6e",
-      "company": "Meta",
-      "title": "Quality & Reliability Engineering Intern",
-      "locations": [
-        "Sunnyvale, CA, United States"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.metacareers.com/profile/job_details/1147882961149284/",
-      "url": "https://trueinterview.io/jobs/meta-quality-and-reliability-engineering-intern-90d3c0595a17",
-      "postedAt": "2026-10-15T16:08:05.000Z",
-      "updatedAt": "2026-10-15T16:55:42.000Z"
     }
   ]
 }
