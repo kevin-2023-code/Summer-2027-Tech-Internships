@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T19:09:15.928Z",
-  "count": 2279,
+  "listingsChangedAt": "2026-12-14T20:10:52.010Z",
+  "count": 2276,
   "listings": [
+    {
+      "id": "5b2783df-497e-4490-a9be-ef5399ca1bfe",
+      "company": "Starkey",
+      "title": "Software Engineering Intern",
+      "locations": [
+        "Eden Prairie, MN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://recruiting2.ultipro.com/STA1003STARK/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=cc2cedc6-691e-44b7-8e24-b950320792f7&postingId=5ab8e435-b6a8-4040-9ee8-744e5e6568fe",
+      "url": "https://trueinterview.io/jobs/starkey-software-engineering-intern-5b2783df497e",
+      "postedAt": "2026-12-14T18:30:34.000Z",
+      "updatedAt": "2026-12-14T18:30:34.000Z"
+    },
     {
       "id": "972b0359-2d95-42a7-947b-43ff919deabb",
       "company": "Tencent",
@@ -34,6 +59,31 @@
       "url": "https://trueinterview.io/jobs/tencent-cloud-engineer-intern-singapore-972b03592d95",
       "postedAt": "2026-12-14T16:56:00.000Z",
       "updatedAt": "2026-12-14T16:56:00.000Z"
+    },
+    {
+      "id": "67bcc5c1-b5e1-4301-80c0-b8795812daee",
+      "company": "Pressd",
+      "title": "UI/UX Intern",
+      "locations": [
+        "San Diego, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500301561/",
+      "url": "https://trueinterview.io/jobs/pressd-ui-ux-intern-67bcc5c1b5e1",
+      "postedAt": "2026-12-14T16:37:00.000Z",
+      "updatedAt": "2026-12-14T16:37:00.000Z"
     },
     {
       "id": "851a6e94-644c-4061-84c8-d44b5cb54b57",
@@ -402,6 +452,31 @@
       "updatedAt": "2026-12-14T07:23:17.000Z"
     },
     {
+      "id": "fe1d110e-9ba4-4344-af17-20da60afd87c",
+      "company": "Baxter",
+      "title": "Intern - Software Systems Engineer",
+      "locations": [
+        "Raleigh, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.baxter.com/en/job/raleigh/intern-software-systems-engineer/152/104600108960",
+      "url": "https://trueinterview.io/jobs/baxter-intern-software-systems-engineer-fe1d110e9ba4",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
       "id": "208268a2-02fe-4123-9802-233a071a5c2b",
       "company": "Bending Spoons",
       "title": "Product manager, summer intern, Madrid",
@@ -451,6 +526,83 @@
       "source": "indeed",
       "applyUrl": "https://borgerp.com/career-with-borg.html",
       "url": "https://trueinterview.io/jobs/borg-suite-intern-full-stack-developer-c725e7c4d700",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "b1eb0c9e-773d-4431-8076-0895306dabcf",
+      "company": "Commonwealth of Massachusetts",
+      "title": "IT Application Business Analyst Developer Intern Summer 2027",
+      "locations": [
+        "Boston, MA"
+      ],
+      "cities": [
+        "Boston, MA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1&tz=GMT-06%3A00&tzname=America%2FChicago",
+      "url": "https://trueinterview.io/jobs/commonwealth-of-massachusetts-it-application-business-analyst-b1eb0c9e773d",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "90a4ec00-d9b8-4821-9c60-a4f1976102fc",
+      "company": "Serco",
+      "title": "Software Engineering Intern - Middletown, RI",
+      "locations": [
+        "Middletown, RI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.serco-na.com/us/en/job/36775",
+      "url": "https://trueinterview.io/jobs/serco-software-engineering-intern-middletown-ri-90a4ec00d9b8",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "3db364f3-c108-4f69-a270-c5df0e44d9bc",
+      "company": "Winnebago Industries, Inc.",
+      "title": "Computer Science/Software Engineering Intern",
+      "locations": [
+        "Largo, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=82c90207-af7d-495b-b437-aa9a4c72f4e8&ccId=19000101_000001&jobId=560873&lang=en_US",
+      "url": "https://trueinterview.io/jobs/winnebago-industries-inc-computer-science-software-engineering-3db364f3c108",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -2369,7 +2521,8 @@
       "company": "Eulerity",
       "title": "Web Development Engineer Intern",
       "locations": [
-        "Jersey City, NJ"
+        "Jersey City, NJ",
+        "Stamford, CT"
       ],
       "cities": [],
       "countries": [
@@ -5895,32 +6048,6 @@
       "url": "https://trueinterview.io/jobs/jbt-marel-software-controls-engineering-intern-080fce110a1b",
       "postedAt": "2026-12-09T00:01:00.000Z",
       "updatedAt": "2026-12-09T00:01:00.000Z"
-    },
-    {
-      "id": "d5f59dea-36e7-4673-95fe-048a9fb06731",
-      "company": "Smart Data Solutions",
-      "title": "Software Engineer Intern, Monitoring",
-      "locations": [
-        "Dallas, TX",
-        "Dallas office"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=58758dfc-14f0-4c27-ab28-426c1122d8c0&jobId=552950",
-      "url": "https://trueinterview.io/jobs/smart-data-solutions-software-engineer-intern-monitoring-d5f59dea36e7",
-      "postedAt": "2026-12-08T23:59:00.000Z",
-      "updatedAt": "2026-12-09T00:00:00.000Z"
     },
     {
       "id": "0e7a13b2-b97a-4d6d-af60-9e1049e56fac",
@@ -45115,33 +45242,6 @@
       "updatedAt": "2026-11-16T06:00:00.000Z"
     },
     {
-      "id": "4fbfc33a-0edb-4c30-ba5f-69a3cc7956d9",
-      "company": "Genuine Parts Company",
-      "title": "Technology Intern 2027",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://genpt.wd1.myworkdayjobs.com/Careers/job/Atlanta-GA-USA/Technology-Intern-2027_R26_0000037382",
-      "url": "https://trueinterview.io/jobs/genuine-parts-company-technology-intern-2027-4fbfc33a0edb",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
       "id": "fe38fe77-2ddd-40d6-8330-ea9b37915d18",
       "company": "Integration Innovation, Inc",
       "title": "Embedded Systems Reverse Engineer Intern",
@@ -47145,159 +47245,6 @@
       "url": "https://trueinterview.io/jobs/martin-marietta-intern-software-data-integration-engineer-08bb5c77c5b4",
       "postedAt": "2026-11-14T19:53:00.000Z",
       "updatedAt": "2026-11-14T19:53:00.000Z"
-    },
-    {
-      "id": "a35d6fe6-f623-4e94-a16b-247a4c78f473",
-      "company": "Highmark Blue Cross Blue Shield of Western New York",
-      "title": "Summer 2027 Enterprise Architecture Software Engineer & Architect enGen Undergradute Intern",
-      "locations": [
-        "Pittsburgh, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489349627/",
-      "url": "https://trueinterview.io/jobs/highmark-blue-cross-blue-shield-of-western-new-york-summer-2027-a35d6fe6f623",
-      "postedAt": "2026-11-14T19:43:00.000Z",
-      "updatedAt": "2026-11-14T19:43:00.000Z"
-    },
-    {
-      "id": "432ed9ed-c226-425e-9deb-e7949767addf",
-      "company": "Siemens",
-      "title": "Python Backend Developer Intern – Energy Flexibility Platform",
-      "locations": [
-        "Princeton, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482365970/",
-      "url": "https://trueinterview.io/jobs/siemens-python-backend-developer-intern-energy-flexibility-platform-432ed9edc226",
-      "postedAt": "2026-11-14T19:22:00.000Z",
-      "updatedAt": "2026-11-14T19:22:00.000Z"
-    },
-    {
-      "id": "d2cbdbbb-f1ee-46cc-a579-25704a7b1051",
-      "company": "Camping World",
-      "title": "AI Security Intern",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489340839/",
-      "url": "https://trueinterview.io/jobs/camping-world-ai-security-intern-d2cbdbbbf1ee",
-      "postedAt": "2026-11-14T19:16:00.000Z",
-      "updatedAt": "2026-11-14T19:16:00.000Z"
-    },
-    {
-      "id": "35436982-9a6c-4ee3-a84a-14cf19d5e2d5",
-      "company": "NVIDIA",
-      "title": "Software Engineer Intern - NVEX, 2027",
-      "locations": [
-        "Beijing, Beijing, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481990635/",
-      "url": "https://trueinterview.io/jobs/nvidia-software-engineer-intern-nvex-2027-354369829a6c",
-      "postedAt": "2026-11-14T19:09:00.000Z",
-      "updatedAt": "2026-11-14T19:09:00.000Z"
-    },
-    {
-      "id": "34564057-401d-4506-87a2-03f77a23eabe",
-      "company": "NVIDIA",
-      "title": "Software Engineering Intern, NCCL - 2027",
-      "locations": [
-        "Beijing, Beijing, China",
-        "Shanghai, Shanghai, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489884905/",
-      "url": "https://trueinterview.io/jobs/nvidia-software-engineering-intern-nccl-2027-34564057401d",
-      "postedAt": "2026-11-14T19:09:00.000Z",
-      "updatedAt": "2026-11-14T19:09:00.000Z"
-    },
-    {
-      "id": "fab2fca6-5a45-40c4-b6fa-872fb395e54a",
-      "company": "NVIDIA",
-      "title": "Software QA Intern, Spark Rapids - 2027",
-      "locations": [
-        "Shanghai, Shanghai, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4456058452/",
-      "url": "https://trueinterview.io/jobs/nvidia-software-qa-intern-spark-rapids-2027-fab2fca65a45",
-      "postedAt": "2026-11-14T19:09:00.000Z",
-      "updatedAt": "2026-11-14T19:09:00.000Z"
     },
     {
       "id": "cde7d6fb-2028-4684-bc6e-70d345029599",
@@ -58485,33 +58432,6 @@
       "url": "https://trueinterview.io/jobs/re-spec-inc-student-intern-civil-or-structural-engineering-9a3ce8657ca1",
       "postedAt": "2026-10-19T16:40:37.000Z",
       "updatedAt": "2026-10-19T16:40:37.000Z"
-    },
-    {
-      "id": "107376f2-982b-44d5-adc7-d9ba8f584cae",
-      "company": "Meta",
-      "title": "Thermal Engineer Intern",
-      "locations": [
-        "Sunnyvale, CA, United States"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.metacareers.com/profile/job_details/1866779221408793/",
-      "url": "https://trueinterview.io/jobs/meta-thermal-engineer-intern-107376f2982b",
-      "postedAt": "2026-10-19T15:23:32.000Z",
-      "updatedAt": "2026-10-19T15:23:32.000Z"
     },
     {
       "id": "45808ad7-cd61-4b6d-9af3-646c8ee9e71e",
