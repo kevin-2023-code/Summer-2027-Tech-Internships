@@ -5,9 +5,84 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T21:10:15.407Z",
-  "count": 2276,
+  "listingsChangedAt": "2026-12-14T22:09:58.497Z",
+  "count": 2279,
   "listings": [
+    {
+      "id": "faa918dc-787a-4e78-862f-4d8c7ad376f9",
+      "company": "Toll Brothers",
+      "title": "2027 Internship Program: Applied AI Engineering Intern",
+      "locations": [
+        "Fort Washington, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502223826/",
+      "url": "https://trueinterview.io/jobs/toll-brothers-2027-internship-program-applied-ai-engineering-intern-faa918dc787a",
+      "postedAt": "2026-12-14T21:01:00.000Z",
+      "updatedAt": "2026-12-14T21:01:00.000Z"
+    },
+    {
+      "id": "8ca76989-c3d4-471c-9e82-91aa8fb0a6e8",
+      "company": "Toll Brothers",
+      "title": "2027 Internship Program: Software Engineering Intern",
+      "locations": [
+        "Fort Washington, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502240274/",
+      "url": "https://trueinterview.io/jobs/toll-brothers-2027-internship-program-software-engineering-intern-8ca76989c3d4",
+      "postedAt": "2026-12-14T21:01:00.000Z",
+      "updatedAt": "2026-12-14T21:01:00.000Z"
+    },
+    {
+      "id": "3ef29de1-22c7-4e5f-80ea-80fbfae825ea",
+      "company": "Marketeq Talent",
+      "title": "AI Product Engineer Internship ( U.S.A Only)",
+      "locations": [
+        "Miami, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502237483/",
+      "url": "https://trueinterview.io/jobs/marketeq-talent-ai-product-engineer-internship-u-s-a-only-3ef29de122c7",
+      "postedAt": "2026-12-14T20:57:00.000Z",
+      "updatedAt": "2026-12-14T20:57:00.000Z"
+    },
     {
       "id": "d6311787-9c36-4c2d-a4e9-0d1aa73bbde1",
       "company": "CohnReznick",
@@ -237,6 +312,31 @@
       "updatedAt": "2026-12-14T19:18:00.000Z"
     },
     {
+      "id": "2fb93ee0-2dde-4091-a3e7-4f9b65246ee3",
+      "company": "Warp Sciences",
+      "title": "Member of Technical Staff Intern, Post-Training",
+      "locations": [
+        "San Francisco Bay Area"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Data & AI",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501266425/",
+      "url": "https://trueinterview.io/jobs/warp-sciences-member-of-technical-staff-intern-post-training-2fb93ee02dde",
+      "postedAt": "2026-12-14T19:05:00.000Z",
+      "updatedAt": "2026-12-14T19:05:00.000Z"
+    },
+    {
       "id": "5b2783df-497e-4490-a9be-ef5399ca1bfe",
       "company": "Starkey",
       "title": "Software Engineering Intern",
@@ -260,6 +360,31 @@
       "url": "https://trueinterview.io/jobs/starkey-software-engineering-intern-5b2783df497e",
       "postedAt": "2026-12-14T18:30:34.000Z",
       "updatedAt": "2026-12-14T18:30:34.000Z"
+    },
+    {
+      "id": "bc98a81a-6429-4c48-ba37-710e757f483e",
+      "company": "HEICO",
+      "title": "IT Cybersecurity Intern",
+      "locations": [
+        "Hollywood, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501995593/",
+      "url": "https://trueinterview.io/jobs/heico-it-cybersecurity-intern-bc98a81a6429",
+      "postedAt": "2026-12-14T17:41:00.000Z",
+      "updatedAt": "2026-12-14T17:41:00.000Z"
     },
     {
       "id": "972b0359-2d95-42a7-947b-43ff919deabb",
@@ -47221,56 +47346,6 @@
       "url": "https://trueinterview.io/jobs/allied-hoa-partners-data-science-and-software-engineering-intern-00df2f1dda01",
       "postedAt": "2026-11-14T21:50:00.000Z",
       "updatedAt": "2026-11-14T21:50:00.000Z"
-    },
-    {
-      "id": "0fea309d-6c21-4089-a005-b93e439f4327",
-      "company": "Nammu",
-      "title": "Software Engineer Intern",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489884971/",
-      "url": "https://trueinterview.io/jobs/nammu-software-engineer-intern-0fea309d6c21",
-      "postedAt": "2026-11-14T20:57:00.000Z",
-      "updatedAt": "2026-11-14T20:57:00.000Z"
-    },
-    {
-      "id": "f912ca37-1866-4215-88eb-f1563a2144c5",
-      "company": "RouteOne",
-      "title": "Software Engineer Intern -.NET - Summer 2027",
-      "locations": [
-        "Farmington Hills, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489358151/",
-      "url": "https://trueinterview.io/jobs/routeone-software-engineer-intern-net-summer-2027-f912ca371866",
-      "postedAt": "2026-11-14T20:57:00.000Z",
-      "updatedAt": "2026-11-14T20:57:00.000Z"
     },
     {
       "id": "cde7d6fb-2028-4684-bc6e-70d345029599",
