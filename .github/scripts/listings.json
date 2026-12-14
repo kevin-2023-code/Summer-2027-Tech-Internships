@@ -5,7 +5,7 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T14:12:01.434Z",
+  "listingsChangedAt": "2026-12-14T15:11:18.232Z",
   "count": 2298,
   "listings": [
     {
@@ -222,6 +222,33 @@
       "source": "career-sites",
       "applyUrl": "https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition",
       "url": "https://trueinterview.io/jobs/amazon-sde-i-intern-amazon-university-talent-acquisition-e0325c286c7d",
+      "postedAt": "2026-12-14T00:00:00.000Z",
+      "updatedAt": "2026-12-14T00:00:00.000Z"
+    },
+    {
+      "id": "bf85c71e-ca45-45b7-9cb9-1ffb2abd62ed",
+      "company": "Invenergy",
+      "title": "Intern, Data Engineering (Operations Engineering)",
+      "locations": [
+        "Chicago, IL"
+      ],
+      "cities": [
+        "Chicago, IL"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://invenergyllc.wd1.myworkdayjobs.com/invenergycareers/job/Chicago-IL/Intern--Data-Engineering--Operations-Engineering-_R11546-1",
+      "url": "https://trueinterview.io/jobs/invenergy-intern-data-engineering-operations-engineering-bf85c71eca45",
       "postedAt": "2026-12-14T00:00:00.000Z",
       "updatedAt": "2026-12-14T00:00:00.000Z"
     },
@@ -58685,37 +58712,6 @@
       "source": "bigtech-careers",
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1",
       "url": "https://trueinterview.io/jobs/salesforce-summer-2027-intern-ai-research-258ca580430e",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "0a07e44e-5201-4011-b927-d9df7386d7a6",
-      "company": "Sony",
-      "title": "Research Engineer Intern (Ethical Creative and Protective AI Lab)",
-      "locations": [
-        "Remote - New York, United States of America",
-        "Remote - Connecticut",
-        "Remote - Michigan",
-        "Remote - Florida",
-        "Remote - Massachusetts",
-        "Remote - New Jersey",
-        "Remote - Virginia"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/Remote---New-York/Engineering-Intern--AI-Ethics-_JR-119784",
-      "url": "https://trueinterview.io/jobs/sony-research-engineer-intern-ethical-creative-and-protective-ai-0a07e44e5201",
       "postedAt": "2026-10-20T00:00:00.000Z",
       "updatedAt": "2026-10-20T00:00:00.000Z"
     },
