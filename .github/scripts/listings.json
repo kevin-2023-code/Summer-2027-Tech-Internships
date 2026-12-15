@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T02:14:53.234Z",
-  "count": 2279,
+  "listingsChangedAt": "2026-12-15T03:13:16.653Z",
+  "count": 2280,
   "listings": [
     {
       "id": "e99cf4b0-1234-4e5a-b7ae-e4ef50667d14",
@@ -192,6 +192,33 @@
       "url": "https://trueinterview.io/jobs/coserv-software-engineering-intern-summer-2027-d389cc24a0df",
       "postedAt": "2026-12-14T23:54:00.000Z",
       "updatedAt": "2026-12-14T23:54:00.000Z"
+    },
+    {
+      "id": "6a6d8c6c-0ec8-4847-bef1-0c4617183fe7",
+      "company": "Skydio",
+      "title": "Wireless Software Engineer Intern - Summer 2027",
+      "locations": [
+        "San Mateo, CA"
+      ],
+      "cities": [
+        "San Mateo, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502240832/",
+      "url": "https://trueinterview.io/jobs/skydio-wireless-software-engineer-intern-summer-2027-6a6d8c6c0ec8",
+      "postedAt": "2026-12-14T23:49:00.000Z",
+      "updatedAt": "2026-12-14T23:49:00.000Z"
     },
     {
       "id": "bde0ab7c-9cf6-482d-8bfd-bca8186084d3",
