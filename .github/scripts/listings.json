@@ -5,9 +5,137 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T04:12:45.571Z",
-  "count": 2281,
+  "listingsChangedAt": "2026-12-15T05:12:24.071Z",
+  "count": 2284,
   "listings": [
+    {
+      "id": "7039493d-620c-4ce6-a010-be3b0098a0d7",
+      "company": "Dog Score",
+      "title": "Full Stack Engineering Intern",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501423459/",
+      "url": "https://trueinterview.io/jobs/dog-score-full-stack-engineering-intern-7039493d620c",
+      "postedAt": "2026-12-15T04:55:00.000Z",
+      "updatedAt": "2026-12-15T04:55:00.000Z"
+    },
+    {
+      "id": "42b7b1e4-bdc9-4981-a512-0a67026eb180",
+      "company": "Jobverse.io",
+      "title": "AI/ML Research Intern, Physical Intelligence (PhD)",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502299077/",
+      "url": "https://trueinterview.io/jobs/jobverse-io-ai-ml-research-intern-physical-intelligence-phd-42b7b1e4bdc9",
+      "postedAt": "2026-12-15T04:55:00.000Z",
+      "updatedAt": "2026-12-15T04:55:00.000Z"
+    },
+    {
+      "id": "63f3f94e-c250-420a-89c9-03fa48da0314",
+      "company": "Workday",
+      "title": "Data Scientist Intern",
+      "locations": [
+        "Pleasanton, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500356895/",
+      "url": "https://trueinterview.io/jobs/workday-data-scientist-intern-63f3f94ec250",
+      "postedAt": "2026-12-15T04:43:00.000Z",
+      "updatedAt": "2026-12-15T04:43:00.000Z"
+    },
+    {
+      "id": "c5f686b1-afa6-4199-90a4-64a45da1aacb",
+      "company": "Infleqtion",
+      "title": "Summer 2027 Software Engineering Intern",
+      "locations": [
+        "Madison, WI",
+        "Boulder, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500374193/",
+      "url": "https://trueinterview.io/jobs/infleqtion-summer-2027-software-engineering-intern-c5f686b1afa6",
+      "postedAt": "2026-12-15T04:23:00.000Z",
+      "updatedAt": "2026-12-15T04:24:32.000Z"
+    },
+    {
+      "id": "189f3da8-c884-4bbf-9d79-00604fe4a98d",
+      "company": "Agentic Innovations",
+      "title": "AI Engineering Intern",
+      "locations": [
+        "McKinney, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501413573/",
+      "url": "https://trueinterview.io/jobs/agentic-innovations-ai-engineering-intern-189f3da8c884",
+      "postedAt": "2026-12-15T04:11:00.000Z",
+      "updatedAt": "2026-12-15T04:11:00.000Z"
+    },
     {
       "id": "66901675-9a91-40c6-936c-c23e7815170f",
       "company": "Ewing Marion Kauffman Foundation",
@@ -22833,31 +22961,6 @@
       "source": "indeed",
       "applyUrl": "https://parkercareers.ttcportals.com/jobs/18527186-engineering-analysis-co-op-summer-and-fall-2027?tm_job=70683-1A&tm_event=view&tm_company=1147",
       "url": "https://trueinterview.io/jobs/parker-hannifin-engineering-analysis-co-op-summer-and-fall-2027-0ba4866520ca",
-      "postedAt": "2026-11-30T06:00:00.000Z",
-      "updatedAt": "2026-11-30T06:00:00.000Z"
-    },
-    {
-      "id": "a864febc-53a8-42c4-8e2e-e71aaf08012e",
-      "company": "Rochester Regional Health",
-      "title": "RIT Co-op: Web Applications",
-      "locations": [
-        "Rochester, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman---Remote/RIT-Co-op--Web-Applications_REQ_233333",
-      "url": "https://trueinterview.io/jobs/rochester-regional-health-rit-co-op-web-applications-a864febc53a8",
       "postedAt": "2026-11-30T06:00:00.000Z",
       "updatedAt": "2026-11-30T06:00:00.000Z"
     },
@@ -56932,35 +57035,6 @@
       "url": "https://trueinterview.io/jobs/multiply-labs-mechanical-engineering-co-op-intern-spring-2027-ad79f562d143",
       "postedAt": "2026-10-22T18:25:05.000Z",
       "updatedAt": "2026-10-22T18:25:05.000Z"
-    },
-    {
-      "id": "1c90ba73-aef3-484c-abf0-4f3c5b326519",
-      "company": "Meta",
-      "title": "Research Scientist Intern, FAIR - Physical Engineering AI (PhD)",
-      "locations": [
-        "Seattle, WA, United States",
-        "New York, NY, United States"
-      ],
-      "cities": [
-        "Seattle, WA",
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.metacareers.com/profile/job_details/1081255008061721/",
-      "url": "https://trueinterview.io/jobs/meta-research-scientist-intern-fair-physical-engineering-ai-phd-1c90ba73aef3",
-      "postedAt": "2026-10-22T16:58:25.000Z",
-      "updatedAt": "2026-10-22T16:58:25.000Z"
     },
     {
       "id": "8ad6fd4b-bd6a-440b-ba11-acb2c92d1d6e",
