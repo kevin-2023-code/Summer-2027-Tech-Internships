@@ -5,9 +5,213 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T20:10:23.100Z",
-  "count": 2301,
+  "listingsChangedAt": "2026-12-15T21:09:55.841Z",
+  "count": 2308,
   "listings": [
+    {
+      "id": "2578ac01-550d-442f-af84-d14d088224c5",
+      "company": "Genmab",
+      "title": "Data Engineer and Analyst Intern (Databricks)",
+      "locations": [
+        "Princeton, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501815614/",
+      "url": "https://trueinterview.io/jobs/genmab-data-engineer-and-analyst-intern-databricks-2578ac01550d",
+      "postedAt": "2026-12-15T20:27:00.000Z",
+      "updatedAt": "2026-12-15T20:27:00.000Z"
+    },
+    {
+      "id": "e0526336-b9ed-4951-9508-99f0e7b896a3",
+      "company": "Antunes",
+      "title": "Firmware Engineering Intern",
+      "locations": [
+        "Carol Stream, IL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502714988/",
+      "url": "https://trueinterview.io/jobs/antunes-firmware-engineering-intern-e0526336b9ed",
+      "postedAt": "2026-12-15T20:19:00.000Z",
+      "updatedAt": "2026-12-15T20:19:00.000Z"
+    },
+    {
+      "id": "d5e96fc5-5e5d-44b4-ba14-e1e462922509",
+      "company": "Airbus Aircraft",
+      "title": "Long-term Internship - Engineering Applications Developer",
+      "locations": [
+        "Wichita, KS"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500779109/",
+      "url": "https://trueinterview.io/jobs/airbus-aircraft-long-term-internship-engineering-applications-d5e96fc55e5d",
+      "postedAt": "2026-12-15T20:02:00.000Z",
+      "updatedAt": "2026-12-15T20:02:00.000Z"
+    },
+    {
+      "id": "a826ebde-c60f-4f8d-8a6e-0073e4b6e515",
+      "company": "Samsung Electronics America",
+      "title": "Software Development Engineer - Intern",
+      "locations": [
+        "Mountain View, CA"
+      ],
+      "cities": [
+        "Mountain View, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4493697100/",
+      "url": "https://trueinterview.io/jobs/samsung-electronics-america-software-development-engineer-intern-a826ebdec60f",
+      "postedAt": "2026-12-15T19:51:00.000Z",
+      "updatedAt": "2026-12-15T19:51:00.000Z"
+    },
+    {
+      "id": "cded9645-90d0-40aa-8214-e7d027d3cfae",
+      "company": "Businessolver",
+      "title": "Software Engineering Internship - Java (Work-from-Home)",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502713977/",
+      "url": "https://trueinterview.io/jobs/businessolver-software-engineering-internship-java-work-from-home-cded964590d0",
+      "postedAt": "2026-12-15T19:36:00.000Z",
+      "updatedAt": "2026-12-15T19:36:00.000Z"
+    },
+    {
+      "id": "04e03ed6-cbfd-4411-bfde-d7d7909c581a",
+      "company": "Cadence",
+      "title": "Software Engineering Intern - Circuit Simulation",
+      "locations": [
+        "Austin, TX"
+      ],
+      "cities": [
+        "Austin, TX"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494078709/",
+      "url": "https://trueinterview.io/jobs/cadence-software-engineering-intern-circuit-simulation-04e03ed6cbfd",
+      "postedAt": "2026-12-15T19:22:00.000Z",
+      "updatedAt": "2026-12-15T19:22:00.000Z"
+    },
+    {
+      "id": "b16c5c00-c419-4e25-8fe8-4cf89f29b86a",
+      "company": "Savannah River National Laboratory",
+      "title": "ASPIRE Software Developer Undergraduate Intern",
+      "locations": [
+        "Aiken, SC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/2164",
+      "url": "https://trueinterview.io/jobs/savannah-river-national-laboratory-aspire-software-developer-b16c5c00c419",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T19:21:00.000Z"
+    },
+    {
+      "id": "d4968f5e-637a-4229-8553-ab13f28e2377",
+      "company": "Siemens",
+      "title": "Strategic Student Program: Software Engineering Intern (PES, Summer 2027)",
+      "locations": [
+        "Costa Mesa, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501802933/",
+      "url": "https://trueinterview.io/jobs/siemens-strategic-student-program-software-engineering-intern-pes-d4968f5e637a",
+      "postedAt": "2026-12-15T19:21:00.000Z",
+      "updatedAt": "2026-12-15T19:21:00.000Z"
+    },
     {
       "id": "7b5f7eee-11c5-4c56-b100-be723388c757",
       "company": "eBay",
@@ -34,6 +238,81 @@
       "url": "https://trueinterview.io/jobs/ebay-intern-swe-cloud-db-and-storage-7b5f7eee11c5",
       "postedAt": "2026-12-15T19:20:46.000Z",
       "updatedAt": "2026-12-15T19:20:46.000Z"
+    },
+    {
+      "id": "a27a75fd-6068-4bf6-9c76-77d6fa94d48e",
+      "company": "Tahoe",
+      "title": "Machine Learning Research Intern (Summer 2027)",
+      "locations": [
+        "South San Francisco, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502738157/",
+      "url": "https://trueinterview.io/jobs/tahoe-machine-learning-research-intern-summer-2027-a27a75fd6068",
+      "postedAt": "2026-12-15T18:54:00.000Z",
+      "updatedAt": "2026-12-15T18:54:00.000Z"
+    },
+    {
+      "id": "add0fecc-bd58-4b67-918d-62289ace1637",
+      "company": "RAVE Aerospace",
+      "title": "Intern - Manufacturing Software Engineering",
+      "locations": [
+        "Brea, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502729471/",
+      "url": "https://trueinterview.io/jobs/rave-aerospace-intern-manufacturing-software-engineering-add0feccbd58",
+      "postedAt": "2026-12-15T18:21:00.000Z",
+      "updatedAt": "2026-12-15T18:21:00.000Z"
+    },
+    {
+      "id": "36a53aa1-4263-45b6-84f8-81d837db2e4f",
+      "company": "Anduril Industries",
+      "title": "2027 Program Manager Intern",
+      "locations": [
+        "Honolulu, HI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502706930/",
+      "url": "https://trueinterview.io/jobs/anduril-industries-2027-program-manager-intern-36a53aa14263",
+      "postedAt": "2026-12-15T17:52:00.000Z",
+      "updatedAt": "2026-12-15T17:52:00.000Z"
     },
     {
       "id": "7b29787f-cd70-44e6-9d72-f0f57964a90f",
@@ -483,7 +762,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502619204/",
+      "applyUrl": "https://careers.rtx.com/global/en/job/01872683",
       "url": "https://trueinterview.io/jobs/collins-aerospace-software-engineering-co-op-fall-spring-2027-d57cf1638734",
       "postedAt": "2026-12-15T07:00:00.000Z",
       "updatedAt": "2026-12-15T07:00:00.000Z"
@@ -652,7 +931,7 @@
       "countries": [
         "Spain"
       ],
-      "remote": "onsite",
+      "remote": "hybrid",
       "category": "Data & AI",
       "family": "Data & AI",
       "role": "Data Analyst",
@@ -717,31 +996,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.rbc.com/ca/en/job/R-0000194607",
       "url": "https://trueinterview.io/jobs/rbc-2027-summer-hr-ai-engineer-intern-4-months-1c8b8c2d1fb8",
-      "postedAt": "2026-12-15T06:00:00.000Z",
-      "updatedAt": "2026-12-15T06:00:00.000Z"
-    },
-    {
-      "id": "b16c5c00-c419-4e25-8fe8-4cf89f29b86a",
-      "company": "Savannah River National Laboratory",
-      "title": "ASPIRE Software Developer Undergraduate Intern",
-      "locations": [
-        "Aiken, SC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ewvl.fa.us8.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/2164",
-      "url": "https://trueinterview.io/jobs/savannah-river-national-laboratory-aspire-software-developer-b16c5c00c419",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -32598,33 +32852,6 @@
       "updatedAt": "2026-11-24T00:06:06.000Z"
     },
     {
-      "id": "ca50c8da-0803-4b3b-8630-956d2406cd69",
-      "company": "Illumio",
-      "title": "AI-Based Scale & Performance Test Automation Intern",
-      "locations": [
-        "Sunnyvale, California - HQ"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/illumio/78a9e57d-c213-405b-9cf3-6e68109a4ce7",
-      "url": "https://trueinterview.io/jobs/illumio-ai-based-scale-and-performance-test-automation-intern-ca50c8da0803",
-      "postedAt": "2026-11-24T00:00:26.000Z",
-      "updatedAt": "2026-11-24T00:00:26.000Z"
-    },
-    {
       "id": "5cb8d39a-d5bf-4975-a573-d367127b1c54",
       "company": "Dell Technologies",
       "title": "Manufacturing IT Engineer Intern",
@@ -48122,59 +48349,6 @@
       "url": "https://trueinterview.io/jobs/mediatek-2027-internship-full-stack-software-engineer-intern-e0be761be62f",
       "postedAt": "2026-11-15T20:52:59.000Z",
       "updatedAt": "2026-11-15T20:52:59.000Z"
-    },
-    {
-      "id": "ab70e8b5-ca8e-4328-a8ce-9fc0e386b147",
-      "company": "Integration Innovation, Inc.",
-      "title": "RF Engineer Intern with Security Clearance",
-      "locations": [
-        "Washington, DC"
-      ],
-      "cities": [
-        "Washington, DC"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490231756/",
-      "url": "https://trueinterview.io/jobs/integration-innovation-inc-rf-engineer-intern-with-security-ab70e8b5ca8e",
-      "postedAt": "2026-11-15T20:16:00.000Z",
-      "updatedAt": "2026-11-15T20:16:00.000Z"
-    },
-    {
-      "id": "8628ba5e-3f76-4f4b-9e7d-075c16634f63",
-      "company": "Microsoft",
-      "title": "Software Engineering Intern - CTJ - TS",
-      "locations": [
-        "Redmond, WA",
-        "Reston, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4466490278/",
-      "url": "https://trueinterview.io/jobs/microsoft-software-engineering-intern-ctj-ts-8628ba5e3f76",
-      "postedAt": "2026-11-15T16:35:00.000Z",
-      "updatedAt": "2026-11-15T20:08:00.000Z"
     },
     {
       "id": "58bbda41-ca67-4aaf-a682-6c36f557ab3c",
