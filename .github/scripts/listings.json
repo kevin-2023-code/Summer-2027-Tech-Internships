@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-14T23:09:58.896Z",
-  "count": 2278,
+  "listingsChangedAt": "2026-12-15T00:26:12.491Z",
+  "count": 2270,
   "listings": [
     {
       "id": "faa918dc-787a-4e78-862f-4d8c7ad376f9",
@@ -906,6 +906,31 @@
       "source": "indeed",
       "applyUrl": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1&tz=GMT-06%3A00&tzname=America%2FChicago",
       "url": "https://trueinterview.io/jobs/commonwealth-of-massachusetts-it-application-business-analyst-b1eb0c9e773d",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "19d993e0-ab99-43e0-8d11-4088c3faebb6",
+      "company": "Tektronix",
+      "title": "Firmware Engineering Co-Op (Fall 2027)",
+      "locations": [
+        "Solon, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ralliant.eightfold.ai/careers/job/1133915780972",
+      "url": "https://trueinterview.io/jobs/tektronix-firmware-engineering-co-op-fall-2027-19d993e0ab99",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -47219,110 +47244,6 @@
       "updatedAt": "2026-11-15T00:10:00.000Z"
     },
     {
-      "id": "138b5afc-c39a-4c33-8a89-b6153c24b9e6",
-      "company": "General Motors",
-      "title": "2027 Summer Intern – Machine Learning Engineer, AV/AI Platform",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475088301/",
-      "url": "https://trueinterview.io/jobs/general-motors-2027-summer-intern-machine-learning-engineer-av-ai-138b5afcc39a",
-      "postedAt": "2026-11-15T00:00:00.000Z",
-      "updatedAt": "2026-11-15T00:00:00.000Z"
-    },
-    {
-      "id": "9e506696-dc23-4fc6-bae5-8ecf2cc4dbcc",
-      "company": "Infineon Technologies",
-      "title": "Internship - Data and Workflows for AI Usage in Unit Process Development (f/m/div)",
-      "locations": [
-        "Dresden, Saxony, Germany"
-      ],
-      "cities": [],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483330763/",
-      "url": "https://trueinterview.io/jobs/infineon-technologies-internship-data-and-workflows-for-ai-usage-9e506696dc23",
-      "postedAt": "2026-11-15T00:00:00.000Z",
-      "updatedAt": "2026-11-15T00:00:00.000Z"
-    },
-    {
-      "id": "a4823044-7216-44ff-8678-568b2e8b45b8",
-      "company": "Zipline",
-      "title": "Software Engineer Intern (Spring 2027)",
-      "locations": [
-        "South San Francisco, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4457019748/",
-      "url": "https://trueinterview.io/jobs/zipline-software-engineer-intern-spring-2027-a48230447216",
-      "postedAt": "2026-11-15T00:00:00.000Z",
-      "updatedAt": "2026-11-15T00:00:00.000Z"
-    },
-    {
-      "id": "be7d3598-8fe6-4f37-ae9e-438a49579e8e",
-      "company": "Docusign",
-      "title": "Software Engineering Intern – Self-Service Directory Diagnostics",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4473373323/",
-      "url": "https://trueinterview.io/jobs/docusign-software-engineering-intern-self-service-directory-be7d35988fe6",
-      "postedAt": "2026-11-14T22:53:00.000Z",
-      "updatedAt": "2026-11-14T22:53:00.000Z"
-    },
-    {
       "id": "cde7d6fb-2028-4684-bc6e-70d345029599",
       "company": "Shield",
       "title": "June 2027 Co-op - Reliability Engineering #5953",
@@ -57039,33 +56960,6 @@
       "updatedAt": "2026-10-22T00:00:00.000Z"
     },
     {
-      "id": "1701b07a-2625-4ea1-a45e-64cfaf789c4c",
-      "company": "Lam Research",
-      "title": "Summer 2027 - Process Simulation Engineering Intern - MS/PhD",
-      "locations": [
-        "Fremont, CA, US"
-      ],
-      "cities": [
-        "Fremont, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://careers.lamresearch.com/careers/job/1099556521831",
-      "url": "https://trueinterview.io/jobs/lam-research-summer-2027-process-simulation-engineering-intern-ms-1701b07a2625",
-      "postedAt": "2026-10-22T00:00:00.000Z",
-      "updatedAt": "2026-10-22T00:00:00.000Z"
-    },
-    {
       "id": "fc690525-1ad0-4584-812b-28746e11d069",
       "company": "quera-computing,-inc",
       "title": "Optical Engineer Co-Op",
@@ -58820,106 +58714,6 @@
       "url": "https://trueinterview.io/jobs/wellmark-blue-cross-and-blue-shield-software-engineer-internship-0f3f4ca67017",
       "postedAt": "2026-10-16T16:24:35.000Z",
       "updatedAt": "2026-10-16T16:24:35.000Z"
-    },
-    {
-      "id": "8915acb4-9e9a-41fc-b69b-690b326fdf11",
-      "company": "Xona Space Systems",
-      "title": "Mechanical Engineering Co-op",
-      "locations": [
-        "Burlingame, California"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/xona-space/4bf79312-d4c4-4ae2-bdfc-85c9e63937ad",
-      "url": "https://trueinterview.io/jobs/xona-space-systems-mechanical-engineering-co-op-8915acb49e9a",
-      "postedAt": "2026-10-16T00:06:44.000Z",
-      "updatedAt": "2026-10-16T00:06:44.000Z"
-    },
-    {
-      "id": "3c552696-bf8f-45c1-b6d2-5c3465591032",
-      "company": "Intel",
-      "title": "Process Integ and Yield Eng PhD Intern Grade 029 new 2027",
-      "locations": [
-        "US, Oregon, Hillsboro, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Process-Integ-and-Yield-Eng-PhD-Intern-Grade-029-new-2027_JR0288083",
-      "url": "https://trueinterview.io/jobs/intel-process-integ-and-yield-eng-phd-intern-grade-029-new-2027-3c552696bf8f",
-      "postedAt": "2026-10-16T00:00:00.000Z",
-      "updatedAt": "2026-10-16T00:00:00.000Z"
-    },
-    {
-      "id": "2491fc2a-6d7c-402b-ab6d-2262e223f04e",
-      "company": "KLA",
-      "title": "Optical Engineering Intern",
-      "locations": [
-        "Ann Arbor, MI, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Optical-Engineering-Intern_2641705-2",
-      "url": "https://trueinterview.io/jobs/kla-optical-engineering-intern-2491fc2a6d7c",
-      "postedAt": "2026-10-16T00:00:00.000Z",
-      "updatedAt": "2026-10-16T00:00:00.000Z"
-    },
-    {
-      "id": "294fc6e4-ce56-4d42-bbf5-a4a2b3cca2bf",
-      "company": "KLA",
-      "title": "Opto-Mechanical Intern",
-      "locations": [
-        "Ann Arbor, MI, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://kla.wd1.myworkdayjobs.com/Search/job/Ann-Arbor-MI/Opto-Mechanical-Intern_2641704",
-      "url": "https://trueinterview.io/jobs/kla-opto-mechanical-intern-294fc6e4ce56",
-      "postedAt": "2026-10-16T00:00:00.000Z",
-      "updatedAt": "2026-10-16T00:00:00.000Z"
     }
   ]
 }
