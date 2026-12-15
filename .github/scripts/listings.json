@@ -5,9 +5,136 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T08:13:57.557Z",
-  "count": 2284,
+  "listingsChangedAt": "2026-12-15T10:11:13.742Z",
+  "count": 2287,
   "listings": [
+    {
+      "id": "94b98ec4-5870-4aa6-9fc1-6f8b1ce3629a",
+      "company": "Hightower Advisors",
+      "title": "Cybersecurity Internship",
+      "locations": [
+        "Chicago, IL"
+      ],
+      "cities": [
+        "Chicago, IL"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4493970722/",
+      "url": "https://trueinterview.io/jobs/hightower-advisors-cybersecurity-internship-94b98ec45870",
+      "postedAt": "2026-12-15T09:40:00.000Z",
+      "updatedAt": "2026-12-15T09:40:00.000Z"
+    },
+    {
+      "id": "d9cccbf9-7dfa-4032-bc06-cbe2f3149adc",
+      "company": "Solom",
+      "title": "AI for Earth: Machine Learning Intern → Full-Time Pathway",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501449782/",
+      "url": "https://trueinterview.io/jobs/solom-ai-for-earth-machine-learning-intern-full-time-pathway-d9cccbf97dfa",
+      "postedAt": "2026-12-15T09:01:00.000Z",
+      "updatedAt": "2026-12-15T09:01:00.000Z"
+    },
+    {
+      "id": "a1025b60-030d-4d4e-9b88-e4b899b7ba5f",
+      "company": "Remote Hunter",
+      "title": "Product Engineer Intern, Mobile",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501270378/",
+      "url": "https://trueinterview.io/jobs/remote-hunter-product-engineer-intern-mobile-a1025b60030d",
+      "postedAt": "2026-12-14T19:18:00.000Z",
+      "updatedAt": "2026-12-15T08:59:00.000Z"
+    },
+    {
+      "id": "e99da730-9772-4a36-8f62-a076dfd8f7c9",
+      "company": "MHTECHIN™",
+      "title": "Associate Software Engineer Intern",
+      "locations": [
+        "Texas, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501443965/",
+      "url": "https://trueinterview.io/jobs/mhtechintm-associate-software-engineer-intern-e99da7309772",
+      "postedAt": "2026-12-15T08:54:00.000Z",
+      "updatedAt": "2026-12-15T08:54:00.000Z"
+    },
+    {
+      "id": "7b29787f-cd70-44e6-9d72-f0f57964a90f",
+      "company": "Remote Hunter",
+      "title": "Intern - Software Engineer, AI",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501272080/",
+      "url": "https://trueinterview.io/jobs/remote-hunter-intern-software-engineer-ai-7b29787fcd70",
+      "postedAt": "2026-12-14T20:04:00.000Z",
+      "updatedAt": "2026-12-15T08:36:00.000Z"
+    },
     {
       "id": "d57cf163-8734-44af-b8e4-9bc46f80eba6",
       "company": "Collins Aerospace",
@@ -757,31 +884,6 @@
       "updatedAt": "2026-12-14T20:15:00.000Z"
     },
     {
-      "id": "7b29787f-cd70-44e6-9d72-f0f57964a90f",
-      "company": "Remote Hunter",
-      "title": "Intern - Software Engineer, AI",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501272080/",
-      "url": "https://trueinterview.io/jobs/remote-hunter-intern-software-engineer-ai-7b29787fcd70",
-      "postedAt": "2026-12-14T20:04:00.000Z",
-      "updatedAt": "2026-12-14T20:04:00.000Z"
-    },
-    {
       "id": "bfe6d181-5cad-4793-b85d-48e6ea32feb6",
       "company": "Medpace",
       "title": "Data Engineer Intern - Summer 2027",
@@ -880,31 +982,6 @@
       "url": "https://trueinterview.io/jobs/xscape-photonics-inc-firmware-devlopment-internship-84c59fc0de7a",
       "postedAt": "2026-12-14T19:19:00.000Z",
       "updatedAt": "2026-12-14T19:19:00.000Z"
-    },
-    {
-      "id": "a1025b60-030d-4d4e-9b88-e4b899b7ba5f",
-      "company": "Remote Hunter",
-      "title": "Product Engineer Intern, Mobile",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501270378/",
-      "url": "https://trueinterview.io/jobs/remote-hunter-product-engineer-intern-mobile-a1025b60030d",
-      "postedAt": "2026-12-14T19:18:00.000Z",
-      "updatedAt": "2026-12-14T19:18:00.000Z"
     },
     {
       "id": "90a4ec00-d9b8-4821-9c60-a4f1976102fc",
