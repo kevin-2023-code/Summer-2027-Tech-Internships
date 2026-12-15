@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T14:11:30.238Z",
-  "count": 2295,
+  "listingsChangedAt": "2026-12-15T15:11:00.527Z",
+  "count": 2296,
   "listings": [
     {
       "id": "c7d7c917-f0e8-4c6e-a340-da0cd74738ce",
@@ -287,6 +287,33 @@
       "updatedAt": "2026-12-15T07:00:00.000Z"
     },
     {
+      "id": "9628642f-791b-436d-bffc-c09ed27834a0",
+      "company": "ALMETRA",
+      "title": "Robotics Engineering Intern (m/f/d)",
+      "locations": [
+        "Berlin, Deutschland"
+      ],
+      "cities": [
+        "Berlin"
+      ],
+      "countries": [
+        "Germany"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.ashbyhq.com/almetra/3d357392-b8b0-4cb2-9c81-82c877f09014",
+      "url": "https://trueinterview.io/jobs/almetra-robotics-engineering-intern-m-f-d-9628642f791b",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
       "id": "0b5c62bf-1f1e-42a6-80a1-8933d3b99074",
       "company": "RBC",
       "title": "2027 Summer - CDO, Business Intelligence Developer/Engineer Intern (4 Months)",
@@ -421,7 +448,9 @@
       "title": "Summer 2027 Software Engineering Intern",
       "locations": [
         "Madison, WI",
-        "Boulder, CO"
+        "Boulder, CO",
+        "Boulder, Colorado, United States",
+        "Madison, Wisconsin, United States"
       ],
       "cities": [],
       "countries": [
@@ -436,7 +465,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500374193/",
+      "applyUrl": "https://apply.workable.com/coldquanta/j/C9C9A6A200/",
       "url": "https://trueinterview.io/jobs/infleqtion-summer-2027-software-engineering-intern-c5f686b1afa6",
       "postedAt": "2026-12-15T04:23:00.000Z",
       "updatedAt": "2026-12-15T04:24:32.000Z"
@@ -550,7 +579,8 @@
       "company": "Tektronix",
       "title": "Firmware Engineering Co-Op (Fall 2027)",
       "locations": [
-        "Solon, OH"
+        "Solon, OH",
+        "Solon, OH, United States"
       ],
       "cities": [],
       "countries": [
@@ -621,6 +651,31 @@
       "updatedAt": "2026-12-15T00:00:00.000Z"
     },
     {
+      "id": "20674c9e-ab2e-496d-aae0-18a8e0f4cd3e",
+      "company": "PPI - Precision Pulley & Idler",
+      "title": "Product Engineering Intern (Idlers)",
+      "locations": [
+        "Pella, IA, 50219"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=92057b43-7f0c-467f-9a9e-ea36a626e97e&jobId=21613",
+      "url": "https://trueinterview.io/jobs/ppi-precision-pulley-and-idler-product-engineering-intern-idlers-20674c9eab2e",
+      "postedAt": "2026-12-15T00:00:00.000Z",
+      "updatedAt": "2026-12-15T00:00:00.000Z"
+    },
+    {
       "id": "990e8d35-dad1-4cf3-88ba-5043b9e68bad",
       "company": "Farm Credit Bank of Texas",
       "title": "Data Engineer Intern - Cloud Data Platform, ML & AI",
@@ -681,7 +736,8 @@
       "company": "CoServ",
       "title": "Software Engineering Intern - Summer 2027",
       "locations": [
-        "Denton, TX"
+        "Denton, TX",
+        "Corinth, TX, 76208"
       ],
       "cities": [],
       "countries": [
@@ -696,7 +752,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501404184/",
+      "applyUrl": "https://recruiting2.ultipro.com/den1011dcec/JobBoard/2615a3dd-3aa5-47ba-9a80-f7725d698200/OpportunityDetail?opportunityId=31b9ba4d-8cea-43a7-b825-09cc347d1d2b",
       "url": "https://trueinterview.io/jobs/coserv-software-engineering-intern-summer-2027-d389cc24a0df",
       "postedAt": "2026-12-14T23:54:00.000Z",
       "updatedAt": "2026-12-14T23:54:00.000Z"
@@ -962,6 +1018,31 @@
       "updatedAt": "2026-12-14T22:56:00.000Z"
     },
     {
+      "id": "443fa857-42b3-4bbc-8ced-f3f619b7a2c4",
+      "company": "Zaza Cuban Comfort Food",
+      "title": "INTERN - IT Analyst",
+      "locations": [
+        "Winter Park, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883d085589a5e01857e296c2b2a3b&id=8a78839ea2397fdc01a276883f581626&lang=en",
+      "url": "https://trueinterview.io/jobs/zaza-cuban-comfort-food-intern-it-analyst-443fa85742b3",
+      "postedAt": "2026-12-14T21:49:30.000Z",
+      "updatedAt": "2026-12-14T21:49:30.000Z"
+    },
+    {
       "id": "faa918dc-787a-4e78-862f-4d8c7ad376f9",
       "company": "Toll Brothers",
       "title": "2027 Internship Program: Applied AI Engineering Intern",
@@ -1064,36 +1145,12 @@
       "updatedAt": "2026-12-14T20:17:00.000Z"
     },
     {
-      "id": "3db364f3-c108-4f69-a270-c5df0e44d9bc",
-      "company": "Winnebago Industries",
-      "title": "Computer Science/Software Engineering Intern",
-      "locations": [
-        "Largo, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=82c90207-af7d-495b-b437-aa9a4c72f4e8&ccId=19000101_000001&jobId=560873&lang=en_US",
-      "url": "https://trueinterview.io/jobs/winnebago-industries-computer-science-software-engineering-intern-3db364f3c108",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T20:15:00.000Z"
-    },
-    {
       "id": "bfe6d181-5cad-4793-b85d-48e6ea32feb6",
       "company": "Medpace",
       "title": "Data Engineer Intern - Summer 2027",
       "locations": [
-        "Cincinnati, OH"
+        "Cincinnati, OH",
+        "Cincinnati, Ohio"
       ],
       "cities": [],
       "countries": [
@@ -1108,7 +1165,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501268083/",
+      "applyUrl": "https://careers.medpace.com/jobs/14444",
       "url": "https://trueinterview.io/jobs/medpace-data-engineer-intern-summer-2027-bfe6d1815cad",
       "postedAt": "2026-12-14T20:03:00.000Z",
       "updatedAt": "2026-12-14T20:03:00.000Z"
@@ -1215,6 +1272,29 @@
       "updatedAt": "2026-12-14T19:18:00.000Z"
     },
     {
+      "id": "5ef71884-5d73-455b-93ae-3ce7b6b7cfb2",
+      "company": "Crown Equipment",
+      "title": "System Administrator Co-Op - Summer 2027 - Indefinite Authorization Required",
+      "locations": [
+        "New Bremen"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://career4.successfactors.com/career?career_ns=job_listing&company=C0000169989P&rcm_site_locale=en_US&career_job_req_id=147667",
+      "url": "https://trueinterview.io/jobs/crown-equipment-system-administrator-co-op-summer-2027-indefinite-5ef718845d73",
+      "postedAt": "2026-12-14T19:10:29.000Z",
+      "updatedAt": "2026-12-14T19:10:29.000Z"
+    },
+    {
       "id": "2fb93ee0-2dde-4091-a3e7-4f9b65246ee3",
       "company": "Warp Sciences",
       "title": "Member of Technical Staff Intern, Post-Training",
@@ -1288,6 +1368,59 @@
       "url": "https://trueinterview.io/jobs/heico-it-cybersecurity-intern-bc98a81a6429",
       "postedAt": "2026-12-14T17:41:00.000Z",
       "updatedAt": "2026-12-14T17:41:00.000Z"
+    },
+    {
+      "id": "75ac5bc4-2b6a-438e-a111-59b705c1a4a4",
+      "company": "Guardify",
+      "title": "Software Engineering Intern",
+      "locations": [
+        "Guardify Office, Omaha, Nebraska"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://guardify.recruitee.com/o/software-engineering-intern-1",
+      "url": "https://trueinterview.io/jobs/guardify-software-engineering-intern-75ac5bc42b6a",
+      "postedAt": "2026-12-14T17:39:50.000Z",
+      "updatedAt": "2026-12-14T17:39:50.000Z"
+    },
+    {
+      "id": "80edf7b5-95c7-4139-a911-25172f5cf14a",
+      "company": "Sephora",
+      "title": "Intern, eCommerce Engineering",
+      "locations": [
+        "San Francisco,CA,United States",
+        "United States"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://sephora.eightfold.ai/careers/job/790319041325",
+      "url": "https://trueinterview.io/jobs/sephora-intern-ecommerce-engineering-80edf7b595c7",
+      "postedAt": "2026-12-14T17:17:45.000Z",
+      "updatedAt": "2026-12-14T17:17:45.000Z"
     },
     {
       "id": "972b0359-2d95-42a7-947b-43ff919deabb",
@@ -1681,6 +1814,33 @@
       "url": "https://trueinterview.io/jobs/shopee-backend-engineer-intern-agent-harness-spring-2027-0d47e9241b27",
       "postedAt": "2026-12-14T08:54:00.000Z",
       "updatedAt": "2026-12-14T08:54:00.000Z"
+    },
+    {
+      "id": "67ce5a8f-fc3e-4da4-8217-5f1f6e483fc4",
+      "company": "Millibar Technologies",
+      "title": "Web Developer Intern (f/m/d) - voluntary internship, up to 3 months",
+      "locations": [
+        "Berlin, Deutschland"
+      ],
+      "cities": [
+        "Berlin"
+      ],
+      "countries": [
+        "Germany"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://join.com/companies/millibario/17038631-web-developer-intern-f-m-d-voluntary-internship-up-to-3-months?pid=a13795120131dbe48464",
+      "url": "https://trueinterview.io/jobs/millibar-technologies-web-developer-intern-f-m-d-voluntary-67ce5a8ffc3e",
+      "postedAt": "2026-12-14T07:49:15.000Z",
+      "updatedAt": "2026-12-14T07:49:15.000Z"
     },
     {
       "id": "3f9dbced-6c25-465f-afed-9c5c753b9efb",
@@ -2348,6 +2508,29 @@
       "url": "https://trueinterview.io/jobs/archer-intern-conversion-applied-scientist-990f409ecc93",
       "postedAt": "2026-12-13T06:52:00.000Z",
       "updatedAt": "2026-12-13T06:52:00.000Z"
+    },
+    {
+      "id": "0cff1c0b-8fe9-4c52-be1e-e3fd6b46ac24",
+      "company": "Boston Consulting Group",
+      "title": "LEAP Automation & Platform Engineering Intern",
+      "locations": [
+        "München, Deutschland"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.bcg.com/global/en/job/BCG1US71465EXTERNALENGLOBAL/LEAP-Automation-Platform-Engineering-Intern",
+      "url": "https://trueinterview.io/jobs/boston-consulting-group-leap-automation-and-platform-engineering-0cff1c0b8fe9",
+      "postedAt": "2026-12-13T06:00:00.000Z",
+      "updatedAt": "2026-12-13T06:00:00.000Z"
     },
     {
       "id": "8a723ee0-198a-4dff-97e3-91c04f197751",
@@ -3394,31 +3577,6 @@
       "url": "https://trueinterview.io/jobs/ig-wealth-management-summer-intern-2027-data-science-winnipeg-5edbe10dfaf6",
       "postedAt": "2026-12-11T19:40:50.000Z",
       "updatedAt": "2026-12-11T19:40:50.000Z"
-    },
-    {
-      "id": "08cf7bd2-9d48-4d36-9473-e28bd8d53f4d",
-      "company": "Crocs and HEYDUDE",
-      "title": "Cybersecurity Intern",
-      "locations": [
-        "Broomfield, CO, US, 80021"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://career4.successfactors.com/career?career_ns=job_listing&company=crocs&rcm_site_locale=en_US&career_job_req_id=18927",
-      "url": "https://trueinterview.io/jobs/crocs-and-heydude-cybersecurity-intern-08cf7bd29d48",
-      "postedAt": "2026-12-11T18:25:01.000Z",
-      "updatedAt": "2026-12-11T18:25:01.000Z"
     },
     {
       "id": "6c19c719-c0ed-4495-866d-62e8091b0ea9",
@@ -19404,31 +19562,6 @@
       "updatedAt": "2026-12-01T20:44:18.000Z"
     },
     {
-      "id": "b6ef168f-8413-4b66-a6c9-69dba1e3189a",
-      "company": "Fund Evaluation Group, LLC",
-      "title": "Software Engineering Intern (Spring 2027)",
-      "locations": [
-        "Cincinnati, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://recruitingbypaycor.com/career/JobIntroduction.action?clientId=8a7883c666139348016635c302d84cc9&id=8a7885a8a1f5f45301a2330ca75402ea&lang=en",
-      "url": "https://trueinterview.io/jobs/fund-evaluation-group-llc-software-engineering-intern-spring-2027-b6ef168f8413",
-      "postedAt": "2026-12-01T20:25:40.000Z",
-      "updatedAt": "2026-12-01T20:25:40.000Z"
-    },
-    {
       "id": "6dc38306-48ac-482b-b245-0d6a46047d6c",
       "company": "Oceaneering",
       "title": "2027 Software Engineering Intern",
@@ -25277,35 +25410,6 @@
       "url": "https://trueinterview.io/jobs/cn-canadian-national-railway-intern-analytique-des-donnees-b514ed589c3f",
       "postedAt": "2026-11-27T23:53:15.000Z",
       "updatedAt": "2026-11-27T23:53:15.000Z"
-    },
-    {
-      "id": "20d0b78a-20f9-45c7-914c-02aabee09cb2",
-      "company": "CN (Canadian National Railway)",
-      "title": "Intern-Stage Software Engineering Developer - Développeur en génie logiciel",
-      "locations": [
-        "Montreal, Québec, CA, H3B 2M9",
-        "Montreal, Quebec, CA, H3B 2M9"
-      ],
-      "cities": [
-        "Montreal, QC"
-      ],
-      "countries": [
-        "United States",
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://careers.cn.ca/job/Montreal-Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel-Qu%C3%A9b-H3B-2M9/608484517/",
-      "url": "https://trueinterview.io/jobs/cn-canadian-national-railway-intern-stage-software-engineering-20d0b78a20f9",
-      "postedAt": "2026-11-27T23:53:14.000Z",
-      "updatedAt": "2026-11-27T23:53:14.000Z"
     },
     {
       "id": "7e16796c-ab75-47df-a2a0-2aba2d4aab9d",
@@ -47862,83 +47966,6 @@
       "url": "https://trueinterview.io/jobs/hendrickson-machine-learning-co-op-fall-2027-7dd61d33e1fd",
       "postedAt": "2026-11-15T15:00:00.000Z",
       "updatedAt": "2026-11-15T15:00:00.000Z"
-    },
-    {
-      "id": "abf688ad-5d81-43c6-840d-c11e23e0a370",
-      "company": "Amazon",
-      "title": "【Class of 2028 & 2029／Internship】Software Development Engineers , Amazon International Stores",
-      "locations": [
-        "Tokyo, Japan"
-      ],
-      "cities": [
-        "Tokyo"
-      ],
-      "countries": [
-        "Japan"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4455793957/",
-      "url": "https://trueinterview.io/jobs/amazon-class-of-2028-and-2029-internship-software-development-abf688ad5d81",
-      "postedAt": "2026-11-15T14:39:00.000Z",
-      "updatedAt": "2026-11-15T14:39:00.000Z"
-    },
-    {
-      "id": "9e1cda6d-846e-4726-a8e6-b8790745f6b3",
-      "company": "The Campbell's Company",
-      "title": "Agentic AI Engineer Co-Op",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4429738868/",
-      "url": "https://trueinterview.io/jobs/the-campbell-s-company-agentic-ai-engineer-co-op-9e1cda6d846e",
-      "postedAt": "2026-11-14T17:26:00.000Z",
-      "updatedAt": "2026-11-15T14:34:00.000Z"
-    },
-    {
-      "id": "a7e4d595-dc4e-4ca2-b66d-c2449944261d",
-      "company": "TalentRise Solutions",
-      "title": "Digital Product Designer Intern",
-      "locations": [
-        "Ada Township, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489391524/",
-      "url": "https://trueinterview.io/jobs/talentrise-solutions-digital-product-designer-intern-a7e4d595dc4e",
-      "postedAt": "2026-11-15T14:20:00.000Z",
-      "updatedAt": "2026-11-15T14:20:00.000Z"
     },
     {
       "id": "80b5c9ef-87c5-4dd5-860a-9cd57e1a2dc4",
