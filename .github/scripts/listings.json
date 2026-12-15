@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T11:10:33.320Z",
-  "count": 2285,
+  "listingsChangedAt": "2026-12-15T12:15:48.679Z",
+  "count": 2292,
   "listings": [
     {
       "id": "94b98ec4-5870-4aa6-9fc1-6f8b1ce3629a",
@@ -161,6 +161,33 @@
       "updatedAt": "2026-12-15T07:00:00.000Z"
     },
     {
+      "id": "0b5c62bf-1f1e-42a6-80a1-8933d3b99074",
+      "company": "RBC",
+      "title": "2027 Summer - CDO, Business Intelligence Developer/Engineer Intern (4 Months)",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.rbc.com/ca/en/job/R-0000194089",
+      "url": "https://trueinterview.io/jobs/rbc-2027-summer-cdo-business-intelligence-developer-engineer-intern-0b5c62bf1f1e",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
       "id": "1c8b8c2d-1fb8-4c3a-921b-67972b0ac18b",
       "company": "RBC",
       "title": "2027 Summer - HR, AI Engineer Intern (4 Months)",
@@ -173,11 +200,11 @@
       "countries": [
         "Canada"
       ],
-      "remote": "onsite",
+      "remote": "hybrid",
       "category": "Data & AI",
       "family": "Data & AI",
       "role": "AI Engineer",
-      "seniority": "intern",
+      "seniority": "new-grad",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -1608,6 +1635,168 @@
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
     {
+      "id": "fb12adaa-ff00-4a1d-bda5-46339955fc7a",
+      "company": "Capital One",
+      "title": "Intern, Backend Software Engineer - Team BackToTheCRedit - Summer 2027",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Backend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.capitalonecareers.ca/job/-/-/1733/104607372480",
+      "url": "https://trueinterview.io/jobs/capital-one-intern-backend-software-engineer-team-backtothecredit-fb12adaaff00",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "17fcc2c6-a976-49f0-b4dc-277c6adaaa9f",
+      "company": "Capital One",
+      "title": "Intern, Backend Software Engineer - Team Customer Acquisitions App Experience - Summer 2027",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Backend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.capitalonecareers.ca/job/-/-/1733/104607372448",
+      "url": "https://trueinterview.io/jobs/capital-one-intern-backend-software-engineer-team-customer-17fcc2c6a976",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "3868e092-4659-4685-9817-0d3cbd8759ce",
+      "company": "Capital One",
+      "title": "Intern, Full Stack Software Engineer - Team Integrated Storefront - Summer 2027",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.capitalonecareers.ca/job/-/-/1733/104607372528",
+      "url": "https://trueinterview.io/jobs/capital-one-intern-full-stack-software-engineer-team-integrated-3868e0924659",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "b7aae96d-7836-4a51-9112-291a9a45253a",
+      "company": "Capital One",
+      "title": "Intern, Full Stack Software Engineer - Team Pickle - Summer 2027",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.capitalonecareers.ca/job/-/-/1733/104607372352",
+      "url": "https://trueinterview.io/jobs/capital-one-intern-full-stack-software-engineer-team-pickle-summer-b7aae96d7836",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "911f75a4-49fe-4d5a-b918-2fb6213269cf",
+      "company": "Capital One",
+      "title": "Intern, Full Stack Software Engineer - Team Sprout - Summer 2027",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.capitalonecareers.ca/job/-/-/1733/104607372400",
+      "url": "https://trueinterview.io/jobs/capital-one-intern-full-stack-software-engineer-team-sprout-summer-911f75a449fe",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "fbf15bd2-883d-4879-86ce-315fb689aebb",
+      "company": "Capital One",
+      "title": "Intern, Full Stack Software Engineer - Team Tachyon One - Summer 2027",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.capitalonecareers.ca/job/-/-/1733/104612202192",
+      "url": "https://trueinterview.io/jobs/capital-one-intern-full-stack-software-engineer-team-tachyon-one-fbf15bd2883d",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
       "id": "b1eb0c9e-773d-4431-8076-0895306dabcf",
       "company": "Commonwealth of Massachusetts",
       "title": "IT Application Business Analyst Developer Intern Summer 2027",
@@ -1631,6 +1820,31 @@
       "source": "indeed",
       "applyUrl": "https://massanf.taleo.net/careersection/ex/jobdetail.ftl?job=260007U1&tz=GMT-06%3A00&tzname=America%2FChicago",
       "url": "https://trueinterview.io/jobs/commonwealth-of-massachusetts-it-application-business-analyst-b1eb0c9e773d",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "da160e8d-4d8c-4f02-94a3-436e14b169f7",
+      "company": "Mackenzie Investments",
+      "title": "Summer Intern 2027 - Platform Developer (Toronto Office)",
+      "locations": [
+        "Greater Toronto Area, Canada"
+      ],
+      "cities": [],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Platform Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careersen-mackenzieinvestments.icims.com/jobs/6809/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
+      "url": "https://trueinterview.io/jobs/mackenzie-investments-summer-intern-2027-platform-developer-toronto-da160e8d4d8c",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -1662,6 +1876,33 @@
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
     {
+      "id": "1f25b976-23dd-4e5e-977a-0f8989ec8f20",
+      "company": "ProCogia",
+      "title": "Product Management Intern",
+      "locations": [
+        "Vancouver, Canada"
+      ],
+      "cities": [
+        "Vancouver, BC"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/4x3chdss8us",
+      "url": "https://trueinterview.io/jobs/procogia-product-management-intern-1f25b97623dd",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
       "id": "aa9cee72-8e13-4b1b-af8d-0b11b2ee916a",
       "company": "RBC",
       "title": "2027 Summer - ECCO, Data Scientist Intern (4 Months)",
@@ -1685,6 +1926,60 @@
       "source": "indeed",
       "applyUrl": "https://jobs.rbc.com/ca/en/job/R-0000194133",
       "url": "https://trueinterview.io/jobs/rbc-2027-summer-ecco-data-scientist-intern-4-months-aa9cee728e13",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "4661b68b-7c28-4513-951b-d943c5cc560d",
+      "company": "Scotiabank",
+      "title": "Canadian Banking - UX/Product Design Internship/Co-op - Summer 2027",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.scotiabank.com/job/Toronto-Canadian-Banking-UXProduct-Design-InternshipCo-op-Summer-2027-ON/608959217/",
+      "url": "https://trueinterview.io/jobs/scotiabank-canadian-banking-ux-product-design-internship-co-op-4661b68b7c28",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "e7796cd1-fe3e-4bf6-81a8-232105803c18",
+      "company": "Solace",
+      "title": "Software Developer in Test (Co-op Student)",
+      "locations": [
+        "Ottawa, Canada"
+      ],
+      "cities": [
+        "Ottawa, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://solace.bamboohr.com/careers/840?postedDate=2026-12-14",
+      "url": "https://trueinterview.io/jobs/solace-software-developer-in-test-co-op-student-e7796cd1fe3e",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -24542,32 +24837,6 @@
       "applyUrl": "https://careers.cn.ca/job/Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau/1626-en_US",
       "url": "https://trueinterview.io/jobs/canadian-national-railway-intern-stage-onboard-and-network-45e0b060ebff",
       "postedAt": "2026-11-27T06:00:00.000Z",
-      "updatedAt": "2026-11-28T06:00:00.000Z"
-    },
-    {
-      "id": "0f9f77e4-7533-45ff-95a5-8853401e162a",
-      "company": "Canadian National Railway",
-      "title": "Intern-Stage Software Engineering Developer - Développeur en génie logiciel",
-      "locations": [
-        "Montréal, Canada",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.cn.ca/job/Intern-Stage-Software-Engineering-Developer-D%C3%A9veloppeur-en-g%C3%A9nie-logiciel/1616-fr_CA",
-      "url": "https://trueinterview.io/jobs/canadian-national-railway-intern-stage-software-engineering-0f9f77e47533",
-      "postedAt": "2026-11-28T06:00:00.000Z",
       "updatedAt": "2026-11-28T06:00:00.000Z"
     },
     {
@@ -47633,58 +47902,6 @@
       "updatedAt": "2026-11-15T12:38:00.000Z"
     },
     {
-      "id": "72ce9e67-8fe4-4eeb-a767-b36d0bc14529",
-      "company": "ByteDance",
-      "title": "Applied Research Intern - AI Safety Security - Global Frontier Tech Recruitment Program - 2027 Start (PhD)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475049704/",
-      "url": "https://trueinterview.io/jobs/bytedance-applied-research-intern-ai-safety-security-global-72ce9e678fe4",
-      "postedAt": "2026-11-15T11:48:00.000Z",
-      "updatedAt": "2026-11-15T11:48:00.000Z"
-    },
-    {
-      "id": "41af5edf-bc66-4af8-9f39-441ca23112a5",
-      "company": "Marvell Technology",
-      "title": "Software/Firmware Engineering Intern",
-      "locations": [
-        "Petah Tikva, Center District, Israel"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489379816/",
-      "url": "https://trueinterview.io/jobs/marvell-technology-software-firmware-engineering-intern-41af5edfbc66",
-      "postedAt": "2026-11-15T11:43:00.000Z",
-      "updatedAt": "2026-11-15T11:43:00.000Z"
-    },
-    {
       "id": "f406a9f5-fa6b-4cca-804e-d4d071403dbb",
       "company": "Eight Sleep",
       "title": "Field Service Engineer (Contract or Intern)",
@@ -58627,31 +58844,6 @@
       "applyUrl": "https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13",
       "url": "https://trueinterview.io/jobs/palantir-software-engineer-internship-query-engines-0f4819a176ba",
       "postedAt": "2026-10-19T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "258ca580-430e-4e36-8537-935dc234c7d4",
-      "company": "Salesforce",
-      "title": "Summer 2027 Intern - AI Research",
-      "locations": [
-        "California - Palo Alto, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/External_Career_Site/job/California---Palo-Alto/Summer-2027-Intern---AI-Research_JR365111-1",
-      "url": "https://trueinterview.io/jobs/salesforce-summer-2027-intern-ai-research-258ca580430e",
-      "postedAt": "2026-10-20T00:00:00.000Z",
       "updatedAt": "2026-10-20T00:00:00.000Z"
     },
     {
