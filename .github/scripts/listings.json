@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T05:12:24.071Z",
+  "listingsChangedAt": "2026-12-15T06:18:09.412Z",
   "count": 2284,
   "listings": [
+    {
+      "id": "e8f8a7f3-0d99-49a3-b14a-ede33d00eac8",
+      "company": "Siemens EDA (Siemens Digital Industries Software)",
+      "title": "Strategic Student Program: Infrastructure & Security Software Engineering Intern (Summer 2027, EBS)",
+      "locations": [
+        "Huntsville, AL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501423715/",
+      "url": "https://trueinterview.io/jobs/siemens-eda-siemens-digital-industries-software-strategic-student-e8f8a7f30d99",
+      "postedAt": "2026-12-15T05:33:00.000Z",
+      "updatedAt": "2026-12-15T05:33:00.000Z"
+    },
     {
       "id": "7039493d-620c-4ce6-a010-be3b0098a0d7",
       "company": "Dog Score",
@@ -20,9 +45,9 @@
         "United States"
       ],
       "remote": "onsite",
-      "category": "Other",
+      "category": "Software",
       "family": "Software",
-      "role": "Other",
+      "role": "Full-Stack Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
@@ -30,33 +55,6 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4501423459/",
       "url": "https://trueinterview.io/jobs/dog-score-full-stack-engineering-intern-7039493d620c",
-      "postedAt": "2026-12-15T04:55:00.000Z",
-      "updatedAt": "2026-12-15T04:55:00.000Z"
-    },
-    {
-      "id": "42b7b1e4-bdc9-4981-a512-0a67026eb180",
-      "company": "Jobverse.io",
-      "title": "AI/ML Research Intern, Physical Intelligence (PhD)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502299077/",
-      "url": "https://trueinterview.io/jobs/jobverse-io-ai-ml-research-intern-physical-intelligence-phd-42b7b1e4bdc9",
       "postedAt": "2026-12-15T04:55:00.000Z",
       "updatedAt": "2026-12-15T04:55:00.000Z"
     },
