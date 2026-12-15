@@ -5,9 +5,110 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T12:15:48.679Z",
-  "count": 2292,
+  "listingsChangedAt": "2026-12-15T13:11:23.439Z",
+  "count": 2297,
   "listings": [
+    {
+      "id": "c7d7c917-f0e8-4c6e-a340-da0cd74738ce",
+      "company": "Shield",
+      "title": "2027 Summer Intern - Software Engineering - 5815",
+      "locations": [
+        "Dallas, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4493940134/",
+      "url": "https://trueinterview.io/jobs/shield-2027-summer-intern-software-engineering-5815-c7d7c917f0e8",
+      "postedAt": "2026-12-15T12:11:00.000Z",
+      "updatedAt": "2026-12-15T12:11:00.000Z"
+    },
+    {
+      "id": "b27b38da-5502-4409-bc81-59a251083e06",
+      "company": "KLA",
+      "title": "Software Engineering Intern – Tooling Analytics & Automation",
+      "locations": [
+        "Phoenix, AZ",
+        "Ann Arbor, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500717029/",
+      "url": "https://trueinterview.io/jobs/kla-software-engineering-intern-tooling-analytics-and-automation-b27b38da5502",
+      "postedAt": "2026-12-15T11:34:00.000Z",
+      "updatedAt": "2026-12-15T11:34:00.000Z"
+    },
+    {
+      "id": "67994a23-6393-4219-b026-c49a0a8c810e",
+      "company": "Ahold Delhaize USA",
+      "title": "Fall Software Engineer Distribution & Transportation Co-op",
+      "locations": [
+        "Quincy, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4493934544/",
+      "url": "https://trueinterview.io/jobs/ahold-delhaize-usa-fall-software-engineer-distribution-67994a236393",
+      "postedAt": "2026-12-15T11:27:00.000Z",
+      "updatedAt": "2026-12-15T11:27:00.000Z"
+    },
+    {
+      "id": "8ad5d72f-d9eb-4a3b-8239-81a4a9389b3e",
+      "company": "Federal Home Loan Bank of Indianapolis (FHLBI)",
+      "title": "Data Platform Engineer Intern",
+      "locations": [
+        "Indianapolis, IN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4492650862/",
+      "url": "https://trueinterview.io/jobs/federal-home-loan-bank-of-indianapolis-fhlbi-data-platform-engineer-8ad5d72fd9eb",
+      "postedAt": "2026-12-15T11:26:00.000Z",
+      "updatedAt": "2026-12-15T11:26:00.000Z"
+    },
     {
       "id": "94b98ec4-5870-4aa6-9fc1-6f8b1ce3629a",
       "company": "Hightower Advisors",
@@ -1557,6 +1658,33 @@
       "updatedAt": "2026-12-14T07:23:17.000Z"
     },
     {
+      "id": "a3075d78-6554-4277-85bc-c10a0ebad1c2",
+      "company": "Artefact",
+      "title": "AI Applied Engineer Intern",
+      "locations": [
+        "Lausanne, Switzerland"
+      ],
+      "cities": [
+        "Lausanne"
+      ],
+      "countries": [
+        "Switzerland"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/d6k89omu2us",
+      "url": "https://trueinterview.io/jobs/artefact-ai-applied-engineer-intern-a3075d786554",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
       "id": "fe1d110e-9ba4-4344-af17-20da60afd87c",
       "company": "Baxter",
       "title": "Intern - Software Systems Engineer",
@@ -1872,6 +2000,31 @@
       "source": "indeed",
       "applyUrl": "https://ca.indeed.com/viewjob?jk=0787e2db89abb0e9",
       "url": "https://trueinterview.io/jobs/mastercard-software-engineer-intern-summer-2027-vancouver-canada-014024d15179",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "1a4ff81f-b134-4e64-8977-b9a87bd94de4",
+      "company": "Parker Hannifin",
+      "title": "Intern Engineering (6 months)",
+      "locations": [
+        "Fribourg, Switzerland"
+      ],
+      "cities": [],
+      "countries": [
+        "Switzerland"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://parkercareers.ttcportals.com/jobs/18576753-intern-engineering-6-months?tm_job=70765-1A&tm_event=view&tm_company=1147",
+      "url": "https://trueinterview.io/jobs/parker-hannifin-intern-engineering-6-months-1a4ff81fb134",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -5489,6 +5642,56 @@
       "source": "indeed",
       "applyUrl": "https://avav.wd1.myworkdayjobs.com/en-US/AVAV/job/Melbourne-FL/Software-Quality-Assurance-Engineering-Intern_9586",
       "url": "https://trueinterview.io/jobs/aerovironment-software-quality-assurance-engineering-intern-bebb7f296496",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "20417efa-3925-454a-a5ea-4ef92d3a9163",
+      "company": "Amazon.com",
+      "title": "Electronics Engineer Intern, RIVR",
+      "locations": [
+        "Zürich, Switzerland"
+      ],
+      "cities": [],
+      "countries": [
+        "Switzerland"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.amazon.jobs/jobs/10627868/electronics-engineer-intern-rivr?cmpid=DA_INAD200785B",
+      "url": "https://trueinterview.io/jobs/amazon-com-electronics-engineer-intern-rivr-20417efa3925",
+      "postedAt": "2026-12-10T06:00:00.000Z",
+      "updatedAt": "2026-12-10T06:00:00.000Z"
+    },
+    {
+      "id": "c57e93a7-c172-433e-91c2-d278661ee273",
+      "company": "Amazon.com",
+      "title": "Mechanical Engineer Intern, RIVR",
+      "locations": [
+        "Zürich, Switzerland"
+      ],
+      "cities": [],
+      "countries": [
+        "Switzerland"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.amazon.jobs/jobs/10627869/mechanical-engineer-intern-rivr?cmpid=DA_INAD200785B",
+      "url": "https://trueinterview.io/jobs/amazon-com-mechanical-engineer-intern-rivr-c57e93a7c172",
       "postedAt": "2026-12-10T06:00:00.000Z",
       "updatedAt": "2026-12-10T06:00:00.000Z"
     },
@@ -47847,61 +48050,6 @@
       "updatedAt": "2026-11-15T13:00:01.000Z"
     },
     {
-      "id": "34e784cd-fbd0-45ca-8c27-7e4a1dab8b9a",
-      "company": "Meta",
-      "title": "Research Scientist Intern, Meta Recommendation Systems (PhD)",
-      "locations": [
-        "Menlo Park, CA"
-      ],
-      "cities": [
-        "Menlo Park, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4481056250/",
-      "url": "https://trueinterview.io/jobs/meta-research-scientist-intern-meta-recommendation-systems-phd-34e784cdfbd0",
-      "postedAt": "2026-11-15T12:40:00.000Z",
-      "updatedAt": "2026-11-15T12:40:00.000Z"
-    },
-    {
-      "id": "30876d1e-d387-439a-a95c-5f4f1fc6eaa3",
-      "company": "Milliman",
-      "title": "AI Product Engineer Intern Spring 2027 (Full-time) - CMH Health",
-      "locations": [
-        "Chicago, IL",
-        "Brookfield, WI"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4473196390/",
-      "url": "https://trueinterview.io/jobs/milliman-ai-product-engineer-intern-spring-2027-full-time-cmh-30876d1ed387",
-      "postedAt": "2026-11-14T12:43:21.000Z",
-      "updatedAt": "2026-11-15T12:38:00.000Z"
-    },
-    {
       "id": "f406a9f5-fa6b-4cca-804e-d4d071403dbb",
       "company": "Eight Sleep",
       "title": "Field Service Engineer (Contract or Intern)",
@@ -57740,32 +57888,6 @@
       "url": "https://trueinterview.io/jobs/brelle-engineering-internship-co-op-ed1d1232ca2a",
       "postedAt": "2026-10-21T23:17:57.000Z",
       "updatedAt": "2026-10-21T23:17:57.000Z"
-    },
-    {
-      "id": "2712c474-04d6-4d17-90dd-4503571f6774",
-      "company": "Meta",
-      "title": "Research Scientist Intern, Low-Power Scene Reconstruction for AR/VR",
-      "locations": [
-        "Redmond, WA, United States",
-        "Burlingame, CA, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.metacareers.com/profile/job_details/1075160338670575/",
-      "url": "https://trueinterview.io/jobs/meta-research-scientist-intern-low-power-scene-reconstruction-2712c47404d6",
-      "postedAt": "2026-10-21T18:26:56.000Z",
-      "updatedAt": "2026-10-21T18:26:56.000Z"
     },
     {
       "id": "d200f49d-1b2b-4e70-bdda-2feea67b815c",
