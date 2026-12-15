@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T13:11:23.439Z",
-  "count": 2297,
+  "listingsChangedAt": "2026-12-15T14:11:30.238Z",
+  "count": 2295,
   "listings": [
     {
       "id": "c7d7c917-f0e8-4c6e-a340-da0cd74738ce",
@@ -32,6 +32,31 @@
       "url": "https://trueinterview.io/jobs/shield-2027-summer-intern-software-engineering-5815-c7d7c917f0e8",
       "postedAt": "2026-12-15T12:11:00.000Z",
       "updatedAt": "2026-12-15T12:11:00.000Z"
+    },
+    {
+      "id": "e4b931d8-858a-4a27-8a8d-5c9bb3ceb9d4",
+      "company": "Leidos",
+      "title": "Cybersecurity Intern",
+      "locations": [
+        "Camp Springs, MD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500714170/",
+      "url": "https://trueinterview.io/jobs/leidos-cybersecurity-intern-e4b931d8858a",
+      "postedAt": "2026-12-15T11:45:00.000Z",
+      "updatedAt": "2026-12-15T11:45:00.000Z"
     },
     {
       "id": "b27b38da-5502-4409-bc81-59a251083e06",
@@ -569,6 +594,31 @@
       "url": "https://trueinterview.io/jobs/bae-systems-inc-cyber-security-software-developer-internship-b0da0ba65cb9",
       "postedAt": "2026-12-15T00:16:00.000Z",
       "updatedAt": "2026-12-15T00:16:00.000Z"
+    },
+    {
+      "id": "0543749e-c343-42af-9825-a61c9ff06a7f",
+      "company": "Amazon",
+      "title": "2027 Software Dev Engineer Intern - Amman, Jordan",
+      "locations": [
+        "Amman, Jordan"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10629217/2027-software-dev-engineer-intern-amman-jordan",
+      "url": "https://trueinterview.io/jobs/amazon-2027-software-dev-engineer-intern-amman-jordan-0543749ec343",
+      "postedAt": "2026-12-15T00:00:00.000Z",
+      "updatedAt": "2026-12-15T00:00:00.000Z"
     },
     {
       "id": "990e8d35-dad1-4cf3-88ba-5043b9e68bad",
@@ -2016,9 +2066,9 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
-      "seniority": "intern",
+      "seniority": "new-grad",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -5658,7 +5708,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -5685,7 +5735,7 @@
       "category": "Other",
       "family": "Hardware & Engineering",
       "role": "Other",
-      "seniority": "intern",
+      "seniority": "new-grad",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
@@ -32397,34 +32447,6 @@
       "updatedAt": "2026-11-23T18:56:55.000Z"
     },
     {
-      "id": "72b5d722-61a6-4a1c-95b4-d7dd41cbca4a",
-      "company": "Oscar Health",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "New York, New York, United States",
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://oscarhealth.com/careers/jobs?gh_jid=8407472",
-      "url": "https://trueinterview.io/jobs/oscar-health-software-engineering-intern-72b5d72261a6",
-      "postedAt": "2026-11-23T18:25:21.000Z",
-      "updatedAt": "2026-11-23T18:25:21.000Z"
-    },
-    {
       "id": "f47d9129-d4de-4c4a-8563-b14a422da7bd",
       "company": "Graymatter Robotics",
       "title": "Robotics Engineering Intern: Systems & Applications - Winter '27 - January Start",
@@ -44592,33 +44614,6 @@
       "updatedAt": "2026-11-17T12:09:00.000Z"
     },
     {
-      "id": "1e81cff5-32ff-4d35-8b98-9e58af74d7d4",
-      "company": "Apple",
-      "title": "QA Automation Test Engineering Intern - Dublin, Ireland",
-      "locations": [
-        "Dublin, County Dublin, Ireland"
-      ],
-      "cities": [
-        "Dublin"
-      ],
-      "countries": [
-        "Ireland"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.apple.com/en-us/details/200695155/qa-automation-test-engineering-intern-dublin-ireland",
-      "url": "https://trueinterview.io/jobs/apple-qa-automation-test-engineering-intern-dublin-ireland-1e81cff532ff",
-      "postedAt": "2026-11-17T11:16:02.000Z",
-      "updatedAt": "2026-11-17T11:16:02.000Z"
-    },
-    {
       "id": "ea27421c-2e5d-47d0-b262-82f52d09a81a",
       "company": "IMC Trading",
       "title": "Trader Intern",
@@ -47944,60 +47939,6 @@
       "url": "https://trueinterview.io/jobs/talentrise-solutions-digital-product-designer-intern-a7e4d595dc4e",
       "postedAt": "2026-11-15T14:20:00.000Z",
       "updatedAt": "2026-11-15T14:20:00.000Z"
-    },
-    {
-      "id": "c297a9b3-8372-4da7-b9e9-0547b80c9bc2",
-      "company": "Amazon",
-      "title": "ML Systems Software Development Engineer Intern, Annapurna Labs - 2027",
-      "locations": [
-        "Toronto, Ontario, Canada"
-      ],
-      "cities": [
-        "Toronto, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4466482930/",
-      "url": "https://trueinterview.io/jobs/amazon-ml-systems-software-development-engineer-intern-annapurna-c297a9b38372",
-      "postedAt": "2026-11-15T13:39:00.000Z",
-      "updatedAt": "2026-11-15T13:39:00.000Z"
-    },
-    {
-      "id": "0b9a5ecd-47ec-4f0c-a9a6-2919a6b06f94",
-      "company": "Google",
-      "title": "Associate Product Manager BS/MS Intern, 2027",
-      "locations": [
-        "London, England, United Kingdom"
-      ],
-      "cities": [
-        "London"
-      ],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Software",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4473357617/",
-      "url": "https://trueinterview.io/jobs/google-associate-product-manager-bs-ms-intern-2027-0b9a5ecd47ec",
-      "postedAt": "2026-11-15T13:39:00.000Z",
-      "updatedAt": "2026-11-15T13:39:00.000Z"
     },
     {
       "id": "80b5c9ef-87c5-4dd5-860a-9cd57e1a2dc4",
