@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T10:11:13.742Z",
-  "count": 2287,
+  "listingsChangedAt": "2026-12-15T11:10:33.320Z",
+  "count": 2285,
   "listings": [
     {
       "id": "94b98ec4-5870-4aa6-9fc1-6f8b1ce3629a",
@@ -159,6 +159,33 @@
       "url": "https://trueinterview.io/jobs/collins-aerospace-software-engineering-co-op-fall-spring-2027-d57cf1638734",
       "postedAt": "2026-12-15T07:00:00.000Z",
       "updatedAt": "2026-12-15T07:00:00.000Z"
+    },
+    {
+      "id": "1c8b8c2d-1fb8-4c3a-921b-67972b0ac18b",
+      "company": "RBC",
+      "title": "2027 Summer - HR, AI Engineer Intern (4 Months)",
+      "locations": [
+        "Toronto, Canada"
+      ],
+      "cities": [
+        "Toronto, ON"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.rbc.com/ca/en/job/R-0000194607",
+      "url": "https://trueinterview.io/jobs/rbc-2027-summer-hr-ai-engineer-intern-4-months-1c8b8c2d1fb8",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
     },
     {
       "id": "e8f8a7f3-0d99-49a3-b14a-ede33d00eac8",
@@ -47658,33 +47685,6 @@
       "updatedAt": "2026-11-15T11:43:00.000Z"
     },
     {
-      "id": "36587c06-1d61-41ac-b583-7dc4c5c69346",
-      "company": "ByteDance",
-      "title": "GPU/AI Application Platform Engineer Intern (Server Platform) - 2027 Start (PhD)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Platform Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475046833/",
-      "url": "https://trueinterview.io/jobs/bytedance-gpu-ai-application-platform-engineer-intern-server-36587c061d61",
-      "postedAt": "2026-11-15T09:58:00.000Z",
-      "updatedAt": "2026-11-15T09:58:00.000Z"
-    },
-    {
       "id": "f406a9f5-fa6b-4cca-804e-d4d071403dbb",
       "company": "Eight Sleep",
       "title": "Field Service Engineer (Contract or Intern)",
@@ -57264,31 +57264,6 @@
       "updatedAt": "2026-10-22T03:01:36.000Z"
     },
     {
-      "id": "2547b159-9d0b-42eb-805a-a318b53cd952",
-      "company": "Amazon",
-      "title": "System Development Engineer Intern/Co-op, ROBOTICS -  2027",
-      "locations": [
-        "North Reading, Massachusetts, USA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10587087/system-development-engineer-intern-co-op-robotics-2027",
-      "url": "https://trueinterview.io/jobs/amazon-system-development-engineer-intern-co-op-robotics-2027-2547b1599d0b",
-      "postedAt": "2026-10-22T00:00:00.000Z",
-      "updatedAt": "2026-10-22T00:00:00.000Z"
-    },
-    {
       "id": "ac6868bc-eed8-405b-bb1d-2ec9f9c4f063",
       "company": "anduril",
       "title": "2027 Business Operations Engineer Intern",
@@ -58991,31 +58966,6 @@
       "source": "ats-boards",
       "applyUrl": "https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/167236",
       "url": "https://trueinterview.io/jobs/clean-harbors-mechanical-project-engineer-intern-summer-2027-69e59dd4761d",
-      "postedAt": "2026-10-19T00:00:00.000Z",
-      "updatedAt": "2026-10-19T00:00:00.000Z"
-    },
-    {
-      "id": "247a9fc0-9806-440d-8340-024319d38475",
-      "company": "Intel",
-      "title": "Process Integ and Yield Eng PhD Intern Grade 029",
-      "locations": [
-        "US, Oregon, Hillsboro, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/US-Oregon-Hillsboro/Process-Integ-and-Yield-Eng-PhD-Intern-Grade-029_JR0288084",
-      "url": "https://trueinterview.io/jobs/intel-process-integ-and-yield-eng-phd-intern-grade-029-247a9fc09806",
       "postedAt": "2026-10-19T00:00:00.000Z",
       "updatedAt": "2026-10-19T00:00:00.000Z"
     },
