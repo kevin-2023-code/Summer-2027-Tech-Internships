@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T21:09:55.841Z",
-  "count": 2308,
+  "listingsChangedAt": "2026-12-15T22:10:29.968Z",
+  "count": 2304,
   "listings": [
     {
       "id": "2578ac01-550d-442f-af84-d14d088224c5",
@@ -19,7 +19,7 @@
       "countries": [
         "United States"
       ],
-      "remote": "onsite",
+      "remote": "hybrid",
       "category": "Data & AI",
       "family": "Data & AI",
       "role": "Data Engineer",
@@ -82,33 +82,6 @@
       "url": "https://trueinterview.io/jobs/airbus-aircraft-long-term-internship-engineering-applications-d5e96fc55e5d",
       "postedAt": "2026-12-15T20:02:00.000Z",
       "updatedAt": "2026-12-15T20:02:00.000Z"
-    },
-    {
-      "id": "a826ebde-c60f-4f8d-8a6e-0073e4b6e515",
-      "company": "Samsung Electronics America",
-      "title": "Software Development Engineer - Intern",
-      "locations": [
-        "Mountain View, CA"
-      ],
-      "cities": [
-        "Mountain View, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4493697100/",
-      "url": "https://trueinterview.io/jobs/samsung-electronics-america-software-development-engineer-intern-a826ebdec60f",
-      "postedAt": "2026-12-15T19:51:00.000Z",
-      "updatedAt": "2026-12-15T19:51:00.000Z"
     },
     {
       "id": "cded9645-90d0-40aa-8214-e7d027d3cfae",
@@ -288,31 +261,6 @@
       "url": "https://trueinterview.io/jobs/rave-aerospace-intern-manufacturing-software-engineering-add0feccbd58",
       "postedAt": "2026-12-15T18:21:00.000Z",
       "updatedAt": "2026-12-15T18:21:00.000Z"
-    },
-    {
-      "id": "36a53aa1-4263-45b6-84f8-81d837db2e4f",
-      "company": "Anduril Industries",
-      "title": "2027 Program Manager Intern",
-      "locations": [
-        "Honolulu, HI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502706930/",
-      "url": "https://trueinterview.io/jobs/anduril-industries-2027-program-manager-intern-36a53aa14263",
-      "postedAt": "2026-12-15T17:52:00.000Z",
-      "updatedAt": "2026-12-15T17:52:00.000Z"
     },
     {
       "id": "7b29787f-cd70-44e6-9d72-f0f57964a90f",
@@ -890,6 +838,31 @@
       "source": "indeed",
       "applyUrl": "https://jobs.lever.co/equativ/679fec51-4309-4e92-85d2-d5288e3191a6",
       "url": "https://trueinterview.io/jobs/equativ-data-analyst-intern-6-months-internship-only-69ddf371ad38",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "id": "b5b5392b-c8ad-40ed-9233-ffd317c1eb1b",
+      "company": "Home Market Foods, Inc.",
+      "title": "R&D Co-Op Food Technologist",
+      "locations": [
+        "Norwood, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/cp8glybi7us",
+      "url": "https://trueinterview.io/jobs/home-market-foods-inc-r-and-d-co-op-food-technologist-b5b5392bc8ad",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -29792,33 +29765,6 @@
       "updatedAt": "2026-11-25T20:01:34.000Z"
     },
     {
-      "id": "c171ceed-b104-4d95-9659-edb5aca4bd1b",
-      "company": "Veolia",
-      "title": "Energy Management Co-Op",
-      "locations": [
-        "Boston, MA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000163751568-energy-management-co-op",
-      "url": "https://trueinterview.io/jobs/veolia-energy-management-co-op-c171ceedb104",
-      "postedAt": "2026-11-25T19:10:14.000Z",
-      "updatedAt": "2026-11-25T19:10:14.000Z"
-    },
-    {
       "id": "1aacb516-0f43-418f-99ec-672e89402e2a",
       "company": "Eight Sleep",
       "title": "New Grad - Engineering (internship)",
@@ -34174,33 +34120,6 @@
       "source": "indeed",
       "applyUrl": "https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Milwaukee-Wisconsin-United-States/Intern--Software-Engineer_R26-5303-2",
       "url": "https://trueinterview.io/jobs/rockwell-automation-intern-software-engineer-f5d53fd29629",
-      "postedAt": "2026-11-23T06:00:00.000Z",
-      "updatedAt": "2026-11-23T06:00:00.000Z"
-    },
-    {
-      "id": "459eca52-df7b-4a71-bc8c-85e006327690",
-      "company": "Samsung Electronics",
-      "title": "Software Development Engineer - Intern",
-      "locations": [
-        "Mountain View, CA"
-      ],
-      "cities": [
-        "Mountain View, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://sec.wd3.myworkdayjobs.com/en-US/Samsung_Careers/job/645-Clyde-Avenue-Mountain-View-CA-USA/Software-Development-Engineer---Intern_R122018",
-      "url": "https://trueinterview.io/jobs/samsung-electronics-software-development-engineer-intern-459eca52df7b",
       "postedAt": "2026-11-23T06:00:00.000Z",
       "updatedAt": "2026-11-23T06:00:00.000Z"
     },
@@ -48322,33 +48241,6 @@
       "url": "https://trueinterview.io/jobs/aecom-civil-engineering-intern-civil-and-get-7dcbd2dc59d5",
       "postedAt": "2026-11-15T22:35:08.000Z",
       "updatedAt": "2026-11-15T22:35:08.000Z"
-    },
-    {
-      "id": "e0be761b-e62f-4534-8a64-455dc8033f7c",
-      "company": "MediaTek",
-      "title": "[2027 Internship] Full Stack Software Engineer Intern",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4456229641/",
-      "url": "https://trueinterview.io/jobs/mediatek-2027-internship-full-stack-software-engineer-intern-e0be761be62f",
-      "postedAt": "2026-11-15T20:52:59.000Z",
-      "updatedAt": "2026-11-15T20:52:59.000Z"
     },
     {
       "id": "58bbda41-ca67-4aaf-a682-6c36f557ab3c",
