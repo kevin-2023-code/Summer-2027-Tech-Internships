@@ -5,9 +5,84 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T17:08:54.888Z",
+  "listingsChangedAt": "2026-12-15T18:12:54.223Z",
   "count": 2291,
   "listings": [
+    {
+      "id": "7b29787f-cd70-44e6-9d72-f0f57964a90f",
+      "company": "Remote Hunter",
+      "title": "Intern - Software Engineer, AI",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501272080/",
+      "url": "https://trueinterview.io/jobs/remote-hunter-intern-software-engineer-ai-7b29787fcd70",
+      "postedAt": "2026-12-14T20:04:00.000Z",
+      "updatedAt": "2026-12-15T17:01:46.000Z"
+    },
+    {
+      "id": "0cb65bea-3b0d-4a3c-b9e6-1f3738fb5fef",
+      "company": "Whisker",
+      "title": "Machine Learning Engineering Intern",
+      "locations": [
+        "Auburn Hills, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501808342/",
+      "url": "https://trueinterview.io/jobs/whisker-machine-learning-engineering-intern-0cb65bea3b0d",
+      "postedAt": "2026-12-15T16:59:00.000Z",
+      "updatedAt": "2026-12-15T16:59:00.000Z"
+    },
+    {
+      "id": "9b75d68c-5e45-4e47-939b-39ac7c9d294f",
+      "company": "Samsung Electronics America",
+      "title": "Data Engineer Intern",
+      "locations": [
+        "Plano, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4493940666/",
+      "url": "https://trueinterview.io/jobs/samsung-electronics-america-data-engineer-intern-9b75d68c5e45",
+      "postedAt": "2026-12-15T16:58:00.000Z",
+      "updatedAt": "2026-12-15T16:58:00.000Z"
+    },
     {
       "id": "f5a4f2ef-6352-4af2-bb78-9f8a54ca4d91",
       "company": "Quest Analytics®,LLC",
@@ -34,6 +109,31 @@
       "updatedAt": "2026-12-15T16:25:00.000Z"
     },
     {
+      "id": "25aaa929-867a-441c-adbd-77e665470bb1",
+      "company": "Baxter International Inc.",
+      "title": "UI/UX Industrial Design Co-op",
+      "locations": [
+        "Batesville, IN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500734754/",
+      "url": "https://trueinterview.io/jobs/baxter-international-inc-ui-ux-industrial-design-co-op-25aaa929867a",
+      "postedAt": "2026-12-15T16:24:00.000Z",
+      "updatedAt": "2026-12-15T16:24:00.000Z"
+    },
+    {
       "id": "5596e2ee-0770-446e-9b3c-81a4be756a7c",
       "company": "Baxter International Inc.",
       "title": "Intern - Software Systems Engineer",
@@ -57,6 +157,31 @@
       "url": "https://trueinterview.io/jobs/baxter-international-inc-intern-software-systems-engineer-5596e2ee0770",
       "postedAt": "2026-12-15T16:20:00.000Z",
       "updatedAt": "2026-12-15T16:20:00.000Z"
+    },
+    {
+      "id": "d8dad834-c4dd-4e04-965b-f4f7bcb339a9",
+      "company": "Marketeq Talent",
+      "title": "Data Scientist Intern (U.S.A Only)",
+      "locations": [
+        "Miami, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502694394/",
+      "url": "https://trueinterview.io/jobs/marketeq-talent-data-scientist-intern-u-s-a-only-d8dad834c4dd",
+      "postedAt": "2026-12-15T16:09:00.000Z",
+      "updatedAt": "2026-12-15T16:09:00.000Z"
     },
     {
       "id": "a40278c0-8954-428a-8cd9-332b22945f85",
@@ -312,31 +437,6 @@
       "updatedAt": "2026-12-15T08:54:00.000Z"
     },
     {
-      "id": "7b29787f-cd70-44e6-9d72-f0f57964a90f",
-      "company": "Remote Hunter",
-      "title": "Intern - Software Engineer, AI",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501272080/",
-      "url": "https://trueinterview.io/jobs/remote-hunter-intern-software-engineer-ai-7b29787fcd70",
-      "postedAt": "2026-12-14T20:04:00.000Z",
-      "updatedAt": "2026-12-15T08:36:00.000Z"
-    },
-    {
       "id": "d57cf163-8734-44af-b8e4-9bc46f80eba6",
       "company": "Collins Aerospace",
       "title": "Software Engineering Co-op (Fall/Spring 2027)",
@@ -408,6 +508,31 @@
       "source": "indeed",
       "applyUrl": "https://www.audif1.com/career/details/2935326",
       "url": "https://trueinterview.io/jobs/audi-motorsport-ag-intern-data-science-transmission-development-8271bf09de49",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "id": "23c60861-fe79-4ecf-98c7-84857277a972",
+      "company": "CMA CGM",
+      "title": "IT Project Manager / Forward Deployed Engineer Intern - AI & Automation",
+      "locations": [
+        "Marseille, France"
+      ],
+      "cities": [],
+      "countries": [
+        "France"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.cmacgm-group.com/job-invite/589380/?locale=en_GB",
+      "url": "https://trueinterview.io/jobs/cma-cgm-it-project-manager-forward-deployed-engineer-intern-ai-23c60861fe79",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -47758,106 +47883,6 @@
       "updatedAt": "2026-11-15T18:34:00.000Z"
     },
     {
-      "id": "d18da591-b3a0-460b-9732-5a1d045eb4d7",
-      "company": "Motorola Solutions",
-      "title": "DSP (Digital Signal Processing) Software Engineering Intern - Summer 2027",
-      "locations": [
-        "Plantation, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4466378203/",
-      "url": "https://trueinterview.io/jobs/motorola-solutions-dsp-digital-signal-processing-software-d18da591b3a0",
-      "postedAt": "2026-11-15T17:29:00.000Z",
-      "updatedAt": "2026-11-15T17:29:00.000Z"
-    },
-    {
-      "id": "4745ebaf-bb27-444a-9df1-cddd82964c0c",
-      "company": "Direct Supply",
-      "title": "AI Engineer Intern",
-      "locations": [
-        "Milwaukee, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4466498952/",
-      "url": "https://trueinterview.io/jobs/direct-supply-ai-engineer-intern-4745ebafbb27",
-      "postedAt": "2026-11-15T17:04:00.000Z",
-      "updatedAt": "2026-11-15T17:04:00.000Z"
-    },
-    {
-      "id": "040104f1-8bf9-4536-858c-9d72bc7a9b46",
-      "company": "Voloridge Investment Management, LLC",
-      "title": "Quantitative Research Intern 2027",
-      "locations": [
-        "Jupiter, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Quantitative Finance",
-      "family": "Quantitative Finance",
-      "role": "Quantitative Researcher",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://job-boards.greenhouse.io/voloridgeinvestmentmanagement/jobs/4226247009",
-      "url": "https://trueinterview.io/jobs/voloridge-investment-management-llc-quantitative-research-intern-040104f18bf9",
-      "postedAt": "2026-11-15T16:52:00.000Z",
-      "updatedAt": "2026-11-15T16:52:00.000Z"
-    },
-    {
-      "id": "1bd742a4-49c8-4c72-9051-c9b8b008b8cc",
-      "company": "Constellation",
-      "title": "2027 Summer Information Technology Software Development Intern (Remote)",
-      "locations": [
-        "Baltimore, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4465196845/",
-      "url": "https://trueinterview.io/jobs/constellation-2027-summer-information-technology-software-1bd742a449c8",
-      "postedAt": "2026-11-15T16:46:00.000Z",
-      "updatedAt": "2026-11-15T16:46:00.000Z"
-    },
-    {
       "id": "80b5c9ef-87c5-4dd5-860a-9cd57e1a2dc4",
       "company": "Fanatics Collectibles",
       "title": "Summer 2027 Internship - Manufacturing Engineering & Capital Projects Intern",
@@ -59221,31 +59246,6 @@
       "url": "https://trueinterview.io/jobs/lumentum-internship-mechanical-engineer-75c12133ce95",
       "postedAt": "2026-10-19T00:00:00.000Z",
       "updatedAt": "2026-10-19T00:00:00.000Z"
-    },
-    {
-      "id": "8e3f1bc8-96b4-4246-b45a-12ff78775e9b",
-      "company": "tkda",
-      "title": "2027 Summer Intern - Civil Engineering, Transportation (Rail)",
-      "locations": [
-        "Riverside, California"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/tkda/19f3a4e2-cf97-4527-8acd-0e0a6e2bceb3",
-      "url": "https://trueinterview.io/jobs/tkda-2027-summer-intern-civil-engineering-transportation-rail-8e3f1bc896b4",
-      "postedAt": "2026-10-16T17:43:18.000Z",
-      "updatedAt": "2026-10-16T17:43:18.000Z"
     }
   ]
 }
