@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T13:08:35.120Z",
-  "count": 2270,
+  "listingsChangedAt": "2026-12-16T14:09:07.819Z",
+  "count": 2271,
   "listings": [
+    {
+      "id": "cc1ad7a7-6732-4be2-84d3-d2703bfd0fea",
+      "company": "Fox Factory",
+      "title": "Intern - Product Development Engineer",
+      "locations": [
+        "Coldwater, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503077319/",
+      "url": "https://trueinterview.io/jobs/fox-factory-intern-product-development-engineer-cc1ad7a76732",
+      "postedAt": "2026-12-16T12:17:00.000Z",
+      "updatedAt": "2026-12-16T12:17:00.000Z"
+    },
     {
       "id": "ca09c713-1d51-477a-858c-6a58ce475ace",
       "company": "Hydromenta Systems",
@@ -729,6 +754,31 @@
       "url": "https://trueinterview.io/jobs/metropolitan-transportation-authority-open-data-engineer-emerging-d0d6fefcaa70",
       "postedAt": "2026-12-16T00:04:00.000Z",
       "updatedAt": "2026-12-16T00:04:00.000Z"
+    },
+    {
+      "id": "d0f70fc7-dd45-4949-9cf6-9d03159e9357",
+      "company": "Lockheed Martin",
+      "title": "Job Title: Software Engineer Intern - Summer 2027",
+      "locations": [
+        "Huntsville, AL, USA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://lockheed.jobs.hr.cloud.sap/job/Software-Engineer-Intern-Summer-2027/24631-en_US",
+      "url": "https://trueinterview.io/jobs/lockheed-martin-job-title-software-engineer-intern-summer-2027-d0f70fc7dd45",
+      "postedAt": "2026-12-16T00:00:00.000Z",
+      "updatedAt": "2026-12-16T00:00:00.000Z"
     },
     {
       "id": "ae8dd7b5-5534-4df2-9d9a-b181fd40964c",
@@ -1717,6 +1767,31 @@
       "source": "indeed",
       "applyUrl": "https://aampower.wd1.myworkdayjobs.com/AAM-Career-Site/job/Auburn-Hills-MI/Kettering-Controls-Engineering-Co-Op_JREQ-227251",
       "url": "https://trueinterview.io/jobs/dauch-kettering-controls-engineering-co-op-52e2d36d8836",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "id": "64db8eb9-33d3-42ce-8640-2ae02c5ecf87",
+      "company": "Eaton",
+      "title": "Co-op: Design Engineer Fall 2027",
+      "locations": [
+        "Jackson, MS"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79433&lang=en_US&jobPipeline=Indeed",
+      "url": "https://trueinterview.io/jobs/eaton-co-op-design-engineer-fall-2027-64db8eb933d3",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -6368,38 +6443,6 @@
       "url": "https://trueinterview.io/jobs/brimhall-and-associates-software-engineering-intern-full-stack-8e26b3aee35a",
       "postedAt": "2026-12-11T00:47:15.000Z",
       "updatedAt": "2026-12-11T00:47:15.000Z"
-    },
-    {
-      "id": "58e3d2a2-daa7-4204-a8b4-3c254bdff4f1",
-      "company": "Seagate Technology",
-      "title": "Software Engineering Summer 2027 Intern - Edge Engineering Client Software",
-      "locations": [
-        "Fremont, CA",
-        "Fremont USA Research Center",
-        "Longmont, United States",
-        "Normandale, United States",
-        "Remote United States",
-        "Shakopee, United States"
-      ],
-      "cities": [
-        "Fremont, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://career41.sapsf.com/career?career_ns=job_listing&company=seagatetec&rcm_site_locale=en_US&career_job_req_id=15480",
-      "url": "https://trueinterview.io/jobs/seagate-technology-software-engineering-summer-2027-intern-edge-58e3d2a2daa7",
-      "postedAt": "2026-12-11T00:26:04.000Z",
-      "updatedAt": "2026-12-11T00:26:04.000Z"
     },
     {
       "id": "022cbe7a-4c70-4d12-9070-41e56a7e4f33",
@@ -47335,31 +47378,6 @@
       "url": "https://trueinterview.io/jobs/keyrock-defi-quant-trader-intern-credit-london-5dedd64bc83e",
       "postedAt": "2026-11-16T13:02:21.000Z",
       "updatedAt": "2026-11-16T13:02:21.000Z"
-    },
-    {
-      "id": "3af84745-aa25-42f4-976e-448a95185bf8",
-      "company": "HPE Aruba Networking",
-      "title": "ASIC Verification/Design Engineering Intern",
-      "locations": [
-        "Roseville, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490616104/",
-      "url": "https://trueinterview.io/jobs/hpe-aruba-networking-asic-verification-design-engineering-intern-3af84745aa25",
-      "postedAt": "2026-11-16T12:50:00.000Z",
-      "updatedAt": "2026-11-16T12:50:00.000Z"
     },
     {
       "id": "a0ffc1e0-51e3-487f-8528-07690c24d217",
