@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T14:09:07.819Z",
-  "count": 2271,
+  "listingsChangedAt": "2026-12-16T15:07:54.983Z",
+  "count": 2272,
   "listings": [
+    {
+      "id": "7bee2f49-b1a5-4047-847e-9d451bffccf7",
+      "company": "Pivotal Housing Partners",
+      "title": "IT Helpdesk Technician Intern - Must be Local to the Cincinnati area",
+      "locations": [
+        "9100 Centre Pointe Dr, West Chester, OH, 45069, US"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4735123?listingId=7a4e39ab-96a8-44a6-8be4-5941f7ca123c",
+      "url": "https://trueinterview.io/jobs/pivotal-housing-partners-it-helpdesk-technician-intern-must-be-7bee2f49b1a5",
+      "postedAt": "2026-12-16T19:08:19.000Z",
+      "updatedAt": "2026-12-16T19:08:19.000Z"
+    },
     {
       "id": "cc1ad7a7-6732-4be2-84d3-d2703bfd0fea",
       "company": "Fox Factory",
@@ -84,6 +109,31 @@
       "url": "https://trueinterview.io/jobs/caci-international-inc-application-developer-intern-summer-2027-6a6a13e16e65",
       "postedAt": "2026-12-16T11:30:00.000Z",
       "updatedAt": "2026-12-16T11:30:00.000Z"
+    },
+    {
+      "id": "2f0e10e3-c4d4-4574-b8a2-d1cbb512367d",
+      "company": "Huntington Ingalls",
+      "title": "NUMERICAL CONTROL PROGRAMMER SKILLBRIDGE INTERN",
+      "locations": [
+        "Virginia, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://career4.successfactors.com/career?career_ns=job_listing&company=huntingt01P2&rcm_site_locale=en_US&career_job_req_id=42443",
+      "url": "https://trueinterview.io/jobs/huntington-ingalls-numerical-control-programmer-skillbridge-intern-2f0e10e3c4d4",
+      "postedAt": "2026-12-16T10:39:18.000Z",
+      "updatedAt": "2026-12-16T10:39:18.000Z"
     },
     {
       "id": "e53c1b2c-32b8-4ac6-aba3-117b0be4450d",
@@ -188,6 +238,31 @@
       "url": "https://trueinterview.io/jobs/nvidia-developer-relations-intern-physical-ai-summer-2027-7a572f1aa283",
       "postedAt": "2026-12-16T06:37:00.000Z",
       "updatedAt": "2026-12-16T06:37:00.000Z"
+    },
+    {
+      "id": "1efaa527-60c3-4b28-9090-9a78ebde37fd",
+      "company": "B. Braun Group",
+      "title": "BBraun PA Active Devices Pump Software Engineering Intern",
+      "locations": [
+        "Allentown, PA, USA, 18109"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://career5.successfactors.eu/career?career_ns=job_listing&company=bbraunprd&rcm_site_locale=en_US&career_job_req_id=15415",
+      "url": "https://trueinterview.io/jobs/b-braun-group-bbraun-pa-active-devices-pump-software-engineering-1efaa52760c3",
+      "postedAt": "2026-12-16T06:29:57.000Z",
+      "updatedAt": "2026-12-16T06:29:57.000Z"
     },
     {
       "id": "132e41e5-7178-4f4e-bf7c-250f665726f0",
@@ -581,7 +656,8 @@
       "company": "EnerSys",
       "title": "AI Data Engineer Intern",
       "locations": [
-        "Pennsylvania, United States"
+        "Pennsylvania, United States",
+        "Anytown, PA, US, 19610"
       ],
       "cities": [],
       "countries": [
@@ -596,7 +672,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501871026/",
+      "applyUrl": "https://career2.successfactors.eu/career?career_ns=job_listing&company=EnerSysDP2&rcm_site_locale=en_US&career_job_req_id=14157",
       "url": "https://trueinterview.io/jobs/enersys-ai-data-engineer-intern-cbd69cbbae8e",
       "postedAt": "2026-12-16T00:50:00.000Z",
       "updatedAt": "2026-12-16T00:50:00.000Z"
@@ -750,7 +826,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501853419/",
+      "applyUrl": "https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE",
       "url": "https://trueinterview.io/jobs/metropolitan-transportation-authority-open-data-engineer-emerging-d0d6fefcaa70",
       "postedAt": "2026-12-16T00:04:00.000Z",
       "updatedAt": "2026-12-16T00:04:00.000Z"
@@ -939,31 +1015,6 @@
       "updatedAt": "2026-12-15T23:11:00.000Z"
     },
     {
-      "id": "99766880-9abf-4335-a1bd-2f5019254059",
-      "company": "State of Indiana",
-      "title": "Governor's Summer Intern - IHCDA - Data Analyst",
-      "locations": [
-        "Indianapolis, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502786007/",
-      "url": "https://trueinterview.io/jobs/state-of-indiana-governor-s-summer-intern-ihcda-data-analyst-997668809abf",
-      "postedAt": "2026-12-15T23:09:00.000Z",
-      "updatedAt": "2026-12-15T23:09:00.000Z"
-    },
-    {
       "id": "112d8a5a-2851-410e-9ca0-9cc547ba2119",
       "company": "Genentech",
       "title": "2027 Summer Intern - CSCoE - AI for Drug Discovery - Machine Learning Infrastructure",
@@ -1041,6 +1092,31 @@
       "updatedAt": "2026-12-15T22:46:00.000Z"
     },
     {
+      "id": "31a1f61f-56ea-49ce-9555-b746a5a15ac1",
+      "company": "WPS",
+      "title": "Data Analyst Intern- Summer 2027",
+      "locations": [
+        "Madison, WI, 53713"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8",
+      "url": "https://trueinterview.io/jobs/wps-data-analyst-intern-summer-2027-31a1f61f56ea",
+      "postedAt": "2026-12-15T22:19:50.000Z",
+      "updatedAt": "2026-12-15T22:19:50.000Z"
+    },
+    {
       "id": "0b7a6b03-e532-451d-8554-4b7e16a7be40",
       "company": "Powerus",
       "title": "Machine Learning and Autonomy Intern",
@@ -1114,6 +1190,57 @@
       "url": "https://trueinterview.io/jobs/antunes-firmware-engineering-intern-e0526336b9ed",
       "postedAt": "2026-12-15T20:19:00.000Z",
       "updatedAt": "2026-12-15T20:19:00.000Z"
+    },
+    {
+      "id": "0cb65bea-3b0d-4a3c-b9e6-1f3738fb5fef",
+      "company": "Whisker",
+      "title": "Machine Learning Engineering Intern",
+      "locations": [
+        "Auburn Hills, MI",
+        "1080 W Entrance Drive, Auburn Hills, MI, 48326, US"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4734206?listingId=8fc5e59d-6c0d-4b55-bef0-6bf038e99380",
+      "url": "https://trueinterview.io/jobs/whisker-machine-learning-engineering-intern-0cb65bea3b0d",
+      "postedAt": "2026-12-15T16:59:00.000Z",
+      "updatedAt": "2026-12-15T20:05:45.000Z"
+    },
+    {
+      "id": "88e94823-5581-42a7-aef8-398d5ee8eb48",
+      "company": "APEX Analytix",
+      "title": "AI Engineer Intern",
+      "locations": [
+        "Greensboro, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://ats.rippling.com/apexanalytix-careers/jobs/bf0a87a4-6760-454e-adad-3c6164cfacc7",
+      "url": "https://trueinterview.io/jobs/apex-analytix-ai-engineer-intern-88e948235581",
+      "postedAt": "2026-12-15T19:38:44.000Z",
+      "updatedAt": "2026-12-15T19:38:44.000Z"
     },
     {
       "id": "cded9645-90d0-40aa-8214-e7d027d3cfae",
@@ -1266,31 +1393,6 @@
       "url": "https://trueinterview.io/jobs/rave-aerospace-intern-manufacturing-software-engineering-add0feccbd58",
       "postedAt": "2026-12-15T18:21:00.000Z",
       "updatedAt": "2026-12-15T18:21:00.000Z"
-    },
-    {
-      "id": "0cb65bea-3b0d-4a3c-b9e6-1f3738fb5fef",
-      "company": "Whisker",
-      "title": "Machine Learning Engineering Intern",
-      "locations": [
-        "Auburn Hills, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501808342/",
-      "url": "https://trueinterview.io/jobs/whisker-machine-learning-engineering-intern-0cb65bea3b0d",
-      "postedAt": "2026-12-15T16:59:00.000Z",
-      "updatedAt": "2026-12-15T16:59:00.000Z"
     },
     {
       "id": "9b75d68c-5e45-4e47-939b-39ac7c9d294f",
@@ -2912,32 +3014,6 @@
       "url": "https://trueinterview.io/jobs/serco-software-engineering-intern-middletown-ri-90a4ec00d9b8",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T19:18:00.000Z"
-    },
-    {
-      "id": "5ef71884-5d73-455b-93ae-3ce7b6b7cfb2",
-      "company": "Crown Equipment",
-      "title": "System Administrator Co-Op - Summer 2027 - Indefinite Authorization Required",
-      "locations": [
-        "New Bremen",
-        "New Bremen, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://career4.successfactors.com/career?career_ns=job_listing&company=C0000169989P&rcm_site_locale=en_US&career_job_req_id=147667",
-      "url": "https://trueinterview.io/jobs/crown-equipment-system-administrator-co-op-summer-2027-indefinite-5ef718845d73",
-      "postedAt": "2026-12-14T19:10:29.000Z",
-      "updatedAt": "2026-12-14T19:10:29.000Z"
     },
     {
       "id": "2fb93ee0-2dde-4091-a3e7-4f9b65246ee3",
@@ -6879,32 +6955,6 @@
       "applyUrl": "https://www.linkedin.com/jobs/view/4501040265/",
       "url": "https://trueinterview.io/jobs/humble-robotics-autonomy-engineer-data-2027-internship-63ecf813f8e7",
       "postedAt": "2026-12-10T23:26:00.000Z",
-      "updatedAt": "2026-12-10T23:26:00.000Z"
-    },
-    {
-      "id": "a559eb1e-fc93-42c8-ae9f-cfdc182ebb33",
-      "company": "PACCAR Technical Center",
-      "title": "Summer Internship 2027 - Vehicle Software and Diagnostics Engineer",
-      "locations": [
-        "United States",
-        "Mount Vernon, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://career5.successfactors.eu/career?career_ns=job_listing&company=paccarinc&rcm_site_locale=en_US&career_job_req_id=74272",
-      "url": "https://trueinterview.io/jobs/paccar-technical-center-summer-internship-2027-vehicle-software-a559eb1efc93",
-      "postedAt": "2026-12-10T20:52:28.000Z",
       "updatedAt": "2026-12-10T23:26:00.000Z"
     },
     {
@@ -18933,31 +18983,6 @@
       "url": "https://trueinterview.io/jobs/lockheed-martin-engineering-intern-65a954a14a98",
       "postedAt": "2026-12-02T16:02:00.000Z",
       "updatedAt": "2026-12-02T16:02:00.000Z"
-    },
-    {
-      "id": "98d29d94-e5b0-402a-944c-4377f9c0d793",
-      "company": "Ericsson",
-      "title": "Cybersecurity Intern",
-      "locations": [
-        "Texas, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://career2.successfactors.eu/career?career_ns=job_listing&company=Ericsson&rcm_site_locale=en_US&career_job_req_id=795522",
-      "url": "https://trueinterview.io/jobs/ericsson-cybersecurity-intern-98d29d94e5b0",
-      "postedAt": "2026-12-02T15:49:57.000Z",
-      "updatedAt": "2026-12-02T15:49:57.000Z"
     },
     {
       "id": "263127da-1124-47de-9084-cfc106756a56",
