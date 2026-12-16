@@ -5,9 +5,86 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T07:09:24.855Z",
-  "count": 2303,
+  "listingsChangedAt": "2026-12-16T08:13:09.758Z",
+  "count": 2285,
   "listings": [
+    {
+      "id": "f4045341-7e7b-4a78-aeaa-6bb02af3b012",
+      "company": "Archer",
+      "title": "Networking Research Engineer – Summer 2027 Intern",
+      "locations": [
+        "Cambridge, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "Research Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501883681/",
+      "url": "https://trueinterview.io/jobs/archer-networking-research-engineer-summer-2027-intern-f40453417e7b",
+      "postedAt": "2026-12-16T07:22:00.000Z",
+      "updatedAt": "2026-12-16T07:22:00.000Z"
+    },
+    {
+      "id": "ad2144be-98c2-4223-847c-2e2090cf395b",
+      "company": "7-Eleven",
+      "title": "Fuel Pricing Data Scientist Intern",
+      "locations": [
+        "Irving, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503041689/",
+      "url": "https://trueinterview.io/jobs/7-eleven-fuel-pricing-data-scientist-intern-ad2144be98c2",
+      "postedAt": "2026-12-16T06:55:00.000Z",
+      "updatedAt": "2026-12-16T06:55:00.000Z"
+    },
+    {
+      "id": "7a572f1a-a283-4f29-a1df-7d8ec37b6536",
+      "company": "NVIDIA",
+      "title": "Developer Relations Intern, Physical AI - Summer 2027",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501880752/",
+      "url": "https://trueinterview.io/jobs/nvidia-developer-relations-intern-physical-ai-summer-2027-7a572f1aa283",
+      "postedAt": "2026-12-16T06:37:00.000Z",
+      "updatedAt": "2026-12-16T06:37:00.000Z"
+    },
     {
       "id": "132e41e5-7178-4f4e-bf7c-250f665726f0",
       "company": "Cobot",
@@ -935,33 +1012,6 @@
       "updatedAt": "2026-12-15T19:36:00.000Z"
     },
     {
-      "id": "04e03ed6-cbfd-4411-bfde-d7d7909c581a",
-      "company": "Cadence",
-      "title": "Software Engineering Intern - Circuit Simulation",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4494078709/",
-      "url": "https://trueinterview.io/jobs/cadence-software-engineering-intern-circuit-simulation-04e03ed6cbfd",
-      "postedAt": "2026-12-15T19:22:00.000Z",
-      "updatedAt": "2026-12-15T19:22:00.000Z"
-    },
-    {
       "id": "b16c5c00-c419-4e25-8fe8-4cf89f29b86a",
       "company": "Savannah River National Laboratory",
       "title": "ASPIRE Software Developer Undergraduate Intern",
@@ -1645,6 +1695,31 @@
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
     {
+      "id": "e79f69c2-cefe-4765-8a23-f1a762c9f88f",
+      "company": "Neptune Medical",
+      "title": "FPGA & Embedded Vision Engineer Co-op",
+      "locations": [
+        "Burlingame, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://job-boards.greenhouse.io/neptunemedical/jobs/4764895005",
+      "url": "https://trueinterview.io/jobs/neptune-medical-fpga-and-embedded-vision-engineer-co-op-e79f69c2cefe",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
       "id": "d9a1eee7-a7c0-4138-b78c-ae4cc43e5092",
       "company": "Nokia",
       "title": "TRX Engineer Co-op",
@@ -1657,7 +1732,7 @@
       ],
       "remote": "onsite",
       "category": "Other",
-      "family": "Software",
+      "family": "Hardware & Engineering",
       "role": "Other",
       "seniority": "intern",
       "level": "newgrad",
@@ -34264,33 +34339,6 @@
       "updatedAt": "2026-11-23T06:00:00.000Z"
     },
     {
-      "id": "887de592-f1ef-44df-bcac-ba4db352577b",
-      "company": "Cadence Design Systems",
-      "title": "Software Engineering Intern - Circuit Simulation",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://cadence.wd1.myworkdayjobs.com/en-US/External_Careers/job/AUSTIN/Software-Engineering-Intern---Circuit-Simulation_R57251-1",
-      "url": "https://trueinterview.io/jobs/cadence-design-systems-software-engineering-intern-circuit-887de592f1ef",
-      "postedAt": "2026-11-23T06:00:00.000Z",
-      "updatedAt": "2026-11-23T06:00:00.000Z"
-    },
-    {
       "id": "a0dddc66-b7ad-4f22-be90-a2bcfb772ea9",
       "company": "CGI",
       "title": "Winter 2027 Co-op: Developer (4 months)",
@@ -47645,360 +47693,6 @@
       "updatedAt": "2026-11-16T08:30:00.000Z"
     },
     {
-      "id": "18153888-3275-4c84-b6b3-e1a81bac0690",
-      "company": "NeuroSpark AI",
-      "title": "AI Inference Interns (Engineer / GTM)",
-      "locations": [
-        "Santa Clara, CA"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490256946/",
-      "url": "https://trueinterview.io/jobs/neurospark-ai-ai-inference-interns-engineer-gtm-181538883275",
-      "postedAt": "2026-11-16T07:49:00.000Z",
-      "updatedAt": "2026-11-16T07:49:00.000Z"
-    },
-    {
-      "id": "73f02812-71cc-4f2c-8201-d3c685f37153",
-      "company": "Origin Medical",
-      "title": "AI Research Intern (Deep Learning & Medical Imaging)",
-      "locations": [
-        "Oklahoma City, OK"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490259435/",
-      "url": "https://trueinterview.io/jobs/origin-medical-ai-research-intern-deep-learning-and-medical-imaging-73f0281271cc",
-      "postedAt": "2026-11-16T07:04:00.000Z",
-      "updatedAt": "2026-11-16T07:04:00.000Z"
-    },
-    {
-      "id": "db279456-6bd5-4a09-8dea-b1db15ddcd5f",
-      "company": "Analog Devices",
-      "title": "Embedded Hardware & Firmware Intern (Health Solutions)",
-      "locations": [
-        "Wilmington, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Embedded-Hardware---Firmware-Intern--Health-Solutions-_R269166",
-      "url": "https://trueinterview.io/jobs/analog-devices-embedded-hardware-and-firmware-intern-health-db2794566bd5",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "c5fdb5b6-a8b6-4da3-8211-9dba1b221d1c",
-      "company": "Analog Devices",
-      "title": "Software Engineering Intern (Medical Device & Healthcare Integration)",
-      "locations": [
-        "Wilmington, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/US-MA-Wilmington/Software-Engineering-Intern--Medical-Device---Healthcare-Integration-_R269165",
-      "url": "https://trueinterview.io/jobs/analog-devices-software-engineering-intern-medical-device-c5fdb5b6a8b6",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "d7568826-a0f9-4c98-9a23-d8bdf8279fa9",
-      "company": "Bloomberg Industry Group",
-      "title": "Engineering Intern",
-      "locations": [
-        "Arlington, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://bloomberg.wd1.myworkdayjobs.com/en-US/Bloombergindustrygroup_External_Career_Site/job/Arlington-VA---1801-S-Bell-INDG/Engineering-Intern_145703",
-      "url": "https://trueinterview.io/jobs/bloomberg-industry-group-engineering-intern-d7568826a0f9",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "a79cbecb-cc80-419a-956f-acd18b332bb4",
-      "company": "Bread Financial",
-      "title": "Intern - Software Engineering",
-      "locations": [
-        "Columbus, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.breadfinancial.com/us/en/job/R1013421",
-      "url": "https://trueinterview.io/jobs/bread-financial-intern-software-engineering-a79cbecbcc80",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "91848a59-ed07-4df7-b1f0-41bc3103ed3b",
-      "company": "CAE",
-      "title": "Automation Intern",
-      "locations": [
-        "Irving, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://cae.wd3.myworkdayjobs.com/en-US/career/job/Irving/Automation-Intern_121836",
-      "url": "https://trueinterview.io/jobs/cae-automation-intern-91848a59ed07",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "b9fc0fc4-1987-4fb9-b113-490996ed5549",
-      "company": "Cognizant",
-      "title": "Software Engineering Internship",
-      "locations": [
-        "Teaneck, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.cognizant.com/global-en/jobs/00071182793/software-engineering-internship/",
-      "url": "https://trueinterview.io/jobs/cognizant-software-engineering-internship-b9fc0fc41987",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "d87ba67b-4ef4-448a-b594-6fe385a522ed",
-      "company": "Colliers",
-      "title": "Information Technology/Application Development Internship",
-      "locations": [
-        "Minneapolis, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://colliers.wd3.myworkdayjobs.com/en-US/Colliers-External-Career-Site/job/Minneapolis-Minnesota-United-States-of-America/Information-Technology-Application-Development-Internship_JR18838",
-      "url": "https://trueinterview.io/jobs/colliers-information-technology-application-development-internship-d87ba67b4ef4",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "a8af7e85-525b-4b8d-8b83-9b99017454d5",
-      "company": "Collins Aerospace",
-      "title": "Electrical Engineer Co-Op (Spring/Summer 2027)",
-      "locations": [
-        "Cedar Rapids, IA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.rtx.com/global/en/job/01873469",
-      "url": "https://trueinterview.io/jobs/collins-aerospace-electrical-engineer-co-op-spring-summer-2027-a8af7e85525b",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "03ae0acc-9645-49f7-8a69-0699e61e0d3c",
-      "company": "Flowserve",
-      "title": "Project Engineer Co-op",
-      "locations": [
-        "Rancho Dominguez, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://flowserve.wd1.myworkdayjobs.com/applied/job/Rancho-Dominguez-California-US/Project-Engineer-Co-op_R-21052",
-      "url": "https://trueinterview.io/jobs/flowserve-project-engineer-co-op-03ae0acc9645",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "fe38fe77-2ddd-40d6-8330-ea9b37915d18",
-      "company": "Integration Innovation, Inc",
-      "title": "Embedded Systems Reverse Engineer Intern",
-      "locations": [
-        "Washington, DC"
-      ],
-      "cities": [
-        "Washington, DC"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers-i3-corps.icims.com/jobs/5588/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/integration-innovation-inc-embedded-systems-reverse-engineer-intern-fe38fe772ddd",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "da543e5d-3b8d-41ef-af5d-586e81281a95",
-      "company": "JMP Statistical Discovery",
-      "title": "JMP 2027 Summer Internship; Core User Interface Team R&D (Master's/PhD)",
-      "locations": [
-        "Cary, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Frontend Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jmp-sas.icims.com/jobs/47455/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/jmp-statistical-discovery-jmp-2027-summer-internship-core-user-da543e5d3b8d",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "cee33589-6eb0-4424-99b3-5a38369b45b5",
-      "company": "KLA",
-      "title": "Firmware Intern",
-      "locations": [
-        "Milpitas, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Milpitas-CA/Firmware-Intern_2642154-1",
-      "url": "https://trueinterview.io/jobs/kla-firmware-intern-cee335896eb0",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
       "id": "dc5b9358-1bec-4f7f-8ebf-90bb94222e56",
       "company": "Liebherr Group",
       "title": "HIL Systems Engineering Intern - Summer 2027",
@@ -48070,158 +47764,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.mercedes-benz.com/intern-digital-product-ai-engineering-for-version-management-246895-MER00049MT",
       "url": "https://trueinterview.io/jobs/mercedes-benz-group-intern-digital-product-and-ai-engineering-105e5f83aa53",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "d0c49754-32a6-4dd5-8463-592eff3b9cf0",
-      "company": "PTC",
-      "title": "Onshape Performance Engineering Intern (Summer 2027)",
-      "locations": [
-        "Boston, MA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ptc.wd1.myworkdayjobs.com/en-US/PTC/job/Boston-MA-USA/Onshape-Performance-Engineering-Intern--Summer-2027-_JR112929",
-      "url": "https://trueinterview.io/jobs/ptc-onshape-performance-engineering-intern-summer-2027-d0c4975432a6",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "82dd4db9-85db-4b96-967f-875a9a907e83",
-      "company": "Rochester Regional Health",
-      "title": "RIT Co-op: Identity Access & Management",
-      "locations": [
-        "Rochester, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman-Campus/RIT-Co-op--Identity-Access---Management_REQ_243191",
-      "url": "https://trueinterview.io/jobs/rochester-regional-health-rit-co-op-identity-access-and-management-82dd4db985db",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "9f93c551-efcb-418f-aa91-35f39e5f462a",
-      "company": "Schweitzer Engineering Laboratories",
-      "title": "Software Engineer Intern",
-      "locations": [
-        "Pullman, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://selinc.wd1.myworkdayjobs.com/SEL/job/Washington---Pullman/Software-Engineer-Intern_2026-24060",
-      "url": "https://trueinterview.io/jobs/schweitzer-engineering-laboratories-software-engineer-intern-9f93c551efcb",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "984f53b9-7f70-4ff6-9e24-2f0366dfbc6c",
-      "company": "SRI International",
-      "title": "Drexel University Co-op: Embedded Software Engineering",
-      "locations": [
-        "Princeton, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers-sri.icims.com/jobs/6542/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/sri-international-drexel-university-co-op-embedded-software-984f53b97f70",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "19924a9f-e3ba-4573-a7ba-33f9f1426ccf",
-      "company": "SRI International",
-      "title": "Drexel University Co-op: Software Engineering/Full stack development",
-      "locations": [
-        "Princeton, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers-sri.icims.com/jobs/6541/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/sri-international-drexel-university-co-op-software-engineering-full-19924a9fe3ba",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "c496bd41-58ec-4621-9f9f-a8839fcfd5b5",
-      "company": "Tektronix",
-      "title": "Hardware Verification Engineer Co-Op (Spring 2027)",
-      "locations": [
-        "Solon, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ralliant.eightfold.ai/careers/job/1133915744216",
-      "url": "https://trueinterview.io/jobs/tektronix-hardware-verification-engineer-co-op-spring-2027-c496bd4158ec",
       "postedAt": "2026-11-16T06:00:00.000Z",
       "updatedAt": "2026-11-16T06:00:00.000Z"
     },
