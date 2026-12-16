@@ -5,9 +5,61 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-15T23:09:49.823Z",
-  "count": 2300,
+  "listingsChangedAt": "2026-12-16T00:23:14.258Z",
+  "count": 2302,
   "listings": [
+    {
+      "id": "26bd863e-ede4-4d8a-8c78-33478fa0d50a",
+      "company": "Stirista",
+      "title": "Software Engineering/PMO Intern",
+      "locations": [
+        "Texas, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4471114784/",
+      "url": "https://trueinterview.io/jobs/stirista-software-engineering-pmo-intern-26bd863eede4",
+      "postedAt": "2026-12-15T23:11:00.000Z",
+      "updatedAt": "2026-12-15T23:11:00.000Z"
+    },
+    {
+      "id": "92704e27-06da-4757-9244-22290fde25e2",
+      "company": "Oscar Health",
+      "title": "Technical Product Manager Intern",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Product & Design",
+      "family": "Software",
+      "role": "Product Manager",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500777612/",
+      "url": "https://trueinterview.io/jobs/oscar-health-technical-product-manager-intern-92704e2706da",
+      "postedAt": "2026-12-15T22:46:00.000Z",
+      "updatedAt": "2026-12-15T22:46:00.000Z"
+    },
     {
       "id": "2578ac01-550d-442f-af84-d14d088224c5",
       "company": "Genmab",
@@ -923,6 +975,33 @@
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
     {
+      "id": "ae8dd7b5-5534-4df2-9d9a-b181fd40964c",
+      "company": "Shield",
+      "title": "June 2027 Co-Op Software Engineer - Hardware Test - 6381",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "cities": [
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333",
+      "url": "https://trueinterview.io/jobs/shield-june-2027-co-op-software-engineer-hardware-test-6381-ae8dd7b55534",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
       "id": "68a62d03-61d1-475c-a830-af2aba411515",
       "company": "Tesla",
       "title": "Internship, Content Integration Engineer, Vehicle Firmware (Summer 2027)",
@@ -1470,7 +1549,7 @@
       "updatedAt": "2026-12-14T23:44:00.000Z"
     },
     {
-      "id": "c1d9f82b-645d-4290-bda9-2c21e5611677",
+      "id": "5b2783df-497e-4490-a9be-ef5399ca1bfe",
       "company": "Starkey Hearing",
       "title": "Software Engineering Intern",
       "locations": [
@@ -1488,10 +1567,10 @@
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502273077/",
-      "url": "https://trueinterview.io/jobs/starkey-hearing-software-engineering-intern-c1d9f82b645d",
-      "postedAt": "2026-12-14T23:44:00.000Z",
+      "source": "indeed",
+      "applyUrl": "https://recruiting2.ultipro.com/STA1003STARK/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=cc2cedc6-691e-44b7-8e24-b950320792f7&postingId=5ab8e435-b6a8-4040-9ee8-744e5e6568fe",
+      "url": "https://trueinterview.io/jobs/starkey-hearing-software-engineering-intern-5b2783df497e",
+      "postedAt": "2026-12-14T18:30:34.000Z",
       "updatedAt": "2026-12-14T23:44:00.000Z"
     },
     {
@@ -1932,31 +2011,6 @@
       "url": "https://trueinterview.io/jobs/warp-sciences-member-of-technical-staff-intern-post-training-2fb93ee02dde",
       "postedAt": "2026-12-14T19:05:00.000Z",
       "updatedAt": "2026-12-14T19:05:00.000Z"
-    },
-    {
-      "id": "5b2783df-497e-4490-a9be-ef5399ca1bfe",
-      "company": "Starkey",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "Eden Prairie, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting2.ultipro.com/STA1003STARK/JobBoard/aa9d7813-93e5-4731-9f45-8ccb56bea5fd/OpportunityDetail?opportunityId=cc2cedc6-691e-44b7-8e24-b950320792f7&postingId=5ab8e435-b6a8-4040-9ee8-744e5e6568fe",
-      "url": "https://trueinterview.io/jobs/starkey-software-engineering-intern-5b2783df497e",
-      "postedAt": "2026-12-14T18:30:34.000Z",
-      "updatedAt": "2026-12-14T18:30:34.000Z"
     },
     {
       "id": "bc98a81a-6429-4c48-ba37-710e757f483e",
