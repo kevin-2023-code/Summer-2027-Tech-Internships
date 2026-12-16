@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T17:07:08.766Z",
-  "count": 2271,
+  "listingsChangedAt": "2026-12-16T18:09:26.475Z",
+  "count": 2270,
   "listings": [
     {
       "id": "7bee2f49-b1a5-4047-847e-9d451bffccf7",
@@ -84,6 +84,31 @@
       "updatedAt": "2026-12-16T16:07:00.000Z"
     },
     {
+      "id": "e1a6f7be-b2c0-42e0-afb6-7685d7a56e43",
+      "company": "Siemens",
+      "title": "Research Intern – Machine Learning for Electronics Design Automation",
+      "locations": [
+        "Princeton, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494709109/",
+      "url": "https://trueinterview.io/jobs/siemens-research-intern-machine-learning-for-electronics-design-e1a6f7beb2c0",
+      "postedAt": "2026-12-16T16:05:00.000Z",
+      "updatedAt": "2026-12-16T16:05:00.000Z"
+    },
+    {
       "id": "05689004-ccdb-4991-9d0d-75fdebface47",
       "company": "Lockheed Martin",
       "title": "Data Engineer- Intern",
@@ -159,6 +184,33 @@
       "url": "https://trueinterview.io/jobs/thermiq-systems-firmware-and-software-test-intern-4eb09e2ce722",
       "postedAt": "2026-12-16T14:18:00.000Z",
       "updatedAt": "2026-12-16T14:18:00.000Z"
+    },
+    {
+      "id": "db2bc31a-6a46-4918-bfdf-9f335443a9f4",
+      "company": "HUD",
+      "title": "Research Engineer Intern (Summer 2027)",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "Research Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502139062/",
+      "url": "https://trueinterview.io/jobs/hud-research-engineer-intern-summer-2027-db2bc31a6a46",
+      "postedAt": "2026-12-16T14:05:00.000Z",
+      "updatedAt": "2026-12-16T14:05:00.000Z"
     },
     {
       "id": "cc1ad7a7-6732-4be2-84d3-d2703bfd0fea",
@@ -47168,56 +47220,6 @@
       "updatedAt": "2026-11-16T19:09:44.000Z"
     },
     {
-      "id": "b30c1419-a318-471d-bd9d-121f3c9360da",
-      "company": "Apple",
-      "title": "Generative AI Intern - Camera Algorithms",
-      "locations": [
-        "Beijing, 100045, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.apple.com/en-us/details/200694225/generative-ai-intern-camera-algorithms",
-      "url": "https://trueinterview.io/jobs/apple-generative-ai-intern-camera-algorithms-b30c1419a318",
-      "postedAt": "2026-11-16T17:07:25.000Z",
-      "updatedAt": "2026-11-16T17:07:25.000Z"
-    },
-    {
-      "id": "eb980680-923d-4f1c-82d2-790f28ba44fc",
-      "company": "Southern Farm Bureau Life Insurance Company",
-      "title": "Cyber Security Co-Op",
-      "locations": [
-        "Jackson, MS"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruiting2.ultipro.com/SOU1016SFBLI/JobBoard/adba73e4-f371-45d0-a5d2-32260abcd2f8/OpportunityDetail?opportunityId=1fb6a932-625e-4c2c-b8b6-27d91c456143&postingId=463714cc-51c3-47cf-bbc4-9d90c938c2fd",
-      "url": "https://trueinterview.io/jobs/southern-farm-bureau-life-insurance-company-cyber-security-co-op-eb980680923d",
-      "postedAt": "2026-11-16T16:48:49.000Z",
-      "updatedAt": "2026-11-16T16:48:49.000Z"
-    },
-    {
       "id": "c6afb623-ebb6-4a99-aa60-f0448f68415e",
       "company": "SAP IT Business Systeme",
       "title": "SAP iXp Intern - Full-stack Software Developer",
@@ -58576,33 +58578,6 @@
       "url": "https://trueinterview.io/jobs/experian-ai-developer-intern-45808ad7cd61",
       "postedAt": "2026-10-19T14:47:40.000Z",
       "updatedAt": "2026-10-19T14:47:40.000Z"
-    },
-    {
-      "id": "4bf5a4bb-3b88-4e59-8c7a-5cb56aff1aa5",
-      "company": "Meta",
-      "title": "Softgoods Product Design Engineering Intern",
-      "locations": [
-        "Sunnyvale, CA, United States"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.metacareers.com/profile/job_details/1111723361506997/",
-      "url": "https://trueinterview.io/jobs/meta-softgoods-product-design-engineering-intern-4bf5a4bb3b88",
-      "postedAt": "2026-10-19T14:41:43.000Z",
-      "updatedAt": "2026-10-19T14:41:43.000Z"
     },
     {
       "id": "a6a1b39a-700c-4760-8232-71b83b260bd7",
