@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T06:12:59.480Z",
-  "count": 2311,
+  "listingsChangedAt": "2026-12-16T07:09:24.855Z",
+  "count": 2303,
   "listings": [
     {
       "id": "132e41e5-7178-4f4e-bf7c-250f665726f0",
@@ -1214,31 +1214,6 @@
       "updatedAt": "2026-12-15T16:24:00.000Z"
     },
     {
-      "id": "5596e2ee-0770-446e-9b3c-81a4be756a7c",
-      "company": "Baxter International Inc.",
-      "title": "Intern - Software Systems Engineer",
-      "locations": [
-        "Raleigh, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500734755/",
-      "url": "https://trueinterview.io/jobs/baxter-international-inc-intern-software-systems-engineer-5596e2ee0770",
-      "postedAt": "2026-12-15T16:20:00.000Z",
-      "updatedAt": "2026-12-15T16:20:00.000Z"
-    },
-    {
       "id": "d8dad834-c4dd-4e04-965b-f4f7bcb339a9",
       "company": "Marketeq Talent",
       "title": "Data Scientist Intern (U.S.A Only)",
@@ -1670,6 +1645,31 @@
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
     {
+      "id": "d9a1eee7-a7c0-4138-b78c-ae4cc43e5092",
+      "company": "Nokia",
+      "title": "TRX Engineer Co-op",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/42616",
+      "url": "https://trueinterview.io/jobs/nokia-trx-engineer-co-op-d9a1eee7a7c0",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
       "id": "0b5c62bf-1f1e-42a6-80a1-8933d3b99074",
       "company": "RBC",
       "title": "2027 Summer - CDO, Business Intelligence Developer/Engineer Intern (4 Months)",
@@ -2061,7 +2061,7 @@
       "updatedAt": "2026-12-15T00:20:00.000Z"
     },
     {
-      "id": "b0da0ba6-5cb9-4304-b8af-8a07ffa09004",
+      "id": "b86027d2-4815-439e-877e-ec2c8b5d5e36",
       "company": "BAE Systems, Inc.",
       "title": "Cyber Security Software Developer Internship",
       "locations": [
@@ -2074,15 +2074,15 @@
       "remote": "onsite",
       "category": "Software",
       "family": "Software",
-      "role": "Security Engineer",
+      "role": "Software Engineer",
       "seniority": "intern",
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500358466/",
-      "url": "https://trueinterview.io/jobs/bae-systems-inc-cyber-security-software-developer-internship-b0da0ba65cb9",
-      "postedAt": "2026-12-15T00:16:00.000Z",
+      "source": "indeed",
+      "applyUrl": "https://jobs.baesystems.com/global/en/job/133623BR",
+      "url": "https://trueinterview.io/jobs/bae-systems-inc-cyber-security-software-developer-internship-b86027d24815",
+      "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-15T00:16:00.000Z"
     },
     {
@@ -3282,56 +3282,6 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/d6k89omu2us",
       "url": "https://trueinterview.io/jobs/artefact-ai-applied-engineer-intern-a3075d786554",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
-      "id": "b86027d2-4815-439e-877e-ec2c8b5d5e36",
-      "company": "BAE Systems USA",
-      "title": "Cyber Security Software Developer Internship",
-      "locations": [
-        "Falls Church, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.baesystems.com/global/en/job/133623BR",
-      "url": "https://trueinterview.io/jobs/bae-systems-usa-cyber-security-software-developer-internship-b86027d24815",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
-      "id": "fe1d110e-9ba4-4344-af17-20da60afd87c",
-      "company": "Baxter",
-      "title": "Intern - Software Systems Engineer",
-      "locations": [
-        "Raleigh, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.baxter.com/en/job/raleigh/intern-software-systems-engineer/152/104600108960",
-      "url": "https://trueinterview.io/jobs/baxter-intern-software-systems-engineer-fe1d110e9ba4",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -47747,60 +47697,6 @@
       "updatedAt": "2026-11-16T07:04:00.000Z"
     },
     {
-      "id": "09c2fd82-8be3-4253-b943-ee4747b1aacb",
-      "company": "PayPal",
-      "title": "Full Stack Software Engineer Intern",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491292346/",
-      "url": "https://trueinterview.io/jobs/paypal-full-stack-software-engineer-intern-09c2fd828be3",
-      "postedAt": "2026-11-16T06:22:00.000Z",
-      "updatedAt": "2026-11-16T06:22:00.000Z"
-    },
-    {
-      "id": "49eb51cb-e721-4ad3-81f2-ebc0b1672f8b",
-      "company": "PayPal",
-      "title": "Software Engineer Intern - Backend",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491298025/",
-      "url": "https://trueinterview.io/jobs/paypal-software-engineer-intern-backend-49eb51cbe721",
-      "postedAt": "2026-11-16T06:22:00.000Z",
-      "updatedAt": "2026-11-16T06:22:00.000Z"
-    },
-    {
       "id": "db279456-6bd5-4a09-8dea-b1db15ddcd5f",
       "company": "Analog Devices",
       "title": "Embedded Hardware & Firmware Intern (Health Solutions)",
@@ -48026,31 +47922,6 @@
       "updatedAt": "2026-11-16T06:00:00.000Z"
     },
     {
-      "id": "dd68c813-080d-4aa7-b5a8-cadda3ded957",
-      "company": "GE Vernova",
-      "title": "GEN VS Quality and Lean Digitalization Intern-2",
-      "locations": [
-        "Schenectady, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.gevernova.com/gen-vs-quality-and-lean-digitalization-intern-2/job/R5053982",
-      "url": "https://trueinterview.io/jobs/ge-vernova-gen-vs-quality-and-lean-digitalization-intern-2-dd68c813080d",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
       "id": "fe38fe77-2ddd-40d6-8330-ea9b37915d18",
       "company": "Integration Innovation, Inc",
       "title": "Embedded Systems Reverse Engineer Intern",
@@ -48099,33 +47970,6 @@
       "source": "indeed",
       "applyUrl": "https://jmp-sas.icims.com/jobs/47455/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
       "url": "https://trueinterview.io/jobs/jmp-statistical-discovery-jmp-2027-summer-internship-core-user-da543e5d3b8d",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "66478eb1-de52-4f4f-a0d1-8cdede213a0c",
-      "company": "JPMorganChase",
-      "title": "2027 Consumer & Community Banking -Summer Associate",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jpmorganchase.contacthr.com/154255934",
-      "url": "https://trueinterview.io/jobs/jpmorganchase-2027-consumer-and-community-banking-summer-associate-66478eb1de52",
       "postedAt": "2026-11-16T06:00:00.000Z",
       "updatedAt": "2026-11-16T06:00:00.000Z"
     },
@@ -48257,31 +48101,6 @@
       "updatedAt": "2026-11-16T06:00:00.000Z"
     },
     {
-      "id": "4c80d09b-3b6b-40b1-bcce-983fe22ab772",
-      "company": "Rochester Regional Health",
-      "title": "RIT Co-op: Data & Analytics Services",
-      "locations": [
-        "Rochester, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://rrhs.wd5.myworkdayjobs.com/RRH/job/Riedman-Campus/RIT-Co-op--Data---Analytics-Services_REQ_243645",
-      "url": "https://trueinterview.io/jobs/rochester-regional-health-rit-co-op-data-and-analytics-services-4c80d09b3b6b",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
       "id": "82dd4db9-85db-4b96-967f-875a9a907e83",
       "company": "Rochester Regional Health",
       "title": "RIT Co-op: Identity Access & Management",
@@ -48404,31 +48223,6 @@
       "applyUrl": "https://ralliant.eightfold.ai/careers/job/1133915744216",
       "url": "https://trueinterview.io/jobs/tektronix-hardware-verification-engineer-co-op-spring-2027-c496bd4158ec",
       "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "13464dae-5934-4f9e-8f70-a6ccef22fe08",
-      "company": "VIAVI Solutions",
-      "title": "Software Engineering Co-op",
-      "locations": [
-        "Germantown, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://viavisolutions.wd1.myworkdayjobs.com/en-US/careers/job/Germantown-MD-USA/Software-Engineering-Co-op_260005308-1",
-      "url": "https://trueinterview.io/jobs/viavi-solutions-software-engineering-co-op-13464dae5934",
-      "postedAt": "2026-11-16T04:32:00.000Z",
       "updatedAt": "2026-11-16T06:00:00.000Z"
     },
     {
