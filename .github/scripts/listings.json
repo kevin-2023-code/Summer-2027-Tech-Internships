@@ -5,9 +5,217 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T00:23:14.258Z",
-  "count": 2302,
+  "listingsChangedAt": "2026-12-16T01:08:51.910Z",
+  "count": 2299,
   "listings": [
+    {
+      "id": "43e2cacd-ae23-4454-879e-bcb75caba1f0",
+      "company": "apexanalytix",
+      "title": "AI Engineer Intern",
+      "locations": [
+        "Greensboro, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501854188/",
+      "url": "https://trueinterview.io/jobs/apexanalytix-ai-engineer-intern-43e2cacdae23",
+      "postedAt": "2026-12-16T00:17:00.000Z",
+      "updatedAt": "2026-12-16T00:17:00.000Z"
+    },
+    {
+      "id": "718ab232-3db8-49b6-9f6c-848875231850",
+      "company": "Moody's Corporation",
+      "title": "Software Engineering Summer Intern",
+      "locations": [
+        "Newark, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://career8.successfactors.com/career?company=MoodysProd&career_ns=job_listing&career_job_req_id=14597&lang=en_US&jobPipeline=Indeed",
+      "url": "https://trueinterview.io/jobs/moody-s-corporation-software-engineering-summer-intern-718ab2323db8",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-16T00:13:00.000Z"
+    },
+    {
+      "id": "e9f602b2-c51c-4385-8e93-e1f89fe42791",
+      "company": "Powerus",
+      "title": "Software Engineering Intern",
+      "locations": [
+        "Rock Hill, SC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502768001/",
+      "url": "https://trueinterview.io/jobs/powerus-software-engineering-intern-e9f602b2c51c",
+      "postedAt": "2026-12-16T00:08:00.000Z",
+      "updatedAt": "2026-12-16T00:08:00.000Z"
+    },
+    {
+      "id": "ae8dd7b5-5534-4df2-9d9a-b181fd40964c",
+      "company": "Shield",
+      "title": "June 2027 Co-Op Software Engineer - Hardware Test - 6381",
+      "locations": [
+        "Seattle, WA"
+      ],
+      "cities": [
+        "Seattle, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333",
+      "url": "https://trueinterview.io/jobs/shield-june-2027-co-op-software-engineer-hardware-test-6381-ae8dd7b55534",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T23:38:00.000Z"
+    },
+    {
+      "id": "e750f21c-02e4-4fdc-ada1-65b3714d1d65",
+      "company": "Silna",
+      "title": "Applied AI Engineer Intern",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Backend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502767886/",
+      "url": "https://trueinterview.io/jobs/silna-applied-ai-engineer-intern-e750f21c02e4",
+      "postedAt": "2026-12-15T23:35:00.000Z",
+      "updatedAt": "2026-12-15T23:35:00.000Z"
+    },
+    {
+      "id": "c34ad291-2a56-4a33-9ae1-be05cad32ed6",
+      "company": "Keysight Technologies",
+      "title": "Software Verification Engineering Intern",
+      "locations": [
+        "Santa Rosa, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4500787431/",
+      "url": "https://trueinterview.io/jobs/keysight-technologies-software-verification-engineering-intern-c34ad2912a56",
+      "postedAt": "2026-12-15T23:33:00.000Z",
+      "updatedAt": "2026-12-15T23:33:00.000Z"
+    },
+    {
+      "id": "80b0cc44-3f38-493a-985c-1bd680b85287",
+      "company": "ASI",
+      "title": "Software Engineer Intern (Summer '27)",
+      "locations": [
+        "Boston, MA"
+      ],
+      "cities": [
+        "Boston, MA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502775647/",
+      "url": "https://trueinterview.io/jobs/asi-software-engineer-intern-summer-27-80b0cc443f38",
+      "postedAt": "2026-12-15T23:31:00.000Z",
+      "updatedAt": "2026-12-15T23:31:00.000Z"
+    },
+    {
+      "id": "4ef59150-11b0-427d-8f3b-2aaa10eac859",
+      "company": "Boll & Branch",
+      "title": "AI & QA Automation Intern",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4493438433/",
+      "url": "https://trueinterview.io/jobs/boll-and-branch-ai-and-qa-automation-intern-4ef5915011b0",
+      "postedAt": "2026-12-15T23:24:00.000Z",
+      "updatedAt": "2026-12-15T23:24:00.000Z"
+    },
     {
       "id": "26bd863e-ede4-4d8a-8c78-33478fa0d50a",
       "company": "Stirista",
@@ -869,31 +1077,6 @@
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
     {
-      "id": "718ab232-3db8-49b6-9f6c-848875231850",
-      "company": "Moody's",
-      "title": "Software Engineering Summer Intern",
-      "locations": [
-        "Newark, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://career8.successfactors.com/career?company=MoodysProd&career_ns=job_listing&career_job_req_id=14597&lang=en_US&jobPipeline=Indeed",
-      "url": "https://trueinterview.io/jobs/moody-s-software-engineering-summer-intern-718ab2323db8",
-      "postedAt": "2026-12-15T06:00:00.000Z",
-      "updatedAt": "2026-12-15T06:00:00.000Z"
-    },
-    {
       "id": "a36edcaa-f041-40c2-bcbd-b8cce5a45596",
       "company": "Morningstar",
       "title": "Data Analyst Intern - German speaker",
@@ -971,33 +1154,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.rbc.com/ca/en/job/R-0000194607",
       "url": "https://trueinterview.io/jobs/rbc-2027-summer-hr-ai-engineer-intern-4-months-1c8b8c2d1fb8",
-      "postedAt": "2026-12-15T06:00:00.000Z",
-      "updatedAt": "2026-12-15T06:00:00.000Z"
-    },
-    {
-      "id": "ae8dd7b5-5534-4df2-9d9a-b181fd40964c",
-      "company": "Shield",
-      "title": "June 2027 Co-Op Software Engineer - Hardware Test - 6381",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.ashbyhq.com/shield/489116f1-7611-4c12-949e-b03bfc36b333",
-      "url": "https://trueinterview.io/jobs/shield-june-2027-co-op-software-engineer-hardware-test-6381-ae8dd7b55534",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -3383,31 +3539,6 @@
       "updatedAt": "2026-12-13T06:00:00.000Z"
     },
     {
-      "id": "befa20ee-5cb0-42e4-ab54-739072db9004",
-      "company": "Northrop Grumman",
-      "title": "2027 Software Engineer Intern - Baltimore MD",
-      "locations": [
-        "Linthicum Heights, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.northropgrumman.com/careers/job/1340075875693?code=JB-17946&domain=ngc.com",
-      "url": "https://trueinterview.io/jobs/northrop-grumman-2027-software-engineer-intern-baltimore-md-befa20ee5cb0",
-      "postedAt": "2026-12-13T06:00:00.000Z",
-      "updatedAt": "2026-12-13T06:00:00.000Z"
-    },
-    {
       "id": "8a723ee0-198a-4dff-97e3-91c04f197751",
       "company": "Northrop Grumman",
       "title": "2027 Intern Software Engineer",
@@ -5356,31 +5487,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.skyworksinc.com/job/SummerFall-Co-Op-Applications-Engineering/79208-en_US",
       "url": "https://trueinterview.io/jobs/skyworks-solutions-summer-fall-co-op-applications-engineering-1c70d389bfa0",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
-      "id": "e80cae23-ee90-4f52-96c8-42cb9355966c",
-      "company": "T-Mobile",
-      "title": "Summer 2027 FinTech Platforms Software Engineer Internship",
-      "locations": [
-        "Frisco, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.t-mobile.com/summer-2027-fintech-platforms-software-engineer-internship/job/9BF4B9F66F66BB8E27FD39213CAD49D4",
-      "url": "https://trueinterview.io/jobs/t-mobile-summer-2027-fintech-platforms-software-engineer-internship-e80cae23ee90",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -10531,32 +10637,6 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4498653497/",
       "url": "https://trueinterview.io/jobs/mks-inc-2027-summer-fall-software-engineering-undergraduate-intern-c15522895823",
-      "postedAt": "2026-12-07T23:35:00.000Z",
-      "updatedAt": "2026-12-07T23:35:00.000Z"
-    },
-    {
-      "id": "ef0663a0-c946-4280-8296-bb52449e8f5e",
-      "company": "Teradyne",
-      "title": "Software Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA)",
-      "locations": [
-        "North Reading, MA",
-        "North Reading, MA, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1456544200/",
-      "url": "https://trueinterview.io/jobs/teradyne-software-engineering-co-op-spring-2027-teradyne-north-ef0663a0c946",
       "postedAt": "2026-12-07T23:35:00.000Z",
       "updatedAt": "2026-12-07T23:35:00.000Z"
     },
@@ -16929,31 +17009,6 @@
       "url": "https://trueinterview.io/jobs/bosch-ebs-embedded-engineer-intern-matlab-simulink-7ad54b3b6727",
       "postedAt": "2026-12-03T02:05:36.000Z",
       "updatedAt": "2026-12-03T02:05:36.000Z"
-    },
-    {
-      "id": "d397cb6a-1012-454d-865a-26d05519820a",
-      "company": "Marketeq Digital Solutions",
-      "title": "Software QA Intern ( U.S.A Only )",
-      "locations": [
-        "Miami, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4497893023/",
-      "url": "https://trueinterview.io/jobs/marketeq-digital-solutions-software-qa-intern-u-s-a-only-d397cb6a1012",
-      "postedAt": "2026-12-03T01:47:00.000Z",
-      "updatedAt": "2026-12-03T01:47:00.000Z"
     },
     {
       "id": "c6373036-728c-4d21-9b2d-957975905a18",
@@ -48039,112 +48094,6 @@
       "updatedAt": "2026-11-16T04:04:00.000Z"
     },
     {
-      "id": "57f20ae5-14b4-4f7c-b69f-956954f9fced",
-      "company": "Tesla",
-      "title": "Internship, Software Engineer, Build & Simulation Platform (Winter/Spring 2027)",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "cities": [
-        "Palo Alto, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491269711/",
-      "url": "https://trueinterview.io/jobs/tesla-internship-software-engineer-build-and-simulation-platform-57f20ae514b4",
-      "postedAt": "2026-11-16T00:26:00.000Z",
-      "updatedAt": "2026-11-16T00:26:00.000Z"
-    },
-    {
-      "id": "7117d892-4a5a-4b15-914d-b8a66766d791",
-      "company": "Tesla",
-      "title": "Internship, Software Engineer, Infotainment Platforms Validation (Winter/Spring 2027)",
-      "locations": [
-        "Palo Alto, CA"
-      ],
-      "cities": [
-        "Palo Alto, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491275422/",
-      "url": "https://trueinterview.io/jobs/tesla-internship-software-engineer-infotainment-platforms-7117d8924a5a",
-      "postedAt": "2026-11-16T00:26:00.000Z",
-      "updatedAt": "2026-11-16T00:26:00.000Z"
-    },
-    {
-      "id": "4d417ec4-0f91-4116-95c5-61ed1352f89a",
-      "company": "Tesla",
-      "title": "Internship, Software Integration Engineer, Service Tooling (Winter/Spring 2027)",
-      "locations": [
-        "Fremont, CA"
-      ],
-      "cities": [
-        "Fremont, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491268797/",
-      "url": "https://trueinterview.io/jobs/tesla-internship-software-integration-engineer-service-tooling-4d417ec40f91",
-      "postedAt": "2026-11-16T00:26:00.000Z",
-      "updatedAt": "2026-11-16T00:26:00.000Z"
-    },
-    {
-      "id": "a10415b9-f9b9-4d13-8879-d4e8e7b2678f",
-      "company": "Commonwealth of Kentucky",
-      "title": "Team Kentucky Internship Program - Kentucky Public Pensions Authority – Service Desk Branch",
-      "locations": [
-        "Frankfort, KY, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/49/home/requisition/82613?c=kypersonnelcabinet",
-      "url": "https://trueinterview.io/jobs/commonwealth-of-kentucky-team-kentucky-internship-program-kentucky-a10415b9f9b9",
-      "postedAt": "2026-11-16T00:00:00.000Z",
-      "updatedAt": "2026-11-16T00:00:00.000Z"
-    },
-    {
       "id": "fef3ec11-660b-41e8-ba81-480854a7260d",
       "company": "Gdh",
       "title": "Engineering Intern - Mechanical",
@@ -48166,32 +48115,6 @@
       "source": "ats-boards",
       "applyUrl": "https://ejov.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/28956",
       "url": "https://trueinterview.io/jobs/gdh-engineering-intern-mechanical-fef3ec11660b",
-      "postedAt": "2026-11-16T00:00:00.000Z",
-      "updatedAt": "2026-11-16T00:00:00.000Z"
-    },
-    {
-      "id": "dc82fcde-9235-4354-93c1-e5a7f8cf9067",
-      "company": "General Dynamics Information Technology",
-      "title": "Summer 2027 Engineering (General) Internship",
-      "locations": [
-        "USA VA Falls Church, United States of America",
-        "USA MD Gaithersburg"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://gdit.wd5.myworkdayjobs.com/GDIT_EarlyTalent/job/USA-VA-Falls-Church/Summer-2027-Engineering--General--Internship_RQ232323",
-      "url": "https://trueinterview.io/jobs/general-dynamics-information-technology-summer-2027-engineering-dc82fcde9235",
       "postedAt": "2026-11-16T00:00:00.000Z",
       "updatedAt": "2026-11-16T00:00:00.000Z"
     },
