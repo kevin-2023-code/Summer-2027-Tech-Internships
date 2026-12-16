@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T09:09:40.900Z",
-  "count": 2282,
+  "listingsChangedAt": "2026-12-16T10:08:59.709Z",
+  "count": 2280,
   "listings": [
     {
       "id": "e53c1b2c-32b8-4ac6-aba3-117b0be4450d",
@@ -1166,31 +1166,6 @@
       "updatedAt": "2026-12-15T18:21:00.000Z"
     },
     {
-      "id": "7b29787f-cd70-44e6-9d72-f0f57964a90f",
-      "company": "Remote Hunter",
-      "title": "Intern - Software Engineer, AI",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501272080/",
-      "url": "https://trueinterview.io/jobs/remote-hunter-intern-software-engineer-ai-7b29787fcd70",
-      "postedAt": "2026-12-14T20:04:00.000Z",
-      "updatedAt": "2026-12-15T17:01:46.000Z"
-    },
-    {
       "id": "0cb65bea-3b0d-4a3c-b9e6-1f3738fb5fef",
       "company": "Whisker",
       "title": "Machine Learning Engineering Intern",
@@ -1664,6 +1639,31 @@
       "source": "indeed",
       "applyUrl": "https://jobs.cmacgm-group.com/job-invite/589380/?locale=en_GB",
       "url": "https://trueinterview.io/jobs/cma-cgm-it-project-manager-forward-deployed-engineer-intern-ai-23c60861fe79",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "id": "52e2d36d-8836-4abb-93b5-386ae9670f63",
+      "company": "Dauch",
+      "title": "Kettering Controls Engineering Co-Op",
+      "locations": [
+        "Auburn Hills, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://aampower.wd1.myworkdayjobs.com/AAM-Career-Site/job/Auburn-Hills-MI/Kettering-Controls-Engineering-Co-Op_JREQ-227251",
+      "url": "https://trueinterview.io/jobs/dauch-kettering-controls-engineering-co-op-52e2d36d8836",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -47616,33 +47616,6 @@
       "updatedAt": "2026-11-16T11:08:00.000Z"
     },
     {
-      "id": "f2ffae94-8468-41da-b46c-8be990b06051",
-      "company": "TikTok",
-      "title": "Product Manager Intern (Content and Service Ads) - 2027 Summer (MBA)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4456608852/",
-      "url": "https://trueinterview.io/jobs/tiktok-product-manager-intern-content-and-service-ads-2027-summer-f2ffae948468",
-      "postedAt": "2026-11-16T09:35:00.000Z",
-      "updatedAt": "2026-11-16T09:35:00.000Z"
-    },
-    {
       "id": "da668c29-b091-4c73-b473-56513b256b37",
       "company": "Abbvie",
       "title": "Motion Designer Intern",
@@ -47666,31 +47639,6 @@
       "url": "https://trueinterview.io/jobs/abbvie-motion-designer-intern-da668c29b091",
       "postedAt": "2026-11-16T09:14:53.000Z",
       "updatedAt": "2026-11-16T09:14:53.000Z"
-    },
-    {
-      "id": "de7f2d46-a36d-4090-8fd2-0f2466375d2e",
-      "company": "Micron Technology",
-      "title": "INTERNSHIP - NAND Cell Characterization & AI Tools",
-      "locations": [
-        "Vimercate, Lombardy, Italy"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4465402626/",
-      "url": "https://trueinterview.io/jobs/micron-technology-internship-nand-cell-characterization-and-ai-de7f2d46a36d",
-      "postedAt": "2026-11-16T09:05:00.000Z",
-      "updatedAt": "2026-11-16T09:05:00.000Z"
     },
     {
       "id": "fef3ec11-660b-41e8-ba81-480854a7260d",

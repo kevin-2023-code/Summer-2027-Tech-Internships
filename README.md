@@ -8,7 +8,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 866 internships by category
+### Browse 867 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (404)
 
@@ -16,7 +16,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
-🔧 **[Hardware & Engineering](#-hardware--engineering)** (308)
+🔧 **[Hardware & Engineering](#-hardware--engineering)** (309)
 
 📱 **[Product & Design](#-product--design)** (12)
 
@@ -631,6 +631,7 @@ _Roles in the United States & Canada. Posted in the last 47 days, each with a di
 </thead>
 <tbody>
 <tr><td><strong>Collins Aerospace</strong></td><td>Software Engineering Co-op (Fall/Spring 2027)</td><td>Cedar Rapids, IA</td><td><a href="https://careers.rtx.com/global/en/job/01872683"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/collins-aerospace-software-engineering-co-op-fall-spring-2027-d57cf1638734?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=summer-2027-tech-internships"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>1d</td></tr>
+<tr><td><strong>Dauch</strong></td><td>Kettering Controls Engineering Co-Op</td><td>Auburn Hills, MI</td><td><a href="https://aampower.wd1.myworkdayjobs.com/AAM-Career-Site/job/Auburn-Hills-MI/Kettering-Controls-Engineering-Co-Op_JREQ-227251"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/dauch-kettering-controls-engineering-co-op-52e2d36d8836?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=summer-2027-tech-internships"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>1d</td></tr>
 <tr><td><strong>Neptune Medical</strong></td><td>FPGA &amp; Embedded Vision Engineer Co-op</td><td>Burlingame, CA</td><td><a href="https://job-boards.greenhouse.io/neptunemedical/jobs/4764895005"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/neptune-medical-fpga-and-embedded-vision-engineer-co-op-e79f69c2cefe?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=summer-2027-tech-internships"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>1d</td></tr>
 <tr><td><strong>Nokia</strong></td><td>TRX Engineer Co-op 🔥</td><td>United States</td><td><a href="https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/42616"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/nokia-trx-engineer-co-op-d9a1eee7a7c0?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=summer-2027-tech-internships"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>1d</td></tr>
 <tr><td><strong>PPI - Precision Pulley &amp; Idler</strong></td><td>Product Engineering Intern (Idlers)</td><td>Pella, IA, 50219</td><td><a href="https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=92057b43-7f0c-467f-9a9e-ea36a626e97e&amp;jobId=21613"><img src="assets/apply.svg" alt="Apply" width="70"></a> <a href="https://trueinterview.io/jobs/ppi-precision-pulley-and-idler-product-engineering-intern-idlers-20674c9eab2e?utm_source=github&amp;utm_medium=repo&amp;utm_campaign=summer-2027-tech-internships"><img src="assets/ti.svg" alt="TrueInterview" width="22"></a></td><td>1d</td></tr>
