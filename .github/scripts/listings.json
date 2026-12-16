@@ -5,9 +5,61 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T12:11:19.012Z",
-  "count": 2272,
+  "listingsChangedAt": "2026-12-16T13:08:35.120Z",
+  "count": 2270,
   "listings": [
+    {
+      "id": "ca09c713-1d51-477a-858c-6a58ce475ace",
+      "company": "Hydromenta Systems",
+      "title": "Software Engineer Intern",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501104079/",
+      "url": "https://trueinterview.io/jobs/hydromenta-systems-software-engineer-intern-ca09c7131d51",
+      "postedAt": "2026-12-16T12:12:00.000Z",
+      "updatedAt": "2026-12-16T12:12:00.000Z"
+    },
+    {
+      "id": "6a6a13e1-6e65-47fa-87db-572acba3a6c9",
+      "company": "CACI International Inc",
+      "title": "Application Developer Intern - Summer 2027",
+      "locations": [
+        "King George, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501157625/",
+      "url": "https://trueinterview.io/jobs/caci-international-inc-application-developer-intern-summer-2027-6a6a13e16e65",
+      "postedAt": "2026-12-16T11:30:00.000Z",
+      "updatedAt": "2026-12-16T11:30:00.000Z"
+    },
     {
       "id": "e53c1b2c-32b8-4ac6-aba3-117b0be4450d",
       "company": "Cobot",
@@ -1594,30 +1646,6 @@
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
     {
-      "id": "3b55c439-79af-4cae-8ee8-a923ed2b793d",
-      "company": "CACI International",
-      "title": "Software Development/Engineer Intern - Summer 2027",
-      "locations": [
-        "Remote",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://searchcareers.caci.com/careers/job/1443154415231",
-      "url": "https://trueinterview.io/jobs/caci-international-software-development-engineer-intern-summer-2027-3b55c43979af",
-      "postedAt": "2026-12-15T06:00:00.000Z",
-      "updatedAt": "2026-12-15T06:00:00.000Z"
-    },
-    {
       "id": "23c60861-fe79-4ecf-98c7-84857277a972",
       "company": "CMA CGM",
       "title": "IT Project Manager / Forward Deployed Engineer Intern - AI & Automation",
@@ -1639,6 +1667,31 @@
       "source": "indeed",
       "applyUrl": "https://jobs.cmacgm-group.com/job-invite/589380/?locale=en_GB",
       "url": "https://trueinterview.io/jobs/cma-cgm-it-project-manager-forward-deployed-engineer-intern-ai-23c60861fe79",
+      "postedAt": "2026-12-15T06:00:00.000Z",
+      "updatedAt": "2026-12-15T06:00:00.000Z"
+    },
+    {
+      "id": "d0e6ec9f-b7b1-4754-86a4-02386cf06ce7",
+      "company": "CSL",
+      "title": "ECP Co-Op - Data Engineering",
+      "locations": [
+        "King of Prussia, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.csl.com/en/jobs/ecp-co-op-data-engineering-en-r-294916",
+      "url": "https://trueinterview.io/jobs/csl-ecp-co-op-data-engineering-d0e6ec9fb7b1",
       "postedAt": "2026-12-15T06:00:00.000Z",
       "updatedAt": "2026-12-15T06:00:00.000Z"
     },
@@ -3599,6 +3652,32 @@
       "source": "indeed",
       "applyUrl": "https://www.capitalonecareers.ca/job/-/-/1733/104612202192",
       "url": "https://trueinterview.io/jobs/capital-one-intern-full-stack-software-engineer-team-tachyon-one-fbf15bd2883d",
+      "postedAt": "2026-12-14T06:00:00.000Z",
+      "updatedAt": "2026-12-14T06:00:00.000Z"
+    },
+    {
+      "id": "879f20db-de62-46bd-ba02-51e1f9770603",
+      "company": "Charles River Laboratories",
+      "title": "2027 Co-Op - Engineering, Facilities",
+      "locations": [
+        "Wilmington, MA",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.criver.com/job/24321593/2027-co-op-engineering-facilities-remote/",
+      "url": "https://trueinterview.io/jobs/charles-river-laboratories-2027-co-op-engineering-facilities-879f20dbde62",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -43981,33 +44060,6 @@
       "updatedAt": "2026-11-18T00:47:48.000Z"
     },
     {
-      "id": "86546bfe-9a59-44fb-97bf-729a1fedb229",
-      "company": "Camping World",
-      "title": "AI Intern",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://campingworld.wd5.myworkdayjobs.com/Jobs/job/Chicago-IL/AI-Intern_26_09292",
-      "url": "https://trueinterview.io/jobs/camping-world-ai-intern-86546bfe9a59",
-      "postedAt": "2026-11-17T16:46:00.000Z",
-      "updatedAt": "2026-11-18T00:00:00.000Z"
-    },
-    {
       "id": "2142e7f0-10db-487d-a7af-c3966a32249e",
       "company": "Data Device Corporation",
       "title": "Engineering Intern - Software",
@@ -47310,83 +47362,6 @@
       "updatedAt": "2026-11-16T12:50:00.000Z"
     },
     {
-      "id": "8a5e43ae-a4e3-45ef-ab40-4576d06576f2",
-      "company": "Shopee",
-      "title": "Product Manager Intern, Traffic & Content - Core Service (Spring 2027)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489729872/",
-      "url": "https://trueinterview.io/jobs/shopee-product-manager-intern-traffic-and-content-core-service-8a5e43aea4e3",
-      "postedAt": "2026-11-16T12:32:00.000Z",
-      "updatedAt": "2026-11-16T12:32:00.000Z"
-    },
-    {
-      "id": "fc4b6123-123a-4d04-99af-cea07b3910ad",
-      "company": "Qualcomm",
-      "title": "2026 Intern-Embodied Intelligence Algorithms Research Engineer",
-      "locations": [
-        "Beijing, Beijing, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4379653921/",
-      "url": "https://trueinterview.io/jobs/qualcomm-2026-intern-embodied-intelligence-algorithms-research-fc4b6123123a",
-      "postedAt": "2026-11-16T12:07:00.000Z",
-      "updatedAt": "2026-11-16T12:07:00.000Z"
-    },
-    {
-      "id": "a3e20be9-bcad-4c7c-9be3-c0ba319baf8c",
-      "company": "Collins Aerospace",
-      "title": "2027 Summer Intern - Software Engineering - Onsite",
-      "locations": [
-        "El Segundo, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490285813/",
-      "url": "https://trueinterview.io/jobs/collins-aerospace-2027-summer-intern-software-engineering-onsite-a3e20be9bcad",
-      "postedAt": "2026-11-16T11:58:00.000Z",
-      "updatedAt": "2026-11-16T11:58:00.000Z"
-    },
-    {
       "id": "a0ffc1e0-51e3-487f-8528-07690c24d217",
       "company": "Whippy",
       "title": "Forward Deployed Engineer – Intern",
@@ -47412,31 +47387,6 @@
       "url": "https://trueinterview.io/jobs/whippy-forward-deployed-engineer-intern-a0ffc1e051e3",
       "postedAt": "2026-11-16T11:57:43.000Z",
       "updatedAt": "2026-11-16T11:57:43.000Z"
-    },
-    {
-      "id": "ecfd6aa9-63be-4bd7-829d-73e13ae1d261",
-      "company": "Qualcomm",
-      "title": "2026 Intern- Software Development Wireless Communication Engineer",
-      "locations": [
-        "Shanghai, Shanghai, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4379655938/",
-      "url": "https://trueinterview.io/jobs/qualcomm-2026-intern-software-development-wireless-communication-ecfd6aa963be",
-      "postedAt": "2026-11-16T11:54:00.000Z",
-      "updatedAt": "2026-11-16T11:54:00.000Z"
     },
     {
       "id": "ac486659-bf31-4b1a-8846-9f2b25d4063d",
