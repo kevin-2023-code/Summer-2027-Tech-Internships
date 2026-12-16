@@ -5,9 +5,246 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T05:08:21.082Z",
-  "count": 2307,
+  "listingsChangedAt": "2026-12-16T06:12:59.480Z",
+  "count": 2311,
   "listings": [
+    {
+      "id": "132e41e5-7178-4f4e-bf7c-250f665726f0",
+      "company": "Cobot",
+      "title": "SWE Intern, Agentic Robotics - Graduate",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503040131/",
+      "url": "https://trueinterview.io/jobs/cobot-swe-intern-agentic-robotics-graduate-132e41e57178",
+      "postedAt": "2026-12-16T04:51:00.000Z",
+      "updatedAt": "2026-12-16T04:51:00.000Z"
+    },
+    {
+      "id": "0fb5fefc-3dd9-4098-94e7-920200c42b90",
+      "company": "Mouser",
+      "title": "Software Development Engineer Intern",
+      "locations": [
+        "Mansfield, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501123069/",
+      "url": "https://trueinterview.io/jobs/mouser-software-development-engineer-intern-0fb5fefc3dd9",
+      "postedAt": "2026-12-16T04:50:00.000Z",
+      "updatedAt": "2026-12-16T04:50:00.000Z"
+    },
+    {
+      "id": "7ac1843a-87a9-4572-9c24-6b3e544c2367",
+      "company": "Cobot",
+      "title": "AI Research Engineer Intern",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503019982/",
+      "url": "https://trueinterview.io/jobs/cobot-ai-research-engineer-intern-7ac1843a87a9",
+      "postedAt": "2026-12-16T04:47:00.000Z",
+      "updatedAt": "2026-12-16T04:47:00.000Z"
+    },
+    {
+      "id": "88573694-a110-446e-b386-9242cda65524",
+      "company": "Dryft",
+      "title": "Member of Technical Staff Intern - US",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503027731/",
+      "url": "https://trueinterview.io/jobs/dryft-member-of-technical-staff-intern-us-88573694a110",
+      "postedAt": "2026-12-16T04:46:00.000Z",
+      "updatedAt": "2026-12-16T04:46:00.000Z"
+    },
+    {
+      "id": "726fac0d-5c5c-43c0-84aa-b95bff122e06",
+      "company": "Cobot",
+      "title": "SWE Intern, Agentic Robotics - Rising Senior Undergraduate",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503037219/",
+      "url": "https://trueinterview.io/jobs/cobot-swe-intern-agentic-robotics-rising-senior-undergraduate-726fac0d5c5c",
+      "postedAt": "2026-12-16T04:43:00.000Z",
+      "updatedAt": "2026-12-16T04:43:00.000Z"
+    },
+    {
+      "id": "5d1d3eae-1be1-440d-a0b1-9089406cc8cc",
+      "company": "Cobot",
+      "title": "SWE Intern, Autonomy - Rising Senior",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503033378/",
+      "url": "https://trueinterview.io/jobs/cobot-swe-intern-autonomy-rising-senior-5d1d3eae1be1",
+      "postedAt": "2026-12-16T04:41:00.000Z",
+      "updatedAt": "2026-12-16T04:41:00.000Z"
+    },
+    {
+      "id": "b14df3de-5d3b-45f8-b50a-31d79af74dde",
+      "company": "Cobot",
+      "title": "SWE Intern, Autonomy",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503022914/",
+      "url": "https://trueinterview.io/jobs/cobot-swe-intern-autonomy-b14df3de5d3b",
+      "postedAt": "2026-12-16T04:37:00.000Z",
+      "updatedAt": "2026-12-16T04:37:00.000Z"
+    },
+    {
+      "id": "73fd5eca-5822-44c0-9658-51820a735d42",
+      "company": "WPS—A health solutions company",
+      "title": "Data Analyst Intern- Summer 2027",
+      "locations": [
+        "Madison, WI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503006987/",
+      "url": "https://trueinterview.io/jobs/wps-a-health-solutions-company-data-analyst-intern-summer-2027-73fd5eca5822",
+      "postedAt": "2026-12-16T04:10:00.000Z",
+      "updatedAt": "2026-12-16T04:10:00.000Z"
+    },
+    {
+      "id": "f133ae17-82a0-4c15-afcb-0c5450d28c46",
+      "company": "ASML",
+      "title": "Internship – Production Data Analyst",
+      "locations": [
+        "Wilton Center, CT"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Hardware & Engineering",
+      "role": "Data Analyst",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503015117/",
+      "url": "https://trueinterview.io/jobs/asml-internship-production-data-analyst-f133ae1782a0",
+      "postedAt": "2026-12-16T04:05:00.000Z",
+      "updatedAt": "2026-12-16T04:05:00.000Z"
+    },
     {
       "id": "20d3b674-8b58-440d-9ab9-3b0441032e7d",
       "company": "ASML",
@@ -48195,107 +48432,6 @@
       "updatedAt": "2026-11-16T06:00:00.000Z"
     },
     {
-      "id": "93030922-a943-4fc3-bdc6-53cd3cfa467c",
-      "company": "RoboNex 88 Technologies",
-      "title": "Software Engineering Intern (2027 Spring)",
-      "locations": [
-        "Rochester, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489704871/",
-      "url": "https://trueinterview.io/jobs/robonex-88-technologies-software-engineering-intern-2027-spring-93030922a943",
-      "postedAt": "2026-11-16T05:19:00.000Z",
-      "updatedAt": "2026-11-16T05:19:00.000Z"
-    },
-    {
-      "id": "26194fdf-014d-4531-a081-43df65df2999",
-      "company": "Amida Technology Solutions",
-      "title": "Intern, DevOps",
-      "locations": [
-        "Bochum, Deutschland"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://amida.isolvedhire.com/jobs/1906456-143116.html",
-      "url": "https://trueinterview.io/jobs/amida-technology-solutions-intern-devops-26194fdf014d",
-      "postedAt": "2026-11-16T05:00:00.000Z",
-      "updatedAt": "2026-11-16T05:00:00.000Z"
-    },
-    {
-      "id": "caa2c607-2556-4444-8368-3a291f666124",
-      "company": "Central Insurance Companies",
-      "title": "Data Engineering Intern",
-      "locations": [
-        "Van Wert, OH 45891, USA",
-        "Dublin, OH, USA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.dayforcehcm.com/en-US/centralins/CANDIDATEPORTAL/jobs/6955",
-      "url": "https://trueinterview.io/jobs/central-insurance-companies-data-engineering-intern-caa2c6072556",
-      "postedAt": "2026-11-16T05:00:00.000Z",
-      "updatedAt": "2026-11-16T05:00:00.000Z"
-    },
-    {
-      "id": "4dc5c3a7-de07-40ad-a96b-65b8408d8765",
-      "company": "Shopee",
-      "title": "Backend Engineer Intern, Data Infrastructure - Big Data Platform (Spring 2027)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490269212/",
-      "url": "https://trueinterview.io/jobs/shopee-backend-engineer-intern-data-infrastructure-big-data-4dc5c3a7de07",
-      "postedAt": "2026-11-16T04:57:00.000Z",
-      "updatedAt": "2026-11-16T04:57:00.000Z"
-    },
-    {
       "id": "fef3ec11-660b-41e8-ba81-480854a7260d",
       "company": "Gdh",
       "title": "Engineering Intern - Mechanical",
@@ -59572,34 +59708,6 @@
       "source": "ats-boards",
       "applyUrl": "https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/167236",
       "url": "https://trueinterview.io/jobs/clean-harbors-mechanical-project-engineer-intern-summer-2027-69e59dd4761d",
-      "postedAt": "2026-10-19T00:00:00.000Z",
-      "updatedAt": "2026-10-19T00:00:00.000Z"
-    },
-    {
-      "id": "3dc3a4df-d20c-4c86-b45c-667c66902740",
-      "company": "Keysight",
-      "title": "Intern - Optical Design Software & Automation Engineer (PhD Level)",
-      "locations": [
-        "Santa Clara, California, United States",
-        "Pasadena, California, United States"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://jobs.keysight.com/external/jobs/54614?lang=en-us",
-      "url": "https://trueinterview.io/jobs/keysight-intern-optical-design-software-and-automation-engineer-phd-3dc3a4dfd20c",
       "postedAt": "2026-10-19T00:00:00.000Z",
       "updatedAt": "2026-10-19T00:00:00.000Z"
     },
