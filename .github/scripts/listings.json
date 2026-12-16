@@ -5,9 +5,59 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T04:09:39.935Z",
-  "count": 2310,
+  "listingsChangedAt": "2026-12-16T05:08:21.082Z",
+  "count": 2307,
   "listings": [
+    {
+      "id": "20d3b674-8b58-440d-9ab9-3b0441032e7d",
+      "company": "ASML",
+      "title": "Internship-EUV Software Engineer",
+      "locations": [
+        "San Diego, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503000921/",
+      "url": "https://trueinterview.io/jobs/asml-internship-euv-software-engineer-20d3b6748b58",
+      "postedAt": "2026-12-16T03:47:00.000Z",
+      "updatedAt": "2026-12-16T03:47:00.000Z"
+    },
+    {
+      "id": "3f59a36c-c0a4-4902-b6c4-ee0b397672fd",
+      "company": "ASML",
+      "title": "Internship - DevOps AI Engineer",
+      "locations": [
+        "Wilton Center, CT"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503018065/",
+      "url": "https://trueinterview.io/jobs/asml-internship-devops-ai-engineer-3f59a36cc0a4",
+      "postedAt": "2026-12-16T03:46:00.000Z",
+      "updatedAt": "2026-12-16T03:46:00.000Z"
+    },
     {
       "id": "b81c8810-ff37-41d1-a944-3fd11e0911e5",
       "company": "NXP Semiconductors",
@@ -2970,31 +3020,6 @@
       "url": "https://trueinterview.io/jobs/jobsapp-limited-full-stack-developer-ai-native-internship-3f9dbced6c25",
       "postedAt": "2026-12-14T07:23:17.000Z",
       "updatedAt": "2026-12-14T07:23:17.000Z"
-    },
-    {
-      "id": "38f03635-9533-40a6-a525-d7b46ffadd38",
-      "company": "Airbus",
-      "title": "Long-term Internship - Engineering Applications Developer",
-      "locations": [
-        "Wichita, KS"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Wichita-KS/Long-term-Internship---Engineering-Applications-Developer_JR10458337",
-      "url": "https://trueinterview.io/jobs/airbus-long-term-internship-engineering-applications-developer-38f036359533",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
     },
     {
       "id": "a3075d78-6554-4277-85bc-c10a0ebad1c2",
@@ -19117,31 +19142,6 @@
       "source": "indeed",
       "applyUrl": "https://edxn.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/job/26192",
       "url": "https://trueinterview.io/jobs/bxp-it-data-services-co-op-ad61946f3a54",
-      "postedAt": "2026-12-02T06:00:00.000Z",
-      "updatedAt": "2026-12-02T06:00:00.000Z"
-    },
-    {
-      "id": "23d5ca0d-7c63-404b-aab6-8cf89365bf4c",
-      "company": "Castelion",
-      "title": "Embedded Software Engineering Intern - Spring/Summer 2027",
-      "locations": [
-        "Torrance, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/mt6wxg8i9us",
-      "url": "https://trueinterview.io/jobs/castelion-embedded-software-engineering-intern-spring-summer-2027-23d5ca0d7c63",
       "postedAt": "2026-12-02T06:00:00.000Z",
       "updatedAt": "2026-12-02T06:00:00.000Z"
     },
@@ -48294,83 +48294,6 @@
       "url": "https://trueinterview.io/jobs/shopee-backend-engineer-intern-data-infrastructure-big-data-4dc5c3a7de07",
       "postedAt": "2026-11-16T04:57:00.000Z",
       "updatedAt": "2026-11-16T04:57:00.000Z"
-    },
-    {
-      "id": "f74035f8-0a6b-493a-9a5a-2c3d3f22eae2",
-      "company": "Shopee",
-      "title": "IT Compliance & Cybersecurity Intern, Financial Service (Spring 2027)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490267278/",
-      "url": "https://trueinterview.io/jobs/shopee-it-compliance-and-cybersecurity-intern-financial-service-f74035f80a6b",
-      "postedAt": "2026-11-16T04:39:00.000Z",
-      "updatedAt": "2026-11-16T04:39:00.000Z"
-    },
-    {
-      "id": "7d085ffa-28ec-4c98-abdb-6872cae54cac",
-      "company": "Auspex AI",
-      "title": "AI Engineering Intern (Experience-Based)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482928600/",
-      "url": "https://trueinterview.io/jobs/auspex-ai-ai-engineering-intern-experience-based-7d085ffa28ec",
-      "postedAt": "2026-11-16T04:23:00.000Z",
-      "updatedAt": "2026-11-16T04:23:00.000Z"
-    },
-    {
-      "id": "056d0dc0-7f2c-412c-a612-0596c17e004e",
-      "company": "Oakridge",
-      "title": "Software Engineer Intern for Film Production Startup Founded by Sony alumni",
-      "locations": [
-        "Los Angeles Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490255372/",
-      "url": "https://trueinterview.io/jobs/oakridge-software-engineer-intern-for-film-production-startup-056d0dc07f2c",
-      "postedAt": "2026-11-16T04:04:00.000Z",
-      "updatedAt": "2026-11-16T04:04:00.000Z"
     },
     {
       "id": "fef3ec11-660b-41e8-ba81-480854a7260d",
