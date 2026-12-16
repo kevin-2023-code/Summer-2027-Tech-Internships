@@ -5,9 +5,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T08:13:09.758Z",
-  "count": 2285,
+  "listingsChangedAt": "2026-12-16T09:09:40.900Z",
+  "count": 2282,
   "listings": [
+    {
+      "id": "e53c1b2c-32b8-4ac6-aba3-117b0be4450d",
+      "company": "Cobot",
+      "title": "SWE Intern, Platform",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503042153/",
+      "url": "https://trueinterview.io/jobs/cobot-swe-intern-platform-e53c1b2c32b8",
+      "postedAt": "2026-12-16T08:03:00.000Z",
+      "updatedAt": "2026-12-16T08:03:00.000Z"
+    },
     {
       "id": "f4045341-7e7b-4a78-aeaa-6bb02af3b012",
       "company": "Archer",
@@ -47664,108 +47691,6 @@
       "url": "https://trueinterview.io/jobs/micron-technology-internship-nand-cell-characterization-and-ai-de7f2d46a36d",
       "postedAt": "2026-11-16T09:05:00.000Z",
       "updatedAt": "2026-11-16T09:05:00.000Z"
-    },
-    {
-      "id": "071fbe2e-78de-492d-ada3-919b65d71451",
-      "company": "Enervexa PowerLabs",
-      "title": "Intern, Software Engineering (R20319)",
-      "locations": [
-        "New York, United States"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4489732247/",
-      "url": "https://trueinterview.io/jobs/enervexa-powerlabs-intern-software-engineering-r20319-071fbe2e78de",
-      "postedAt": "2026-11-16T08:30:00.000Z",
-      "updatedAt": "2026-11-16T08:30:00.000Z"
-    },
-    {
-      "id": "dc5b9358-1bec-4f7f-8ebf-90bb94222e56",
-      "company": "Liebherr Group",
-      "title": "HIL Systems Engineering Intern - Summer 2027",
-      "locations": [
-        "Newport News, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.liebherr.com/job/Newport-News%2C-VA-HIL-Systems-Engineering-Intern-Summer-2027-VA-23601/1457658533/?feedId=335501",
-      "url": "https://trueinterview.io/jobs/liebherr-group-hil-systems-engineering-intern-summer-2027-dc5b93581bec",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "bf5172aa-ec80-413b-8fa4-5a866b29a93b",
-      "company": "Lumentum Operations",
-      "title": "AI Engineer - Co-op/Intern",
-      "locations": [
-        "Ottawa, Canada"
-      ],
-      "cities": [
-        "Ottawa, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://lumentum.wd5.myworkdayjobs.com/en-US/LITE/job/Canada---Ottawa-Bill-Leathem/AI-Engineer---Co-op-Intern_20261778",
-      "url": "https://trueinterview.io/jobs/lumentum-operations-ai-engineer-co-op-intern-bf5172aaec80",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
-    },
-    {
-      "id": "105e5f83-aa53-4966-88fd-d1dd8857dc5a",
-      "company": "Mercedes-Benz Group",
-      "title": "Intern Digital Product & AI Engineering for Version Management",
-      "locations": [
-        "Sindelfingen, Deutschland"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.mercedes-benz.com/intern-digital-product-ai-engineering-for-version-management-246895-MER00049MT",
-      "url": "https://trueinterview.io/jobs/mercedes-benz-group-intern-digital-product-and-ai-engineering-105e5f83aa53",
-      "postedAt": "2026-11-16T06:00:00.000Z",
-      "updatedAt": "2026-11-16T06:00:00.000Z"
     },
     {
       "id": "fef3ec11-660b-41e8-ba81-480854a7260d",
