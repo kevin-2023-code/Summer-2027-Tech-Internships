@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T18:09:26.475Z",
-  "count": 2270,
+  "listingsChangedAt": "2026-12-16T19:06:36.442Z",
+  "count": 2272,
   "listings": [
     {
       "id": "7bee2f49-b1a5-4047-847e-9d451bffccf7",
@@ -32,6 +32,83 @@
       "url": "https://trueinterview.io/jobs/pivotal-housing-partners-it-helpdesk-technician-intern-must-be-7bee2f49b1a5",
       "postedAt": "2026-12-16T19:08:19.000Z",
       "updatedAt": "2026-12-16T19:08:19.000Z"
+    },
+    {
+      "id": "9e8453a5-13ce-4abf-b1bd-a39e7c36d8b0",
+      "company": "Marvell Technology",
+      "title": "Product Engineer Intern - Bachelor's Degree Summer 2027",
+      "locations": [
+        "Singapore, Singapore"
+      ],
+      "cities": [
+        "Singapore"
+      ],
+      "countries": [
+        "Singapore"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4493419118/",
+      "url": "https://trueinterview.io/jobs/marvell-technology-product-engineer-intern-bachelor-s-degree-summer-9e8453a513ce",
+      "postedAt": "2026-12-16T18:02:00.000Z",
+      "updatedAt": "2026-12-16T18:02:00.000Z"
+    },
+    {
+      "id": "1955d581-125b-4761-83ca-d1f9fbb31cd5",
+      "company": "ASML",
+      "title": "Data Science | Industrial Engineering internship: AI and automation",
+      "locations": [
+        "Veldhoven, North Brabant, Netherlands"
+      ],
+      "cities": [],
+      "countries": [
+        "Netherlands"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503086583/",
+      "url": "https://trueinterview.io/jobs/asml-data-science-industrial-engineering-internship-ai-1955d581125b",
+      "postedAt": "2026-12-16T18:01:00.000Z",
+      "updatedAt": "2026-12-16T18:01:00.000Z"
+    },
+    {
+      "id": "cadd2c8c-6836-4792-8603-daedb06c35e0",
+      "company": "Infineon Technologies",
+      "title": "Internship - AMS System-Level Simulation and AI Automation (f/m/div)",
+      "locations": [
+        "Villach, Carinthia, Austria"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Hardware & Engineering",
+      "role": "AI Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494609776/",
+      "url": "https://trueinterview.io/jobs/infineon-technologies-internship-ams-system-level-simulation-and-ai-cadd2c8c6836",
+      "postedAt": "2026-12-16T17:22:00.000Z",
+      "updatedAt": "2026-12-16T17:22:00.000Z"
     },
     {
       "id": "4b1c646c-009d-4def-b65b-83c83ee98619",
@@ -42319,31 +42396,6 @@
       "source": "linkedin",
       "applyUrl": "https://www.linkedin.com/jobs/view/4484097150/",
       "url": "https://trueinterview.io/jobs/federal-reserve-board-summer-2027-graduate-intern-super-a41b4e7a609a",
-      "postedAt": "2026-11-18T17:32:00.000Z",
-      "updatedAt": "2026-11-18T17:32:00.000Z"
-    },
-    {
-      "id": "cae8587a-119b-49a4-86b2-14b7727c05b1",
-      "company": "Marvell Technology",
-      "title": "Design Verification- Intern",
-      "locations": [
-        "Petah Tikva, Center District, Israel"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482200919/",
-      "url": "https://trueinterview.io/jobs/marvell-technology-design-verification-intern-cae8587a119b",
       "postedAt": "2026-11-18T17:32:00.000Z",
       "updatedAt": "2026-11-18T17:32:00.000Z"
     },
