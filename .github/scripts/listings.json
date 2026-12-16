@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-16T21:08:25.623Z",
-  "count": 2278,
+  "listingsChangedAt": "2026-12-16T22:07:29.615Z",
+  "count": 2282,
   "listings": [
     {
       "id": "3d10ed5b-7a87-4d52-8823-c39595bc1dea",
@@ -34,6 +34,33 @@
       "url": "https://trueinterview.io/jobs/engradar-swe-intern-autonomy-rising-senior-3d10ed5b7a87",
       "postedAt": "2026-12-16T20:05:00.000Z",
       "updatedAt": "2026-12-16T20:05:00.000Z"
+    },
+    {
+      "id": "abf2bee3-fd93-4206-84b1-482c817a9fb6",
+      "company": "Marvell Technology",
+      "title": "Applied AI/ML Research Scientist Intern, MS - Summer 2027",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4493449145/",
+      "url": "https://trueinterview.io/jobs/marvell-technology-applied-ai-ml-research-scientist-intern-ms-abf2bee3fd93",
+      "postedAt": "2026-12-16T19:57:00.000Z",
+      "updatedAt": "2026-12-16T19:57:00.000Z"
     },
     {
       "id": "05681538-e08d-4f89-89c7-aa47443525a7",
@@ -138,13 +165,41 @@
       "updatedAt": "2026-12-16T19:08:19.000Z"
     },
     {
+      "id": "f9b9e846-588f-4283-b3a9-7ff61c3ad68f",
+      "company": "Mission Technologies, a division of HII",
+      "title": "Summer 2027 Internship - DevOps Engineer (Hybrid) - 31260",
+      "locations": [
+        "Columbia, MD"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "DevOps Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4494726054/",
+      "url": "https://trueinterview.io/jobs/mission-technologies-a-division-of-hii-summer-2027-internship-f9b9e846588f",
+      "postedAt": "2026-12-16T18:41:00.000Z",
+      "updatedAt": "2026-12-16T18:41:00.000Z"
+    },
+    {
       "id": "fcaac681-3ed2-4b7a-8842-752a92bd18aa",
       "company": "NVIDIA",
       "title": "AI and Quant DevTech Engineering Intern – Summer 2027",
       "locations": [
-        "Boulder, CO"
+        "Boulder, CO",
+        "Santa Clara, CA"
       ],
-      "cities": [],
+      "cities": [
+        "Santa Clara, CA"
+      ],
       "countries": [
         "United States"
       ],
@@ -160,7 +215,7 @@
       "applyUrl": "https://www.linkedin.com/jobs/view/4494790287/",
       "url": "https://trueinterview.io/jobs/nvidia-ai-and-quant-devtech-engineering-intern-summer-2027-fcaac6813ed2",
       "postedAt": "2026-12-16T18:15:00.000Z",
-      "updatedAt": "2026-12-16T18:15:00.000Z"
+      "updatedAt": "2026-12-16T18:17:00.000Z"
     },
     {
       "id": "cb7c2b62-a6cb-401c-98ca-0c4b6a5b0111",
@@ -240,6 +295,31 @@
       "url": "https://trueinterview.io/jobs/asml-data-science-industrial-engineering-internship-ai-1955d581125b",
       "postedAt": "2026-12-16T18:01:00.000Z",
       "updatedAt": "2026-12-16T18:01:00.000Z"
+    },
+    {
+      "id": "ae3da387-c368-4e55-9d9f-3676711435e4",
+      "company": "Barracuda",
+      "title": "Data Engineer Intern",
+      "locations": [
+        "Campbell, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503237380/",
+      "url": "https://trueinterview.io/jobs/barracuda-data-engineer-intern-ae3da387c368",
+      "postedAt": "2026-12-16T17:57:00.000Z",
+      "updatedAt": "2026-12-16T17:57:00.000Z"
     },
     {
       "id": "cadd2c8c-6836-4792-8603-daedb06c35e0",
@@ -346,6 +426,32 @@
       "url": "https://trueinterview.io/jobs/engradar-swe-intern-agentic-robotics-rising-senior-undergraduate-88684d0ab659",
       "postedAt": "2026-12-16T17:15:00.000Z",
       "updatedAt": "2026-12-16T17:15:00.000Z"
+    },
+    {
+      "id": "c7cd628a-151a-4e22-8fdc-27b36b61c037",
+      "company": "CGI",
+      "title": "Software Developer Intern – AI Forward Team – Summer Internship Program",
+      "locations": [
+        "New Brunswick, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States",
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503230149/",
+      "url": "https://trueinterview.io/jobs/cgi-software-developer-intern-ai-forward-team-summer-internship-c7cd628a151a",
+      "postedAt": "2026-12-16T16:57:00.000Z",
+      "updatedAt": "2026-12-16T16:57:00.000Z"
     },
     {
       "id": "a242bc30-c7bb-4f83-be1a-ba496644532f",
