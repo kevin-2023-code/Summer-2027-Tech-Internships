@@ -5,9 +5,86 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T20:08:21.488Z",
-  "count": 2224,
+  "listingsChangedAt": "2026-12-17T21:07:27.689Z",
+  "count": 2220,
   "listings": [
+    {
+      "id": "ad3a38d0-ca3b-445d-b50b-78a4e495be01",
+      "company": "IBM",
+      "title": "Software Developer Intern 2027 - CAMBRIDGE",
+      "locations": [
+        "Cambridge, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502008742/",
+      "url": "https://trueinterview.io/jobs/ibm-software-developer-intern-2027-cambridge-ad3a38d0ca3b",
+      "postedAt": "2026-12-17T20:15:00.000Z",
+      "updatedAt": "2026-12-17T20:15:00.000Z"
+    },
+    {
+      "id": "16260319-934d-4d26-a8be-7a4f5206ebec",
+      "company": "Landis+Gyr",
+      "title": "Intern - Software Engineering | IoT & Device Data Analytics",
+      "locations": [
+        "Alpharetta, GA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502447904/",
+      "url": "https://trueinterview.io/jobs/landis-gyr-intern-software-engineering-iot-and-device-data-16260319934d",
+      "postedAt": "2026-12-17T20:05:00.000Z",
+      "updatedAt": "2026-12-17T20:05:00.000Z"
+    },
+    {
+      "id": "9c39c3fc-001b-462e-8449-b884b41f8fb7",
+      "company": "Monolithic Power Systems",
+      "title": "iOS / iPadOS Engineering Intern",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Mobile Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503761380/",
+      "url": "https://trueinterview.io/jobs/monolithic-power-systems-ios-ipados-engineering-intern-9c39c3fc001b",
+      "postedAt": "2026-12-17T19:25:00.000Z",
+      "updatedAt": "2026-12-17T19:25:00.000Z"
+    },
     {
       "id": "675e9636-fef3-4d1b-97a4-b40300db55f5",
       "company": "Dynacraft, A PACCAR Company",
@@ -45768,189 +45845,6 @@
       "url": "https://trueinterview.io/jobs/illumio-security-and-compliance-analyst-intern-07a5556dd7c7",
       "postedAt": "2026-11-17T23:14:12.000Z",
       "updatedAt": "2026-11-17T23:14:12.000Z"
-    },
-    {
-      "id": "2348a370-d49e-42c6-9d80-196c0ac66fd4",
-      "company": "Parsons Corporation",
-      "title": "Software Intern (Summer 2027)",
-      "locations": [
-        "Denver, CO"
-      ],
-      "cities": [
-        "Denver, CO"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491718690/",
-      "url": "https://trueinterview.io/jobs/parsons-corporation-software-intern-summer-2027-2348a370d49e",
-      "postedAt": "2026-11-17T20:15:00.000Z",
-      "updatedAt": "2026-11-17T20:15:00.000Z"
-    },
-    {
-      "id": "aae47d2a-096e-432a-9cd0-1dd5c8c57972",
-      "company": "Sallie Mae",
-      "title": "Software Engineer Intern",
-      "locations": [
-        "Indianapolis, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491712394/",
-      "url": "https://trueinterview.io/jobs/sallie-mae-software-engineer-intern-aae47d2a096e",
-      "postedAt": "2026-11-17T19:47:00.000Z",
-      "updatedAt": "2026-11-17T20:13:00.000Z"
-    },
-    {
-      "id": "c9dac0ea-603c-4468-ac66-1a7b0e3b3375",
-      "company": "Breakthrough",
-      "title": "Software Development Intern - Breakthrough",
-      "locations": [
-        "Richmond, VA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491727196/",
-      "url": "https://trueinterview.io/jobs/breakthrough-software-development-intern-breakthrough-c9dac0ea603c",
-      "postedAt": "2026-11-17T20:08:00.000Z",
-      "updatedAt": "2026-11-17T20:08:00.000Z"
-    },
-    {
-      "id": "d65c8aec-8656-40c7-b71a-708ea54237cb",
-      "company": "Falcomm",
-      "title": "AI/ML Software Engineer Undergraduate Intern - AI/CAD Integration",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Data & AI",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491724320/",
-      "url": "https://trueinterview.io/jobs/falcomm-ai-ml-software-engineer-undergraduate-intern-ai-cad-d65c8aec8656",
-      "postedAt": "2026-11-17T20:08:00.000Z",
-      "updatedAt": "2026-11-17T20:08:00.000Z"
-    },
-    {
-      "id": "43b22fa4-44c7-4cb8-8311-de965c844921",
-      "company": "Regency Centers",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "Jacksonville, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491407463/",
-      "url": "https://trueinterview.io/jobs/regency-centers-software-engineering-intern-43b22fa444c7",
-      "postedAt": "2026-11-17T20:06:00.000Z",
-      "updatedAt": "2026-11-17T20:06:00.000Z"
-    },
-    {
-      "id": "6afc9522-a214-4149-a967-5e5e2ece4f25",
-      "company": "ZOVU",
-      "title": "Backend Developer Intern (Restaurant OS) — Fully Remote",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Backend Engineer",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491180732/",
-      "url": "https://trueinterview.io/jobs/zovu-backend-developer-intern-restaurant-os-fully-remote-6afc9522a214",
-      "postedAt": "2026-11-17T19:55:00.000Z",
-      "updatedAt": "2026-11-17T19:55:00.000Z"
-    },
-    {
-      "id": "fdb21fb7-7e83-4194-8d85-655a0b4f72a6",
-      "company": "Apple",
-      "title": "Software Engineering Intern, File Previewing & Editing (Quick Look and Preview)",
-      "locations": [
-        "Paris, Ile-de-France, 75008, France"
-      ],
-      "cities": [
-        "Paris"
-      ],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.apple.com/en-us/details/200695428/software-engineering-intern-file-previewing-editing-quick-look-and-preview",
-      "url": "https://trueinterview.io/jobs/apple-software-engineering-intern-file-previewing-and-editing-quick-fdb21fb77e83",
-      "postedAt": "2026-11-17T19:50:34.000Z",
-      "updatedAt": "2026-11-17T19:50:34.000Z"
     },
     {
       "id": "3776cd27-4f36-49fa-bc4f-a78ff68f67be",
