@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T19:06:52.589Z",
-  "count": 2222,
+  "listingsChangedAt": "2026-12-17T20:08:21.488Z",
+  "count": 2224,
   "listings": [
     {
       "id": "675e9636-fef3-4d1b-97a4-b40300db55f5",
@@ -270,6 +270,141 @@
       "updatedAt": "2026-12-17T07:55:00.000Z"
     },
     {
+      "id": "21b2e62f-a031-443f-8c4e-a916f1d02b26",
+      "company": "Mercedes-Benz Group",
+      "title": "Software Developer Intern",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.mercedes-benz.com/software-developer-intern-252286-MER0004C2M",
+      "url": "https://trueinterview.io/jobs/mercedes-benz-group-software-developer-intern-21b2e62fa031",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "75945977-b03c-4b3a-8726-27c99cb866cb",
+      "company": "Tesla",
+      "title": "Internship, Embedded Software Engineer, Silicon Development (Summer 2027)",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.tesla.com/careers/search/job/289496",
+      "url": "https://trueinterview.io/jobs/tesla-internship-embedded-software-engineer-silicon-development-75945977b03c",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "def2bac1-f495-496d-9e6a-91811611f52f",
+      "company": "Tesla",
+      "title": "Internship, Machine Learning Software Engineer, Information Security (Summer 2027)",
+      "locations": [
+        "Bellevue, WA"
+      ],
+      "cities": [
+        "Bellevue, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.tesla.com/careers/search/job/293242",
+      "url": "https://trueinterview.io/jobs/tesla-internship-machine-learning-software-engineer-information-def2bac1f495",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "0a1a50ad-1f4e-4b9d-b89d-dcfb936ed7a6",
+      "company": "Tesla",
+      "title": "Internship, Software Engineer, Service Engineering Toolbox Team (Summer 2027)",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.tesla.com/careers/search/job/293239",
+      "url": "https://trueinterview.io/jobs/tesla-internship-software-engineer-service-engineering-toolbox-team-0a1a50ad1f4e",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "7937b88b-7cf8-42a4-a12c-734a090d827d",
+      "company": "Tesla",
+      "title": "Internship, System Validation Engineer, Vehicle Software (Summer 2027)",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.tesla.com/careers/search/job/293285",
+      "url": "https://trueinterview.io/jobs/tesla-internship-system-validation-engineer-vehicle-software-summer-7937b88b7cf8",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
       "id": "bcf58593-f47f-4e26-8fbb-e389f14c14ec",
       "company": "Apple",
       "title": "AI Developer Intern - LLM",
@@ -493,7 +628,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502310575/",
+      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&ccId=19000101_000001&jobId=546587&lang=en_US",
       "url": "https://trueinterview.io/jobs/sms-group-intern-software-developer-6f9a74599c6e",
       "postedAt": "2026-12-17T02:50:00.000Z",
       "updatedAt": "2026-12-17T02:50:00.000Z"
@@ -650,7 +785,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502301906/",
+      "applyUrl": "https://careers.se.com/jobs/149665/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
       "url": "https://trueinterview.io/jobs/schneider-electric-software-engineer-intern-e7e974e8b025",
       "postedAt": "2026-12-17T00:25:00.000Z",
       "updatedAt": "2026-12-17T00:25:00.000Z"
@@ -758,32 +893,6 @@
       "updatedAt": "2026-12-17T00:03:00.000Z"
     },
     {
-      "id": "3e259ef4-e4eb-44f2-ae0e-75f4c8050acb",
-      "company": "SMS group USA",
-      "title": "Intern - Software Developer",
-      "locations": [
-        "Pittsburgh, PA",
-        "Pittsburgh, PA, 15212"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=546587",
-      "url": "https://trueinterview.io/jobs/sms-group-usa-intern-software-developer-3e259ef4e4eb",
-      "postedAt": "2026-12-16T23:26:00.000Z",
-      "updatedAt": "2026-12-17T00:00:00.000Z"
-    },
-    {
       "id": "692e639d-6967-4008-874e-e8cf8367d25f",
       "company": "Park My Ride, LLC",
       "title": "Frontend Web Developer (Astro) - Internship (USA ONLY)",
@@ -880,7 +989,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503287285/",
+      "applyUrl": "https://grnh.se/900kzfym9us",
       "url": "https://trueinterview.io/jobs/terrapower-ai-developer-intern-5d15a172b2f4",
       "postedAt": "2026-12-16T23:42:00.000Z",
       "updatedAt": "2026-12-16T23:42:00.000Z"
@@ -1088,7 +1197,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503255182/",
+      "applyUrl": "https://nwis.wd12.myworkdayjobs.com/NW/job/AL600-600-Boulevard-South-Huntsville-AL/Software-Developer-Intern-Coop_JR102348",
       "url": "https://trueinterview.io/jobs/nightwing-software-developer-intern-coop-05681538e08d",
       "postedAt": "2026-12-16T19:57:00.000Z",
       "updatedAt": "2026-12-16T19:57:00.000Z"
@@ -1533,7 +1642,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503230149/",
+      "applyUrl": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1226-1575&BRID=1358953&sbdid=936",
       "url": "https://trueinterview.io/jobs/cgi-software-developer-intern-ai-forward-team-summer-internship-c7cd628a151a",
       "postedAt": "2026-12-16T16:57:00.000Z",
       "updatedAt": "2026-12-16T16:57:00.000Z"
@@ -1876,6 +1985,33 @@
       "updatedAt": "2026-12-16T06:29:57.000Z"
     },
     {
+      "id": "725bd40d-45f9-4bbb-93e5-ed7ac80da051",
+      "company": "Anduril",
+      "title": "2027 Software Engineer Intern - Connected Warfare",
+      "locations": [
+        "Washington, DC"
+      ],
+      "cities": [
+        "Washington, DC"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/d6zkniuq7us",
+      "url": "https://trueinterview.io/jobs/anduril-2027-software-engineer-intern-connected-warfare-725bd40d45f9",
+      "postedAt": "2026-12-16T06:00:00.000Z",
+      "updatedAt": "2026-12-16T06:00:00.000Z"
+    },
+    {
       "id": "cded9645-90d0-40aa-8214-e7d027d3cfae",
       "company": "Businessolver",
       "title": "Software Engineering Internship - Java (Work-from-Home)",
@@ -1905,6 +2041,31 @@
       "updatedAt": "2026-12-16T06:00:00.000Z"
     },
     {
+      "id": "d135bd51-bec0-4bac-b49a-9b6cdfde5e32",
+      "company": "Jabil",
+      "title": "Automation Engineer (MDC) Intern",
+      "locations": [
+        "Clinton, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jabil.wd5.myworkdayjobs.com/en-US/Jabil_Careers/job/Clinton-MA/Automation-Engineer--MDC--Intern_J2471651",
+      "url": "https://trueinterview.io/jobs/jabil-automation-engineer-mdc-intern-d135bd51bec0",
+      "postedAt": "2026-12-16T06:00:00.000Z",
+      "updatedAt": "2026-12-16T06:00:00.000Z"
+    },
+    {
       "id": "3eadbbdd-b306-43b1-9bde-7fa63dd5718a",
       "company": "Lucid Motors",
       "title": "Intern, IT Applications Engineering, Summer 2027",
@@ -1926,6 +2087,33 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/mdhl2iib7us",
       "url": "https://trueinterview.io/jobs/lucid-motors-intern-it-applications-engineering-summer-2027-3eadbbddb306",
+      "postedAt": "2026-12-16T06:00:00.000Z",
+      "updatedAt": "2026-12-16T06:00:00.000Z"
+    },
+    {
+      "id": "5b1a3f3f-2ae9-4b2b-81b2-039067898394",
+      "company": "PACCAR",
+      "title": "2027 Summer Internship - Advanced Mobility Tech Engineering",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.paccar.com/job/Sunnyvale-2027-Summer-Internship-Advanced-Mobility-Tech-Engineering-CA-94089/1466947733/",
+      "url": "https://trueinterview.io/jobs/paccar-2027-summer-internship-advanced-mobility-tech-engineering-5b1a3f3f2ae9",
       "postedAt": "2026-12-16T06:00:00.000Z",
       "updatedAt": "2026-12-16T06:00:00.000Z"
     },
@@ -3158,7 +3346,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4500717029/",
+      "applyUrl": "https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Ann-Arbor-MI/Software-Engineering-Intern---Tooling-Analytics---Automation_2643517-1",
       "url": "https://trueinterview.io/jobs/kla-software-engineering-intern-tooling-analytics-and-automation-b27b38da5502",
       "postedAt": "2026-12-15T11:34:00.000Z",
       "updatedAt": "2026-12-15T11:34:00.000Z"
@@ -35954,31 +36142,6 @@
       "updatedAt": "2026-11-23T06:00:00.000Z"
     },
     {
-      "id": "a0dddc66-b7ad-4f22-be90-a2bcfb772ea9",
-      "company": "CGI",
-      "title": "Winter 2027 Co-op: Developer (4 months)",
-      "locations": [
-        "Shawinigan, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://indeed.njoyn.com/corp/xweb/XWeb.asp?page=jobdetails&clid=21001&JobID=J1126-1711&BRID=1351587&sbdid=936",
-      "url": "https://trueinterview.io/jobs/cgi-winter-2027-co-op-developer-4-months-a0dddc66b7ad",
-      "postedAt": "2026-11-23T06:00:00.000Z",
-      "updatedAt": "2026-11-23T06:00:00.000Z"
-    },
-    {
       "id": "75e661b3-d1b1-462f-a479-e2ce982ca5f4",
       "company": "Genentech",
       "title": "2027 Summer Intern - Software Engineer (Robotics) - Lab Automation",
@@ -43689,33 +43852,6 @@
       "updatedAt": "2026-11-18T17:24:00.000Z"
     },
     {
-      "id": "ba661fbf-7194-466d-9a78-9ba65410e944",
-      "company": "Camping World",
-      "title": "Junior AI Engineering Intern",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://campingworld.wd5.myworkdayjobs.com/Jobs/job/Chicago-IL/Junior-AI-Engineering-Intern_26_09290",
-      "url": "https://trueinterview.io/jobs/camping-world-junior-ai-engineering-intern-ba661fbf7194",
-      "postedAt": "2026-11-18T00:00:00.000Z",
-      "updatedAt": "2026-11-18T17:23:00.000Z"
-    },
-    {
       "id": "028b2be6-06da-4ca1-b270-6f4dc85fdc9c",
       "company": "Nelnet",
       "title": "Intern - IT Software Engineer (Summer 2027)",
@@ -45843,31 +45979,6 @@
       "updatedAt": "2026-11-17T19:47:00.000Z"
     },
     {
-      "id": "54cd8709-3d43-4107-90d0-85e249a052ce",
-      "company": "Nexorant LLC",
-      "title": "Software Engineer Intern",
-      "locations": [
-        "Phoenix, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491192864/",
-      "url": "https://trueinterview.io/jobs/nexorant-llc-software-engineer-intern-54cd87093d43",
-      "postedAt": "2026-11-17T19:24:00.000Z",
-      "updatedAt": "2026-11-17T19:24:00.000Z"
-    },
-    {
       "id": "cde31afc-0535-41b9-973b-6cd9beea07bc",
       "company": "Renesas",
       "title": "Field Applications Engineer Intern",
@@ -45891,33 +46002,6 @@
       "url": "https://trueinterview.io/jobs/renesas-field-applications-engineer-intern-cde31afc0535",
       "postedAt": "2026-11-17T18:58:04.000Z",
       "updatedAt": "2026-11-17T18:58:04.000Z"
-    },
-    {
-      "id": "7052da51-d4a7-420e-b32a-6c335dcde8ae",
-      "company": "Falcomm",
-      "title": "AI/ML Software Engineer Graduate Intern - AI/CAD Integration",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Data & AI",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491704944/",
-      "url": "https://trueinterview.io/jobs/falcomm-ai-ml-software-engineer-graduate-intern-ai-cad-integration-7052da51d4a7",
-      "postedAt": "2026-11-17T18:51:00.000Z",
-      "updatedAt": "2026-11-17T18:51:00.000Z"
     },
     {
       "id": "fdcb3b7a-3838-477b-8a80-aacd79a9fd09",
@@ -56921,32 +57005,6 @@
       "source": "bigtech-careers",
       "applyUrl": "https://www.amazon.jobs/en/jobs/10584152/pde-intern-summer-summer-2027",
       "url": "https://trueinterview.io/jobs/amazon-pde-intern-summer-summer-2027-853e4a9a3108",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "6cdcf6be-00f5-44de-8764-09a3ff32076d",
-      "company": "Analog Devices",
-      "title": "Software Tools Engineering Intern",
-      "locations": [
-        "United Kingdom, Edinburgh, SC, Freer"
-      ],
-      "cities": [],
-      "countries": [
-        "United States",
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Software-Tools-Engineering-Intern_R267128",
-      "url": "https://trueinterview.io/jobs/analog-devices-software-tools-engineering-intern-6cdcf6be00f5",
       "postedAt": "2026-10-20T00:00:00.000Z",
       "updatedAt": "2026-10-20T00:00:00.000Z"
     },
