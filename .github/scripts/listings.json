@@ -5,9 +5,61 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T08:11:44.368Z",
-  "count": 2280,
+  "listingsChangedAt": "2026-12-17T09:08:53.393Z",
+  "count": 2277,
   "listings": [
+    {
+      "id": "cde17ff2-4947-4507-9092-f78de2f8c39a",
+      "company": "BioSpace",
+      "title": "Intern, AI Data Scientist",
+      "locations": [
+        "Home, KS"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503434524/",
+      "url": "https://trueinterview.io/jobs/biospace-intern-ai-data-scientist-cde17ff24947",
+      "postedAt": "2026-12-17T08:28:00.000Z",
+      "updatedAt": "2026-12-17T08:28:00.000Z"
+    },
+    {
+      "id": "f0ea42ca-04c1-4fb5-b49f-3c2e9fb74aab",
+      "company": "NVIDIA",
+      "title": "PhD Research Intern, Agentic Cybersecurity - Summer 2027",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502351162/",
+      "url": "https://trueinterview.io/jobs/nvidia-phd-research-intern-agentic-cybersecurity-summer-2027-f0ea42ca04c1",
+      "postedAt": "2026-12-17T07:55:00.000Z",
+      "updatedAt": "2026-12-17T07:55:00.000Z"
+    },
     {
       "id": "666df619-c226-45b4-b2fa-3f8d7675d8de",
       "company": "Handshake",
@@ -47297,136 +47349,6 @@
       "url": "https://trueinterview.io/jobs/bosch-mandatory-internship-automotive-networking-innovation-fdea55bee9dc",
       "postedAt": "2026-11-17T07:54:40.000Z",
       "updatedAt": "2026-11-17T07:54:40.000Z"
-    },
-    {
-      "id": "e456fede-d689-403f-9480-80c3d6565b0b",
-      "company": "Celestica",
-      "title": "Student Intern, Salesforce Developer 1",
-      "locations": [
-        "Toronto, Canada",
-        "Remote"
-      ],
-      "cities": [
-        "Toronto, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.celestica.com/job/Toronto-Student-Intern%2C-Salesforce-Developer-1-ON/1458172833/",
-      "url": "https://trueinterview.io/jobs/celestica-student-intern-salesforce-developer-1-e456feded689",
-      "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
-      "id": "9c5f225a-5add-4b72-8fc8-fe8d4734533f",
-      "company": "Coast Capital Savings",
-      "title": "Co-op, Quantitative Risk Oversight (4 months)",
-      "locations": [
-        "Surrey, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.coastcapitalsavings.com/job/Surrey-Co-op%2C-Quantitative-Risk-Oversight-%284-months%29-Brit-V3T-0K7/1451628600/",
-      "url": "https://trueinterview.io/jobs/coast-capital-savings-co-op-quantitative-risk-oversight-4-months-9c5f225a5add",
-      "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
-      "id": "b5a3cbc0-ba5e-4345-a6bb-8d27dd12f8a9",
-      "company": "Saputo",
-      "title": "Intern, Data Engineer Enterprise Analytics",
-      "locations": [
-        "Mississauga, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Mississauga-ON/Intern--Data-Engineer-Enterprise-Analytics_JR68381",
-      "url": "https://trueinterview.io/jobs/saputo-intern-data-engineer-enterprise-analytics-b5a3cbc0ba5e",
-      "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
-      "id": "fcf3373c-4f9c-4f25-8606-81a1cf5d675b",
-      "company": "Tesla",
-      "title": "Service, Performance Data Internship",
-      "locations": [
-        "Amsterdam, Netherlands"
-      ],
-      "cities": [
-        "Amsterdam"
-      ],
-      "countries": [
-        "Netherlands"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.tesla.com/careers/search/job/290181",
-      "url": "https://trueinterview.io/jobs/tesla-service-performance-data-internship-fcf3373c4f9c",
-      "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
-    },
-    {
-      "id": "c39e603c-8dab-4818-a3ed-eab32275ad1a",
-      "company": "TotalEnergies",
-      "title": "AI Engineer Intern",
-      "locations": [
-        "Genève, Switzerland"
-      ],
-      "cities": [],
-      "countries": [
-        "Switzerland"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.totalenergies.com/fr_FR/careers/JobDetail/AI-Engineer-Intern/86262",
-      "url": "https://trueinterview.io/jobs/totalenergies-ai-engineer-intern-c39e603c8dab",
-      "postedAt": "2026-11-17T06:00:00.000Z",
-      "updatedAt": "2026-11-17T06:00:00.000Z"
     },
     {
       "id": "cfbe6548-183d-4958-911c-0397a55bf2fb",
