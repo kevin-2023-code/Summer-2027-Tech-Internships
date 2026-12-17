@@ -5,9 +5,111 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T05:08:34.814Z",
-  "count": 2291,
+  "listingsChangedAt": "2026-12-17T06:13:55.607Z",
+  "count": 2293,
   "listings": [
+    {
+      "id": "666df619-c226-45b4-b2fa-3f8d7675d8de",
+      "company": "Handshake",
+      "title": "Software Engineer Intern",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503427293/",
+      "url": "https://trueinterview.io/jobs/handshake-software-engineer-intern-666df619c226",
+      "postedAt": "2026-12-17T04:57:00.000Z",
+      "updatedAt": "2026-12-17T04:57:00.000Z"
+    },
+    {
+      "id": "d244a619-f04c-4e5d-82b7-4948ff40e15c",
+      "company": "Copart",
+      "title": "AI Engineer Intern",
+      "locations": [
+        "Dallas, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503422520/",
+      "url": "https://trueinterview.io/jobs/copart-ai-engineer-intern-d244a619f04c",
+      "postedAt": "2026-12-17T04:51:00.000Z",
+      "updatedAt": "2026-12-17T04:51:00.000Z"
+    },
+    {
+      "id": "807fd729-a44e-401d-8700-a0e5ab3c50f1",
+      "company": "Battelle",
+      "title": "Part-time Data Analyst Intern",
+      "locations": [
+        "Columbus, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503426223/",
+      "url": "https://trueinterview.io/jobs/battelle-part-time-data-analyst-intern-807fd729a44e",
+      "postedAt": "2026-12-17T04:39:00.000Z",
+      "updatedAt": "2026-12-17T04:39:00.000Z"
+    },
+    {
+      "id": "8d96badd-fefd-4449-a037-d506db839e5b",
+      "company": "Intel",
+      "title": "AI/LLM Engineering PhD Intern",
+      "locations": [
+        "Hillsboro, OR"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Hardware & Engineering",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502316814/",
+      "url": "https://trueinterview.io/jobs/intel-ai-llm-engineering-phd-intern-8d96baddfefd",
+      "postedAt": "2026-12-17T04:29:00.000Z",
+      "updatedAt": "2026-12-17T04:29:00.000Z"
+    },
     {
       "id": "e685171b-ab09-4002-bce7-8f2a04656473",
       "company": "Marketeq Talent",
@@ -32,6 +134,31 @@
       "url": "https://trueinterview.io/jobs/marketeq-talent-ai-product-engineer-intern-u-s-a-only-e685171bab09",
       "postedAt": "2026-12-17T04:28:00.000Z",
       "updatedAt": "2026-12-17T04:28:00.000Z"
+    },
+    {
+      "id": "9ad7ba6b-57aa-4b48-8ef6-11606c9cacd1",
+      "company": "Zipline",
+      "title": "Mechanical Engineer Intern (Summer 2027)",
+      "locations": [
+        "South San Francisco, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503284909/",
+      "url": "https://trueinterview.io/jobs/zipline-mechanical-engineer-intern-summer-2027-9ad7ba6b57aa",
+      "postedAt": "2026-12-17T02:52:00.000Z",
+      "updatedAt": "2026-12-17T02:52:00.000Z"
     },
     {
       "id": "6f9a7459-9c6e-423d-895a-5696cce48a0f",
@@ -58217,31 +58344,6 @@
       "updatedAt": "2026-10-21T00:00:00.000Z"
     },
     {
-      "id": "5bb7fdad-273e-479b-8a3a-3b21625ecf18",
-      "company": "Micron Technology",
-      "title": "Intern - RDA Application Engineer",
-      "locations": [
-        "Boise, ID, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://careers.micron.com/careers/job/45050320",
-      "url": "https://trueinterview.io/jobs/micron-technology-intern-rda-application-engineer-5bb7fdad273e",
-      "postedAt": "2026-10-21T00:00:00.000Z",
-      "updatedAt": "2026-10-21T00:00:00.000Z"
-    },
-    {
       "id": "896137b5-6b71-40ba-9e1b-c0ace2e95871",
       "company": "Microsoft",
       "title": "Software Engineer: Security & Identity Intern Opportunities for University Students, Cambridge",
@@ -58706,60 +58808,6 @@
       "source": "bigtech-careers",
       "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/US-Colorado-Fort-Collins/Design-Verification-Graduate-Intern-2027_JR0287651",
       "url": "https://trueinterview.io/jobs/intel-design-verification-graduate-intern-2027-916a7d84c11c",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "5b4ddc49-79ba-495e-b38b-9609c69c4e71",
-      "company": "Keysight",
-      "title": "Hardware Engineering Intern",
-      "locations": [
-        "Santa Rosa, California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://jobs.keysight.com/external/jobs/55112?lang=en-us",
-      "url": "https://trueinterview.io/jobs/keysight-hardware-engineering-intern-5b4ddc4979ba",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "5ae6b90e-2119-4a62-9723-4ef3874cf4f0",
-      "company": "Keysight",
-      "title": "Solutions Engineering Intern",
-      "locations": [
-        "San Diego, California, United States",
-        "El Segundo, California, United States",
-        "Santa Clara, California, United States"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://jobs.keysight.com/external/jobs/54887?lang=en-us",
-      "url": "https://trueinterview.io/jobs/keysight-solutions-engineering-intern-5ae6b90e2119",
       "postedAt": "2026-10-20T00:00:00.000Z",
       "updatedAt": "2026-10-20T00:00:00.000Z"
     },
