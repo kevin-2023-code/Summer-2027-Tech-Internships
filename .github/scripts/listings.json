@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T03:09:31.993Z",
-  "count": 2293,
+  "listingsChangedAt": "2026-12-17T04:09:45.718Z",
+  "count": 2294,
   "listings": [
+    {
+      "id": "6f9a7459-9c6e-423d-895a-5696cce48a0f",
+      "company": "SMS group",
+      "title": "Intern - Software Developer",
+      "locations": [
+        "Pittsburgh, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502310575/",
+      "url": "https://trueinterview.io/jobs/sms-group-intern-software-developer-6f9a74599c6e",
+      "postedAt": "2026-12-17T02:50:00.000Z",
+      "updatedAt": "2026-12-17T02:50:00.000Z"
+    },
     {
       "id": "373868e3-8f1d-46c7-aa13-6cad2a45ff19",
       "company": "Arm",
@@ -289,6 +314,33 @@
       "url": "https://trueinterview.io/jobs/park-my-ride-llc-frontend-web-developer-astro-internship-usa-only-692e639d6967",
       "postedAt": "2026-12-16T23:56:00.000Z",
       "updatedAt": "2026-12-16T23:56:00.000Z"
+    },
+    {
+      "id": "087cc8a4-bbcd-4a39-bb3c-e22158ca8ea5",
+      "company": "Ayar Labs",
+      "title": "Intern, Packaging Reliability Engineering",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502311214/",
+      "url": "https://trueinterview.io/jobs/ayar-labs-intern-packaging-reliability-engineering-087cc8a4bbcd",
+      "postedAt": "2026-12-16T23:51:00.000Z",
+      "updatedAt": "2026-12-16T23:51:00.000Z"
     },
     {
       "id": "0601b61a-6236-416f-8d4f-de130241b996",
@@ -56967,31 +57019,6 @@
       "url": "https://trueinterview.io/jobs/ubisoft-intern-it-technician-6-months-contract-a4cdc1c1bc49",
       "postedAt": "2026-10-26T12:25:57.000Z",
       "updatedAt": "2026-10-26T12:25:57.000Z"
-    },
-    {
-      "id": "599dbfc7-05ac-4080-8a84-29df83d0a33a",
-      "company": "Amazon",
-      "title": "Tech Ops Engineer Intern, 2027 Tech Ops Intern",
-      "locations": [
-        "San Diego, California, USA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10588969/tech-ops-engineer-intern-2027-tech-ops-intern",
-      "url": "https://trueinterview.io/jobs/amazon-tech-ops-engineer-intern-2027-tech-ops-intern-599dbfc705ac",
-      "postedAt": "2026-10-26T00:00:00.000Z",
-      "updatedAt": "2026-10-26T00:00:00.000Z"
     },
     {
       "id": "5c88fd33-5cb2-4f4e-a955-8be79171ed66",
