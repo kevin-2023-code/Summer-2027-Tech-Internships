@@ -5,9 +5,89 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T12:10:10.504Z",
-  "count": 2276,
+  "listingsChangedAt": "2026-12-17T14:08:09.198Z",
+  "count": 2271,
   "listings": [
+    {
+      "id": "32238a4e-2796-4ff9-99d6-ac33ae8fff34",
+      "company": "General Motors",
+      "title": "2027 Summer Intern – Software Engineer, AV/AI Platform",
+      "locations": [
+        "Warren, MI",
+        "Sunnyvale, CA"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4475086381/",
+      "url": "https://trueinterview.io/jobs/general-motors-2027-summer-intern-software-engineer-av-ai-platform-32238a4e2796",
+      "postedAt": "2026-12-16T15:19:00.000Z",
+      "updatedAt": "2026-12-17T12:45:00.000Z"
+    },
+    {
+      "id": "22645f4b-1e0a-456d-9561-77ef31db488d",
+      "company": "Airbus",
+      "title": "Short-term Internship - Support & Services Data Analyst",
+      "locations": [
+        "Grand Prairie, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503277157/",
+      "url": "https://trueinterview.io/jobs/airbus-short-term-internship-support-and-services-data-analyst-22645f4b1e0a",
+      "postedAt": "2026-12-16T22:03:00.000Z",
+      "updatedAt": "2026-12-17T12:43:00.000Z"
+    },
+    {
+      "id": "18e07ab8-b970-44c0-9275-a55eedf8732f",
+      "company": "Qube Research & Technologies",
+      "title": "2027 – Penultimate Internship, DevOps & Platform Engineering",
+      "locations": [
+        "Paris, Île-de-France, France"
+      ],
+      "cities": [
+        "Paris"
+      ],
+      "countries": [
+        "France"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4492797861/",
+      "url": "https://trueinterview.io/jobs/qube-research-and-technologies-2027-penultimate-internship-devops-18e07ab8b970",
+      "postedAt": "2026-12-17T12:31:00.000Z",
+      "updatedAt": "2026-12-17T12:31:00.000Z"
+    },
     {
       "id": "fc63fac9-4974-4ea4-a088-ce2867db0bf7",
       "company": "Micron Technology",
@@ -111,6 +191,31 @@
       "url": "https://trueinterview.io/jobs/nvidia-phd-research-intern-agentic-cybersecurity-summer-2027-f0ea42ca04c1",
       "postedAt": "2026-12-17T07:55:00.000Z",
       "updatedAt": "2026-12-17T07:55:00.000Z"
+    },
+    {
+      "id": "bcf58593-f47f-4e26-8fbb-e389f14c14ec",
+      "company": "Apple",
+      "title": "AI Developer Intern - LLM",
+      "locations": [
+        "Shanghai, 200335, China"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://jobs.apple.com/en-us/details/200698698/ai-developer-intern-llm",
+      "url": "https://trueinterview.io/jobs/apple-ai-developer-intern-llm-bcf58593f47f",
+      "postedAt": "2026-12-17T05:42:14.000Z",
+      "updatedAt": "2026-12-17T05:42:14.000Z"
     },
     {
       "id": "666df619-c226-45b4-b2fa-3f8d7675d8de",
@@ -576,6 +681,32 @@
       "updatedAt": "2026-12-17T00:03:00.000Z"
     },
     {
+      "id": "3e259ef4-e4eb-44f2-ae0e-75f4c8050acb",
+      "company": "SMS group USA",
+      "title": "Intern - Software Developer",
+      "locations": [
+        "Pittsburgh, PA",
+        "Pittsburgh, PA, 15212"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&jobId=546587",
+      "url": "https://trueinterview.io/jobs/sms-group-usa-intern-software-developer-3e259ef4e4eb",
+      "postedAt": "2026-12-16T23:26:00.000Z",
+      "updatedAt": "2026-12-17T00:00:00.000Z"
+    },
+    {
       "id": "692e639d-6967-4008-874e-e8cf8367d25f",
       "company": "Park My Ride, LLC",
       "title": "Frontend Web Developer (Astro) - Internship (USA ONLY)",
@@ -730,31 +861,6 @@
       "updatedAt": "2026-12-16T23:34:00.000Z"
     },
     {
-      "id": "3e259ef4-e4eb-44f2-ae0e-75f4c8050acb",
-      "company": "SMS group USA",
-      "title": "Intern - Software Developer",
-      "locations": [
-        "Pittsburgh, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4501620407/",
-      "url": "https://trueinterview.io/jobs/sms-group-usa-intern-software-developer-3e259ef4e4eb",
-      "postedAt": "2026-12-16T23:26:00.000Z",
-      "updatedAt": "2026-12-16T23:26:00.000Z"
-    },
-    {
       "id": "6f162123-05e5-4bbc-96e6-5d91c17d6f25",
       "company": "Superhuman",
       "title": "Machine Learning Research Intern",
@@ -780,31 +886,6 @@
       "url": "https://trueinterview.io/jobs/superhuman-machine-learning-research-intern-6f16212305e5",
       "postedAt": "2026-12-16T23:03:00.000Z",
       "updatedAt": "2026-12-16T23:03:00.000Z"
-    },
-    {
-      "id": "22645f4b-1e0a-456d-9561-77ef31db488d",
-      "company": "Airbus",
-      "title": "Short-term Internship - Support & Services Data Analyst",
-      "locations": [
-        "Grand Prairie, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503277157/",
-      "url": "https://trueinterview.io/jobs/airbus-short-term-internship-support-and-services-data-analyst-22645f4b1e0a",
-      "postedAt": "2026-12-16T22:03:00.000Z",
-      "updatedAt": "2026-12-16T22:03:00.000Z"
     },
     {
       "id": "3d10ed5b-7a87-4d52-8823-c39595bc1dea",
@@ -936,6 +1017,33 @@
       "url": "https://trueinterview.io/jobs/mouser-erp-software-engineer-intern-39ce56bcac24",
       "postedAt": "2026-12-16T06:00:00.000Z",
       "updatedAt": "2026-12-16T19:55:00.000Z"
+    },
+    {
+      "id": "52bf4a5e-1928-4409-9836-0d775ebd24af",
+      "company": "Apple",
+      "title": "Machine Learning Engineer Intern - Speech Synthesis and Audio Understanding",
+      "locations": [
+        "Zurich, 8301, Switzerland"
+      ],
+      "cities": [
+        "Zurich"
+      ],
+      "countries": [
+        "Switzerland"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://jobs.apple.com/en-us/details/200698170/machine-learning-engineer-intern-speech-synthesis-and-audio-understanding",
+      "url": "https://trueinterview.io/jobs/apple-machine-learning-engineer-intern-speech-synthesis-and-audio-52bf4a5e1928",
+      "postedAt": "2026-12-16T19:54:51.000Z",
+      "updatedAt": "2026-12-16T19:54:51.000Z"
     },
     {
       "id": "7bee2f49-b1a5-4047-847e-9d451bffccf7",
@@ -1328,31 +1436,6 @@
       "url": "https://trueinterview.io/jobs/lockheed-martin-data-engineer-intern-05689004ccdb",
       "postedAt": "2026-12-16T16:04:00.000Z",
       "updatedAt": "2026-12-16T16:04:00.000Z"
-    },
-    {
-      "id": "32238a4e-2796-4ff9-99d6-ac33ae8fff34",
-      "company": "General Motors",
-      "title": "2027 Summer Intern – Software Engineer, AV/AI Platform",
-      "locations": [
-        "Warren, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475086381/",
-      "url": "https://trueinterview.io/jobs/general-motors-2027-summer-intern-software-engineer-av-ai-platform-32238a4e2796",
-      "postedAt": "2026-12-16T15:19:00.000Z",
-      "updatedAt": "2026-12-16T15:19:00.000Z"
     },
     {
       "id": "4eb09e2c-e722-421f-a208-1693e8d10c22",
@@ -3923,31 +4006,6 @@
       "source": "career-sites",
       "applyUrl": "https://www.amazon.jobs/en/jobs/10629217/2027-software-dev-engineer-intern-amman-jordan",
       "url": "https://trueinterview.io/jobs/amazon-2027-software-dev-engineer-intern-amman-jordan-0543749ec343",
-      "postedAt": "2026-12-15T00:00:00.000Z",
-      "updatedAt": "2026-12-15T00:00:00.000Z"
-    },
-    {
-      "id": "20674c9e-ab2e-496d-aae0-18a8e0f4cd3e",
-      "company": "PPI - Precision Pulley & Idler",
-      "title": "Product Engineering Intern (Idlers)",
-      "locations": [
-        "Pella, IA, 50219"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=92057b43-7f0c-467f-9a9e-ea36a626e97e&jobId=21613",
-      "url": "https://trueinterview.io/jobs/ppi-precision-pulley-and-idler-product-engineering-intern-idlers-20674c9eab2e",
       "postedAt": "2026-12-15T00:00:00.000Z",
       "updatedAt": "2026-12-15T00:00:00.000Z"
     },
@@ -37560,31 +37618,6 @@
       "updatedAt": "2026-11-20T23:17:00.000Z"
     },
     {
-      "id": "03a52abd-a045-470c-9d54-05a00f7729d2",
-      "company": "Zoox",
-      "title": "Supply Chain AI Intern [Summer 2027]",
-      "locations": [
-        "Foster City, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/zoox/1a41e141-7e0b-4474-b4eb-bf89032bd7a8",
-      "url": "https://trueinterview.io/jobs/zoox-supply-chain-ai-intern-summer-2027-03a52abda045",
-      "postedAt": "2026-11-20T23:15:03.000Z",
-      "updatedAt": "2026-11-20T23:15:03.000Z"
-    },
-    {
       "id": "e001e048-9d55-4efa-8a71-0d41f87085de",
       "company": "AeroFlux Innovations",
       "title": "Firmware Engineering Intern",
@@ -43865,31 +43898,6 @@
       "updatedAt": "2026-11-18T17:07:00.000Z"
     },
     {
-      "id": "da084c2b-b299-4ee8-9d8b-fbc3021215d9",
-      "company": "State Street",
-      "title": "Software Engineer (Intergration Services) - Full-time Internship (Jan - June 2027)",
-      "locations": [
-        "Quincy, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Software-Engineer--Intergration-Services----Full-time-Internship--Jan---June-2027-_R-801234",
-      "url": "https://trueinterview.io/jobs/state-street-software-engineer-intergration-services-full-time-da084c2bb299",
-      "postedAt": "2026-11-18T17:06:00.000Z",
-      "updatedAt": "2026-11-18T17:06:00.000Z"
-    },
-    {
       "id": "01005351-d1c0-4a13-9d33-bf42eb49500a",
       "company": "True Rx Health Strategists",
       "title": "Software Engineer Intern",
@@ -45600,34 +45608,6 @@
       "updatedAt": "2026-11-17T20:15:00.000Z"
     },
     {
-      "id": "0765926c-9f6d-4abf-a344-91fc375ad950",
-      "company": "State Street",
-      "title": "Full Stack Development Intern, Full-time Internship (Jan - June 2027)",
-      "locations": [
-        "Boston, MA",
-        "Quincy, MA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Full-Stack-Development-Intern--Full-time-Internship--Jan---June-2027-_R-801232",
-      "url": "https://trueinterview.io/jobs/state-street-full-stack-development-intern-full-time-internship-jan-0765926c9f6d",
-      "postedAt": "2026-11-17T20:14:00.000Z",
-      "updatedAt": "2026-11-17T20:14:00.000Z"
-    },
-    {
       "id": "aae47d2a-096e-432a-9cd0-1dd5c8c57972",
       "company": "Sallie Mae",
       "title": "Software Engineer Intern",
@@ -47192,112 +47172,6 @@
       "url": "https://trueinterview.io/jobs/bytedance-large-model-algorithm-engineer-intern-data-model-2026-951f6c56d31a",
       "postedAt": "2026-11-17T14:05:00.000Z",
       "updatedAt": "2026-11-17T14:05:00.000Z"
-    },
-    {
-      "id": "ac805d32-c28d-4539-9f27-a4b55d6f315f",
-      "company": "General Motors",
-      "title": "2027 Summer Intern – Machine Learning Intern, Autonomous Vehicles: Software Validation (Master's)",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475818228/",
-      "url": "https://trueinterview.io/jobs/general-motors-2027-summer-intern-machine-learning-intern-ac805d32c28d",
-      "postedAt": "2026-11-17T13:18:00.000Z",
-      "updatedAt": "2026-11-17T13:18:00.000Z"
-    },
-    {
-      "id": "33fba5a8-a802-4795-97f9-5d802beca071",
-      "company": "General Motors",
-      "title": "2027 Summer Intern – Machine Learning Intern, Autonomous Vehicles: Software Validation (PhD)",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475824045/",
-      "url": "https://trueinterview.io/jobs/general-motors-2027-summer-intern-machine-learning-intern-33fba5a8a802",
-      "postedAt": "2026-11-17T13:18:00.000Z",
-      "updatedAt": "2026-11-17T13:18:00.000Z"
-    },
-    {
-      "id": "04e36008-cf37-4833-8b69-28ceda5d5a6f",
-      "company": "General Motors",
-      "title": "2027 Summer Intern, AI/ML Engineer, Mapping (PhD)",
-      "locations": [
-        "Warren, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475872856/",
-      "url": "https://trueinterview.io/jobs/general-motors-2027-summer-intern-ai-ml-engineer-mapping-phd-04e36008cf37",
-      "postedAt": "2026-11-17T13:09:00.000Z",
-      "updatedAt": "2026-11-17T13:09:00.000Z"
-    },
-    {
-      "id": "7846662d-ebae-4672-b5d3-67ee4af2ba88",
-      "company": "SAP",
-      "title": "SAP iXp Intern - Full-stack Software Developer",
-      "locations": [
-        "Vancouver, British Columbia, Canada"
-      ],
-      "cities": [
-        "Vancouver, BC"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490119048/",
-      "url": "https://trueinterview.io/jobs/sap-ixp-intern-full-stack-software-developer-7846662debae",
-      "postedAt": "2026-11-17T13:09:00.000Z",
-      "updatedAt": "2026-11-17T13:09:00.000Z"
     },
     {
       "id": "3a445e15-4751-45f0-886f-6655ba9bbe2b",
