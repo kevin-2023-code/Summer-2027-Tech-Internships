@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T14:08:09.198Z",
-  "count": 2271,
+  "listingsChangedAt": "2026-12-17T15:08:01.407Z",
+  "count": 2263,
   "listings": [
     {
       "id": "32238a4e-2796-4ff9-99d6-ac33ae8fff34",
@@ -316,7 +316,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503426223/",
+      "applyUrl": "https://career8.successfactors.com/career?career_ns=job_listing&company=battelle&rcm_site_locale=en_US&career_job_req_id=76781",
       "url": "https://trueinterview.io/jobs/battelle-part-time-data-analyst-intern-807fd729a44e",
       "postedAt": "2026-12-17T04:39:00.000Z",
       "updatedAt": "2026-12-17T04:39:00.000Z"
@@ -888,6 +888,56 @@
       "updatedAt": "2026-12-16T23:03:00.000Z"
     },
     {
+      "id": "5038a9a9-de00-4c7c-9cd1-fb8f4d478dd3",
+      "company": "WPS",
+      "title": "Data & AI Governance Analyst Intern- Summer 2027",
+      "locations": [
+        "Madison, WI, 53713"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc",
+      "url": "https://trueinterview.io/jobs/wps-data-and-ai-governance-analyst-intern-summer-2027-5038a9a9de00",
+      "postedAt": "2026-12-16T22:31:28.000Z",
+      "updatedAt": "2026-12-16T22:31:28.000Z"
+    },
+    {
+      "id": "ae82a18b-3dbe-45a5-8010-123200655c85",
+      "company": "i3",
+      "title": "Systems Engineering Internship (MBSE)",
+      "locations": [
+        "Huntsville, AL, US"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://careers-i3-corps.icims.com/jobs/6022/systems-engineering-internship-%28mbse%29/job?in_iframe=1",
+      "url": "https://trueinterview.io/jobs/i3-systems-engineering-internship-mbse-ae82a18b3dbe",
+      "postedAt": "2026-12-16T20:10:20.000Z",
+      "updatedAt": "2026-12-16T20:10:20.000Z"
+    },
+    {
       "id": "3d10ed5b-7a87-4d52-8823-c39595bc1dea",
       "company": "EngRadar",
       "title": "SWE Intern, Autonomy - Rising Senior",
@@ -1229,6 +1279,57 @@
       "updatedAt": "2026-12-16T17:57:00.000Z"
     },
     {
+      "id": "5c4a4e19-58b7-4fde-9dcf-9e1242355b8d",
+      "company": "Amtrak",
+      "title": "Summer 2027 - System Engineer Intern - 90413059 - Wilmington",
+      "locations": [
+        "Wilmington, DE, US, 19801"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://career4.successfactors.com/career?career_ns=job_listing&company=Amtrak&rcm_site_locale=en_US&career_job_req_id=167525",
+      "url": "https://trueinterview.io/jobs/amtrak-summer-2027-system-engineer-intern-90413059-wilmington-5c4a4e1958b7",
+      "postedAt": "2026-12-16T17:33:18.000Z",
+      "updatedAt": "2026-12-16T17:33:18.000Z"
+    },
+    {
+      "id": "d18a7036-bd1b-4e63-9ef9-84e7070e1236",
+      "company": "Murata America",
+      "title": "Intern, Test Engineering Software Development",
+      "locations": [
+        "Nashua, NH",
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.murata.com/pSemi/job/Nashua-Intern%2C-Test-Engineering-Software-Development-NH-03060/1459235800/",
+      "url": "https://trueinterview.io/jobs/murata-america-intern-test-engineering-software-development-d18a7036bd1b",
+      "postedAt": "2026-12-16T06:00:00.000Z",
+      "updatedAt": "2026-12-16T17:28:42.000Z"
+    },
+    {
       "id": "cadd2c8c-6836-4792-8603-daedb06c35e0",
       "company": "Infineon Technologies",
       "title": "Internship - AMS System-Level Simulation and AI Automation (f/m/div)",
@@ -1365,7 +1466,8 @@
       "company": "Arthrex",
       "title": "3D Application Developer Intern",
       "locations": [
-        "Naples, FL"
+        "Naples, FL",
+        "Naples, FL, US, 34108"
       ],
       "cities": [],
       "countries": [
@@ -1380,7 +1482,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503220292/",
+      "applyUrl": "https://career2.successfactors.eu/career?career_ns=job_listing&company=1073501P&rcm_site_locale=en_US&career_job_req_id=67867",
       "url": "https://trueinterview.io/jobs/arthrex-3d-application-developer-intern-a242bc30c7bb",
       "postedAt": "2026-12-16T16:07:00.000Z",
       "updatedAt": "2026-12-16T16:07:00.000Z"
@@ -1567,31 +1669,6 @@
       "updatedAt": "2026-12-16T11:30:00.000Z"
     },
     {
-      "id": "2f0e10e3-c4d4-4574-b8a2-d1cbb512367d",
-      "company": "Huntington Ingalls",
-      "title": "NUMERICAL CONTROL PROGRAMMER SKILLBRIDGE INTERN",
-      "locations": [
-        "Virginia, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://career4.successfactors.com/career?career_ns=job_listing&company=huntingt01P2&rcm_site_locale=en_US&career_job_req_id=42443",
-      "url": "https://trueinterview.io/jobs/huntington-ingalls-numerical-control-programmer-skillbridge-intern-2f0e10e3c4d4",
-      "postedAt": "2026-12-16T10:39:18.000Z",
-      "updatedAt": "2026-12-16T10:39:18.000Z"
-    },
-    {
       "id": "e53c1b2c-32b8-4ac6-aba3-117b0be4450d",
       "company": "Cobot",
       "title": "SWE Intern, Platform",
@@ -1772,31 +1849,6 @@
       "source": "indeed",
       "applyUrl": "https://grnh.se/mdhl2iib7us",
       "url": "https://trueinterview.io/jobs/lucid-motors-intern-it-applications-engineering-summer-2027-3eadbbddb306",
-      "postedAt": "2026-12-16T06:00:00.000Z",
-      "updatedAt": "2026-12-16T06:00:00.000Z"
-    },
-    {
-      "id": "d18a7036-bd1b-4e63-9ef9-84e7070e1236",
-      "company": "Murata America",
-      "title": "Intern, Test Engineering Software Development",
-      "locations": [
-        "Nashua, NH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.murata.com/pSemi/job/Nashua-Intern%2C-Test-Engineering-Software-Development-NH-03060/1459235800/",
-      "url": "https://trueinterview.io/jobs/murata-america-intern-test-engineering-software-development-d18a7036bd1b",
       "postedAt": "2026-12-16T06:00:00.000Z",
       "updatedAt": "2026-12-16T06:00:00.000Z"
     },
@@ -2214,32 +2266,6 @@
       "updatedAt": "2026-12-16T00:58:00.000Z"
     },
     {
-      "id": "cbd69cbb-ae8e-4aa3-bc1b-1c92ab33c89a",
-      "company": "EnerSys",
-      "title": "AI Data Engineer Intern",
-      "locations": [
-        "Pennsylvania, United States",
-        "Anytown, PA, US, 19610"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://career2.successfactors.eu/career?career_ns=job_listing&company=EnerSysDP2&rcm_site_locale=en_US&career_job_req_id=14157",
-      "url": "https://trueinterview.io/jobs/enersys-ai-data-engineer-intern-cbd69cbbae8e",
-      "postedAt": "2026-12-16T00:50:00.000Z",
-      "updatedAt": "2026-12-16T00:50:00.000Z"
-    },
-    {
       "id": "d3154995-0fdc-4bf6-a6c4-651ab3c17dba",
       "company": "New York State Department of Health",
       "title": "Student Assistant Intern (Cybersecurity) - 00654 - Albany",
@@ -2315,31 +2341,6 @@
       "url": "https://trueinterview.io/jobs/apexanalytix-ai-engineer-intern-43e2cacdae23",
       "postedAt": "2026-12-16T00:17:00.000Z",
       "updatedAt": "2026-12-16T00:17:00.000Z"
-    },
-    {
-      "id": "718ab232-3db8-49b6-9f6c-848875231850",
-      "company": "Moody's Corporation",
-      "title": "Software Engineering Summer Intern",
-      "locations": [
-        "Newark, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://career8.successfactors.com/career?company=MoodysProd&career_ns=job_listing&career_job_req_id=14597&lang=en_US&jobPipeline=Indeed",
-      "url": "https://trueinterview.io/jobs/moody-s-corporation-software-engineering-summer-intern-718ab2323db8",
-      "postedAt": "2026-12-15T06:00:00.000Z",
-      "updatedAt": "2026-12-16T00:13:00.000Z"
     },
     {
       "id": "e9f602b2-c51c-4385-8e93-e1f89fe42791",
@@ -2655,31 +2656,6 @@
       "url": "https://trueinterview.io/jobs/oscar-health-technical-product-manager-intern-92704e2706da",
       "postedAt": "2026-12-15T22:46:00.000Z",
       "updatedAt": "2026-12-15T22:46:00.000Z"
-    },
-    {
-      "id": "31a1f61f-56ea-49ce-9555-b746a5a15ac1",
-      "company": "WPS",
-      "title": "Data Analyst Intern- Summer 2027",
-      "locations": [
-        "Madison, WI, 53713"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "hybrid",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=9a7f02a8-b34f-4fe3-b231-f8e57cf7b7e8",
-      "url": "https://trueinterview.io/jobs/wps-data-analyst-intern-summer-2027-31a1f61f56ea",
-      "postedAt": "2026-12-15T22:19:50.000Z",
-      "updatedAt": "2026-12-15T22:19:50.000Z"
     },
     {
       "id": "0b7a6b03-e532-451d-8554-4b7e16a7be40",
@@ -47074,106 +47050,6 @@
       "updatedAt": "2026-11-17T15:19:00.000Z"
     },
     {
-      "id": "7a252e10-6651-42fa-b5f5-abec8d6b05ba",
-      "company": "Vetaion",
-      "title": "Product Engineering Intern",
-      "locations": [
-        "Garching bei München, Deutschland"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://join.com/companies/vetaioncom/16961266-product-engineering-intern?pid=a13795120131dbe48464",
-      "url": "https://trueinterview.io/jobs/vetaion-product-engineering-intern-7a252e106651",
-      "postedAt": "2026-11-17T14:22:13.000Z",
-      "updatedAt": "2026-11-17T14:22:13.000Z"
-    },
-    {
-      "id": "da05d100-751a-44aa-95e0-983e62934a85",
-      "company": "Progress Rail, A Caterpillar Company",
-      "title": "Software Test Engineer Intern, Advanced Rail Technology",
-      "locations": [
-        "Southlake, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4462320728/",
-      "url": "https://trueinterview.io/jobs/progress-rail-a-caterpillar-company-software-test-engineer-intern-da05d100751a",
-      "postedAt": "2026-11-17T14:22:00.000Z",
-      "updatedAt": "2026-11-17T14:22:00.000Z"
-    },
-    {
-      "id": "3fd93715-76a0-46e1-809f-b6aacfcf727e",
-      "company": "Graco",
-      "title": "Cybersecurity Intern",
-      "locations": [
-        "French Lake, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474003313/",
-      "url": "https://trueinterview.io/jobs/graco-cybersecurity-intern-3fd9371576a0",
-      "postedAt": "2026-11-17T14:21:00.000Z",
-      "updatedAt": "2026-11-17T14:21:00.000Z"
-    },
-    {
-      "id": "951f6c56-d31a-4e77-bcad-7b220b9386b0",
-      "company": "ByteDance",
-      "title": "Large Model Algorithm Engineer Intern (Data Model) - 2026 Start (PHD)",
-      "locations": [
-        "Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4475516623/",
-      "url": "https://trueinterview.io/jobs/bytedance-large-model-algorithm-engineer-intern-data-model-2026-951f6c56d31a",
-      "postedAt": "2026-11-17T14:05:00.000Z",
-      "updatedAt": "2026-11-17T14:05:00.000Z"
-    },
-    {
       "id": "3a445e15-4751-45f0-886f-6655ba9bbe2b",
       "company": "M3",
       "title": "Intern-Quality Engineering (SDET)",
@@ -57345,33 +57221,6 @@
       "updatedAt": "2026-10-22T00:00:00.000Z"
     },
     {
-      "id": "6675696e-4739-4114-aa68-8f2e3d0f0d35",
-      "company": "Keysight",
-      "title": "EW Business Development Intern",
-      "locations": [
-        "Loveland, Colorado, United States",
-        "Colorado Springs, Colorado, United States",
-        "Santa Rosa, California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://jobs.keysight.com/external/jobs/55078?lang=en-us",
-      "url": "https://trueinterview.io/jobs/keysight-ew-business-development-intern-6675696e4739",
-      "postedAt": "2026-10-22T00:00:00.000Z",
-      "updatedAt": "2026-10-22T00:00:00.000Z"
-    },
-    {
       "id": "74e706ae-7474-4e70-8eed-e478fac59d60",
       "company": "Keysight",
       "title": "R&D IC Engineering Intern",
@@ -57421,31 +57270,6 @@
       "source": "1point3acres",
       "applyUrl": "https://job-boards.greenhouse.io/queracomputinginc/jobs/5460294008",
       "url": "https://trueinterview.io/jobs/quera-computing-inc-optical-engineer-co-op-fc6905251ad0",
-      "postedAt": "2026-10-22T00:00:00.000Z",
-      "updatedAt": "2026-10-22T00:00:00.000Z"
-    },
-    {
-      "id": "66132a14-b901-407a-ad77-d5130388c628",
-      "company": "Sony",
-      "title": "Research Intern – Self-evolving Multimodal Foundation Models",
-      "locations": [
-        "Remote - Virginia, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://sonyglobal.wd1.myworkdayjobs.com/SonyGlobalCareers/job/Remote---Virginia/Research-Intern---Self-evolving-Multimodal-Foundation-Models_JR-119804",
-      "url": "https://trueinterview.io/jobs/sony-research-intern-self-evolving-multimodal-foundation-models-66132a14b901",
       "postedAt": "2026-10-22T00:00:00.000Z",
       "updatedAt": "2026-10-22T00:00:00.000Z"
     },
@@ -57731,31 +57555,6 @@
       "applyUrl": "https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Analog-Design-Engineering-Intern--Power-Management-_R267094-1",
       "url": "https://trueinterview.io/jobs/analog-devices-analog-design-engineering-intern-9622b45fc069",
       "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-21T00:00:00.000Z"
-    },
-    {
-      "id": "65ce4bcc-30ed-488e-99ba-879d5448a690",
-      "company": "Keysight",
-      "title": "R&D RF/Microwave Engineer Intern",
-      "locations": [
-        "Calabasas, California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://jobs.keysight.com/external/jobs/54644?lang=en-us",
-      "url": "https://trueinterview.io/jobs/keysight-r-and-d-rf-microwave-engineer-intern-65ce4bcc30ed",
-      "postedAt": "2026-10-21T00:00:00.000Z",
       "updatedAt": "2026-10-21T00:00:00.000Z"
     },
     {
