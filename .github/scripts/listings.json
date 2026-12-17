@@ -5,9 +5,91 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T01:08:22.213Z",
-  "count": 2285,
+  "listingsChangedAt": "2026-12-17T02:11:38.993Z",
+  "count": 2292,
   "listings": [
+    {
+      "id": "b2f778b9-088f-41ae-b165-37c224c7bbe4",
+      "company": "Amazon",
+      "title": "NLP Engineer Intern - Summer 2027, Artificial General Intelligence",
+      "locations": [
+        "Boston, MA"
+      ],
+      "cities": [
+        "Boston, MA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503298777/",
+      "url": "https://trueinterview.io/jobs/amazon-nlp-engineer-intern-summer-2027-artificial-general-b2f778b9088f",
+      "postedAt": "2026-12-17T00:53:00.000Z",
+      "updatedAt": "2026-12-17T00:53:00.000Z"
+    },
+    {
+      "id": "b685e303-3a61-447e-a9c4-dd9fc25b04a3",
+      "company": "University of Phoenix",
+      "title": "Data Engineer Summer 2027 Internship",
+      "locations": [
+        "Phoenix, AZ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502196421/",
+      "url": "https://trueinterview.io/jobs/university-of-phoenix-data-engineer-summer-2027-internship-b685e3033a61",
+      "postedAt": "2026-12-17T00:53:00.000Z",
+      "updatedAt": "2026-12-17T00:53:00.000Z"
+    },
+    {
+      "id": "21b40a7d-2be2-436a-9324-0e2556e0f613",
+      "company": "State Street",
+      "title": "AI Security & Cybersecurity, Technology Intern - Full-time Internship (Jan -June 2027)",
+      "locations": [
+        "Boston, MA",
+        "Quincy, MA",
+        "Austin, TX"
+      ],
+      "cities": [
+        "Boston, MA",
+        "Austin, TX"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4492081361/",
+      "url": "https://trueinterview.io/jobs/state-street-ai-security-and-cybersecurity-technology-intern-full-21b40a7d2be2",
+      "postedAt": "2026-12-17T00:48:00.000Z",
+      "updatedAt": "2026-12-17T00:48:00.000Z"
+    },
     {
       "id": "e7e974e8-b025-4ab7-9649-ab11612cc7de",
       "company": "Schneider Electric",
@@ -61,6 +143,81 @@
       "updatedAt": "2026-12-17T00:23:00.000Z"
     },
     {
+      "id": "77593905-72e8-43e6-9a5e-87823b48750f",
+      "company": "RLI Insurance Company",
+      "title": "Data Scientist Intern - Peoria, IL (Summer 2027)",
+      "locations": [
+        "Peoria, IL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503275821/",
+      "url": "https://trueinterview.io/jobs/rli-insurance-company-data-scientist-intern-peoria-il-summer-2027-7759390572e8",
+      "postedAt": "2026-12-17T00:03:00.000Z",
+      "updatedAt": "2026-12-17T00:03:00.000Z"
+    },
+    {
+      "id": "67e7ac34-574e-42d5-aebb-8796f50b745d",
+      "company": "T-Mobile",
+      "title": "Summer 2027 AI Engineering Intern",
+      "locations": [
+        "Overland Park, KS"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503285738/",
+      "url": "https://trueinterview.io/jobs/t-mobile-summer-2027-ai-engineering-intern-67e7ac34574e",
+      "postedAt": "2026-12-17T00:03:00.000Z",
+      "updatedAt": "2026-12-17T00:03:00.000Z"
+    },
+    {
+      "id": "efcb3f36-9a15-4cde-bec6-b6f1ca1fffff",
+      "company": "The Church of Jesus Christ of Latter-day Saints",
+      "title": "Data Scientist - Paid Intern",
+      "locations": [
+        "Salt Lake City, UT"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "Data Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502190812/",
+      "url": "https://trueinterview.io/jobs/the-church-of-jesus-christ-of-latter-day-saints-data-scientist-paid-efcb3f369a15",
+      "postedAt": "2026-12-17T00:03:00.000Z",
+      "updatedAt": "2026-12-17T00:03:00.000Z"
+    },
+    {
       "id": "692e639d-6967-4008-874e-e8cf8367d25f",
       "company": "Park My Ride, LLC",
       "title": "Frontend Web Developer (Astro) - Internship (USA ONLY)",
@@ -82,6 +239,31 @@
       "url": "https://trueinterview.io/jobs/park-my-ride-llc-frontend-web-developer-astro-internship-usa-only-692e639d6967",
       "postedAt": "2026-12-16T23:56:00.000Z",
       "updatedAt": "2026-12-16T23:56:00.000Z"
+    },
+    {
+      "id": "0601b61a-6236-416f-8d4f-de130241b996",
+      "company": "General Dynamics Mission Systems",
+      "title": "Cybersecurity Intern Engineer",
+      "locations": [
+        "Huntsville, AL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502304436/",
+      "url": "https://trueinterview.io/jobs/general-dynamics-mission-systems-cybersecurity-intern-engineer-0601b61a6236",
+      "postedAt": "2026-12-16T23:48:00.000Z",
+      "updatedAt": "2026-12-16T23:48:00.000Z"
     },
     {
       "id": "5d15a172-b2f4-48c2-b40c-739ea4e0bed3",
@@ -188,6 +370,33 @@
       "updatedAt": "2026-12-16T23:26:00.000Z"
     },
     {
+      "id": "6f162123-05e5-4bbc-96e6-5d91c17d6f25",
+      "company": "Superhuman",
+      "title": "Machine Learning Research Intern",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501621343/",
+      "url": "https://trueinterview.io/jobs/superhuman-machine-learning-research-intern-6f16212305e5",
+      "postedAt": "2026-12-16T23:03:00.000Z",
+      "updatedAt": "2026-12-16T23:03:00.000Z"
+    },
+    {
       "id": "9b3fad4f-6780-4975-80f4-ee137b3fcef7",
       "company": "Anduril Industries",
       "title": "2027 Firmware Engineer Intern",
@@ -211,6 +420,31 @@
       "url": "https://trueinterview.io/jobs/anduril-industries-2027-firmware-engineer-intern-9b3fad4f6780",
       "postedAt": "2026-12-16T22:26:00.000Z",
       "updatedAt": "2026-12-16T22:26:00.000Z"
+    },
+    {
+      "id": "22645f4b-1e0a-456d-9561-77ef31db488d",
+      "company": "Airbus",
+      "title": "Short-term Internship - Support & Services Data Analyst",
+      "locations": [
+        "Grand Prairie, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503277157/",
+      "url": "https://trueinterview.io/jobs/airbus-short-term-internship-support-and-services-data-analyst-22645f4b1e0a",
+      "postedAt": "2026-12-16T22:03:00.000Z",
+      "updatedAt": "2026-12-16T22:03:00.000Z"
     },
     {
       "id": "3d10ed5b-7a87-4d52-8823-c39595bc1dea",
@@ -24025,31 +24259,6 @@
       "updatedAt": "2026-12-01T00:11:00.000Z"
     },
     {
-      "id": "fca2ff29-2dc8-42d2-920e-c893c36f83bf",
-      "company": "Cisco",
-      "title": "Data Engineer I (Intern) - United States",
-      "locations": [
-        "Durham, NC"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4496533749/",
-      "url": "https://trueinterview.io/jobs/cisco-data-engineer-i-intern-united-states-fca2ff292dc8",
-      "postedAt": "2026-12-01T00:03:00.000Z",
-      "updatedAt": "2026-12-01T00:03:00.000Z"
-    },
-    {
       "id": "44c56ba2-db8c-4455-a920-3a0d0ea739bf",
       "company": "Commence",
       "title": "Health Data Analyst Intern",
@@ -47366,31 +47575,6 @@
       "url": "https://trueinterview.io/jobs/constellation-brands-intern-data-and-ai-enablement-06d47212c3a0",
       "postedAt": "2026-11-17T02:09:00.000Z",
       "updatedAt": "2026-11-17T02:09:00.000Z"
-    },
-    {
-      "id": "978f8017-5b2c-472c-9352-1a38938ac234",
-      "company": "Workday",
-      "title": "Intern, UI/UX Product Manager",
-      "locations": [
-        "Heredia, Heredia, Costa Rica"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490139806/",
-      "url": "https://trueinterview.io/jobs/workday-intern-ui-ux-product-manager-978f80175b2c",
-      "postedAt": "2026-11-17T01:08:00.000Z",
-      "updatedAt": "2026-11-17T01:08:00.000Z"
     },
     {
       "id": "cfbe6548-183d-4958-911c-0397a55bf2fb",
