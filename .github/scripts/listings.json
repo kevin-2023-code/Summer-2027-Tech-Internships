@@ -5,9 +5,213 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T00:19:01.992Z",
-  "count": 2278,
+  "listingsChangedAt": "2026-12-17T01:08:22.213Z",
+  "count": 2285,
   "listings": [
+    {
+      "id": "e7e974e8-b025-4ab7-9649-ab11612cc7de",
+      "company": "Schneider Electric",
+      "title": "Software Engineer Intern",
+      "locations": [
+        "Lake Forest, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502301906/",
+      "url": "https://trueinterview.io/jobs/schneider-electric-software-engineer-intern-e7e974e8b025",
+      "postedAt": "2026-12-17T00:25:00.000Z",
+      "updatedAt": "2026-12-17T00:25:00.000Z"
+    },
+    {
+      "id": "4c334df6-f015-42ac-8596-59ac928aa2d2",
+      "company": "Figure",
+      "title": "Embedded Software Engineering Intern [Summer 2027]",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503294902/",
+      "url": "https://trueinterview.io/jobs/figure-embedded-software-engineering-intern-summer-2027-4c334df6f015",
+      "postedAt": "2026-12-17T00:23:00.000Z",
+      "updatedAt": "2026-12-17T00:23:00.000Z"
+    },
+    {
+      "id": "692e639d-6967-4008-874e-e8cf8367d25f",
+      "company": "Park My Ride, LLC",
+      "title": "Frontend Web Developer (Astro) - Internship (USA ONLY)",
+      "locations": [
+        "San Diego Metropolitan Area"
+      ],
+      "cities": [],
+      "countries": [],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Frontend Engineer",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502190824/",
+      "url": "https://trueinterview.io/jobs/park-my-ride-llc-frontend-web-developer-astro-internship-usa-only-692e639d6967",
+      "postedAt": "2026-12-16T23:56:00.000Z",
+      "updatedAt": "2026-12-16T23:56:00.000Z"
+    },
+    {
+      "id": "5d15a172-b2f4-48c2-b40c-739ea4e0bed3",
+      "company": "TerraPower",
+      "title": "AI Developer Intern",
+      "locations": [
+        "Bellevue, WA"
+      ],
+      "cities": [
+        "Bellevue, WA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503287285/",
+      "url": "https://trueinterview.io/jobs/terrapower-ai-developer-intern-5d15a172b2f4",
+      "postedAt": "2026-12-16T23:42:00.000Z",
+      "updatedAt": "2026-12-16T23:42:00.000Z"
+    },
+    {
+      "id": "bfda1a45-660a-4e6f-8ce0-0b38888b8cd3",
+      "company": "pSemi, A Murata Company",
+      "title": "Intern, Test Engineering Software Development",
+      "locations": [
+        "Nashua, NH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502198752/",
+      "url": "https://trueinterview.io/jobs/psemi-a-murata-company-intern-test-engineering-software-development-bfda1a45660a",
+      "postedAt": "2026-12-16T23:39:00.000Z",
+      "updatedAt": "2026-12-16T23:39:00.000Z"
+    },
+    {
+      "id": "ab66f473-e07f-468f-80bd-12955433a931",
+      "company": "Anduril Industries",
+      "title": "2027 Software Engineer Intern - Connected Warfare",
+      "locations": [
+        "Washington, DC"
+      ],
+      "cities": [
+        "Washington, DC"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503276962/",
+      "url": "https://trueinterview.io/jobs/anduril-industries-2027-software-engineer-intern-connected-warfare-ab66f473e07f",
+      "postedAt": "2026-12-16T23:34:00.000Z",
+      "updatedAt": "2026-12-16T23:34:00.000Z"
+    },
+    {
+      "id": "3e259ef4-e4eb-44f2-ae0e-75f4c8050acb",
+      "company": "SMS group USA",
+      "title": "Intern - Software Developer",
+      "locations": [
+        "Pittsburgh, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4501620407/",
+      "url": "https://trueinterview.io/jobs/sms-group-usa-intern-software-developer-3e259ef4e4eb",
+      "postedAt": "2026-12-16T23:26:00.000Z",
+      "updatedAt": "2026-12-16T23:26:00.000Z"
+    },
+    {
+      "id": "9b3fad4f-6780-4975-80f4-ee137b3fcef7",
+      "company": "Anduril Industries",
+      "title": "2027 Firmware Engineer Intern",
+      "locations": [
+        "Costa Mesa, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503242944/",
+      "url": "https://trueinterview.io/jobs/anduril-industries-2027-firmware-engineer-intern-9b3fad4f6780",
+      "postedAt": "2026-12-16T22:26:00.000Z",
+      "updatedAt": "2026-12-16T22:26:00.000Z"
+    },
     {
       "id": "3d10ed5b-7a87-4d52-8823-c39595bc1dea",
       "company": "EngRadar",
@@ -916,6 +1120,31 @@
       "source": "indeed",
       "applyUrl": "https://jobs.murata.com/pSemi/job/Nashua-Intern%2C-Test-Engineering-Software-Development-NH-03060/1459235800/",
       "url": "https://trueinterview.io/jobs/murata-america-intern-test-engineering-software-development-d18a7036bd1b",
+      "postedAt": "2026-12-16T06:00:00.000Z",
+      "updatedAt": "2026-12-16T06:00:00.000Z"
+    },
+    {
+      "id": "2e071daa-cf73-4a7c-8c69-96c1ba664395",
+      "company": "Teradyne",
+      "title": "Mechanical Engineering Co-Op, Spring 2027,",
+      "locations": [
+        "North Reading, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.teradyne.com/Teradyne/job/North-Reading-Mechanical-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1459141800/",
+      "url": "https://trueinterview.io/jobs/teradyne-mechanical-engineering-co-op-spring-2027-2e071daacf73",
       "postedAt": "2026-12-16T06:00:00.000Z",
       "updatedAt": "2026-12-16T06:00:00.000Z"
     },
@@ -47189,31 +47418,6 @@
       "updatedAt": "2026-11-17T00:00:00.000Z"
     },
     {
-      "id": "a6c8e401-6168-48d5-b0b8-5241ccaa05b6",
-      "company": "InterDigital Communications",
-      "title": "PhD Research Intern, AI Lab",
-      "locations": [
-        "LosAltos_CA, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Research Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://interdigital.wd5.myworkdayjobs.com/InterDigital_Intern/job/LosAltos_CA/PhD-Research-Intern--AI-Lab_REQ26-1172",
-      "url": "https://trueinterview.io/jobs/interdigital-communications-phd-research-intern-ai-lab-a6c8e4016168",
-      "postedAt": "2026-11-17T00:00:00.000Z",
-      "updatedAt": "2026-11-17T00:00:00.000Z"
-    },
-    {
       "id": "a739d557-c6f6-4764-b688-7a1b65539658",
       "company": "Texas Instruments",
       "title": "Systems Engineering Intern - Power",
@@ -56758,34 +56962,6 @@
       "source": "ats-boards",
       "applyUrl": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25013295",
       "url": "https://trueinterview.io/jobs/texas-instruments-test-engineering-intern-m-f-d-f6f6e1557646",
-      "postedAt": "2026-10-26T00:00:00.000Z",
-      "updatedAt": "2026-10-26T00:00:00.000Z"
-    },
-    {
-      "id": "54d4108e-6dbb-4c23-9e26-5e743a283a1f",
-      "company": "Tokyo Electron",
-      "title": "Electrical Engineer Intern",
-      "locations": [
-        "Albany, United States of America",
-        "Fremont, United States of America"
-      ],
-      "cities": [
-        "Fremont, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://tel.wd3.myworkdayjobs.com/TEL-Careers/job/Albany/Electrical-Engineer-Intern_R26-01995",
-      "url": "https://trueinterview.io/jobs/tokyo-electron-electrical-engineer-intern-54d4108e6dbb",
       "postedAt": "2026-10-26T00:00:00.000Z",
       "updatedAt": "2026-10-26T00:00:00.000Z"
     },
