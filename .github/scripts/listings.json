@@ -5,9 +5,84 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-17T23:07:01.171Z",
+  "listingsChangedAt": "2026-12-18T00:19:40.486Z",
   "count": 2221,
   "listings": [
+    {
+      "id": "bc3a6087-99a1-4814-89af-8d76c7259ead",
+      "company": "Schonfeld",
+      "title": "2027 Software Engineering Intern",
+      "locations": [
+        "Greenwich, CT"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503799152/",
+      "url": "https://trueinterview.io/jobs/schonfeld-2027-software-engineering-intern-bc3a608799a1",
+      "postedAt": "2026-12-17T23:46:00.000Z",
+      "updatedAt": "2026-12-17T23:46:00.000Z"
+    },
+    {
+      "id": "e44b3f9d-a678-437c-aeab-1afa9f628276",
+      "company": "Kidde Global Solutions",
+      "title": "Software/AI Engineering Intern",
+      "locations": [
+        "Bradenton, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502051025/",
+      "url": "https://trueinterview.io/jobs/kidde-global-solutions-software-ai-engineering-intern-e44b3f9da678",
+      "postedAt": "2026-12-17T23:42:00.000Z",
+      "updatedAt": "2026-12-17T23:42:00.000Z"
+    },
+    {
+      "id": "64a782dc-cc21-471a-9305-3c030a43e62b",
+      "company": "Kontoor Brands, Inc.",
+      "title": "Summer Intern - Data Scientist, Demand Planning",
+      "locations": [
+        "Greensboro, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502477513/",
+      "url": "https://trueinterview.io/jobs/kontoor-brands-inc-summer-intern-data-scientist-demand-planning-64a782dccc21",
+      "postedAt": "2026-12-17T22:50:00.000Z",
+      "updatedAt": "2026-12-17T22:50:00.000Z"
+    },
     {
       "id": "ad3a38d0-ca3b-445d-b50b-78a4e495be01",
       "company": "IBM",
@@ -370,6 +445,33 @@
       "url": "https://trueinterview.io/jobs/nvidia-phd-research-intern-agentic-cybersecurity-summer-2027-f0ea42ca04c1",
       "postedAt": "2026-12-17T07:55:00.000Z",
       "updatedAt": "2026-12-17T07:55:00.000Z"
+    },
+    {
+      "id": "131e80f9-fd06-4f2c-9338-e9f4412ee0f5",
+      "company": "Honeywell",
+      "title": "Full Stack Software Engineer Co-op - Masters (Atlanta, GA)",
+      "locations": [
+        "Atlanta, GA"
+      ],
+      "cities": [
+        "Atlanta, GA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/159306",
+      "url": "https://trueinterview.io/jobs/honeywell-full-stack-software-engineer-co-op-masters-atlanta-ga-131e80f9fd06",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
     },
     {
       "id": "21b2e62f-a031-443f-8c4e-a916f1d02b26",
@@ -55807,31 +55909,6 @@
       "updatedAt": "2026-10-23T00:00:00.000Z"
     },
     {
-      "id": "7201af0c-f65c-463c-acd0-be6837070d39",
-      "company": "Keysight",
-      "title": "FPGA Design Intern",
-      "locations": [
-        "Calabasas, California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://jobs.keysight.com/external/jobs/55150?lang=en-us",
-      "url": "https://trueinterview.io/jobs/keysight-fpga-design-intern-7201af0cf65c",
-      "postedAt": "2026-10-23T00:00:00.000Z",
-      "updatedAt": "2026-10-23T00:00:00.000Z"
-    },
-    {
       "id": "ee510f37-73e1-4343-97c2-b4d0bf427c61",
       "company": "opensesame",
       "title": "AI Product Builder Intern",
@@ -57144,33 +57221,6 @@
       "updatedAt": "2026-10-20T00:00:00.000Z"
     },
     {
-      "id": "724b9446-16b1-44fd-969c-ef542a874d2e",
-      "company": "NVIDIA",
-      "title": "Systems Software Intern, Aerial PHY- Summer 2027",
-      "locations": [
-        "Santa Clara, CA, US"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://jobs.nvidia.com/careers/job/893397883732",
-      "url": "https://trueinterview.io/jobs/nvidia-systems-software-intern-aerial-phy-summer-2027-724b944616b1",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
       "id": "0f4819a1-76ba-495b-abd9-334c842b5e7b",
       "company": "palantir",
       "title": "Software Engineer, Internship - Query Engines",
@@ -57435,56 +57485,6 @@
       "url": "https://trueinterview.io/jobs/makipeople-workplace-and-security-engineer-final-year-intern-acc56fdcf9ec",
       "postedAt": "2026-10-19T12:07:43.000Z",
       "updatedAt": "2026-10-19T12:07:43.000Z"
-    },
-    {
-      "id": "69e59dd4-761d-4b54-b46a-e4db7273a13b",
-      "company": "Clean Harbors",
-      "title": "Mechanical Project Engineer Intern - Summer 2027",
-      "locations": [
-        "Dugway, UT, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/167236",
-      "url": "https://trueinterview.io/jobs/clean-harbors-mechanical-project-engineer-intern-summer-2027-69e59dd4761d",
-      "postedAt": "2026-10-19T00:00:00.000Z",
-      "updatedAt": "2026-10-19T00:00:00.000Z"
-    },
-    {
-      "id": "75c12133-ce95-4b87-8839-8549c0b50be0",
-      "company": "Lumentum",
-      "title": "Internship - Mechanical Engineer",
-      "locations": [
-        "USA - CA - San Jose (Ridder), United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://lumentum.wd5.myworkdayjobs.com/LITE/job/USA---CA---San-Jose-Ridder/Internship---Mechanical-Engineer_20261465",
-      "url": "https://trueinterview.io/jobs/lumentum-internship-mechanical-engineer-75c12133ce95",
-      "postedAt": "2026-10-19T00:00:00.000Z",
-      "updatedAt": "2026-10-19T00:00:00.000Z"
     }
   ]
 }
