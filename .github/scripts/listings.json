@@ -5,9 +5,61 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T04:09:41.107Z",
-  "count": 2227,
+  "listingsChangedAt": "2026-12-18T05:08:12.341Z",
+  "count": 2228,
   "listings": [
+    {
+      "id": "f330d832-83c5-4087-a04f-59b34776dc40",
+      "company": "Flyby AI",
+      "title": "Full-Stack Developer Intern",
+      "locations": [
+        "San Francisco Bay Area"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502050851/",
+      "url": "https://trueinterview.io/jobs/flyby-ai-full-stack-developer-intern-f330d83283c5",
+      "postedAt": "2026-12-18T04:18:00.000Z",
+      "updatedAt": "2026-12-18T04:18:00.000Z"
+    },
+    {
+      "id": "929c21c1-459b-4314-a496-d7a039ae5707",
+      "company": "Intuitive",
+      "title": "Software Engineering Intern",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503923126/",
+      "url": "https://trueinterview.io/jobs/intuitive-software-engineering-intern-929c21c1459b",
+      "postedAt": "2026-12-18T03:40:00.000Z",
+      "updatedAt": "2026-12-18T03:40:00.000Z"
+    },
     {
       "id": "bf5da3f3-90b9-4d6a-a325-ce78a98115ec",
       "company": "Corsair",
@@ -459,7 +511,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503775473/",
+      "applyUrl": "https://careers.skyworksinc.com/job/AI-Engineering-SummerFall-Co-Op/79204-en_US",
       "url": "https://trueinterview.io/jobs/skyworks-solutions-inc-ai-engineering-summer-fall-co-op-702372b0eed8",
       "postedAt": "2026-12-17T22:26:00.000Z",
       "updatedAt": "2026-12-17T22:26:00.000Z"
@@ -46034,31 +46086,6 @@
       "url": "https://trueinterview.io/jobs/tetramem-inc-machine-learning-engineer-intern-2027-15ad41a7d741",
       "postedAt": "2026-11-18T06:00:00.000Z",
       "updatedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
-      "id": "11b15113-796b-4ec8-acf8-8e22e3d7239b",
-      "company": "Siemens Digital Industries Software",
-      "title": "Product Designer Intern - Strategic Student Program",
-      "locations": [
-        "Sheffield, England, United Kingdom"
-      ],
-      "cities": [],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491196653/",
-      "url": "https://trueinterview.io/jobs/siemens-digital-industries-software-product-designer-intern-11b15113796b",
-      "postedAt": "2026-11-18T04:36:00.000Z",
-      "updatedAt": "2026-11-18T04:36:00.000Z"
     },
     {
       "id": "b3e09e35-fe7f-4ff9-9228-779421ad60ea",
