@@ -5,9 +5,88 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T08:10:12.986Z",
-  "count": 2219,
+  "listingsChangedAt": "2026-12-18T09:08:55.371Z",
+  "count": 2215,
   "listings": [
+    {
+      "id": "294be82b-ad70-4572-87ab-7ae68bba2a84",
+      "company": "Archer",
+      "title": "Part-Time Software Engineer Co-op(Remote)",
+      "locations": [
+        "Aurora, CO"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502082427/",
+      "url": "https://trueinterview.io/jobs/archer-part-time-software-engineer-co-op-remote-294be82bad70",
+      "postedAt": "2026-12-18T08:22:00.000Z",
+      "updatedAt": "2026-12-18T08:22:00.000Z"
+    },
+    {
+      "id": "deea504e-cb7c-44e4-989b-8dd523ed0409",
+      "company": "Silvus Technologies",
+      "title": "Intern - Applications Engineer I - Software (Spring 2027)",
+      "locations": [
+        "Los Angeles, CA"
+      ],
+      "cities": [
+        "Los Angeles, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503933641/",
+      "url": "https://trueinterview.io/jobs/silvus-technologies-intern-applications-engineer-i-software-spring-deea504ecb7c",
+      "postedAt": "2026-12-18T08:15:00.000Z",
+      "updatedAt": "2026-12-18T08:15:00.000Z"
+    },
+    {
+      "id": "7e3cf506-0406-4796-abb6-9a4b4192ede3",
+      "company": "PKF O'Connor Davies",
+      "title": "Cybersecurity Intern (Summer 2027)",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502070845/",
+      "url": "https://trueinterview.io/jobs/pkf-o-connor-davies-cybersecurity-intern-summer-2027-7e3cf5060406",
+      "postedAt": "2026-12-18T08:14:00.000Z",
+      "updatedAt": "2026-12-18T08:14:00.000Z"
+    },
     {
       "id": "cac5a8ed-91d1-48de-926e-f7d119f9ba5e",
       "company": "Siemens Healthineers",
@@ -45732,160 +45811,6 @@
       "updatedAt": "2026-11-18T08:50:24.000Z"
     },
     {
-      "id": "c16d3d86-a83a-40eb-9834-641113d859be",
-      "company": "Alexion Pharmaceuticals",
-      "title": "AI-Agentic Workflow and CMS Automation Intern",
-      "locations": [
-        "Barcelona, Spain"
-      ],
-      "cities": [
-        "Barcelona"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.alexion.com/job/barcelona/ai-agentic-workflow-and-cms-automation-intern/43991/103479542080",
-      "url": "https://trueinterview.io/jobs/alexion-pharmaceuticals-ai-agentic-workflow-and-cms-automation-c16d3d86a83a",
-      "postedAt": "2026-11-18T06:00:00.000Z",
-      "updatedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
-      "id": "be019b6d-fb55-4bae-b27b-cb6faa68f0e2",
-      "company": "AstraZeneca",
-      "title": "AI-Agentic Workflow and CMS Automation Intern",
-      "locations": [
-        "Barcelona, Spain"
-      ],
-      "cities": [
-        "Barcelona"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.astrazeneca.com/job/barcelona/ai-agentic-workflow-and-cms-automation-intern/43991/103479542080",
-      "url": "https://trueinterview.io/jobs/astrazeneca-ai-agentic-workflow-and-cms-automation-intern-be019b6dfb55",
-      "postedAt": "2026-11-18T06:00:00.000Z",
-      "updatedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
-      "id": "b6977d44-75b9-4020-9b50-3c8881c49d6e",
-      "company": "Constellation Energy",
-      "title": "Drexel Co-op (Spring/Summer 2027) - AI Analyst - Baltimore, MD",
-      "locations": [
-        "Baltimore, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.constellationenergy.com/jobs/143249/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/constellation-energy-drexel-co-op-spring-summer-2027-ai-analyst-b6977d4475b9",
-      "postedAt": "2026-11-18T06:00:00.000Z",
-      "updatedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
-      "id": "1caad074-49be-4c33-b07e-84a8eb52f84a",
-      "company": "ESS TECHNOLOGY",
-      "title": "Junior Embedded Firmware Engineer – Co-op (Intern)",
-      "locations": [
-        "Kelowna, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.esstech.com/job/junior-embedded-firmware-engineer-co-op-intern/",
-      "url": "https://trueinterview.io/jobs/ess-technology-junior-embedded-firmware-engineer-co-op-intern-1caad07449be",
-      "postedAt": "2026-11-18T06:00:00.000Z",
-      "updatedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
-      "id": "1b6ebb21-5ff9-4c82-a79a-73ec0b79fb7c",
-      "company": "Tesla",
-      "title": "Software Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg",
-      "locations": [
-        "Grünheide (Mark), Deutschland"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.tesla.com/careers/search/job/290546",
-      "url": "https://trueinterview.io/jobs/tesla-software-engineering-internship-m-f-d-gigafactory-berlin-1b6ebb215ff9",
-      "postedAt": "2026-11-18T06:00:00.000Z",
-      "updatedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
-      "id": "15ad41a7-d741-4768-89ed-c514322f3275",
-      "company": "TetraMem INC",
-      "title": "Machine Learning Engineer Intern (2027)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://apply.clearcompany.com/tetramem?jobId=aa8e3120-86f3-229d-f072-47f28603a3ab",
-      "url": "https://trueinterview.io/jobs/tetramem-inc-machine-learning-engineer-intern-2027-15ad41a7d741",
-      "postedAt": "2026-11-18T06:00:00.000Z",
-      "updatedAt": "2026-11-18T06:00:00.000Z"
-    },
-    {
       "id": "b3e09e35-fe7f-4ff9-9228-779421ad60ea",
       "company": "Veolia",
       "title": "Mechanical Engineering Intern",
@@ -56525,33 +56450,6 @@
       "applyUrl": "https://analogdevices.wd1.myworkdayjobs.com/External/job/United-Kingdom-Edinburgh-SC-Freer/Analog-Design-Engineering-Intern--Power-Management-_R267094-1",
       "url": "https://trueinterview.io/jobs/analog-devices-analog-design-engineering-intern-9622b45fc069",
       "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-21T00:00:00.000Z"
-    },
-    {
-      "id": "7cec2001-4900-4a11-b5f1-7560f943d86a",
-      "company": "Marvell Technology",
-      "title": "Silicon Validation Intern, BS - Summer 2027",
-      "locations": [
-        "Santa Clara, CA, United States of America"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://marvell.wd1.myworkdayjobs.com/MarvellCareers/job/Santa-Clara-CA/Silicon-Validation-Intern--BS---Summer-2027_2603850-1",
-      "url": "https://trueinterview.io/jobs/marvell-technology-silicon-validation-intern-bs-summer-2027-7cec20014900",
-      "postedAt": "2026-10-21T00:00:00.000Z",
       "updatedAt": "2026-10-21T00:00:00.000Z"
     },
     {
