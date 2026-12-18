@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T21:07:10.803Z",
+  "listingsChangedAt": "2026-12-18T22:06:55.634Z",
   "count": 2196,
   "listings": [
+    {
+      "id": "20b45aff-2f23-4e71-a417-a4a205f325b0",
+      "company": "Boston Dynamics",
+      "title": "Software Intern, AI/ML — Logistics Robotics, Stretch Team",
+      "locations": [
+        "Waltham, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547",
+      "url": "https://trueinterview.io/jobs/boston-dynamics-software-intern-ai-ml-logistics-robotics-stretch-20b45aff2f23",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T20:04:00.000Z"
+    },
     {
       "id": "7f6fcd5a-6d3b-440b-8642-f60f3bee5a59",
       "company": "Podqi",
@@ -61,6 +86,81 @@
       "url": "https://trueinterview.io/jobs/verkada-product-design-mechanical-engineer-summer-co-op-b5e20b819697",
       "postedAt": "2026-12-18T18:33:00.000Z",
       "updatedAt": "2026-12-18T18:33:00.000Z"
+    },
+    {
+      "id": "0b0d6c2b-00da-4626-85de-225e68fccfe8",
+      "company": "Nokia Bell Labs",
+      "title": "Master Internship on hardware implementation for data movement of AI/ML algorithms and/or complex digital signal processing",
+      "locations": [
+        "Antwerp, Flemish Region, Belgium"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Hardware & Engineering",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502534978/",
+      "url": "https://trueinterview.io/jobs/nokia-bell-labs-master-internship-on-hardware-implementation-0b0d6c2b00da",
+      "postedAt": "2026-12-18T17:17:00.000Z",
+      "updatedAt": "2026-12-18T17:17:00.000Z"
+    },
+    {
+      "id": "21e6cf76-adb6-453a-a65a-109f635373d0",
+      "company": "Nokia Bell Labs",
+      "title": "Master Internship on the hardware implementation of complex digital signal processing and/or AI/ML algorithms",
+      "locations": [
+        "Antwerp, Flemish Region, Belgium"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Hardware & Engineering",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502546559/",
+      "url": "https://trueinterview.io/jobs/nokia-bell-labs-master-internship-on-the-hardware-implementation-21e6cf76adb6",
+      "postedAt": "2026-12-18T17:17:00.000Z",
+      "updatedAt": "2026-12-18T17:17:00.000Z"
+    },
+    {
+      "id": "fb1f755c-217e-4601-af29-ef77b6f67f2b",
+      "company": "Nokia Bell Labs",
+      "title": "PhD Internship on the hardware implementation of complex digital signal processing and/or AI/ML algorithms for optical communications",
+      "locations": [
+        "Antwerp, Flemish Region, Belgium"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Hardware & Engineering",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502541736/",
+      "url": "https://trueinterview.io/jobs/nokia-bell-labs-phd-internship-on-the-hardware-implementation-fb1f755c217e",
+      "postedAt": "2026-12-18T17:17:00.000Z",
+      "updatedAt": "2026-12-18T17:17:00.000Z"
     },
     {
       "id": "ec08d27b-6eb5-46a2-ba87-a05b48006073",
@@ -596,31 +696,6 @@
       "url": "https://trueinterview.io/jobs/pkf-o-connor-davies-cybersecurity-intern-summer-2027-7e3cf5060406",
       "postedAt": "2026-12-18T08:14:00.000Z",
       "updatedAt": "2026-12-18T08:14:00.000Z"
-    },
-    {
-      "id": "20b45aff-2f23-4e71-a417-a4a205f325b0",
-      "company": "Boston Dynamics",
-      "title": "Software Intern, AI/ML — Logistics Robotics, Stretch Team",
-      "locations": [
-        "Waltham, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://bostondynamics.wd1.myworkdayjobs.com/en-US/Boston_Dynamics/job/Waltham-Office-POST/Software-Intern--AI-ML---Logistics-Robotics--Stretch-Team_R3547",
-      "url": "https://trueinterview.io/jobs/boston-dynamics-software-intern-ai-ml-logistics-robotics-stretch-20b45aff2f23",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
       "id": "5c82900c-b6ec-4051-885f-9d3c63bafb11",
@@ -1598,31 +1673,6 @@
       "url": "https://trueinterview.io/jobs/dynacraft-a-paccar-company-data-analyst-intern-summer-2027-675e9636fef3",
       "postedAt": "2026-12-17T16:36:00.000Z",
       "updatedAt": "2026-12-17T16:36:00.000Z"
-    },
-    {
-      "id": "0a3040f0-404d-496a-b9f9-c55ba025ba71",
-      "company": "Marketeq Talent",
-      "title": "Data Scientist Internship (U.S.A Only)",
-      "locations": [
-        "Miami, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503713124/",
-      "url": "https://trueinterview.io/jobs/marketeq-talent-data-scientist-internship-u-s-a-only-0a3040f0404d",
-      "postedAt": "2026-12-17T16:15:00.000Z",
-      "updatedAt": "2026-12-17T16:15:00.000Z"
     },
     {
       "id": "417c86cf-3bb0-4e75-b790-0a1d6d351c37",
@@ -56125,31 +56175,6 @@
       "updatedAt": "2026-10-21T00:00:00.000Z"
     },
     {
-      "id": "8cd241f0-e271-4eda-8573-f31f5476c8b9",
-      "company": "Amazon",
-      "title": "Associate Delivery Consultant Intern, AWS Professional Services",
-      "locations": [
-        "Arlington, Virginia, USA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10585774/associate-delivery-consultant-intern-aws-professional-services",
-      "url": "https://trueinterview.io/jobs/amazon-associate-delivery-consultant-intern-aws-professional-8cd241f0e271",
-      "postedAt": "2026-10-21T00:00:00.000Z",
-      "updatedAt": "2026-10-21T00:00:00.000Z"
-    },
-    {
       "id": "9622b45f-c069-46a3-9006-0eea874f7928",
       "company": "Analog Devices",
       "title": "Analog Design Engineering Intern",
@@ -56697,33 +56722,6 @@
       "source": "bigtech-careers",
       "applyUrl": "https://apply.careers.microsoft.com/careers/job/1970393557043629",
       "url": "https://trueinterview.io/jobs/microsoft-data-center-technicians-intern-9afeb5330cb5",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "8cfff8e5-5264-4478-815b-2e59c9937037",
-      "company": "NVIDIA",
-      "title": "Applied Research Intern, Integrated Sensing and Communications (ISAC)-NVIDIA Aerial - Summer 2027",
-      "locations": [
-        "Santa Clara, CA, US"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://jobs.nvidia.com/careers/job/893398185388",
-      "url": "https://trueinterview.io/jobs/nvidia-applied-research-intern-integrated-sensing-8cfff8e55264",
       "postedAt": "2026-10-20T00:00:00.000Z",
       "updatedAt": "2026-10-20T00:00:00.000Z"
     },
