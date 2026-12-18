@@ -5,9 +5,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T15:07:58.931Z",
-  "count": 2216,
+  "listingsChangedAt": "2026-12-18T16:09:15.647Z",
+  "count": 2214,
   "listings": [
+    {
+      "id": "0ab0c4f2-3b9d-453a-9609-5847829cc28b",
+      "company": "Two Sigma",
+      "title": "TSS Hardware Engineering Internship (Summer 2027)",
+      "locations": [
+        "New York, United States"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4468944585/",
+      "url": "https://trueinterview.io/jobs/two-sigma-tss-hardware-engineering-internship-summer-2027-0ab0c4f23b9d",
+      "postedAt": "2026-12-18T15:30:00.000Z",
+      "updatedAt": "2026-12-18T15:30:00.000Z"
+    },
     {
       "id": "60b71863-cfd9-4da6-8b8a-0eacd058ee4c",
       "company": "Corsair",
@@ -45472,59 +45499,6 @@
       "updatedAt": "2026-11-18T15:43:27.000Z"
     },
     {
-      "id": "48b27bdc-f25d-41d6-b4f5-e459836df9a4",
-      "company": "Nissan Motor Corporation",
-      "title": "AI Intern - Summer 2027 - Dallas, TX or Franklin, TN",
-      "locations": [
-        "Irving, TX",
-        "Franklin, TN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4484440578/",
-      "url": "https://trueinterview.io/jobs/nissan-motor-corporation-ai-intern-summer-2027-dallas-tx-48b27bdcf25d",
-      "postedAt": "2026-11-18T15:26:00.000Z",
-      "updatedAt": "2026-11-18T15:26:00.000Z"
-    },
-    {
-      "id": "de4a2ec9-3adf-421a-81bc-a1532d50e24b",
-      "company": "Apple",
-      "title": "Software Engineering Intern, Apple Services - Dublin, Ireland",
-      "locations": [
-        "Dublin, County Dublin, Ireland"
-      ],
-      "cities": [
-        "Dublin"
-      ],
-      "countries": [
-        "Ireland"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.apple.com/en-us/details/200695667/software-engineering-intern-apple-services-dublin-ireland",
-      "url": "https://trueinterview.io/jobs/apple-software-engineering-intern-apple-services-dublin-ireland-de4a2ec93adf",
-      "postedAt": "2026-11-18T14:57:17.000Z",
-      "updatedAt": "2026-11-18T14:57:17.000Z"
-    },
-    {
       "id": "3bd71828-2bd1-48f7-8163-ae5ac01d96f1",
       "company": "Wade Trim",
       "title": "Engineer Summer Intern - #3085.12",
@@ -56907,33 +56881,6 @@
       "url": "https://trueinterview.io/jobs/bosch-extracurricular-internship-ai-assisted-software-engineering-4245bb33e482",
       "postedAt": "2026-10-20T10:35:47.000Z",
       "updatedAt": "2026-10-20T10:35:47.000Z"
-    },
-    {
-      "id": "853e4a9a-3108-4866-adc1-3ee4201058c3",
-      "company": "Amazon",
-      "title": "PDE Intern (Summer),  Summer 2027",
-      "locations": [
-        "Sunnyvale, California, USA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10584152/pde-intern-summer-summer-2027",
-      "url": "https://trueinterview.io/jobs/amazon-pde-intern-summer-summer-2027-853e4a9a3108",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
     },
     {
       "id": "2daec56f-4429-40b7-8d54-6dda61862054",
