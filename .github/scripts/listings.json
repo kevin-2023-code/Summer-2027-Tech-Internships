@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T01:08:38.343Z",
-  "count": 2225,
+  "listingsChangedAt": "2026-12-18T02:11:07.050Z",
+  "count": 2230,
   "listings": [
+    {
+      "id": "bf5da3f3-90b9-4d6a-a325-ce78a98115ec",
+      "company": "Corsair",
+      "title": "Data Scientist Intern",
+      "locations": [
+        "Milpitas, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "Data Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503797947/",
+      "url": "https://trueinterview.io/jobs/corsair-data-scientist-intern-bf5da3f390b9",
+      "postedAt": "2026-12-18T00:53:00.000Z",
+      "updatedAt": "2026-12-18T00:53:00.000Z"
+    },
     {
       "id": "07653dec-fb0b-4505-9e7c-3be3ffdbd12a",
       "company": "Teleflex",
@@ -163,6 +188,81 @@
       "updatedAt": "2026-12-18T00:15:00.000Z"
     },
     {
+      "id": "e84accba-8175-44eb-a796-3de1ccf1a69c",
+      "company": "Nokia",
+      "title": "Bell Labs AI-RAN Systems Intern",
+      "locations": [
+        "New Providence, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Hardware & Engineering",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502030735/",
+      "url": "https://trueinterview.io/jobs/nokia-bell-labs-ai-ran-systems-intern-e84accba8175",
+      "postedAt": "2026-12-18T00:05:00.000Z",
+      "updatedAt": "2026-12-18T00:05:00.000Z"
+    },
+    {
+      "id": "ff193fcd-8eb0-4ad8-a73e-736cf1b606c7",
+      "company": "Nokia",
+      "title": "Bell Labs Applied AI/ML Research Solutions Intern",
+      "locations": [
+        "New Providence, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502042196/",
+      "url": "https://trueinterview.io/jobs/nokia-bell-labs-applied-ai-ml-research-solutions-intern-ff193fcd8eb0",
+      "postedAt": "2026-12-18T00:05:00.000Z",
+      "updatedAt": "2026-12-18T00:05:00.000Z"
+    },
+    {
+      "id": "3586f623-4985-423d-a425-c538e9303278",
+      "company": "RTX",
+      "title": "Networking and Machine Learning Research Intern (Onsite)",
+      "locations": [
+        "Cambridge, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503789938/",
+      "url": "https://trueinterview.io/jobs/rtx-networking-and-machine-learning-research-intern-onsite-3586f6234985",
+      "postedAt": "2026-12-18T00:05:00.000Z",
+      "updatedAt": "2026-12-18T00:05:00.000Z"
+    },
+    {
       "id": "cf05965c-74fa-4191-8d22-98809fb78e9d",
       "company": "CHAMP",
       "title": "Intern, Frontend Engineering",
@@ -263,6 +363,56 @@
       "url": "https://trueinterview.io/jobs/notion-software-engineering-intern-full-stack-summer-2027-14a0d34600a3",
       "postedAt": "2026-12-17T23:26:00.000Z",
       "updatedAt": "2026-12-17T23:26:00.000Z"
+    },
+    {
+      "id": "73f8e38a-faee-4fef-b3ec-35428d5490b6",
+      "company": "Honeywell Technologies",
+      "title": "Cybersecurity Data Engineering & AI/Analytics Intern",
+      "locations": [
+        "Charlotte, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503781166/",
+      "url": "https://trueinterview.io/jobs/honeywell-technologies-cybersecurity-data-engineering-and-ai-73f8e38afaee",
+      "postedAt": "2026-12-17T23:05:00.000Z",
+      "updatedAt": "2026-12-17T23:05:00.000Z"
+    },
+    {
+      "id": "9b68af16-7fb6-46c1-a1aa-482a12460540",
+      "company": "Schonfeld",
+      "title": "2027 Quantitative Research Intern",
+      "locations": [
+        "Greenwich, CT"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Quantitative Finance",
+      "family": "Quantitative Finance",
+      "role": "Quantitative Researcher",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503779700/",
+      "url": "https://trueinterview.io/jobs/schonfeld-2027-quantitative-research-intern-9b68af167fb6",
+      "postedAt": "2026-12-17T23:05:00.000Z",
+      "updatedAt": "2026-12-17T23:05:00.000Z"
     },
     {
       "id": "64a782dc-cc21-471a-9305-3c030a43e62b",
@@ -56340,31 +56490,6 @@
       "source": "1point3acres",
       "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5271686007?gh_jid=5271686007",
       "url": "https://trueinterview.io/jobs/anduril-winter-2027-business-operations-engineer-co-op-0bf163866c37",
-      "postedAt": "2026-10-22T00:00:00.000Z",
-      "updatedAt": "2026-10-22T00:00:00.000Z"
-    },
-    {
-      "id": "74e706ae-7474-4e70-8eed-e478fac59d60",
-      "company": "Keysight",
-      "title": "R&D IC Engineering Intern",
-      "locations": [
-        "Colorado Springs, Colorado, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://jobs.keysight.com/external/jobs/54191?lang=en-us",
-      "url": "https://trueinterview.io/jobs/keysight-r-and-d-ic-engineering-intern-74e706ae7474",
       "postedAt": "2026-10-22T00:00:00.000Z",
       "updatedAt": "2026-10-22T00:00:00.000Z"
     },
