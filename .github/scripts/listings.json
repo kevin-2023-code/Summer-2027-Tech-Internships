@@ -5,9 +5,59 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T16:09:15.647Z",
-  "count": 2214,
+  "listingsChangedAt": "2026-12-18T17:07:29.348Z",
+  "count": 2208,
   "listings": [
+    {
+      "id": "5a0a5e92-7138-4550-bb12-c523d696fa5b",
+      "company": "ADUSA Distribution",
+      "title": "Fall Software Engineer Distribution & Transportation Co-op",
+      "locations": [
+        "Quincy, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502948016/",
+      "url": "https://trueinterview.io/jobs/adusa-distribution-fall-software-engineer-distribution-5a0a5e927138",
+      "postedAt": "2026-12-18T16:12:00.000Z",
+      "updatedAt": "2026-12-18T16:12:00.000Z"
+    },
+    {
+      "id": "34783de7-bee2-4007-a870-e70c975d9fb8",
+      "company": "Copart",
+      "title": "Software Engineer Intern",
+      "locations": [
+        "Dallas, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504120211/",
+      "url": "https://trueinterview.io/jobs/copart-software-engineer-intern-34783de7bee2",
+      "postedAt": "2026-12-18T16:12:00.000Z",
+      "updatedAt": "2026-12-18T16:12:00.000Z"
+    },
     {
       "id": "0ab0c4f2-3b9d-453a-9609-5847829cc28b",
       "company": "Two Sigma",
@@ -45262,33 +45312,6 @@
       "updatedAt": "2026-11-18T16:40:47.000Z"
     },
     {
-      "id": "9b529fab-e47d-448c-b159-ab4df891c830",
-      "company": "Lumentum",
-      "title": "Internship - SW Developer Support - Program Management Office",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://lumentum.wd5.myworkdayjobs.com/en-US/LITE/job/USA---CA---San-Jose-Ridder/Internship---SW-Developer-Support---Program-Management-Office_20261729",
-      "url": "https://trueinterview.io/jobs/lumentum-internship-sw-developer-support-program-management-office-9b529fabe47d",
-      "postedAt": "2026-11-18T06:00:00.000Z",
-      "updatedAt": "2026-11-18T16:34:00.000Z"
-    },
-    {
       "id": "60e80b3c-6de0-4416-8688-ef7e6e570840",
       "company": "Galaxy Digital",
       "title": "2027 Site Reliability Engineer Intern-Afton, Texas",
@@ -45312,137 +45335,6 @@
       "url": "https://trueinterview.io/jobs/galaxy-digital-2027-site-reliability-engineer-intern-afton-texas-60e80b3c6de0",
       "postedAt": "2026-11-18T16:33:54.000Z",
       "updatedAt": "2026-11-18T16:33:54.000Z"
-    },
-    {
-      "id": "6e3445d9-f4bd-4b96-85f0-d9a74085bbd6",
-      "company": "Electronic Arts (EA)",
-      "title": "Program Manager Intern, Games for All (Master's Level) - Jan 2027",
-      "locations": [
-        "Vancouver, British Columbia, Canada"
-      ],
-      "cities": [
-        "Vancouver, BC"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4474016067/",
-      "url": "https://trueinterview.io/jobs/electronic-arts-ea-program-manager-intern-games-for-all-master-s-6e3445d9f4bd",
-      "postedAt": "2026-11-18T16:31:00.000Z",
-      "updatedAt": "2026-11-18T16:31:00.000Z"
-    },
-    {
-      "id": "f58293ac-4672-4cf6-b41d-fabcbf589923",
-      "company": "Accenture",
-      "title": "AI/ML Computational Scientist - Specialist - Advanced Degree Intern - NAELFY27",
-      "locations": [
-        "Mountain View, CA"
-      ],
-      "cities": [
-        "Mountain View, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4490849707/",
-      "url": "https://trueinterview.io/jobs/accenture-ai-ml-computational-scientist-specialist-advanced-degree-f58293ac4672",
-      "postedAt": "2026-11-18T16:28:00.000Z",
-      "updatedAt": "2026-11-18T16:28:00.000Z"
-    },
-    {
-      "id": "159a7342-2e36-45d3-a4cc-257ad4563081",
-      "company": "Regions Bank",
-      "title": "2027 ETP Analyst- Technology, Operations, Digital, and Data. Regions 2026 Interns only",
-      "locations": [
-        "Birmingham, AL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491754990/",
-      "url": "https://trueinterview.io/jobs/regions-bank-2027-etp-analyst-technology-operations-digital-159a73422e36",
-      "postedAt": "2026-11-18T16:28:00.000Z",
-      "updatedAt": "2026-11-18T16:28:00.000Z"
-    },
-    {
-      "id": "9d0705fc-f914-42f4-9ace-152b1aefe5d8",
-      "company": "TikTok USDS Joint Venture",
-      "title": "Machine Learning Engineer Intern (CapCut) - 2027 Start",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4470114096/",
-      "url": "https://trueinterview.io/jobs/tiktok-usds-joint-venture-machine-learning-engineer-intern-capcut-9d0705fcf914",
-      "postedAt": "2026-11-18T16:26:00.000Z",
-      "updatedAt": "2026-11-18T16:26:00.000Z"
-    },
-    {
-      "id": "3b2c2bff-c298-421d-8acd-f184502af936",
-      "company": "MediaTek",
-      "title": "AI & Wireless Communication Systems Internship 2027",
-      "locations": [
-        "Cambourne, England, United Kingdom"
-      ],
-      "cities": [],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Hardware & Engineering",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4483695848/",
-      "url": "https://trueinterview.io/jobs/mediatek-ai-and-wireless-communication-systems-internship-2027-3b2c2bffc298",
-      "postedAt": "2026-11-18T15:53:00.000Z",
-      "updatedAt": "2026-11-18T15:53:00.000Z"
     },
     {
       "id": "8a9b5e54-72c5-4a71-b3ea-3b256c5c8ebd",
@@ -57236,56 +57128,6 @@
       "url": "https://trueinterview.io/jobs/chenmoore-internship-civil-engineering-f50834dfba0e",
       "postedAt": "2026-10-19T18:17:10.000Z",
       "updatedAt": "2026-10-19T18:17:10.000Z"
-    },
-    {
-      "id": "6f4f9b51-f443-452d-b035-f155bfa22e4e",
-      "company": "Veolia",
-      "title": "Process Engineering Intern - Water Technologies",
-      "locations": [
-        "St. Peters, Missouri, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/VeoliaEnvironnementSA/744000156381562-process-engineering-intern-water-technologies",
-      "url": "https://trueinterview.io/jobs/veolia-process-engineering-intern-water-technologies-6f4f9b51f443",
-      "postedAt": "2026-10-19T17:03:46.000Z",
-      "updatedAt": "2026-10-19T17:03:46.000Z"
-    },
-    {
-      "id": "9a3ce865-7ca1-41d6-ae37-98f461359de5",
-      "company": "RE/SPEC Inc",
-      "title": "Student Intern (Civil or Structural Engineering)",
-      "locations": [
-        "Juneau, Alaska, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/RESPECInc/744000156379056-student-intern-civil-or-structural-engineering-",
-      "url": "https://trueinterview.io/jobs/re-spec-inc-student-intern-civil-or-structural-engineering-9a3ce8657ca1",
-      "postedAt": "2026-10-19T16:40:37.000Z",
-      "updatedAt": "2026-10-19T16:40:37.000Z"
     }
   ]
 }
