@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T14:08:03.441Z",
-  "count": 2217,
+  "listingsChangedAt": "2026-12-18T15:07:58.931Z",
+  "count": 2216,
   "listings": [
     {
       "id": "60b71863-cfd9-4da6-8b8a-0eacd058ee4c",
@@ -696,6 +696,32 @@
       "updatedAt": "2026-12-18T00:00:00.000Z"
     },
     {
+      "id": "f1a4f123-b8db-46ae-af9a-e2276855530a",
+      "company": "Northrop Grumman",
+      "title": "2027 S/W Embedded Engineering Intern – Buffalo NY",
+      "locations": [
+        "United States-New York-Buffalo, United States of America",
+        "United States-New York-Buffalo"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765",
+      "url": "https://trueinterview.io/jobs/northrop-grumman-2027-s-w-embedded-engineering-intern-buffalo-ny-f1a4f123b8db",
+      "postedAt": "2026-12-18T00:00:00.000Z",
+      "updatedAt": "2026-12-18T00:00:00.000Z"
+    },
+    {
       "id": "cf05965c-74fa-4191-8d22-98809fb78e9d",
       "company": "CHAMP",
       "title": "Intern, Frontend Engineering",
@@ -877,7 +903,8 @@
       "company": "Skyworks Solutions, Inc.",
       "title": "AI Engineering Summer/Fall Co-Op",
       "locations": [
-        "Woburn, MA"
+        "Woburn, MA",
+        "Woburn, MA, US, 01801"
       ],
       "cities": [],
       "countries": [
@@ -1130,6 +1157,31 @@
       "url": "https://trueinterview.io/jobs/mercedes-benz-research-and-development-north-america-inc-software-417c86cf3bb0",
       "postedAt": "2026-12-17T16:15:00.000Z",
       "updatedAt": "2026-12-17T16:15:00.000Z"
+    },
+    {
+      "id": "a42b4f37-6ab6-4d83-8b5c-4f32bde4e48d",
+      "company": "PACCAR",
+      "title": "Data Analyst Intern - Summer 2027",
+      "locations": [
+        "United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://career5.successfactors.eu/career?career_ns=job_listing&company=paccarinc&rcm_site_locale=en_US&career_job_req_id=74224",
+      "url": "https://trueinterview.io/jobs/paccar-data-analyst-intern-summer-2027-a42b4f376ab6",
+      "postedAt": "2026-12-17T15:03:51.000Z",
+      "updatedAt": "2026-12-17T15:03:51.000Z"
     },
     {
       "id": "32238a4e-2796-4ff9-99d6-ac33ae8fff34",
@@ -2976,32 +3028,6 @@
       "url": "https://trueinterview.io/jobs/nvidia-developer-relations-intern-physical-ai-summer-2027-7a572f1aa283",
       "postedAt": "2026-12-16T06:37:00.000Z",
       "updatedAt": "2026-12-16T06:37:00.000Z"
-    },
-    {
-      "id": "1efaa527-60c3-4b28-9090-9a78ebde37fd",
-      "company": "B. Braun Group",
-      "title": "BBraun PA Active Devices Pump Software Engineering Intern",
-      "locations": [
-        "Allentown, PA, USA, 18109",
-        "Allentown, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://career5.successfactors.eu/career?career_ns=job_listing&company=bbraunprd&rcm_site_locale=en_US&career_job_req_id=15415",
-      "url": "https://trueinterview.io/jobs/b-braun-group-bbraun-pa-active-devices-pump-software-engineering-1efaa52760c3",
-      "postedAt": "2026-12-16T06:29:57.000Z",
-      "updatedAt": "2026-12-16T06:29:57.000Z"
     },
     {
       "id": "cded9645-90d0-40aa-8214-e7d027d3cfae",
@@ -45524,34 +45550,6 @@
       "updatedAt": "2026-11-18T14:39:31.000Z"
     },
     {
-      "id": "c19af1b7-fb28-4d9b-a8ab-6f14ba546b1d",
-      "company": "Bose Corporation",
-      "title": "Data Science Co-Op (NLP & GenAI)",
-      "locations": [
-        "Framingham, MA",
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491754938/",
-      "url": "https://trueinterview.io/jobs/bose-corporation-data-science-co-op-nlp-and-genai-c19af1b7fb28",
-      "postedAt": "2026-11-18T14:26:00.000Z",
-      "updatedAt": "2026-11-18T14:26:00.000Z"
-    },
-    {
       "id": "7b1521af-6672-4edb-9231-57741256a429",
       "company": "TACTILIA robotics",
       "title": "R&D Engineering Intern (Mechanical, Electronics, Software, System) (f/m/d)",
@@ -57341,31 +57339,6 @@
       "url": "https://trueinterview.io/jobs/re-spec-inc-student-intern-civil-or-structural-engineering-9a3ce8657ca1",
       "postedAt": "2026-10-19T16:40:37.000Z",
       "updatedAt": "2026-10-19T16:40:37.000Z"
-    },
-    {
-      "id": "45808ad7-cd61-4b6d-9af3-646c8ee9e71e",
-      "company": "Experian",
-      "title": "AI Developer Intern",
-      "locations": [
-        "Cyberjaya, Selangor, Malaysia"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "hybrid",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/Experian/744000156347739-ai-developer-intern",
-      "url": "https://trueinterview.io/jobs/experian-ai-developer-intern-45808ad7cd61",
-      "postedAt": "2026-10-19T14:47:40.000Z",
-      "updatedAt": "2026-10-19T14:47:40.000Z"
     }
   ]
 }
