@@ -5,9 +5,84 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T12:11:41.757Z",
-  "count": 2217,
+  "listingsChangedAt": "2026-12-18T13:07:55.732Z",
+  "count": 2218,
   "listings": [
+    {
+      "id": "60b71863-cfd9-4da6-8b8a-0eacd058ee4c",
+      "company": "Corsair",
+      "title": "Jr. Front-End Developer Intern",
+      "locations": [
+        "Milpitas, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Frontend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502084901/",
+      "url": "https://trueinterview.io/jobs/corsair-jr-front-end-developer-intern-60b71863cfd9",
+      "postedAt": "2026-12-18T12:11:00.000Z",
+      "updatedAt": "2026-12-18T12:11:00.000Z"
+    },
+    {
+      "id": "9004a305-baa9-47eb-8263-71caec296d51",
+      "company": "Onedeskbiz",
+      "title": "Front End Developer Intern",
+      "locations": [
+        "Remote, OR"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Frontend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502502223/",
+      "url": "https://trueinterview.io/jobs/onedeskbiz-front-end-developer-intern-9004a305baa9",
+      "postedAt": "2026-12-18T11:59:00.000Z",
+      "updatedAt": "2026-12-18T11:59:00.000Z"
+    },
+    {
+      "id": "24f4b4a9-b805-4231-9b3f-236e46b7c605",
+      "company": "Corsair",
+      "title": "Test Automation Engineer Intern",
+      "locations": [
+        "Milpitas, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502088857/",
+      "url": "https://trueinterview.io/jobs/corsair-test-automation-engineer-intern-24f4b4a9b805",
+      "postedAt": "2026-12-18T11:32:00.000Z",
+      "updatedAt": "2026-12-18T11:32:00.000Z"
+    },
     {
       "id": "dbcaa984-366d-4162-9859-4abceeb0da81",
       "company": "CodeKagu",
@@ -32183,31 +32258,6 @@
       "updatedAt": "2026-11-26T12:15:29.000Z"
     },
     {
-      "id": "48d9e7e7-fee0-4514-8075-91ac0a95bbe9",
-      "company": "Generac",
-      "title": "Intern AI Engineering",
-      "locations": [
-        "Waukesha, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4493811415/",
-      "url": "https://trueinterview.io/jobs/generac-intern-ai-engineering-48d9e7e7fee0",
-      "postedAt": "2026-11-26T11:30:00.000Z",
-      "updatedAt": "2026-11-26T11:30:00.000Z"
-    },
-    {
       "id": "fd31b10c-d15a-48c0-ab17-56c73684c113",
       "company": "Docusign",
       "title": "Product Manager Intern - Abuse Protection",
@@ -57342,31 +57392,6 @@
       "url": "https://trueinterview.io/jobs/experian-ai-developer-intern-45808ad7cd61",
       "postedAt": "2026-10-19T14:47:40.000Z",
       "updatedAt": "2026-10-19T14:47:40.000Z"
-    },
-    {
-      "id": "a6a1b39a-700c-4760-8232-71b83b260bd7",
-      "company": "Bosch",
-      "title": "Software Engineering Co-Op - Spring 2027",
-      "locations": [
-        "Fountain Inn, South Carolina, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000156311682-software-engineering-co-op-spring-2027",
-      "url": "https://trueinterview.io/jobs/bosch-software-engineering-co-op-spring-2027-a6a1b39a700c",
-      "postedAt": "2026-10-19T12:56:21.000Z",
-      "updatedAt": "2026-10-19T12:56:21.000Z"
     }
   ]
 }
