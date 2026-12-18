@@ -5,9 +5,188 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T00:19:40.486Z",
-  "count": 2221,
+  "listingsChangedAt": "2026-12-18T01:08:38.343Z",
+  "count": 2225,
   "listings": [
+    {
+      "id": "07653dec-fb0b-4505-9e7c-3be3ffdbd12a",
+      "company": "Teleflex",
+      "title": "Software Engineering Intern (Summer 2027)",
+      "locations": [
+        "Morrisville, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503792789/",
+      "url": "https://trueinterview.io/jobs/teleflex-software-engineering-intern-summer-2027-07653decfb0b",
+      "postedAt": "2026-12-18T00:26:00.000Z",
+      "updatedAt": "2026-12-18T00:26:00.000Z"
+    },
+    {
+      "id": "22768750-555e-4ef4-bc32-2daebcc75a6c",
+      "company": "Rocket",
+      "title": "Marketing Application Developer Intern - Summer 2027",
+      "locations": [
+        "Detroit, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502034746/",
+      "url": "https://trueinterview.io/jobs/rocket-marketing-application-developer-intern-summer-2027-22768750555e",
+      "postedAt": "2026-12-18T00:21:00.000Z",
+      "updatedAt": "2026-12-18T00:21:00.000Z"
+    },
+    {
+      "id": "b05f5466-e60c-45a0-90c5-992157c65cf6",
+      "company": "SPS Commerce",
+      "title": "Software Engineer Intern",
+      "locations": [
+        "Minneapolis, MN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502474946/",
+      "url": "https://trueinterview.io/jobs/sps-commerce-software-engineer-intern-b05f5466e60c",
+      "postedAt": "2026-12-18T00:20:00.000Z",
+      "updatedAt": "2026-12-18T00:20:00.000Z"
+    },
+    {
+      "id": "131e80f9-fd06-4f2c-9338-e9f4412ee0f5",
+      "company": "Honeywell Technologies",
+      "title": "Full Stack Software Engineer Co-op - Masters (Atlanta, GA)",
+      "locations": [
+        "Atlanta, GA"
+      ],
+      "cities": [
+        "Atlanta, GA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/159306",
+      "url": "https://trueinterview.io/jobs/honeywell-technologies-full-stack-software-engineer-co-op-masters-131e80f9fd06",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-18T00:19:00.000Z"
+    },
+    {
+      "id": "e02c93be-bfdf-41df-b0df-2e7c1973b2fb",
+      "company": "Genentech",
+      "title": "2027 Summer Intern / Co-Op - AI Evaluation and Test Engineering (Operational Intelligence)",
+      "locations": [
+        "South San Francisco, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503782600/",
+      "url": "https://trueinterview.io/jobs/genentech-2027-summer-intern-co-op-ai-evaluation-and-test-e02c93bebfdf",
+      "postedAt": "2026-12-18T00:15:00.000Z",
+      "updatedAt": "2026-12-18T00:15:00.000Z"
+    },
+    {
+      "id": "2d5080f9-3fde-4cea-b9d1-495415557c3a",
+      "company": "Prophet",
+      "title": "Software Engineer Intern — AI Foundry & Digital Growth",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503792857/",
+      "url": "https://trueinterview.io/jobs/prophet-software-engineer-intern-ai-foundry-and-digital-growth-2d5080f93fde",
+      "postedAt": "2026-12-18T00:15:00.000Z",
+      "updatedAt": "2026-12-18T00:15:00.000Z"
+    },
+    {
+      "id": "cf05965c-74fa-4191-8d22-98809fb78e9d",
+      "company": "CHAMP",
+      "title": "Intern, Frontend Engineering",
+      "locations": [
+        "Cleveland, OH"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Frontend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503778004/",
+      "url": "https://trueinterview.io/jobs/champ-intern-frontend-engineering-cf05965c74fa",
+      "postedAt": "2026-12-17T23:56:00.000Z",
+      "updatedAt": "2026-12-17T23:56:00.000Z"
+    },
     {
       "id": "bc3a6087-99a1-4814-89af-8d76c7259ead",
       "company": "Schonfeld",
@@ -59,6 +238,33 @@
       "updatedAt": "2026-12-17T23:42:00.000Z"
     },
     {
+      "id": "14a0d346-00a3-42b0-9757-2b1596cd6b41",
+      "company": "Notion",
+      "title": "Software Engineering Intern, Full Stack (Summer 2027)",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503785855/",
+      "url": "https://trueinterview.io/jobs/notion-software-engineering-intern-full-stack-summer-2027-14a0d34600a3",
+      "postedAt": "2026-12-17T23:26:00.000Z",
+      "updatedAt": "2026-12-17T23:26:00.000Z"
+    },
+    {
       "id": "64a782dc-cc21-471a-9305-3c030a43e62b",
       "company": "Kontoor Brands, Inc.",
       "title": "Summer Intern - Data Scientist, Demand Planning",
@@ -82,6 +288,31 @@
       "url": "https://trueinterview.io/jobs/kontoor-brands-inc-summer-intern-data-scientist-demand-planning-64a782dccc21",
       "postedAt": "2026-12-17T22:50:00.000Z",
       "updatedAt": "2026-12-17T22:50:00.000Z"
+    },
+    {
+      "id": "702372b0-eed8-4da4-ba98-fd9fe5903680",
+      "company": "Skyworks Solutions, Inc.",
+      "title": "AI Engineering Summer/Fall Co-Op",
+      "locations": [
+        "Woburn, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503775473/",
+      "url": "https://trueinterview.io/jobs/skyworks-solutions-inc-ai-engineering-summer-fall-co-op-702372b0eed8",
+      "postedAt": "2026-12-17T22:26:00.000Z",
+      "updatedAt": "2026-12-17T22:26:00.000Z"
     },
     {
       "id": "ad3a38d0-ca3b-445d-b50b-78a4e495be01",
@@ -445,33 +676,6 @@
       "url": "https://trueinterview.io/jobs/nvidia-phd-research-intern-agentic-cybersecurity-summer-2027-f0ea42ca04c1",
       "postedAt": "2026-12-17T07:55:00.000Z",
       "updatedAt": "2026-12-17T07:55:00.000Z"
-    },
-    {
-      "id": "131e80f9-fd06-4f2c-9338-e9f4412ee0f5",
-      "company": "Honeywell",
-      "title": "Full Stack Software Engineer Co-op - Masters (Atlanta, GA)",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/159306",
-      "url": "https://trueinterview.io/jobs/honeywell-full-stack-software-engineer-co-op-masters-atlanta-ga-131e80f9fd06",
-      "postedAt": "2026-12-17T06:00:00.000Z",
-      "updatedAt": "2026-12-17T06:00:00.000Z"
     },
     {
       "id": "21b2e62f-a031-443f-8c4e-a916f1d02b26",
@@ -45784,31 +45988,6 @@
       "updatedAt": "2026-11-18T00:47:48.000Z"
     },
     {
-      "id": "2142e7f0-10db-487d-a7af-c3966a32249e",
-      "company": "Data Device Corporation",
-      "title": "Engineering Intern - Software",
-      "locations": [
-        "US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://apply.clearcompany.com/ddc?jobId=2606ccbc-c0a9-ce82-412b-e04d093880a0",
-      "url": "https://trueinterview.io/jobs/data-device-corporation-engineering-intern-software-2142e7f010db",
-      "postedAt": "2026-11-18T00:00:00.000Z",
-      "updatedAt": "2026-11-18T00:00:00.000Z"
-    },
-    {
       "id": "08a17f8c-0bc1-44cf-b5e0-546d9ef15636",
       "company": "Emerson",
       "title": "Engineering Co-op",
@@ -45830,94 +46009,6 @@
       "source": "ats-boards",
       "applyUrl": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012734",
       "url": "https://trueinterview.io/jobs/emerson-engineering-co-op-08a17f8c0bc1",
-      "postedAt": "2026-11-18T00:00:00.000Z",
-      "updatedAt": "2026-11-18T00:00:00.000Z"
-    },
-    {
-      "id": "c072b5be-3c17-4abf-bf37-fe45c6adb05a",
-      "company": "Great American Insurance Group",
-      "title": "Data Engineer Developer Intern – Summer 2027",
-      "locations": [
-        "Cincinnati, OH (USA)"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://gaig.wd1.myworkdayjobs.com/gaig_external/job/Cincinnati-OH-USA/Data-Engineer-Developer-Intern---Summer-2027_R9919",
-      "url": "https://trueinterview.io/jobs/great-american-insurance-group-data-engineer-developer-intern-c072b5be3c17",
-      "postedAt": "2026-11-18T00:00:00.000Z",
-      "updatedAt": "2026-11-18T00:00:00.000Z"
-    },
-    {
-      "id": "03be94d2-ed2c-4cdd-98f4-d3746784de26",
-      "company": "Johnson & Johnson",
-      "title": "Technology 2027 Spring Co-Op",
-      "locations": [
-        "New Brunswick, New Jersey, United States of America",
-        "Spring House, Pennsylvania, United States of America",
-        "Titusville, New Jersey, United States of America",
-        "Shepherdsville, Kentucky, United States of America",
-        "Irvine, California, United States of America",
-        "Horsham, Pennsylvania, United States of America",
-        "West Chester, Pennsylvania, United States of America",
-        "Fort Washington, Pennsylvania, United States of America",
-        "Santa Clara, California, United States of America",
-        "Raritan, New Jersey, United States of America"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States",
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jj.wd5.myworkdayjobs.com/JJ/job/New-Brunswick-New-Jersey-United-States-of-America/Technology-2027-Spring-Co-Op_R-111973",
-      "url": "https://trueinterview.io/jobs/johnson-and-johnson-technology-2027-spring-co-op-03be94d2ed2c",
-      "postedAt": "2026-11-18T00:00:00.000Z",
-      "updatedAt": "2026-11-18T00:00:00.000Z"
-    },
-    {
-      "id": "54ea305b-4fd8-4e02-ac55-540f2deb194d",
-      "company": "Textron",
-      "title": "Stage hiver 2027 - Technologie de l%27information des systèmes de qualité / 2027 Winter Internship - Quality Systems Information Technology (Mirabel, QC)",
-      "locations": [
-        "Mirabel, Quebec, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States",
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://textron.taleo.net/careersection/private/jobdetail.ftl?job=346366",
-      "url": "https://trueinterview.io/jobs/textron-stage-hiver-2027-technologie-de-l-27information-des-54ea305b4fd8",
       "postedAt": "2026-11-18T00:00:00.000Z",
       "updatedAt": "2026-11-18T00:00:00.000Z"
     },
