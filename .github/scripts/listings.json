@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T13:07:55.732Z",
-  "count": 2218,
+  "listingsChangedAt": "2026-12-18T14:08:03.441Z",
+  "count": 2217,
   "listings": [
     {
       "id": "60b71863-cfd9-4da6-8b8a-0eacd058ee4c",
@@ -671,6 +671,31 @@
       "updatedAt": "2026-12-18T00:05:00.000Z"
     },
     {
+      "id": "7cd37225-195b-4df0-b5df-82a47ad0fc88",
+      "company": "Amazon",
+      "title": "Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices & Services",
+      "locations": [
+        "Taipei City, Taiwan"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://www.amazon.jobs/en/jobs/10632879/software-dev-engineer-intern-ai-summer-2027-amazon-devices-services",
+      "url": "https://trueinterview.io/jobs/amazon-software-dev-engineer-intern-ai-summer-2027-amazon-devices-7cd37225195b",
+      "postedAt": "2026-12-18T00:00:00.000Z",
+      "updatedAt": "2026-12-18T00:00:00.000Z"
+    },
+    {
       "id": "cf05965c-74fa-4191-8d22-98809fb78e9d",
       "company": "CHAMP",
       "title": "Intern, Frontend Engineering",
@@ -950,6 +975,33 @@
       "updatedAt": "2026-12-17T19:25:00.000Z"
     },
     {
+      "id": "22c6b2b3-3ca4-46c5-baec-c7a14b7e1a62",
+      "company": "Mercedes-Benz in the UK",
+      "title": "Software Developer Intern",
+      "locations": [
+        "San Jose, California, United States of America"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://daimler.taleo.net/careersection/ex/jobdetail.ftl?job=MER0004C2M",
+      "url": "https://trueinterview.io/jobs/mercedes-benz-in-the-uk-software-developer-intern-22c6b2b33ca4",
+      "postedAt": "2026-12-17T19:04:15.000Z",
+      "updatedAt": "2026-12-17T19:04:15.000Z"
+    },
+    {
       "id": "5d8c05d8-606a-4d5b-93ee-ce5a235d23af",
       "company": "Zipline",
       "title": "Flight Test Engineer Intern (Spring 2027)",
@@ -973,6 +1025,34 @@
       "url": "https://trueinterview.io/jobs/zipline-flight-test-engineer-intern-spring-2027-5d8c05d8606a",
       "postedAt": "2026-12-17T18:52:00.000Z",
       "updatedAt": "2026-12-17T18:52:00.000Z"
+    },
+    {
+      "id": "21b2e62f-a031-443f-8c4e-a916f1d02b26",
+      "company": "Mercedes-Benz Group AG",
+      "title": "Software Developer Intern",
+      "locations": [
+        "San Jose, CA",
+        "San Jose, California, United States of America"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.mercedes-benz.com/software-developer-intern-252286-MER0004C2M",
+      "url": "https://trueinterview.io/jobs/mercedes-benz-group-ag-software-developer-intern-21b2e62fa031",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T17:25:11.000Z"
     },
     {
       "id": "675e9636-fef3-4d1b-97a4-b40300db55f5",
@@ -1234,33 +1314,6 @@
       "url": "https://trueinterview.io/jobs/nvidia-phd-research-intern-agentic-cybersecurity-summer-2027-f0ea42ca04c1",
       "postedAt": "2026-12-17T07:55:00.000Z",
       "updatedAt": "2026-12-17T07:55:00.000Z"
-    },
-    {
-      "id": "21b2e62f-a031-443f-8c4e-a916f1d02b26",
-      "company": "Mercedes-Benz Group",
-      "title": "Software Developer Intern",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.mercedes-benz.com/software-developer-intern-252286-MER0004C2M",
-      "url": "https://trueinterview.io/jobs/mercedes-benz-group-software-developer-intern-21b2e62fa031",
-      "postedAt": "2026-12-17T06:00:00.000Z",
-      "updatedAt": "2026-12-17T06:00:00.000Z"
     },
     {
       "id": "75945977-b03c-4b3a-8726-27c99cb866cb",
@@ -31144,33 +31197,6 @@
       "updatedAt": "2026-11-27T05:44:00.000Z"
     },
     {
-      "id": "6bfab6bd-f7a0-4164-8f89-c873662e6cf5",
-      "company": "JPMorganChase",
-      "title": "2027 Applied AI - HR CDAO - Summer Associate",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://jpmorganchase.contacthr.com/154347323",
-      "url": "https://trueinterview.io/jobs/jpmorganchase-2027-applied-ai-hr-cdao-summer-associate-6bfab6bdf7a0",
-      "postedAt": "2026-11-27T04:53:23.000Z",
-      "updatedAt": "2026-11-27T04:53:23.000Z"
-    },
-    {
       "id": "613f62c8-1d15-4ab3-9219-8a7c5a2fca2b",
       "company": "Amazon Web Services",
       "title": "2027 Software Dev Engineer Internship, AWS EC2",
@@ -31789,33 +31815,6 @@
       "url": "https://trueinterview.io/jobs/texas-instruments-europe-devops-sw-engineer-for-wifi-and-mcu-system-faa4398c8b37",
       "postedAt": "2026-11-26T17:08:00.000Z",
       "updatedAt": "2026-11-26T17:08:00.000Z"
-    },
-    {
-      "id": "a9f66dde-13eb-4237-8475-8cc8bfb42342",
-      "company": "Celonis",
-      "title": "Intern Demo Experience & Applied AI",
-      "locations": [
-        "Madrid, Spain"
-      ],
-      "cities": [
-        "Madrid"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/celonis/jobs/8208057003?gh_jid=8208057003",
-      "url": "https://trueinterview.io/jobs/celonis-intern-demo-experience-and-applied-ai-a9f66dde13eb",
-      "postedAt": "2026-11-26T16:46:30.000Z",
-      "updatedAt": "2026-11-26T16:46:30.000Z"
     },
     {
       "id": "fa6fc876-5372-4931-b6a8-2b66a7f816ed",
@@ -45551,31 +45550,6 @@
       "url": "https://trueinterview.io/jobs/bose-corporation-data-science-co-op-nlp-and-genai-c19af1b7fb28",
       "postedAt": "2026-11-18T14:26:00.000Z",
       "updatedAt": "2026-11-18T14:26:00.000Z"
-    },
-    {
-      "id": "ceab26c4-c780-46e9-821a-43611b0d1a59",
-      "company": "Peterbilt Motors Company",
-      "title": "2027 Summer Internship: Data Scientist",
-      "locations": [
-        "Denton, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491754308/",
-      "url": "https://trueinterview.io/jobs/peterbilt-motors-company-2027-summer-internship-data-scientist-ceab26c4c780",
-      "postedAt": "2026-11-18T13:26:00.000Z",
-      "updatedAt": "2026-11-18T13:26:00.000Z"
     },
     {
       "id": "7b1521af-6672-4edb-9231-57741256a429",
