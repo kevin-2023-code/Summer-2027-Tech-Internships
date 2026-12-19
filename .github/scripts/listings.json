@@ -5,7 +5,7 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T15:06:57.810Z",
+  "listingsChangedAt": "2026-12-19T16:07:51.346Z",
   "count": 2132,
   "listings": [
     {
@@ -240,6 +240,31 @@
       "url": "https://trueinterview.io/jobs/flyby-ai-ai-engineering-intern-707e211bbe93",
       "postedAt": "2026-12-19T04:02:00.000Z",
       "updatedAt": "2026-12-19T04:02:00.000Z"
+    },
+    {
+      "id": "9f1642a9-925c-4e4e-b9cb-ab1c6a8f320c",
+      "company": "Kimball International",
+      "title": "IT Intern: Infrastructure Technical Support",
+      "locations": [
+        "Jasper, IN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "IT & Support",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://myjobs.adp.com/kimballcareers/cx/job-details?reqId=5001244243700",
+      "url": "https://trueinterview.io/jobs/kimball-international-it-intern-infrastructure-technical-support-9f1642a9925c",
+      "postedAt": "2026-12-19T00:15:13.000Z",
+      "updatedAt": "2026-12-19T00:15:13.000Z"
     },
     {
       "id": "3203e391-8d83-4ae6-aa22-cfe889b66d92",
@@ -497,6 +522,31 @@
       "updatedAt": "2026-12-18T22:55:00.000Z"
     },
     {
+      "id": "f90bed39-4efa-4ccd-8fc6-bfee8bc755e8",
+      "company": "Valley Bank",
+      "title": "Intern - Cloud Engineering",
+      "locations": [
+        "Morristown, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://myjobs.adp.com/vnbcareers/cx/job-details?reqId=5001244201406",
+      "url": "https://trueinterview.io/jobs/valley-bank-intern-cloud-engineering-f90bed394efa",
+      "postedAt": "2026-12-18T22:05:11.000Z",
+      "updatedAt": "2026-12-18T22:05:11.000Z"
+    },
+    {
       "id": "3a13ce2f-a03e-4012-8bf9-535371863397",
       "company": "Apex Clean Energy",
       "title": "Electrical Engineering Summer Associate",
@@ -599,6 +649,31 @@
       "url": "https://trueinterview.io/jobs/verkada-product-design-mechanical-engineer-summer-co-op-b5e20b819697",
       "postedAt": "2026-12-18T18:33:00.000Z",
       "updatedAt": "2026-12-18T18:33:00.000Z"
+    },
+    {
+      "id": "de5a863c-2442-46f7-8ba7-c6333033d10c",
+      "company": "Eaton",
+      "title": "Intern, Software Engineering (12-month) - Burlington, ON",
+      "locations": [
+        "Burlington, Ontario, CAN, L7L 5Z1"
+      ],
+      "cities": [],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://eaton.eightfold.ai/careers/job/687240420337",
+      "url": "https://trueinterview.io/jobs/eaton-intern-software-engineering-12-month-burlington-de5a863c2442",
+      "postedAt": "2026-12-18T18:19:51.000Z",
+      "updatedAt": "2026-12-18T18:19:51.000Z"
     },
     {
       "id": "5c82900c-b6ec-4051-885f-9d3c63bafb11",
@@ -43532,56 +43607,6 @@
       "updatedAt": "2026-11-19T15:25:00.000Z"
     },
     {
-      "id": "e06d74dc-cdf3-40da-ad92-541c86dc141a",
-      "company": "BeamSphere",
-      "title": "Firmware Engineering Intern",
-      "locations": [
-        "Milwaukee, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491626077/",
-      "url": "https://trueinterview.io/jobs/beamsphere-firmware-engineering-intern-e06d74dccdf3",
-      "postedAt": "2026-11-19T14:25:00.000Z",
-      "updatedAt": "2026-11-19T14:25:00.000Z"
-    },
-    {
-      "id": "3d75ddc9-253b-4222-a6ce-7f7acb7a8b80",
-      "company": "Horizon Lane",
-      "title": "Firmware Engineering Intern",
-      "locations": [
-        "Mequon, WI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491395848/",
-      "url": "https://trueinterview.io/jobs/horizon-lane-firmware-engineering-intern-3d75ddc9253b",
-      "postedAt": "2026-11-19T14:25:00.000Z",
-      "updatedAt": "2026-11-19T14:25:00.000Z"
-    },
-    {
       "id": "2410c0a0-e2b6-4ebd-bf3e-dc636803ecad",
       "company": "Sharkninja",
       "title": "Spring 2027: Cost Engineering Co-op (January to June)",
@@ -55120,31 +55145,6 @@
       "url": "https://trueinterview.io/jobs/linkedin-software-engineer-intern-undergraduate-summer-2027-b72d6fa0b9bf",
       "postedAt": "2026-10-20T16:54:42.000Z",
       "updatedAt": "2026-10-20T16:54:42.000Z"
-    },
-    {
-      "id": "04e63f77-b1f5-4481-a2fb-d6d19c9ca16e",
-      "company": "Service Wire Company",
-      "title": "Internship - Engineering",
-      "locations": [
-        "Phoenix, AZ 85031"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/servicewire/9655fefb-dedf-46e1-a040-092982d4a138",
-      "url": "https://trueinterview.io/jobs/service-wire-company-internship-engineering-04e63f77b1f5",
-      "postedAt": "2026-10-20T15:58:02.000Z",
-      "updatedAt": "2026-10-20T15:58:02.000Z"
     }
   ]
 }
