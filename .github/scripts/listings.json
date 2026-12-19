@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T10:06:49.530Z",
-  "count": 2178,
+  "listingsChangedAt": "2026-12-19T11:06:33.575Z",
+  "count": 2169,
   "listings": [
     {
       "id": "e5a6fe7c-01ff-447b-b3bc-714b173c940f",
@@ -2005,6 +2005,34 @@
       "updatedAt": "2026-12-17T19:25:00.000Z"
     },
     {
+      "id": "21b2e62f-a031-443f-8c4e-a916f1d02b26",
+      "company": "Mercedes-Benz in the UK",
+      "title": "Software Developer Intern",
+      "locations": [
+        "San Jose, CA",
+        "San Jose, California, United States of America"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.mercedes-benz.com/software-developer-intern-252286-MER0004C2M",
+      "url": "https://trueinterview.io/jobs/mercedes-benz-in-the-uk-software-developer-intern-21b2e62fa031",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T19:04:15.000Z"
+    },
+    {
       "id": "5d8c05d8-606a-4d5b-93ee-ce5a235d23af",
       "company": "Zipline",
       "title": "Flight Test Engineer Intern (Spring 2027)",
@@ -2028,34 +2056,6 @@
       "url": "https://trueinterview.io/jobs/zipline-flight-test-engineer-intern-spring-2027-5d8c05d8606a",
       "postedAt": "2026-12-17T18:52:00.000Z",
       "updatedAt": "2026-12-17T18:52:00.000Z"
-    },
-    {
-      "id": "21b2e62f-a031-443f-8c4e-a916f1d02b26",
-      "company": "Mercedes-Benz Group AG",
-      "title": "Software Developer Intern",
-      "locations": [
-        "San Jose, CA",
-        "San Jose, California, United States of America"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.mercedes-benz.com/software-developer-intern-252286-MER0004C2M",
-      "url": "https://trueinterview.io/jobs/mercedes-benz-group-ag-software-developer-intern-21b2e62fa031",
-      "postedAt": "2026-12-17T06:00:00.000Z",
-      "updatedAt": "2026-12-17T17:25:11.000Z"
     },
     {
       "id": "675e9636-fef3-4d1b-97a4-b40300db55f5",
@@ -44251,58 +44251,6 @@
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
     {
-      "id": "b9d437f2-9049-4a39-b632-2f748672f233",
-      "company": "Analog Devices",
-      "title": "Digital Design Engineering​ Intern",
-      "locations": [
-        "Valencia, Spain"
-      ],
-      "cities": [
-        "Valencia"
-      ],
-      "countries": [
-        "Spain"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Spain-Valencia-Cortes-Valencianas/Digital-Design-Engineering--Intern_R267043",
-      "url": "https://trueinterview.io/jobs/analog-devices-digital-design-engineering-intern-b9d437f29049",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "755fc1fb-74fb-484b-84c6-531c31742c2e",
-      "company": "AVEVA",
-      "title": "Services Intern - US",
-      "locations": [
-        "Houston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://aveva.wd3.myworkdayjobs.com/en-US/AVEVA_careers/job/Houston-Texas-United-States-of-America/Services-Intern---US_R014930-2",
-      "url": "https://trueinterview.io/jobs/aveva-services-intern-us-755fc1fb74fb",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
       "id": "5dff9ccb-609f-42de-b2a4-a0f3f4821772",
       "company": "Beyond Gravity Services AG",
       "title": "Intern Materials & Processes Engineer (all genders)",
@@ -44324,29 +44272,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.beyondgravity.com/BeyondGravity/job/Z%C3%BCrich-Flughafen-Intern-Materials-&-Processes-Engineer-%28all-genders%29-ZH/1458931733/",
       "url": "https://trueinterview.io/jobs/beyond-gravity-services-ag-intern-materials-and-processes-engineer-5dff9ccb609f",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "ddedc024-7a61-4863-9f3d-95ca8fba968f",
-      "company": "BMW Group",
-      "title": "Internship in Industry AI Fine-Tuning LoRA Adapters and Embedding Models (f/m/x)",
-      "locations": [
-        "München, Deutschland"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.200408.html",
-      "url": "https://trueinterview.io/jobs/bmw-group-internship-in-industry-ai-fine-tuning-lora-adapters-ddedc0247a61",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -44453,33 +44378,6 @@
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
     {
-      "id": "2e9ffaa5-0262-4784-8fd5-92f42d097e8a",
-      "company": "Hewlett Packard Enterprise | HPE",
-      "title": "AI Engineering Technical Intern",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.hpe.com/us/en/job/HPE1US1218702EXTERNALENUS/AI-Engineering-Technical-Intern",
-      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-hpe-ai-engineering-technical-intern-2e9ffaa50262",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
       "id": "1a0e68c1-fb3e-49ed-8160-c313063dae03",
       "company": "Inria",
       "title": "Master Internship - Tool‐augmented LLM agents for abdominal CT question answering: benchmarking, tool attribution and reasoning faithfulness",
@@ -44501,56 +44399,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.inria.fr/public/classic/fr/offres/2026-10733",
       "url": "https://trueinterview.io/jobs/inria-master-internship-tool-augmented-llm-agents-for-abdominal-ct-1a0e68c1fb3e",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "77d1265b-1539-4d7e-862e-6d612204d2f4",
-      "company": "Lucid Motors",
-      "title": "Intern, Embedded Software, Summer 2027",
-      "locations": [
-        "Newark, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/hfga5mni7us",
-      "url": "https://trueinterview.io/jobs/lucid-motors-intern-embedded-software-summer-2027-77d1265b1539",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "8a68c2de-1f40-4dcc-8c1f-cece3964db0f",
-      "company": "MANTECH",
-      "title": "CNO Developer Intern - Active TS/SCI Required",
-      "locations": [
-        "Hanover, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.mantech.com/en_US/careers/JobDetail/CNO-Developer-Intern-Active-TS-SCI-Required/67182",
-      "url": "https://trueinterview.io/jobs/mantech-cno-developer-intern-active-ts-sci-required-8a68c2de1f40",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -44680,33 +44528,6 @@
       "source": "indeed",
       "applyUrl": "https://careers.relinns.com/apply/engineering/intern/Java-Developer-Intern",
       "url": "https://trueinterview.io/jobs/relinns-technologies-java-developer-intern-81d143fc6d72",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "93a2f159-442c-456a-b192-b3a90a34eb9d",
-      "company": "Roche",
-      "title": "2027 Summer Intern - Software Applications and Pipelines (R&D Internal Solutions, Computational Science and Informatics)",
-      "locations": [
-        "Santa Clara, CA"
-      ],
-      "cities": [
-        "Santa Clara, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.roche.com/de/de/job/202611-128312",
-      "url": "https://trueinterview.io/jobs/roche-2027-summer-intern-software-applications-and-pipelines-r-93a2f159442c",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -56280,56 +56101,6 @@
       "url": "https://trueinterview.io/jobs/bosch-internship-in-electrical-engineering-29916e1bd937",
       "postedAt": "2026-10-20T11:18:38.000Z",
       "updatedAt": "2026-10-20T11:18:38.000Z"
-    },
-    {
-      "id": "5b5b5636-f402-4d5f-8f0f-cad29c764155",
-      "company": "SAP IT Business Systeme",
-      "title": "Demo Solution Engineer Intern",
-      "locations": [
-        "Gliwice, Poland"
-      ],
-      "cities": [],
-      "countries": [
-        "Poland"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000156523820-demo-solution-engineer-intern",
-      "url": "https://trueinterview.io/jobs/sap-it-business-systeme-demo-solution-engineer-intern-5b5b5636f402",
-      "postedAt": "2026-10-20T10:46:32.000Z",
-      "updatedAt": "2026-10-20T10:46:32.000Z"
-    },
-    {
-      "id": "4245bb33-e482-4289-8975-cc6ab6a9dd5d",
-      "company": "Bosch",
-      "title": "Extracurricular Internship: AI-Assisted Software Engineering Intern (f/m/div.)",
-      "locations": [
-        "Ovar, Portugal"
-      ],
-      "cities": [],
-      "countries": [
-        "Portugal"
-      ],
-      "remote": "hybrid",
-      "category": "Data & AI",
-      "family": "Software",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/BoschGroup/744000156523049-extracurricular-internship-ai-assisted-software-engineering-intern-f-m-div-",
-      "url": "https://trueinterview.io/jobs/bosch-extracurricular-internship-ai-assisted-software-engineering-4245bb33e482",
-      "postedAt": "2026-10-20T10:35:47.000Z",
-      "updatedAt": "2026-10-20T10:35:47.000Z"
     }
   ]
 }
