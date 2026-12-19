@@ -5,9 +5,111 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T00:18:46.706Z",
-  "count": 2189,
+  "listingsChangedAt": "2026-12-19T01:07:55.347Z",
+  "count": 2192,
   "listings": [
+    {
+      "id": "3203e391-8d83-4ae6-aa22-cfe889b66d92",
+      "company": "Rubrik",
+      "title": "Software Engineering Intern, Summer 2027",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504300187/",
+      "url": "https://trueinterview.io/jobs/rubrik-software-engineering-intern-summer-2027-3203e3918d83",
+      "postedAt": "2026-12-19T00:14:00.000Z",
+      "updatedAt": "2026-12-19T00:14:00.000Z"
+    },
+    {
+      "id": "9cf0381b-f851-483a-892b-ce06e067b4b9",
+      "company": "Eulerity",
+      "title": "Forward Deployed Engineer Intern",
+      "locations": [
+        "New York City Metropolitan Area"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504166973/",
+      "url": "https://trueinterview.io/jobs/eulerity-forward-deployed-engineer-intern-9cf0381bf851",
+      "postedAt": "2026-12-19T00:03:00.000Z",
+      "updatedAt": "2026-12-19T00:03:00.000Z"
+    },
+    {
+      "id": "39c44af9-6fca-44df-89c7-e6803ff67017",
+      "company": "North Atlantic Industries",
+      "title": "Intern - Software Engineer (Summer 2027)",
+      "locations": [
+        "Bohemia, NY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502564897/",
+      "url": "https://trueinterview.io/jobs/north-atlantic-industries-intern-software-engineer-summer-2027-39c44af96fca",
+      "postedAt": "2026-12-18T23:47:00.000Z",
+      "updatedAt": "2026-12-18T23:47:00.000Z"
+    },
+    {
+      "id": "af0492cf-8810-4d30-809d-52470db7f321",
+      "company": "Element Biosciences",
+      "title": "Software Automation Test Intern",
+      "locations": [
+        "San Diego, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "QA Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503300589/",
+      "url": "https://trueinterview.io/jobs/element-biosciences-software-automation-test-intern-af0492cf8810",
+      "postedAt": "2026-12-18T23:44:00.000Z",
+      "updatedAt": "2026-12-18T23:44:00.000Z"
+    },
     {
       "id": "afd4a76f-eb65-4153-b84c-b0bed655814e",
       "company": "Eulerity",
@@ -57,6 +159,31 @@
       "url": "https://trueinterview.io/jobs/evolv-technology-front-end-software-engineering-intern-summer-27-46ef79643f67",
       "postedAt": "2026-12-18T23:19:00.000Z",
       "updatedAt": "2026-12-18T23:19:00.000Z"
+    },
+    {
+      "id": "7f32df82-6fc8-4d64-9ebb-9cbfefce8e2f",
+      "company": "MillerKnoll",
+      "title": "AI Solutions Engineering Intern",
+      "locations": [
+        "Holland, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503301545/",
+      "url": "https://trueinterview.io/jobs/millerknoll-ai-solutions-engineering-intern-7f32df826fc8",
+      "postedAt": "2026-12-18T23:17:00.000Z",
+      "updatedAt": "2026-12-18T23:17:00.000Z"
     },
     {
       "id": "e0ae1dd0-5522-4781-a255-39551d207ea3",
@@ -2011,6 +2138,33 @@
       "source": "indeed",
       "applyUrl": "https://careers.intuitive.com/en/jobs/744000167742699/JOB223531/software-engineering-intern/",
       "url": "https://trueinterview.io/jobs/intuitive-intuitive-surgical-software-engineering-intern-44cbc3fa95e8",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "ee17608f-348f-4be2-b0b7-aee31e39ad6a",
+      "company": "Skyworks Solutions",
+      "title": "Product Engineer Co-Op",
+      "locations": [
+        "Austin, TX"
+      ],
+      "cities": [
+        "Austin, TX"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.skyworksinc.com/job/Product-Engineer-Co-Op/78449-en_US",
+      "url": "https://trueinterview.io/jobs/skyworks-solutions-product-engineer-co-op-ee17608f348f",
       "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
@@ -44926,31 +45080,6 @@
       "updatedAt": "2026-11-19T01:16:00.000Z"
     },
     {
-      "id": "fb327565-c4fa-47e2-9fef-bb51526f1ff2",
-      "company": "Amazon",
-      "title": "Business Intelligence Intern Luxembourg",
-      "locations": [
-        "Luxembourg"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://www.amazon.jobs/en/jobs/10609138/business-intelligence-intern-luxembourg",
-      "url": "https://trueinterview.io/jobs/amazon-business-intelligence-intern-luxembourg-fb327565c4fa",
-      "postedAt": "2026-11-19T00:00:00.000Z",
-      "updatedAt": "2026-11-19T00:00:00.000Z"
-    },
-    {
       "id": "06df14a2-a04d-4e05-9177-8fbbc54d45c8",
       "company": "Emerson",
       "title": "Demo Engineer Intern",
@@ -44972,31 +45101,6 @@
       "source": "ats-boards",
       "applyUrl": "https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013688",
       "url": "https://trueinterview.io/jobs/emerson-demo-engineer-intern-06df14a2a04d",
-      "postedAt": "2026-11-19T00:00:00.000Z",
-      "updatedAt": "2026-11-19T00:00:00.000Z"
-    },
-    {
-      "id": "260562a0-ef4d-46ba-9e10-e417e6e289de",
-      "company": "RTX",
-      "title": "Software Security Intern (Summer 2027)",
-      "locations": [
-        "US-IA-CEDAR RAPIDS-137 ~ 855 35Th St NE ~ BLDG 137, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://globalhr.wd5.myworkdayjobs.com/rec_rtx_ext_gateway/job/US-IA-CEDAR-RAPIDS-137--855-35Th-St-NE--BLDG-137/Senior-Software-Security-Intern_01890095",
-      "url": "https://trueinterview.io/jobs/rtx-software-security-intern-summer-2027-260562a0ef4d",
       "postedAt": "2026-11-19T00:00:00.000Z",
       "updatedAt": "2026-11-19T00:00:00.000Z"
     },
@@ -45072,31 +45176,6 @@
       "source": "ats-boards",
       "applyUrl": "https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016336",
       "url": "https://trueinterview.io/jobs/texas-instruments-systems-engineering-intern-robotics-and-ai-1c0a64c8608c",
-      "postedAt": "2026-11-19T00:00:00.000Z",
-      "updatedAt": "2026-11-19T00:00:00.000Z"
-    },
-    {
-      "id": "e88f567f-02fc-4612-a9c7-a294d60d7544",
-      "company": "Vibrantz Technologies Inc.",
-      "title": "Intern - Business Intelligence",
-      "locations": [
-        "Houston, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://vibrantz.wd503.myworkdayjobs.com/vibrantzcareers/job/Houston-TX/Intern---Business-Intelligence_REQ269127",
-      "url": "https://trueinterview.io/jobs/vibrantz-technologies-inc-intern-business-intelligence-e88f567f02fc",
       "postedAt": "2026-11-19T00:00:00.000Z",
       "updatedAt": "2026-11-19T00:00:00.000Z"
     },
