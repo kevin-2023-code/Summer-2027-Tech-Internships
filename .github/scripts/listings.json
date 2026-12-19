@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T09:08:03.003Z",
-  "count": 2181,
+  "listingsChangedAt": "2026-12-19T10:06:49.530Z",
+  "count": 2178,
   "listings": [
+    {
+      "id": "e5a6fe7c-01ff-447b-b3bc-714b173c940f",
+      "company": "Booz Allen Hamilton",
+      "title": "Enterprise Cybersecurity Execution Intern",
+      "locations": [
+        "McLean, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Security Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4487786357/",
+      "url": "https://trueinterview.io/jobs/booz-allen-hamilton-enterprise-cybersecurity-execution-intern-e5a6fe7c01ff",
+      "postedAt": "2026-12-19T09:13:00.000Z",
+      "updatedAt": "2026-12-19T09:13:00.000Z"
+    },
     {
       "id": "360292da-3a76-4e21-bac3-df59f3284bb1",
       "company": "OpusClip Analytics Test",
@@ -1978,33 +2003,6 @@
       "url": "https://trueinterview.io/jobs/monolithic-power-systems-ios-ipados-engineering-intern-9c39c3fc001b",
       "postedAt": "2026-12-17T19:25:00.000Z",
       "updatedAt": "2026-12-17T19:25:00.000Z"
-    },
-    {
-      "id": "22c6b2b3-3ca4-46c5-baec-c7a14b7e1a62",
-      "company": "Mercedes-Benz in the UK",
-      "title": "Software Developer Intern",
-      "locations": [
-        "San Jose, California, United States of America"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://daimler.taleo.net/careersection/ex/jobdetail.ftl?job=MER0004C2M",
-      "url": "https://trueinterview.io/jobs/mercedes-benz-in-the-uk-software-developer-intern-22c6b2b33ca4",
-      "postedAt": "2026-12-17T19:04:15.000Z",
-      "updatedAt": "2026-12-17T19:04:15.000Z"
     },
     {
       "id": "5d8c05d8-606a-4d5b-93ee-ce5a235d23af",
@@ -10041,31 +10039,6 @@
       "source": "indeed",
       "applyUrl": "https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/42217",
       "url": "https://trueinterview.io/jobs/nokia-optical-sensing-hardware-dev-co-op-735720f8bac5",
-      "postedAt": "2026-12-11T06:00:00.000Z",
-      "updatedAt": "2026-12-11T06:00:00.000Z"
-    },
-    {
-      "id": "267c39fc-cee6-4f2c-b2e4-6d0737d54536",
-      "company": "Progress Rail",
-      "title": "Engineering Co-Op",
-      "locations": [
-        "Cleveland, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://xjobs.brassring.com/TGnewUI/Search/home/HomeWithPreLoad?partnerid=26144&siteid=5496&PageType=JobDetails&jobid=772360",
-      "url": "https://trueinterview.io/jobs/progress-rail-engineering-co-op-267c39fccee6",
       "postedAt": "2026-12-11T06:00:00.000Z",
       "updatedAt": "2026-12-11T06:00:00.000Z"
     },
@@ -44711,31 +44684,6 @@
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
     {
-      "id": "318ccfb9-3fb6-4f08-86f1-1439ee9bb2f8",
-      "company": "Ribbon Communications",
-      "title": "Software Developer - Common Cloud Services (Co-Op)",
-      "locations": [
-        "Montréal, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://vhr-genband.wd1.myworkdayjobs.com/en-US/ribboncareers/job/Canada-Quebec-Montreal/Software-Developer---Common-Cloud-Services--Co-Op-_REQ-2026-3079",
-      "url": "https://trueinterview.io/jobs/ribbon-communications-software-developer-common-cloud-services-co-318ccfb93fb6",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
       "id": "93a2f159-442c-456a-b192-b3a90a34eb9d",
       "company": "Roche",
       "title": "2027 Summer Intern - Software Applications and Pipelines (R&D Internal Solutions, Computational Science and Informatics)",
@@ -56230,31 +56178,6 @@
       "url": "https://trueinterview.io/jobs/matic-electrical-design-engineer-intern-8c64725af41d",
       "postedAt": "2026-10-20T18:53:20.000Z",
       "updatedAt": "2026-10-20T18:53:20.000Z"
-    },
-    {
-      "id": "9afe2e82-9f2f-410b-a584-30c2b64222f0",
-      "company": "IBM",
-      "title": "2027 Software Engineering Intern – Agentic AI & Workflow Automation",
-      "locations": [
-        "Armonk, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://careers.ibm.com/careers/JobDetail?jobId=129919",
-      "url": "https://trueinterview.io/jobs/ibm-2027-software-engineering-intern-agentic-ai-and-workflow-9afe2e829f2f",
-      "postedAt": "2026-10-20T17:53:39.000Z",
-      "updatedAt": "2026-10-20T17:53:39.000Z"
     },
     {
       "id": "b72d6fa0-b9bf-4564-a6f0-2118601a6316",
