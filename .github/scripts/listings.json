@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T21:06:27.212Z",
-  "count": 2126,
+  "listingsChangedAt": "2026-12-19T22:07:13.002Z",
+  "count": 2121,
   "listings": [
+    {
+      "id": "eb005469-2ea9-4aa1-a91e-badbce7757f4",
+      "company": "Meta",
+      "title": "Research Scientist Intern, Multimodal Sensor Foundation Models (PhD)",
+      "locations": [
+        "Burlingame, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502805070/",
+      "url": "https://trueinterview.io/jobs/meta-research-scientist-intern-multimodal-sensor-foundation-models-eb0054692ea9",
+      "postedAt": "2026-12-19T19:54:00.000Z",
+      "updatedAt": "2026-12-19T19:54:00.000Z"
+    },
     {
       "id": "a5cde1c8-03ed-482d-b411-2903288cec24",
       "company": "Calpion Inc.",
@@ -57,6 +82,31 @@
       "url": "https://trueinterview.io/jobs/robynex-automation-firmware-and-software-development-intern-00e37c63e20a",
       "postedAt": "2026-12-19T19:13:00.000Z",
       "updatedAt": "2026-12-19T19:13:00.000Z"
+    },
+    {
+      "id": "54ec7ab2-b846-46d0-a32a-1973b6b6fcff",
+      "company": "Sunoco LP",
+      "title": "Co-Op - Terminal Engineering",
+      "locations": [
+        "Newtown Square, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503372715/",
+      "url": "https://trueinterview.io/jobs/sunoco-lp-co-op-terminal-engineering-54ec7ab2b846",
+      "postedAt": "2026-12-19T17:31:00.000Z",
+      "updatedAt": "2026-12-19T17:31:00.000Z"
     },
     {
       "id": "74d3702d-5fce-40bf-b385-1cd68bbdf1d2",
@@ -3488,29 +3538,6 @@
       "url": "https://trueinterview.io/jobs/the-church-of-jesus-christ-of-latter-day-saints-data-scientist-paid-efcb3f369a15",
       "postedAt": "2026-12-17T00:03:00.000Z",
       "updatedAt": "2026-12-17T00:03:00.000Z"
-    },
-    {
-      "id": "692e639d-6967-4008-874e-e8cf8367d25f",
-      "company": "Park My Ride, LLC",
-      "title": "Frontend Web Developer (Astro) - Internship (USA ONLY)",
-      "locations": [
-        "San Diego Metropolitan Area"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Software",
-      "role": "Frontend Engineer",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4502190824/",
-      "url": "https://trueinterview.io/jobs/park-my-ride-llc-frontend-web-developer-astro-internship-usa-only-692e639d6967",
-      "postedAt": "2026-12-16T23:56:00.000Z",
-      "updatedAt": "2026-12-16T23:56:00.000Z"
     },
     {
       "id": "087cc8a4-bbcd-4a39-bb3c-e22158ca8ea5",
@@ -31331,33 +31358,6 @@
       "updatedAt": "2026-11-27T19:13:57.000Z"
     },
     {
-      "id": "746ce70d-ad88-402e-8105-6e127c926280",
-      "company": "Siemens Digital Industries Software",
-      "title": "AI Software Engineer Intern – Next-Gen Ops Intelligence",
-      "locations": [
-        "Rotterdam, South Holland, Netherlands"
-      ],
-      "cities": [
-        "Rotterdam"
-      ],
-      "countries": [
-        "Netherlands"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4495332102/",
-      "url": "https://trueinterview.io/jobs/siemens-digital-industries-software-ai-software-engineer-intern-746ce70dad88",
-      "postedAt": "2026-11-27T19:12:00.000Z",
-      "updatedAt": "2026-11-27T19:12:00.000Z"
-    },
-    {
       "id": "4d4599e7-c38b-4346-b123-8667a2fbe893",
       "company": "SAP",
       "title": "Data Science Developer Intern SAP Business AI Singapore",
@@ -43237,57 +43237,6 @@
       "updatedAt": "2026-11-19T22:56:55.000Z"
     },
     {
-      "id": "bdd3b361-9398-489c-b8fa-7fe97d82f452",
-      "company": "Uplinq",
-      "title": "Software Engineer Intern - ASU",
-      "locations": [
-        "Scottsdale, AZ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://ats.rippling.com/uplinq/jobs/db54b553-b172-4569-ac5f-933a5f8a8d8c",
-      "url": "https://trueinterview.io/jobs/uplinq-software-engineer-intern-asu-bdd3b3619398",
-      "postedAt": "2026-11-19T20:33:05.000Z",
-      "updatedAt": "2026-11-19T20:37:00.000Z"
-    },
-    {
-      "id": "c4340c32-067d-4bc7-992c-1d86abc02e1d",
-      "company": "TMRW Sports",
-      "title": "Technical Intern, AI & Business Solutions",
-      "locations": [
-        "2961 RCA Blvd., Palm Beach Gardens, FL, 33410, US",
-        "Palm Beach Gardens, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4677960?listingId=a54ace5e-adaf-47f4-b60a-3255ecb52746",
-      "url": "https://trueinterview.io/jobs/tmrw-sports-technical-intern-ai-and-business-solutions-c4340c32067d",
-      "postedAt": "2026-11-19T20:29:50.000Z",
-      "updatedAt": "2026-11-19T20:29:50.000Z"
-    },
-    {
       "id": "82303581-2b2e-4770-b3be-0570b3fdb950",
       "company": "Veolia",
       "title": "Process Engineering Operations Co-op",
@@ -54922,86 +54871,6 @@
       "url": "https://trueinterview.io/jobs/sierra-software-engineer-intern-agent-london-2027-1c5846d928c4",
       "postedAt": "2026-10-21T00:00:00.000Z",
       "updatedAt": "2026-10-21T00:00:00.000Z"
-    },
-    {
-      "id": "fc6db7cf-025f-43e3-8b36-c9f846f9520d",
-      "company": "Skydio",
-      "title": "Electrical Engineer Intern - Summer 2027",
-      "locations": [
-        "San Mateo, California, United States"
-      ],
-      "cities": [
-        "San Mateo, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/skydio/57336f0f-a8ed-4ede-b6da-d399e5335fe4",
-      "url": "https://trueinterview.io/jobs/skydio-electrical-engineer-intern-summer-2027-fc6db7cf025f",
-      "postedAt": "2026-10-20T21:24:57.000Z",
-      "updatedAt": "2026-10-20T21:24:57.000Z"
-    },
-    {
-      "id": "0f2ddd61-4a28-4e77-93c2-5c1209dcc34f",
-      "company": "Skydio",
-      "title": "Wireless Hardware Engineer Intern - Summer 2027",
-      "locations": [
-        "San Mateo, California, United States"
-      ],
-      "cities": [
-        "San Mateo, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Hardware & Engineering",
-      "family": "Hardware & Engineering",
-      "role": "Hardware Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/skydio/1ac972b1-8094-4765-8869-63e1c4d50dea",
-      "url": "https://trueinterview.io/jobs/skydio-wireless-hardware-engineer-intern-summer-2027-0f2ddd614a28",
-      "postedAt": "2026-10-20T21:15:04.000Z",
-      "updatedAt": "2026-10-20T21:15:04.000Z"
-    },
-    {
-      "id": "4529e4e5-d615-4c76-9615-ae36200d3fda",
-      "company": "Woodard & Curran",
-      "title": "2027 Summer Internship - Electrical Engineering",
-      "locations": [
-        "Bangor, ME",
-        "Portland, ME"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/woodardcurran/d81ef1f3-e923-4be9-a86e-c0388ee5a2a6",
-      "url": "https://trueinterview.io/jobs/woodard-and-curran-2027-summer-internship-electrical-engineering-4529e4e5d615",
-      "postedAt": "2026-10-20T21:13:19.000Z",
-      "updatedAt": "2026-10-20T21:13:19.000Z"
     }
   ]
 }
