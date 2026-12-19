@@ -5,9 +5,61 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T05:07:42.688Z",
-  "count": 2193,
+  "listingsChangedAt": "2026-12-19T06:11:37.763Z",
+  "count": 2196,
   "listings": [
+    {
+      "id": "4b57367b-04e3-44cb-a2dd-8d6c7e8f3b5f",
+      "company": "Beyond the Game Health",
+      "title": "Full-Stack Software Engineering & Product Development Intern",
+      "locations": [
+        "California, United States"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502977945/",
+      "url": "https://trueinterview.io/jobs/beyond-the-game-health-full-stack-software-engineering-and-product-4b57367b04e3",
+      "postedAt": "2026-12-19T04:50:00.000Z",
+      "updatedAt": "2026-12-19T04:50:00.000Z"
+    },
+    {
+      "id": "30df2fab-bd97-4f3f-af2b-c364600102ae",
+      "company": "OpusClip",
+      "title": "Product Manager Intern",
+      "locations": [
+        "Mountain View, CA"
+      ],
+      "cities": [
+        "Mountain View, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503340151/",
+      "url": "https://trueinterview.io/jobs/opusclip-product-manager-intern-30df2fabbd97",
+      "postedAt": "2026-12-19T04:09:00.000Z",
+      "updatedAt": "2026-12-19T04:09:00.000Z"
+    },
     {
       "id": "707e211b-be93-4e83-908b-7c6b1f08e085",
       "company": "Flyby AI",
@@ -974,6 +1026,31 @@
       "source": "indeed",
       "applyUrl": "https://careers.corning.com/us/en/job/80863",
       "url": "https://trueinterview.io/jobs/corning-software-engineering-intern-summer-2027-5c82900cb6ec",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "3fb95344-9b85-47f7-b1eb-fa51e9fed351",
+      "company": "CSL",
+      "title": "Co-Op Data Science / Analytics - Spring 2027",
+      "locations": [
+        "King of Prussia, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.csl.com/en/jobs/co-op-data-science-analytics-spring-2027-en-r-294684",
+      "url": "https://trueinterview.io/jobs/csl-co-op-data-science-analytics-spring-2027-3fb953449b85",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
