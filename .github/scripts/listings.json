@@ -5,9 +5,86 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-18T23:07:28.751Z",
-  "count": 2195,
+  "listingsChangedAt": "2026-12-19T00:18:46.706Z",
+  "count": 2189,
   "listings": [
+    {
+      "id": "afd4a76f-eb65-4153-b84c-b0bed655814e",
+      "company": "Eulerity",
+      "title": "AI-First Product Manager Intern",
+      "locations": [
+        "New York City Metropolitan Area"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Product & Design",
+      "role": "Product Manager",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504185498/",
+      "url": "https://trueinterview.io/jobs/eulerity-ai-first-product-manager-intern-afd4a76feb65",
+      "postedAt": "2026-12-18T23:24:00.000Z",
+      "updatedAt": "2026-12-18T23:24:00.000Z"
+    },
+    {
+      "id": "46ef7964-3f67-463b-bc59-14d40deb506b",
+      "company": "Evolv Technology",
+      "title": "Front-End Software Engineering Intern (Summer 27')",
+      "locations": [
+        "Waltham, MA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Frontend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504158741/",
+      "url": "https://trueinterview.io/jobs/evolv-technology-front-end-software-engineering-intern-summer-27-46ef79643f67",
+      "postedAt": "2026-12-18T23:19:00.000Z",
+      "updatedAt": "2026-12-18T23:19:00.000Z"
+    },
+    {
+      "id": "e0ae1dd0-5522-4781-a255-39551d207ea3",
+      "company": "Virtu Financial",
+      "title": "Internship – Site Reliability Engineer",
+      "locations": [
+        "New York, NY"
+      ],
+      "cities": [
+        "New York, NY"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Site Reliability Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504175642/",
+      "url": "https://trueinterview.io/jobs/virtu-financial-internship-site-reliability-engineer-e0ae1dd05522",
+      "postedAt": "2026-12-18T22:55:00.000Z",
+      "updatedAt": "2026-12-18T22:55:00.000Z"
+    },
     {
       "id": "20b45aff-2f23-4e71-a417-a4a205f325b0",
       "company": "Boston Dynamics",
@@ -56535,250 +56612,6 @@
       "url": "https://trueinterview.io/jobs/bosch-extracurricular-internship-ai-assisted-software-engineering-4245bb33e482",
       "postedAt": "2026-10-20T10:35:47.000Z",
       "updatedAt": "2026-10-20T10:35:47.000Z"
-    },
-    {
-      "id": "2daec56f-4429-40b7-8d54-6dda61862054",
-      "company": "anduril",
-      "title": "2027 Field Test Engineer Intern",
-      "locations": [
-        "Costa Mesa, California, United States",
-        "Quincy, Massachusetts, United States, Costa Mesa, CA (OC-00), Quincy, MA (QCY-01)",
-        "Quincy, Massachusetts, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5268689007?gh_jid=5268689007",
-      "url": "https://trueinterview.io/jobs/anduril-2027-field-test-engineer-intern-2daec56f4429",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "e488d69d-29c3-4bc8-a49c-1705df80d917",
-      "company": "anduril",
-      "title": "2027 Low Observables Engineer Intern",
-      "locations": [
-        "Costa Mesa, California, United States, Costa Mesa, CA (OC-00)",
-        "Costa Mesa, California, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://boards.greenhouse.io/andurilindustries/jobs/5268752007?gh_jid=5268752007",
-      "url": "https://trueinterview.io/jobs/anduril-2027-low-observables-engineer-intern-e488d69d29c3",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "916a7d84-c11c-4cc4-a705-5c4e8e2c9ffe",
-      "company": "Intel",
-      "title": "Design Verification Graduate Intern 2027",
-      "locations": [
-        "US, Colorado, Fort Collins, United States of America",
-        "US, California, Santa Clara"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://intel.wd1.myworkdayjobs.com/External/job/US-Colorado-Fort-Collins/Design-Verification-Graduate-Intern-2027_JR0287651",
-      "url": "https://trueinterview.io/jobs/intel-design-verification-graduate-intern-2027-916a7d84c11c",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "4a204935-8419-49dd-b9f7-2cfcbf4983a1",
-      "company": "khaite",
-      "title": "Technical Design, Production, RTW Internship, Spring 2027",
-      "locations": [
-        "New York, NY, Crosby",
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://job-boards.greenhouse.io/khaite/jobs/5456876008",
-      "url": "https://trueinterview.io/jobs/khaite-technical-design-production-rtw-internship-spring-2027-4a2049358419",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "44ddee34-8c7a-48c2-bd0e-6150688c25e3",
-      "company": "matic",
-      "title": "Manufacturing Design Engineer Intern",
-      "locations": [
-        "Menlo Park, CA"
-      ],
-      "cities": [
-        "Menlo Park, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.ashbyhq.com/maticrobots/92a24480-15df-4413-9736-91a4efd5058a/application",
-      "url": "https://trueinterview.io/jobs/matic-manufacturing-design-engineer-intern-44ddee348c7a",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "a8dc8a76-fe6b-4a41-80f9-ecf1d94cbad6",
-      "company": "matic",
-      "title": "Mechanical Design Engineer Intern",
-      "locations": [
-        "Menlo Park, CA"
-      ],
-      "cities": [
-        "Menlo Park, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.ashbyhq.com/maticrobots/4b9f178f-5346-443d-899e-4d8a76372517/application",
-      "url": "https://trueinterview.io/jobs/matic-mechanical-design-engineer-intern-a8dc8a76fe6b",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "9afeb533-0cb5-4221-88d7-7fa29e47471d",
-      "company": "Microsoft",
-      "title": "Data Center Technicians INTERN",
-      "locations": [
-        "Atlanta, GA, US",
-        "West Des Moines, IA, US"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://apply.careers.microsoft.com/careers/job/1970393557043629",
-      "url": "https://trueinterview.io/jobs/microsoft-data-center-technicians-intern-9afeb5330cb5",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "0f4819a1-76ba-495b-abd9-334c842b5e7b",
-      "company": "palantir",
-      "title": "Software Engineer, Internship - Query Engines",
-      "locations": [
-        "New York, NY",
-        "London, United Kingdom"
-      ],
-      "cities": [
-        "New York, NY",
-        "London"
-      ],
-      "countries": [
-        "United States",
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://jobs.lever.co/palantir/da774f81-c98c-4dcf-9b9c-949fd7d90a13",
-      "url": "https://trueinterview.io/jobs/palantir-software-engineer-internship-query-engines-0f4819a176ba",
-      "postedAt": "2026-10-19T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
-    },
-    {
-      "id": "fd1f61a0-c37a-463d-b59e-0e4bccf73bfc",
-      "company": "Wsp",
-      "title": "Substation Electrical Engineering Intern - Summer 2027",
-      "locations": [
-        "Spring, TX, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/97953",
-      "url": "https://trueinterview.io/jobs/wsp-substation-electrical-engineering-intern-summer-2027-fd1f61a0c37a",
-      "postedAt": "2026-10-20T00:00:00.000Z",
-      "updatedAt": "2026-10-20T00:00:00.000Z"
     }
   ]
 }
