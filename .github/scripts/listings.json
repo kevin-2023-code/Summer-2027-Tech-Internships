@@ -5,9 +5,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T07:07:51.204Z",
-  "count": 2194,
+  "listingsChangedAt": "2026-12-19T08:09:39.039Z",
+  "count": 2184,
   "listings": [
+    {
+      "id": "9723322e-8e2e-42d8-a3bf-895cba211ff0",
+      "company": "Archer",
+      "title": "Technical Product Manager Intern - Atlanta",
+      "locations": [
+        "Atlanta, GA"
+      ],
+      "cities": [
+        "Atlanta, GA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Product & Design",
+      "family": "Software",
+      "role": "Product Manager",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504318881/",
+      "url": "https://trueinterview.io/jobs/archer-technical-product-manager-intern-atlanta-9723322e8e2e",
+      "postedAt": "2026-12-19T06:45:00.000Z",
+      "updatedAt": "2026-12-19T06:45:00.000Z"
+    },
     {
       "id": "4b57367b-04e3-44cb-a2dd-8d6c7e8f3b5f",
       "company": "Beyond the Game Health",
@@ -1315,33 +1342,6 @@
       "updatedAt": "2026-12-18T04:18:00.000Z"
     },
     {
-      "id": "929c21c1-459b-4314-a496-d7a039ae5707",
-      "company": "Intuitive",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503923126/",
-      "url": "https://trueinterview.io/jobs/intuitive-software-engineering-intern-929c21c1459b",
-      "postedAt": "2026-12-18T03:40:00.000Z",
-      "updatedAt": "2026-12-18T03:40:00.000Z"
-    },
-    {
       "id": "07653dec-fb0b-4505-9e7c-3be3ffdbd12a",
       "company": "Teleflex",
       "title": "Software Engineering Intern (Summer 2027)",
@@ -1617,32 +1617,6 @@
       "source": "career-sites",
       "applyUrl": "https://www.amazon.jobs/en/jobs/10632879/software-dev-engineer-intern-ai-summer-2027-amazon-devices-services",
       "url": "https://trueinterview.io/jobs/amazon-software-dev-engineer-intern-ai-summer-2027-amazon-devices-7cd37225195b",
-      "postedAt": "2026-12-18T00:00:00.000Z",
-      "updatedAt": "2026-12-18T00:00:00.000Z"
-    },
-    {
-      "id": "f1a4f123-b8db-46ae-af9a-e2276855530a",
-      "company": "Northrop Grumman",
-      "title": "2027 S/W Embedded Engineering Intern – Buffalo NY",
-      "locations": [
-        "United States-New York-Buffalo, United States of America",
-        "United States-New York-Buffalo"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://ngc.wd1.myworkdayjobs.com/Northrop_Grumman_External_Site/job/United-States-New-York-Buffalo/XMLNAME-2027-S-W-Embedded-Engineering-Intern---Buffalo-NY_R10264765",
-      "url": "https://trueinterview.io/jobs/northrop-grumman-2027-s-w-embedded-engineering-intern-buffalo-ny-f1a4f123b8db",
       "postedAt": "2026-12-18T00:00:00.000Z",
       "updatedAt": "2026-12-18T00:00:00.000Z"
     },
@@ -44254,31 +44228,6 @@
       "updatedAt": "2026-11-19T07:15:00.000Z"
     },
     {
-      "id": "efe8e5c1-c80a-402e-87cf-f33236dffb60",
-      "company": "St. Luke's Health System",
-      "title": "Intern-Identity and Access Management - 158255",
-      "locations": [
-        "Boise, ID"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://careers.slhs.org/careersmarketplace/JobDetail/Intern-Identity-and-Access-Management/158255",
-      "url": "https://trueinterview.io/jobs/st-luke-s-health-system-intern-identity-and-access-management-efe8e5c1c80a",
-      "postedAt": "2026-11-19T06:04:16.000Z",
-      "updatedAt": "2026-11-19T06:04:16.000Z"
-    },
-    {
       "id": "d60355de-3041-4586-abc5-612091aae654",
       "company": "Airbus",
       "title": "#Discover I 2027-2028 A330 MRTT Industrial Performance Improvement Internship",
@@ -44300,31 +44249,6 @@
       "source": "indeed",
       "applyUrl": "https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Getafe/XMLNAME--Discover-I-2027-2028--A330-MRTT-Industrial-Performance-Improvement-Internship_JR10456444",
       "url": "https://trueinterview.io/jobs/airbus-discover-i-2027-2028-a330-mrtt-industrial-performance-d60355de3041",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "ee9e7deb-9719-4371-b4ca-28555c32b5a4",
-      "company": "Alberta Investment Management Corporation (AIMCo)",
-      "title": "Intern, Test Automation (12-month term)",
-      "locations": [
-        "Edmonton, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://aimco.wd10.myworkdayjobs.com/en-US/AIMCoCareers/job/Edmonton/Intern--Test-Automation--12-month-term-_JR100958",
-      "url": "https://trueinterview.io/jobs/alberta-investment-management-corporation-aimco-intern-test-ee9e7deb9719",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -44429,32 +44353,6 @@
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
     {
-      "id": "ce21876f-f5ba-43f0-aae7-bc2d06ea3c46",
-      "company": "Canadian Solar",
-      "title": "Data Engineering Intern",
-      "locations": [
-        "Kitchener, ON",
-        "Kitchener, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://canadiansolar.wd5.myworkdayjobs.com/CanadianSolar/job/Kitchener-ON/Data-Engineering-Intern_10001603",
-      "url": "https://trueinterview.io/jobs/canadian-solar-data-engineering-intern-ce21876ff5ba",
-      "postedAt": "2026-11-19T00:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
       "id": "f9ba7649-359f-4cc9-9a36-82fb3f7672a3",
       "company": "CGN EUROPE ENERGY",
       "title": "Power Trading & Data Analytics Intern",
@@ -44477,32 +44375,6 @@
       "applyUrl": "https://careers.cgnee.com/jobs/8765806-power-trading-data-analytics-intern",
       "url": "https://trueinterview.io/jobs/cgn-europe-energy-power-trading-and-data-analytics-intern-f9ba7649359f",
       "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "4cd4be24-7846-49b0-ad0d-0b89b73add25",
-      "company": "Commonwealth of Kentucky",
-      "title": "Team Kentucky Internship Program - Public Protection - Office of Information Technology",
-      "locations": [
-        "Frankfort, KY, US",
-        "Frankfort, KY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://kypersonnelcabinet.csod.com/ux/ats/careersite/49/home/requisition/82827?c=kypersonnelcabinet",
-      "url": "https://trueinterview.io/jobs/commonwealth-of-kentucky-team-kentucky-internship-program-public-4cd4be247846",
-      "postedAt": "2026-11-19T00:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
     {
@@ -44579,31 +44451,6 @@
       "source": "indeed",
       "applyUrl": "https://www.werkenbijeneco.nl/vacatures/internship-data-scientist-hr-health-wellbeing-3383",
       "url": "https://trueinterview.io/jobs/eneco-internship-data-scientist-hr-health-and-wellbeing-9d67f602eb9c",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "0d2e2e6f-63cb-4595-9af5-a8c9c98493fe",
-      "company": "Falcata",
-      "title": "Mechanical/Aerospace Engineering Co-Op (Spring 2027)",
-      "locations": [
-        "Huntsville, AL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Huntsville-AL-Voyager/Mechanical-Aerospace-Engineering-Co-Op--Spring-2027-_JR2960",
-      "url": "https://trueinterview.io/jobs/falcata-mechanical-aerospace-engineering-co-op-spring-2027-0d2e2e6f63cb",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -44808,34 +44655,6 @@
       "source": "indeed",
       "applyUrl": "https://recrutement.natixis.com/en/job/internship-data-analyst-valuation-risk-equity-correlation-f-m",
       "url": "https://trueinterview.io/jobs/natixis-internship-data-analyst-valuation-risk-equity-correlation-f-115d0e70b08e",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "2f465b86-e8d3-400d-93e4-faef68ab28ec",
-      "company": "PTC",
-      "title": "Creo Software Engineering Intern (Summer 2027)",
-      "locations": [
-        "Boston, MA",
-        "Boston, MA, USA"
-      ],
-      "cities": [
-        "Boston, MA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ptc.wd1.myworkdayjobs.com/en-US/PTC/job/Boston-MA-USA/Creo-Software-Engineering-Intern--Summer-2027-_JR113015",
-      "url": "https://trueinterview.io/jobs/ptc-creo-software-engineering-intern-summer-2027-2f465b86e8d3",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -45073,32 +44892,6 @@
       "applyUrl": "https://jobs.thermofisher.com/global/en/job/R-01372316/IT-Intern",
       "url": "https://trueinterview.io/jobs/thermo-fisher-scientific-it-intern-7396d768341a",
       "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "fec16c70-6bd1-4592-bf12-594e299e25f0",
-      "company": "Volvo Group",
-      "title": "Intern: Software (Summer 2027)",
-      "locations": [
-        "Shippensburg, PA, US",
-        "Shippensburg, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.volvogroup.com/job/Shippensburg-Intern-Software-%28Summer-2027%29-PA-17257/1377656755/",
-      "url": "https://trueinterview.io/jobs/volvo-group-intern-software-summer-2027-fec16c706bd1",
-      "postedAt": "2026-11-19T00:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
     {
@@ -55497,31 +55290,6 @@
       "updatedAt": "2026-10-26T12:25:57.000Z"
     },
     {
-      "id": "98beca1a-c87a-4c9c-a4ca-f7d95a684a45",
-      "company": "NXP Semiconductors",
-      "title": "UWB Radar Signal Processing & Algorithms Intern - Summer 2027",
-      "locations": [
-        "Irvine, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://nxp.wd3.myworkdayjobs.com/careers/job/Irvine/UWB-Radar-Signal-Processing---Algorithms-Intern---Summer-2027_R-10065402",
-      "url": "https://trueinterview.io/jobs/nxp-semiconductors-uwb-radar-signal-processing-and-algorithms-98beca1ac87a",
-      "postedAt": "2026-10-26T00:00:00.000Z",
-      "updatedAt": "2026-10-26T00:00:00.000Z"
-    },
-    {
       "id": "de1ebd89-5535-46aa-9d20-6c2ebbbbca50",
       "company": "skydio",
       "title": "Autonomy Engineer Intern, 2027",
@@ -56404,31 +56172,6 @@
       "source": "1point3acres",
       "applyUrl": "https://jobs.smartrecruiters.com/AbbVie/3743990016282473-engineering-intern-6-months-internship-?oga=true",
       "url": "https://trueinterview.io/jobs/abbvie-engineering-intern-6-months-internship-e7d651bec785",
-      "postedAt": "2026-10-21T00:00:00.000Z",
-      "updatedAt": "2026-10-21T00:00:00.000Z"
-    },
-    {
-      "id": "996e8217-659f-4720-ae83-a854f05ae857",
-      "company": "Micron Technology",
-      "title": "Intern - Process Safety Engineer",
-      "locations": [
-        "Boise, ID, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://careers.micron.com/careers/job/45050093",
-      "url": "https://trueinterview.io/jobs/micron-technology-intern-process-safety-engineer-996e8217659f",
       "postedAt": "2026-10-21T00:00:00.000Z",
       "updatedAt": "2026-10-21T00:00:00.000Z"
     },
