@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T14:07:11.428Z",
-  "count": 2140,
+  "listingsChangedAt": "2026-12-19T15:06:57.810Z",
+  "count": 2132,
   "listings": [
     {
       "id": "c8c11157-78f8-436e-9ca4-6b7b5f2b7540",
@@ -294,6 +294,31 @@
       "updatedAt": "2026-12-19T00:03:00.000Z"
     },
     {
+      "id": "65036c6f-610a-430e-b639-be6914b4b1eb",
+      "company": "Milwaukee Bucks",
+      "title": "Digital Platforms Developer Intern",
+      "locations": [
+        "Milwaukee, WI, 53212"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77d4d61b-4b95-4899-a88f-59c566712325&jobId=575730",
+      "url": "https://trueinterview.io/jobs/milwaukee-bucks-digital-platforms-developer-intern-65036c6f610a",
+      "postedAt": "2026-12-19T00:00:00.000Z",
+      "updatedAt": "2026-12-19T00:00:00.000Z"
+    },
+    {
       "id": "39c44af9-6fca-44df-89c7-e6803ff67017",
       "company": "North Atlantic Industries",
       "title": "Intern - Software Engineer (Summer 2027)",
@@ -574,6 +599,32 @@
       "url": "https://trueinterview.io/jobs/verkada-product-design-mechanical-engineer-summer-co-op-b5e20b819697",
       "postedAt": "2026-12-18T18:33:00.000Z",
       "updatedAt": "2026-12-18T18:33:00.000Z"
+    },
+    {
+      "id": "5c82900c-b6ec-4051-885f-9d3c63bafb11",
+      "company": "Corning",
+      "title": "Software Engineering Intern - Summer 2027",
+      "locations": [
+        "Fairport, NY",
+        "Fairport, NY, US, 14450"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.corning.com/us/en/job/80863",
+      "url": "https://trueinterview.io/jobs/corning-software-engineering-intern-summer-2027-5c82900cb6ec",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T17:36:04.000Z"
     },
     {
       "id": "0b0d6c2b-00da-4626-85de-225e68fccfe8",
@@ -882,6 +933,31 @@
       "url": "https://trueinterview.io/jobs/apple-software-engineer-intern-ai-and-data-platforms-aidp-london-937ce0fd0bf1",
       "postedAt": "2026-12-18T15:19:18.000Z",
       "updatedAt": "2026-12-18T15:19:18.000Z"
+    },
+    {
+      "id": "b115470a-8d4a-4b6b-bcc9-90ba0fa53390",
+      "company": "Design Ready Controls",
+      "title": "Software Developer Intern",
+      "locations": [
+        "Brooklyn Park, MN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://recruitingbypaycor.com/career/JobIntroduction.action?id=8a78859fa2397f4601a2898623013715",
+      "url": "https://trueinterview.io/jobs/design-ready-controls-software-developer-intern-b115470a8d4a",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T14:19:59.000Z"
     },
     {
       "id": "5ae78513-b48d-407b-aa31-ded0ebf65504",
@@ -1240,31 +1316,6 @@
       "updatedAt": "2026-12-18T08:14:00.000Z"
     },
     {
-      "id": "5c82900c-b6ec-4051-885f-9d3c63bafb11",
-      "company": "Corning",
-      "title": "Software Engineering Intern - Summer 2027",
-      "locations": [
-        "Fairport, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.corning.com/us/en/job/80863",
-      "url": "https://trueinterview.io/jobs/corning-software-engineering-intern-summer-2027-5c82900cb6ec",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
       "id": "3fb95344-9b85-47f7-b1eb-fa51e9fed351",
       "company": "CSL",
       "title": "Co-Op Data Science / Analytics - Spring 2027",
@@ -1286,31 +1337,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.csl.com/en/jobs/co-op-data-science-analytics-spring-2027-en-r-294684",
       "url": "https://trueinterview.io/jobs/csl-co-op-data-science-analytics-spring-2027-3fb953449b85",
-      "postedAt": "2026-12-18T06:00:00.000Z",
-      "updatedAt": "2026-12-18T06:00:00.000Z"
-    },
-    {
-      "id": "b115470a-8d4a-4b6b-bcc9-90ba0fa53390",
-      "company": "Design Ready Controls",
-      "title": "Software Developer Intern",
-      "locations": [
-        "Brooklyn Park, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://recruitingbypaycor.com/career/JobIntroduction.action?id=8a78859fa2397f4601a2898623013715",
-      "url": "https://trueinterview.io/jobs/design-ready-controls-software-developer-intern-b115470a8d4a",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -2810,31 +2836,6 @@
       "url": "https://trueinterview.io/jobs/zipline-mechanical-engineer-intern-summer-2027-9ad7ba6b57aa",
       "postedAt": "2026-12-17T02:52:00.000Z",
       "updatedAt": "2026-12-17T02:52:00.000Z"
-    },
-    {
-      "id": "6f9a7459-9c6e-423d-895a-5696cce48a0f",
-      "company": "SMS group",
-      "title": "Intern - Software Developer",
-      "locations": [
-        "Pittsburgh, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=352f56f5-15d9-4beb-bd53-16e5b87e3f8a&ccId=19000101_000001&jobId=546587&lang=en_US",
-      "url": "https://trueinterview.io/jobs/sms-group-intern-software-developer-6f9a74599c6e",
-      "postedAt": "2026-12-17T02:50:00.000Z",
-      "updatedAt": "2026-12-17T02:50:00.000Z"
     },
     {
       "id": "373868e3-8f1d-46c7-aa13-6cad2a45ff19",
@@ -43604,214 +43605,6 @@
       "url": "https://trueinterview.io/jobs/sharkninja-spring-2027-cost-engineering-co-op-january-to-june-2410c0a0e2b6",
       "postedAt": "2026-11-19T14:02:31.000Z",
       "updatedAt": "2026-11-19T14:02:31.000Z"
-    },
-    {
-      "id": "e1d47489-aa3a-4995-94b1-5ff5a82dc813",
-      "company": "Castelion",
-      "title": "Embedded Software Engineer Intern - Fall 2026",
-      "locations": [
-        "Torrance, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491614451/",
-      "url": "https://trueinterview.io/jobs/castelion-embedded-software-engineer-intern-fall-2026-e1d47489aa3a",
-      "postedAt": "2026-11-19T13:25:00.000Z",
-      "updatedAt": "2026-11-19T13:25:00.000Z"
-    },
-    {
-      "id": "dae266f5-58a5-412d-8cf4-d09f69decf7a",
-      "company": "Amgen",
-      "title": "Grad Intern - Knowledge Graph Applications (Summer 2027)",
-      "locations": [
-        "United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491082721/",
-      "url": "https://trueinterview.io/jobs/amgen-grad-intern-knowledge-graph-applications-summer-2027-dae266f558a5",
-      "postedAt": "2026-11-19T13:19:00.000Z",
-      "updatedAt": "2026-11-19T13:19:00.000Z"
-    },
-    {
-      "id": "963461b4-e89d-4a9e-a059-1e1b0430011f",
-      "company": "State Street",
-      "title": "Agentic AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
-      "locations": [
-        "Quincy, MA",
-        "Burlington, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492086126/",
-      "url": "https://trueinterview.io/jobs/state-street-agentic-ai-engineering-technology-intern-full-time-963461b4e89d",
-      "postedAt": "2026-11-19T13:15:00.000Z",
-      "updatedAt": "2026-11-19T13:15:00.000Z"
-    },
-    {
-      "id": "e74902cb-f972-4eac-ae47-fdd8ad7e46a2",
-      "company": "HERE Technologies",
-      "title": "Software Engineer Intern",
-      "locations": [
-        "Chicago, IL"
-      ],
-      "cities": [
-        "Chicago, IL"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Data & AI",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers-here.icims.com/jobs/83731/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/here-technologies-software-engineer-intern-e74902cbf972",
-      "postedAt": "2026-11-19T13:09:00.000Z",
-      "updatedAt": "2026-11-19T13:09:00.000Z"
-    },
-    {
-      "id": "e7e18d85-c3a8-4c55-9d36-6d5283978852",
-      "company": "BNY",
-      "title": "2027 BNY Summer Internship Program - Engineering (Developer) - Jersey City, NJ",
-      "locations": [
-        "Jersey City, NJ"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4458198950/",
-      "url": "https://trueinterview.io/jobs/bny-2027-bny-summer-internship-program-engineering-developer-jersey-e7e18d85c3a8",
-      "postedAt": "2026-11-19T13:08:00.000Z",
-      "updatedAt": "2026-11-19T13:08:00.000Z"
-    },
-    {
-      "id": "73f7f745-6ee4-4577-bcff-a6b4ee7d7ac2",
-      "company": "Futurepillar",
-      "title": "Software Engineer Intern, Backend (Summer 2027 - SF)",
-      "locations": [
-        "San Francisco, CA"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491805863/",
-      "url": "https://trueinterview.io/jobs/futurepillar-software-engineer-intern-backend-summer-2027-sf-73f7f7456ee4",
-      "postedAt": "2026-11-18T16:52:00.000Z",
-      "updatedAt": "2026-11-19T13:08:00.000Z"
-    },
-    {
-      "id": "31b60c2a-5a3e-458e-b255-69246044bd89",
-      "company": "BNY",
-      "title": "2027 BNY Summer Internship Program - Engineering (Developer) - Pittsburgh, PA",
-      "locations": [
-        "Pittsburgh, PA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4458202927/",
-      "url": "https://trueinterview.io/jobs/bny-2027-bny-summer-internship-program-engineering-developer-31b60c2a5a3e",
-      "postedAt": "2026-11-19T13:07:00.000Z",
-      "updatedAt": "2026-11-19T13:07:00.000Z"
-    },
-    {
-      "id": "58c5f4cc-a36d-4fc1-9358-e175ad86f6dc",
-      "company": "Truveta",
-      "title": "Winter Software Engineering Intern",
-      "locations": [
-        "Greater Seattle Area",
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://job-boards.greenhouse.io/truveta/jobs/6249810004",
-      "url": "https://trueinterview.io/jobs/truveta-winter-software-engineering-intern-58c5f4cca36d",
-      "postedAt": "2026-11-19T13:06:00.000Z",
-      "updatedAt": "2026-11-19T13:06:00.000Z"
     },
     {
       "id": "9244a191-a2f4-433d-9b98-71ca5346a919",
