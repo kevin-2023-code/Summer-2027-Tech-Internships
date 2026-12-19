@@ -5,9 +5,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T13:07:13.469Z",
-  "count": 2149,
+  "listingsChangedAt": "2026-12-19T14:07:11.428Z",
+  "count": 2140,
   "listings": [
+    {
+      "id": "c8c11157-78f8-436e-9ca4-6b7b5f2b7540",
+      "company": "Meta",
+      "title": "ASIC EDA Infrastructure Engineer Intern",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4485854027/",
+      "url": "https://trueinterview.io/jobs/meta-asic-eda-infrastructure-engineer-intern-c8c1115778f8",
+      "postedAt": "2026-12-19T12:23:00.000Z",
+      "updatedAt": "2026-12-19T12:23:00.000Z"
+    },
     {
       "id": "9ee1a895-8f6e-4a85-8797-03d576d46801",
       "company": "Synopsys Inc",
@@ -624,6 +651,33 @@
       "updatedAt": "2026-12-18T17:17:00.000Z"
     },
     {
+      "id": "89a0b316-c785-4318-acb7-50dc294c0dd9",
+      "company": "Apple",
+      "title": "Internship - Data Science and Evaluation Methods, Siri Agentic Evaluation",
+      "locations": [
+        "Cambridge, England, CB2 3AX, United Kingdom"
+      ],
+      "cities": [
+        "Cambridge"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Data Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://jobs.apple.com/en-us/details/200701681/internship-data-science-and-evaluation-methods-siri-agentic-evaluation",
+      "url": "https://trueinterview.io/jobs/apple-internship-data-science-and-evaluation-methods-siri-agentic-89a0b316c785",
+      "postedAt": "2026-12-18T17:13:26.000Z",
+      "updatedAt": "2026-12-18T17:13:26.000Z"
+    },
+    {
       "id": "ec08d27b-6eb5-46a2-ba87-a05b48006073",
       "company": "Boston Dynamics",
       "title": "Software Intern, AI/ML — Logistics Robotics, Atlas Team",
@@ -801,6 +855,33 @@
       "url": "https://trueinterview.io/jobs/two-sigma-tss-hardware-engineering-internship-summer-2027-0ab0c4f23b9d",
       "postedAt": "2026-12-18T15:30:00.000Z",
       "updatedAt": "2026-12-18T15:30:00.000Z"
+    },
+    {
+      "id": "937ce0fd-0bf1-42b1-9481-eab0afec3fec",
+      "company": "Apple",
+      "title": "Software Engineer Intern – AI & Data Platforms (AiDP), London",
+      "locations": [
+        "London, England, E20 1EQ, United Kingdom"
+      ],
+      "cities": [
+        "London"
+      ],
+      "countries": [
+        "United Kingdom"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "career-sites",
+      "applyUrl": "https://jobs.apple.com/en-us/details/200699899/software-engineer-intern-ai-data-platforms-aidp-london",
+      "url": "https://trueinterview.io/jobs/apple-software-engineer-intern-ai-and-data-platforms-aidp-london-937ce0fd0bf1",
+      "postedAt": "2026-12-18T15:19:18.000Z",
+      "updatedAt": "2026-12-18T15:19:18.000Z"
     },
     {
       "id": "5ae78513-b48d-407b-aa31-ded0ebf65504",
@@ -43733,213 +43814,6 @@
       "updatedAt": "2026-11-19T13:06:00.000Z"
     },
     {
-      "id": "8ea1dfd7-db5b-4f8e-990a-c4362a66083e",
-      "company": "TetraMem - Accelerate The World",
-      "title": "Machine Learning Intern (2027)",
-      "locations": [
-        "San Jose, CA"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Machine Learning Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492105670/",
-      "url": "https://trueinterview.io/jobs/tetramem-accelerate-the-world-machine-learning-intern-2027-8ea1dfd7db5b",
-      "postedAt": "2026-11-19T13:02:00.000Z",
-      "updatedAt": "2026-11-19T13:02:00.000Z"
-    },
-    {
-      "id": "e6cdc820-1d88-4fcb-a7ae-b007e9775d24",
-      "company": "Progress Rail, A Caterpillar Company",
-      "title": "AI Intern, Advanced Rail Technology",
-      "locations": [
-        "Southlake, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492103024/",
-      "url": "https://trueinterview.io/jobs/progress-rail-a-caterpillar-company-ai-intern-advanced-rail-e6cdc8201d88",
-      "postedAt": "2026-11-19T13:01:00.000Z",
-      "updatedAt": "2026-11-19T13:01:00.000Z"
-    },
-    {
-      "id": "b68706e4-051b-4b92-8337-bb8000a8072d",
-      "company": "Progress Rail, A Caterpillar Company",
-      "title": "Summer 2027 AI Intern, Advanced Rail Technology",
-      "locations": [
-        "Southlake, TX"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491883888/",
-      "url": "https://trueinterview.io/jobs/progress-rail-a-caterpillar-company-summer-2027-ai-intern-advanced-b68706e4051b",
-      "postedAt": "2026-11-19T13:01:00.000Z",
-      "updatedAt": "2026-11-19T13:01:00.000Z"
-    },
-    {
-      "id": "752721c5-5d61-4624-8510-e5fa576d0386",
-      "company": "State Street",
-      "title": "UX/UI Design Intern - Full-time Internship (Jan - June 2027)",
-      "locations": [
-        "Quincy, MA",
-        "Burlington, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492062950/",
-      "url": "https://trueinterview.io/jobs/state-street-ux-ui-design-intern-full-time-internship-jan-june-2027-752721c55d61",
-      "postedAt": "2026-11-19T12:57:00.000Z",
-      "updatedAt": "2026-11-19T12:57:00.000Z"
-    },
-    {
-      "id": "8f274bce-eb71-4688-b385-aeb1a00eba6c",
-      "company": "Visa",
-      "title": "Software Engineering Internship",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4482461595/",
-      "url": "https://trueinterview.io/jobs/visa-software-engineering-internship-8f274bceeb71",
-      "postedAt": "2026-11-19T12:55:00.000Z",
-      "updatedAt": "2026-11-19T12:55:00.000Z"
-    },
-    {
-      "id": "198b85f9-7efd-482d-a4bc-90fd5f3edf18",
-      "company": "T-Mobile",
-      "title": "Summer 2027 Software Engineering AI Intern",
-      "locations": [
-        "Atlanta, GA"
-      ],
-      "cities": [
-        "Atlanta, GA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491101634/",
-      "url": "https://trueinterview.io/jobs/t-mobile-summer-2027-software-engineering-ai-intern-198b85f97efd",
-      "postedAt": "2026-11-19T12:50:00.000Z",
-      "updatedAt": "2026-11-19T12:50:00.000Z"
-    },
-    {
-      "id": "5339c76a-b453-4c63-8e21-50e8b485325a",
-      "company": "ARAG Legal Insurance",
-      "title": "Test Automation Specialist Intern",
-      "locations": [
-        "Des Moines, IA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4471130912/",
-      "url": "https://trueinterview.io/jobs/arag-legal-insurance-test-automation-specialist-intern-5339c76ab453",
-      "postedAt": "2026-11-19T12:43:00.000Z",
-      "updatedAt": "2026-11-19T12:43:00.000Z"
-    },
-    {
-      "id": "8eb96e8e-50a3-4de6-a092-c07146763df0",
-      "company": "KLA",
-      "title": "Software Applications Engineering Intern",
-      "locations": [
-        "Milpitas, CA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491330993/",
-      "url": "https://trueinterview.io/jobs/kla-software-applications-engineering-intern-8eb96e8e50a3",
-      "postedAt": "2026-11-19T12:37:00.000Z",
-      "updatedAt": "2026-11-19T12:37:00.000Z"
-    },
-    {
       "id": "9244a191-a2f4-433d-9b98-71ca5346a919",
       "company": "Cirrus Logic",
       "title": "2027 Internship - Software Engineer (AI/ML)",
@@ -43966,84 +43840,6 @@
       "url": "https://trueinterview.io/jobs/cirrus-logic-2027-internship-software-engineer-ai-ml-9244a191a2f4",
       "postedAt": "2026-11-19T12:34:00.000Z",
       "updatedAt": "2026-11-19T12:34:00.000Z"
-    },
-    {
-      "id": "c047573f-098d-47c8-9a57-f8dc5c423d1c",
-      "company": "Valeris",
-      "title": "Software Engineer Intern",
-      "locations": [
-        "Louisville, KY",
-        "Jeffersonville, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://valeris.wd108.myworkdayjobs.com/Valeris/job/Louisville-KY/Software-Engineer-Intern_JR1044",
-      "url": "https://trueinterview.io/jobs/valeris-software-engineer-intern-c047573f098d",
-      "postedAt": "2026-11-19T12:31:00.000Z",
-      "updatedAt": "2026-11-19T12:31:00.000Z"
-    },
-    {
-      "id": "e84530d3-bbb1-4ccc-a589-655c64183a70",
-      "company": "Genesis Molecular AI",
-      "title": "Software Engineer Intern - 2027",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492296300/",
-      "url": "https://trueinterview.io/jobs/genesis-molecular-ai-software-engineer-intern-2027-e84530d3bbb1",
-      "postedAt": "2026-11-19T12:19:00.000Z",
-      "updatedAt": "2026-11-19T12:19:00.000Z"
-    },
-    {
-      "id": "69dac28b-9bfb-4ebb-a8fa-dbb3d6675283",
-      "company": "Bose Corporation",
-      "title": "Software Engineer Co-op",
-      "locations": [
-        "Framingham, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.bose.com/us/en/job/R29387",
-      "url": "https://trueinterview.io/jobs/bose-corporation-software-engineer-co-op-69dac28b9bfb",
-      "postedAt": "2026-11-19T12:15:00.000Z",
-      "updatedAt": "2026-11-19T12:15:00.000Z"
     },
     {
       "id": "314b16eb-4958-429d-a52c-4e81b426c85b",
@@ -55556,31 +55352,6 @@
       "url": "https://trueinterview.io/jobs/service-wire-company-internship-engineering-04e63f77b1f5",
       "postedAt": "2026-10-20T15:58:02.000Z",
       "updatedAt": "2026-10-20T15:58:02.000Z"
-    },
-    {
-      "id": "28861df4-794f-4d2a-99fb-6f116bbf24a2",
-      "company": "Shift Technology",
-      "title": "Data scientist Internship (6 months)",
-      "locations": [
-        "France - Paris"
-      ],
-      "cities": [],
-      "countries": [
-        "France"
-      ],
-      "remote": "hybrid",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/shifttechnology/jobs/8014553003",
-      "url": "https://trueinterview.io/jobs/shift-technology-data-scientist-internship-6-months-28861df4794f",
-      "postedAt": "2026-10-20T13:12:58.000Z",
-      "updatedAt": "2026-10-20T13:12:58.000Z"
     }
   ]
 }
