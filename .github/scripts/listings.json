@@ -5,9 +5,59 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T19:06:28.194Z",
-  "count": 2121,
+  "listingsChangedAt": "2026-12-19T21:06:27.212Z",
+  "count": 2126,
   "listings": [
+    {
+      "id": "a5cde1c8-03ed-482d-b411-2903288cec24",
+      "company": "Calpion Inc.",
+      "title": "AI Engineering Intern (Python & Agentic AI)",
+      "locations": [
+        "Addison, TX"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504379257/",
+      "url": "https://trueinterview.io/jobs/calpion-inc-ai-engineering-intern-python-and-agentic-ai-a5cde1c803ed",
+      "postedAt": "2026-12-19T19:19:00.000Z",
+      "updatedAt": "2026-12-19T19:19:00.000Z"
+    },
+    {
+      "id": "00e37c63-e20a-4e6f-aedf-84d933cd05f5",
+      "company": "Robynex Automation",
+      "title": "Firmware and Software Development Intern",
+      "locations": [
+        "Mequon, WI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4502804132/",
+      "url": "https://trueinterview.io/jobs/robynex-automation-firmware-and-software-development-intern-00e37c63e20a",
+      "postedAt": "2026-12-19T19:13:00.000Z",
+      "updatedAt": "2026-12-19T19:13:00.000Z"
+    },
     {
       "id": "74d3702d-5fce-40bf-b385-1cd68bbdf1d2",
       "company": "Exowatt",
@@ -192,6 +242,60 @@
       "updatedAt": "2026-12-19T06:38:00.000Z"
     },
     {
+      "id": "88b9501a-f213-47ef-b864-99f4081167e1",
+      "company": "Tesla",
+      "title": "Internship, Software Engineer, Vehicle UI Development (Summer 2027)",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.tesla.com/careers/search/job/283995",
+      "url": "https://trueinterview.io/jobs/tesla-internship-software-engineer-vehicle-ui-development-summer-88b9501af213",
+      "postedAt": "2026-12-19T06:00:00.000Z",
+      "updatedAt": "2026-12-19T06:00:00.000Z"
+    },
+    {
+      "id": "1aee96c2-a0cb-4b62-89a6-a578400bc91e",
+      "company": "Tesla",
+      "title": "Internship, Software Integration Engineer, Optimus (Summer 2027)",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.tesla.com/careers/search/job/292366",
+      "url": "https://trueinterview.io/jobs/tesla-internship-software-integration-engineer-optimus-summer-2027-1aee96c2a0cb",
+      "postedAt": "2026-12-19T06:00:00.000Z",
+      "updatedAt": "2026-12-19T06:00:00.000Z"
+    },
+    {
       "id": "4b57367b-04e3-44cb-a2dd-8d6c7e8f3b5f",
       "company": "Beyond the Game Health",
       "title": "Full-Stack Software Engineering & Product Development Intern",
@@ -350,7 +454,8 @@
       "company": "Milwaukee Bucks",
       "title": "Digital Platforms Developer Intern",
       "locations": [
-        "Milwaukee, WI, 53212"
+        "Milwaukee, WI, 53212",
+        "Milwaukee, WI"
       ],
       "cities": [],
       "countries": [
@@ -465,7 +570,7 @@
       "kind": "intern",
       "sponsorship": null,
       "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4504158741/",
+      "applyUrl": "https://apply.workable.com/j/4916E15F67",
       "url": "https://trueinterview.io/jobs/evolv-technology-front-end-software-engineering-intern-summer-27-46ef79643f67",
       "postedAt": "2026-12-18T23:19:00.000Z",
       "updatedAt": "2026-12-18T23:19:00.000Z"
@@ -1418,6 +1523,32 @@
       "updatedAt": "2026-12-18T08:14:00.000Z"
     },
     {
+      "id": "27a36d9d-1297-4e4c-846f-d2f692e33ed0",
+      "company": "Crystal Dynamics",
+      "title": "Gameplay Engineer Intern [Spring 2027]",
+      "locations": [
+        "San Carlos, CA",
+        "Remote"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/2t6v3m0i5us",
+      "url": "https://trueinterview.io/jobs/crystal-dynamics-gameplay-engineer-intern-spring-2027-27a36d9d1297",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
       "id": "3fb95344-9b85-47f7-b1eb-fa51e9fed351",
       "company": "CSL",
       "title": "Co-Op Data Science / Analytics - Spring 2027",
@@ -1439,6 +1570,60 @@
       "source": "indeed",
       "applyUrl": "https://jobs.csl.com/en/jobs/co-op-data-science-analytics-spring-2027-en-r-294684",
       "url": "https://trueinterview.io/jobs/csl-co-op-data-science-analytics-spring-2027-3fb953449b85",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "b9b649ee-5d31-4541-9921-623b972cb15c",
+      "company": "Forward",
+      "title": "UI Engineer Intern",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/oo17gg5n3us",
+      "url": "https://trueinterview.io/jobs/forward-ui-engineer-intern-b9b649ee5d31",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "42a3d819-92b8-4f51-82b5-3e41279f0b3c",
+      "company": "Rubrik",
+      "title": "Software Engineering Intern",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.rubrik.com/company/careers/departments/job.8187334.1929?reqId=11396",
+      "url": "https://trueinterview.io/jobs/rubrik-software-engineering-intern-42a3d81992b8",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -1497,6 +1682,33 @@
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
+      "id": "c3c58282-dc74-4c93-a798-3dda4a9fec37",
+      "company": "Tesla",
+      "title": "Internship, Software Engineer, Linux Update Systems (Summer 2027)",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.tesla.com/careers/search/job/293388",
+      "url": "https://trueinterview.io/jobs/tesla-internship-software-engineer-linux-update-systems-summer-2027-c3c58282dc74",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
       "id": "f1a5e0f0-583e-438f-ac51-5ea522679970",
       "company": "Tesla",
       "title": "Internship, Software Engineer, Maps & Navigation Validation (Summer 2027)",
@@ -1547,6 +1759,85 @@
       "source": "indeed",
       "applyUrl": "https://www.tesla.com/careers/search/job/293401",
       "url": "https://trueinterview.io/jobs/tesla-internship-software-engineer-module-infrastructure-terafab-bbc4fed01321",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "60c2cda0-0dd9-4ee1-9b73-e6db124990f6",
+      "company": "Tesla",
+      "title": "Internship, Software Engineer, Robotaxi Experience (Summer 2027)",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Backend Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.tesla.com/careers/search/job/293427",
+      "url": "https://trueinterview.io/jobs/tesla-internship-software-engineer-robotaxi-experience-summer-2027-60c2cda00dd9",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "51acfd05-8f05-4fd9-9f75-e78521be8a22",
+      "company": "Tesla",
+      "title": "Internship, Software Engineer, Torque Path & Chassis Controls (Summer 2027)",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.tesla.com/careers/search/job/293378",
+      "url": "https://trueinterview.io/jobs/tesla-internship-software-engineer-torque-path-and-chassis-controls-51acfd058f05",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "f1c19143-a92a-474c-a6dd-6a30df451834",
+      "company": "Walt Disney Attractions Technology LLC",
+      "title": "AI Software Engineering Intern, Orlando, FL, Summer 2027",
+      "locations": [
+        "Orlando, FL"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://join.disneycareers.com/global/en/job/TWNTWDUS10166370EXTERNALENGLOBAL/AI-Software-Engineering-Intern-Orlando-FL-Summer-2027",
+      "url": "https://trueinterview.io/jobs/walt-disney-attractions-technology-llc-ai-software-engineering-f1c19143a92a",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -42997,31 +43288,6 @@
       "updatedAt": "2026-11-19T20:29:50.000Z"
     },
     {
-      "id": "9da523f9-8637-434f-b37d-b00780cc40c8",
-      "company": "Boston Scientific",
-      "title": "R&D Firmware Engineer Intern",
-      "locations": [
-        "Arden Hills, MN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492497608/",
-      "url": "https://trueinterview.io/jobs/boston-scientific-r-and-d-firmware-engineer-intern-9da523f98637",
-      "postedAt": "2026-11-19T20:00:00.000Z",
-      "updatedAt": "2026-11-19T20:00:00.000Z"
-    },
-    {
       "id": "82303581-2b2e-4770-b3be-0570b3fdb950",
       "company": "Veolia",
       "title": "Process Engineering Operations Co-op",
@@ -43045,31 +43311,6 @@
       "url": "https://trueinterview.io/jobs/veolia-process-engineering-operations-co-op-823035812b2e",
       "postedAt": "2026-11-19T19:58:55.000Z",
       "updatedAt": "2026-11-19T19:58:55.000Z"
-    },
-    {
-      "id": "d1478a17-bae4-4e2e-a1af-5b3f03de2e91",
-      "company": "VertoTech",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "Rochester, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491652140/",
-      "url": "https://trueinterview.io/jobs/vertotech-software-engineering-intern-d1478a17bae4",
-      "postedAt": "2026-11-19T19:51:00.000Z",
-      "updatedAt": "2026-11-19T19:51:00.000Z"
     },
     {
       "id": "ea13f94e-f5e4-408b-998b-4ca7050c66cd",
@@ -43097,33 +43338,6 @@
       "updatedAt": "2026-11-19T19:41:29.000Z"
     },
     {
-      "id": "1fb17424-24be-402c-ac75-deb3d6d4773a",
-      "company": "Allied Consultants, Inc.",
-      "title": "AI/ML Engineer Intern",
-      "locations": [
-        "Austin, TX"
-      ],
-      "cities": [
-        "Austin, TX"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492506127/",
-      "url": "https://trueinterview.io/jobs/allied-consultants-inc-ai-ml-engineer-intern-1fb1742424be",
-      "postedAt": "2026-11-19T19:40:00.000Z",
-      "updatedAt": "2026-11-19T19:40:00.000Z"
-    },
-    {
       "id": "bbf448b5-e917-4714-9a7a-00cad4582dcd",
       "company": "Aon3d Careers",
       "title": "Electrical Engineering Intern",
@@ -43147,58 +43361,6 @@
       "url": "https://trueinterview.io/jobs/aon3d-careers-electrical-engineering-intern-bbf448b5e917",
       "postedAt": "2026-11-19T19:32:21.000Z",
       "updatedAt": "2026-11-19T19:32:21.000Z"
-    },
-    {
-      "id": "5688c335-316d-41de-9070-e651dde6cbc3",
-      "company": "Amperity",
-      "title": "Intern - Software Development Engineer",
-      "locations": [
-        "Seattle, WA"
-      ],
-      "cities": [
-        "Seattle, WA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491647294/",
-      "url": "https://trueinterview.io/jobs/amperity-intern-software-development-engineer-5688c335316d",
-      "postedAt": "2026-11-19T19:26:00.000Z",
-      "updatedAt": "2026-11-19T19:26:00.000Z"
-    },
-    {
-      "id": "0d3a2460-a292-49f1-8ee9-c3e32998b20f",
-      "company": "Valorantum Capital",
-      "title": "Digital Product Designer Intern",
-      "locations": [
-        "Ada Township, MI"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Product & Design",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491654050/",
-      "url": "https://trueinterview.io/jobs/valorantum-capital-digital-product-designer-intern-0d3a2460a292",
-      "postedAt": "2026-11-19T19:18:00.000Z",
-      "updatedAt": "2026-11-19T19:18:00.000Z"
     },
     {
       "id": "9054d113-f695-45ca-ad67-910b514b78cd",
@@ -49634,33 +49796,6 @@
       "url": "https://trueinterview.io/jobs/smiths-group-intern-industrial-engineer-5-of-5-92dbe38d2a70",
       "postedAt": "2026-11-06T02:46:50.000Z",
       "updatedAt": "2026-11-06T02:46:50.000Z"
-    },
-    {
-      "id": "083f3cb4-4c50-4d89-8afe-b092a88a62e2",
-      "company": "Etched",
-      "title": "Infrastructure Engineering & Projects Intern",
-      "locations": [
-        "San Jose"
-      ],
-      "cities": [
-        "San Jose, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/Etched/1a92048c-60e0-445b-a84e-8f008f1cf47b",
-      "url": "https://trueinterview.io/jobs/etched-infrastructure-engineering-and-projects-intern-083f3cb44c50",
-      "postedAt": "2026-11-06T01:31:57.000Z",
-      "updatedAt": "2026-11-06T01:31:57.000Z"
     },
     {
       "id": "7b3905b2-a932-47e7-9f9e-97cf2df4a862",
