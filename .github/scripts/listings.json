@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T12:09:57.429Z",
-  "count": 2157,
+  "listingsChangedAt": "2026-12-19T13:07:13.469Z",
+  "count": 2149,
   "listings": [
+    {
+      "id": "9ee1a895-8f6e-4a85-8797-03d576d46801",
+      "company": "Synopsys Inc",
+      "title": "Summer 2027 Engineering Simulation Software Internship",
+      "locations": [
+        "Canonsburg, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504352263/",
+      "url": "https://trueinterview.io/jobs/synopsys-inc-summer-2027-engineering-simulation-software-internship-9ee1a8958f6e",
+      "postedAt": "2026-12-19T11:44:00.000Z",
+      "updatedAt": "2026-12-19T11:44:00.000Z"
+    },
     {
       "id": "e5a6fe7c-01ff-447b-b3bc-714b173c940f",
       "company": "Booz Allen Hamilton",
@@ -44096,58 +44121,6 @@
       "updatedAt": "2026-11-19T11:22:49.000Z"
     },
     {
-      "id": "e9335718-4ff3-4fbf-96de-d3d91b29ed57",
-      "company": "CME Group",
-      "title": "Quantitative Data & AI Analytics Intern - Year Round",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Quantitative Finance",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4492064800/",
-      "url": "https://trueinterview.io/jobs/cme-group-quantitative-data-and-ai-analytics-intern-year-round-e93357184ff3",
-      "postedAt": "2026-11-19T11:21:00.000Z",
-      "updatedAt": "2026-11-19T11:21:00.000Z"
-    },
-    {
-      "id": "644520e9-2ce5-44ef-a766-aaad4e8cfcc3",
-      "company": "JD.COM",
-      "title": "E-commerce Data Analyst Intern",
-      "locations": [
-        "Greater London, England, United Kingdom"
-      ],
-      "cities": [],
-      "countries": [
-        "United Kingdom"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4491885207/",
-      "url": "https://trueinterview.io/jobs/jd-com-e-commerce-data-analyst-intern-644520e92ce5",
-      "postedAt": "2026-11-19T11:15:00.000Z",
-      "updatedAt": "2026-11-19T11:15:00.000Z"
-    },
-    {
       "id": "14a1f443-bbe3-42ba-8728-274bb40f5e6a",
       "company": "Accor",
       "title": "Business Performance & Data Analytics Intern (F/M/X)",
@@ -44197,160 +44170,6 @@
       "url": "https://trueinterview.io/jobs/gameloft-ai-engineer-intern-project-talking-toy-cedd62dba0d2",
       "postedAt": "2026-11-19T08:05:57.000Z",
       "updatedAt": "2026-11-19T08:05:57.000Z"
-    },
-    {
-      "id": "2ebfe982-a884-4dd0-ac4d-6d8bcb991aac",
-      "company": "Danone",
-      "title": "Internship Dan One in Packaging Database Management Team",
-      "locations": [
-        "Warszawa, Poland"
-      ],
-      "cities": [],
-      "countries": [
-        "Poland"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Data & AI",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://enapply-danone.icims.com/jobs/29169/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/danone-internship-dan-one-in-packaging-database-management-team-2ebfe982a884",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "bf0d7e5b-86d6-4079-862a-54612bef25bd",
-      "company": "Danone",
-      "title": "IT & Data Internship - GTI Enterprise Platforms Tech Advisory",
-      "locations": [
-        "Warszawa, Poland"
-      ],
-      "cities": [],
-      "countries": [
-        "Poland"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://enapply-danone.icims.com/jobs/29299/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/danone-it-and-data-internship-gti-enterprise-platforms-tech-bf0d7e5b86d6",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "9d67f602-eb9c-49e3-b44d-78114aea51ac",
-      "company": "Eneco",
-      "title": "Internship Data Scientist - HR Health & Wellbeing",
-      "locations": [
-        "Rotterdam, Netherlands"
-      ],
-      "cities": [
-        "Rotterdam"
-      ],
-      "countries": [
-        "Netherlands"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Scientist",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.werkenbijeneco.nl/vacatures/internship-data-scientist-hr-health-wellbeing-3383",
-      "url": "https://trueinterview.io/jobs/eneco-internship-data-scientist-hr-health-and-wellbeing-9d67f602eb9c",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "9bb0d6f0-635a-45e8-bb65-6772cf89fbc0",
-      "company": "Regeneron",
-      "title": "Intern, HR Technology and Analytics",
-      "locations": [
-        "Dublin, Ireland"
-      ],
-      "cities": [
-        "Dublin"
-      ],
-      "countries": [
-        "Ireland"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.regeneron.com/en/jobs/r52961/intern-hr-technology-and-analytics/",
-      "url": "https://trueinterview.io/jobs/regeneron-intern-hr-technology-and-analytics-9bb0d6f0635a",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "81d143fc-6d72-4e69-ada2-549402232f71",
-      "company": "Relinns Technologies",
-      "title": "Java Developer Intern",
-      "locations": [
-        "India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.relinns.com/apply/engineering/intern/Java-Developer-Intern",
-      "url": "https://trueinterview.io/jobs/relinns-technologies-java-developer-intern-81d143fc6d72",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "7396d768-341a-483f-b334-0f45076132bf",
-      "company": "Thermo Fisher Scientific",
-      "title": "IT Intern",
-      "locations": [
-        "India"
-      ],
-      "cities": [],
-      "countries": [
-        "India"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.thermofisher.com/global/en/job/R-01372316/IT-Intern",
-      "url": "https://trueinterview.io/jobs/thermo-fisher-scientific-it-intern-7396d768341a",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
     },
     {
       "id": "a274652e-0618-4c2b-bc8e-94dc342e8d22",
@@ -50558,35 +50377,6 @@
       "url": "https://trueinterview.io/jobs/sap-it-business-systeme-sap-ixp-intern-solution-support-engineer-36dc2e81a450",
       "postedAt": "2026-11-05T23:30:45.000Z",
       "updatedAt": "2026-11-05T23:30:45.000Z"
-    },
-    {
-      "id": "bc5fffdc-8e55-4286-ab58-345ca948cc1d",
-      "company": "Nooks",
-      "title": "Software Engineer, Intern",
-      "locations": [
-        "San Francisco, California, United States",
-        "San Francisco, CA",
-        "San Francisco"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.ashbyhq.com/nooks/ae2fb7a5-d854-48a3-9948-9585143602eb",
-      "url": "https://trueinterview.io/jobs/nooks-software-engineer-intern-bc5fffdc8e55",
-      "postedAt": "2026-11-05T00:00:00.000Z",
-      "updatedAt": "2026-11-05T23:05:00.000Z"
     },
     {
       "id": "b63b965b-2ff9-4a3e-b20c-dafb55de7ea2",
