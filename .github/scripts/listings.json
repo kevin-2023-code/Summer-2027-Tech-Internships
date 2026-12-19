@@ -5,9 +5,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-19T08:09:39.039Z",
-  "count": 2184,
+  "listingsChangedAt": "2026-12-19T09:08:03.003Z",
+  "count": 2181,
   "listings": [
+    {
+      "id": "360292da-3a76-4e21-bac3-df59f3284bb1",
+      "company": "OpusClip Analytics Test",
+      "title": "Product Manager Intern",
+      "locations": [
+        "Mountain View, CA"
+      ],
+      "cities": [
+        "Mountain View, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Software",
+      "role": "Product Manager",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504325712/",
+      "url": "https://trueinterview.io/jobs/opusclip-analytics-test-product-manager-intern-360292da3a76",
+      "postedAt": "2026-12-19T07:36:00.000Z",
+      "updatedAt": "2026-12-19T07:36:00.000Z"
+    },
     {
       "id": "9723322e-8e2e-42d8-a3bf-895cba211ff0",
       "company": "Archer",
@@ -34,6 +61,31 @@
       "url": "https://trueinterview.io/jobs/archer-technical-product-manager-intern-atlanta-9723322e8e2e",
       "postedAt": "2026-12-19T06:45:00.000Z",
       "updatedAt": "2026-12-19T06:45:00.000Z"
+    },
+    {
+      "id": "e8675e04-4ccb-485b-a600-cdc6fd4365d0",
+      "company": "Niterra North America, Inc.",
+      "title": "Product Design Engineer Intern",
+      "locations": [
+        "Wixom, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503345571/",
+      "url": "https://trueinterview.io/jobs/niterra-north-america-inc-product-design-engineer-intern-e8675e044ccb",
+      "postedAt": "2026-12-19T06:38:00.000Z",
+      "updatedAt": "2026-12-19T06:38:00.000Z"
     },
     {
       "id": "4b57367b-04e3-44cb-a2dd-8d6c7e8f3b5f",
@@ -1342,6 +1394,33 @@
       "updatedAt": "2026-12-18T04:18:00.000Z"
     },
     {
+      "id": "44cbc3fa-95e8-40e3-8690-d8dda2f86165",
+      "company": "Intuitive",
+      "title": "Software Engineering Intern",
+      "locations": [
+        "Sunnyvale, CA"
+      ],
+      "cities": [
+        "Sunnyvale, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.intuitive.com/en/jobs/744000167742699/JOB223531/software-engineering-intern/",
+      "url": "https://trueinterview.io/jobs/intuitive-software-engineering-intern-44cbc3fa95e8",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-18T03:40:00.000Z"
+    },
+    {
       "id": "07653dec-fb0b-4505-9e7c-3be3ffdbd12a",
       "company": "Teleflex",
       "title": "Software Engineering Intern (Summer 2027)",
@@ -2240,33 +2319,6 @@
       "url": "https://trueinterview.io/jobs/nvidia-phd-research-intern-agentic-cybersecurity-summer-2027-f0ea42ca04c1",
       "postedAt": "2026-12-17T07:55:00.000Z",
       "updatedAt": "2026-12-17T07:55:00.000Z"
-    },
-    {
-      "id": "44cbc3fa-95e8-40e3-8690-d8dda2f86165",
-      "company": "Intuitive (Intuitive Surgical)",
-      "title": "Software Engineering Intern",
-      "locations": [
-        "Sunnyvale, CA"
-      ],
-      "cities": [
-        "Sunnyvale, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.intuitive.com/en/jobs/744000167742699/JOB223531/software-engineering-intern/",
-      "url": "https://trueinterview.io/jobs/intuitive-intuitive-surgical-software-engineering-intern-44cbc3fa95e8",
-      "postedAt": "2026-12-17T06:00:00.000Z",
-      "updatedAt": "2026-12-17T06:00:00.000Z"
     },
     {
       "id": "e84175ca-acd9-4f2a-9eb4-d7e557f97509",
@@ -44201,33 +44253,6 @@
       "updatedAt": "2026-11-19T08:05:57.000Z"
     },
     {
-      "id": "278b3fbb-a682-48a5-8a1e-7446e4be313d",
-      "company": "Xiaomi Technology",
-      "title": "Data Analyst Intern(A119959)",
-      "locations": [
-        "Singapore, Singapore"
-      ],
-      "cities": [
-        "Singapore"
-      ],
-      "countries": [
-        "Singapore"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4456864873/",
-      "url": "https://trueinterview.io/jobs/xiaomi-technology-data-analyst-intern-a119959-278b3fbba682",
-      "postedAt": "2026-11-19T07:15:00.000Z",
-      "updatedAt": "2026-11-19T07:15:00.000Z"
-    },
-    {
       "id": "d60355de-3041-4586-abc5-612091aae654",
       "company": "Airbus",
       "title": "#Discover I 2027-2028 A330 MRTT Industrial Performance Improvement Internship",
@@ -44557,31 +44582,6 @@
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
     {
-      "id": "05e66103-d38b-4898-b5ad-fd2f4ac39f74",
-      "company": "Messer Construction",
-      "title": "IT Security Co-Op - Cincinnati, OH (Spring 2027)",
-      "locations": [
-        "Cincinnati, OH"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.messer.com/jobs/18499249-it-security-co-op-cincinnati-oh-spring-2027?tm_job=1046&tm_event=view&tm_company=90594",
-      "url": "https://trueinterview.io/jobs/messer-construction-it-security-co-op-cincinnati-oh-spring-2027-05e66103d38b",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
       "id": "2b466de4-15c1-431b-9e5e-f60d199f8fac",
       "company": "Microsoft",
       "title": "Research Intern - AI Serving Systems and Hardware - Microsoft Research",
@@ -44605,31 +44605,6 @@
       "source": "indeed",
       "applyUrl": "https://apply.careers.microsoft.com/careers/job/1970393557076203?domain=microsoft.com",
       "url": "https://trueinterview.io/jobs/microsoft-research-intern-ai-serving-systems-and-hardware-microsoft-2b466de415c1",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "51189915-58e0-4f1d-ab02-19a1a029a57a",
-      "company": "Moderna",
-      "title": "2027 Co-Op, Biometrics",
-      "locations": [
-        "Cambridge, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://modernatx.wd1.myworkdayjobs.com/en-US/M_tx/job/Cambridge-Massachusetts/XMLNAME-2027-Co-Op--Biometrics_R20126",
-      "url": "https://trueinterview.io/jobs/moderna-2027-co-op-biometrics-5118991558e0",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -44838,34 +44813,6 @@
       "source": "indeed",
       "applyUrl": "https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/France---Paris/Data-Strategy-Analytics-Intern---February-2027_JR368617",
       "url": "https://trueinterview.io/jobs/salesforce-data-strategy-analytics-intern-february-2027-681c60622d80",
-      "postedAt": "2026-11-19T06:00:00.000Z",
-      "updatedAt": "2026-11-19T06:00:00.000Z"
-    },
-    {
-      "id": "cd476964-5bdc-4388-a5eb-41896db6b807",
-      "company": "Scout Space",
-      "title": "Embedded Firmware Engineering Intern",
-      "locations": [
-        "Washington, DC",
-        "Remote"
-      ],
-      "cities": [
-        "Washington, DC"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Software",
-      "family": "Hardware & Engineering",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/utvt7whf8us",
-      "url": "https://trueinterview.io/jobs/scout-space-embedded-firmware-engineering-intern-cd4769645bdc",
       "postedAt": "2026-11-19T06:00:00.000Z",
       "updatedAt": "2026-11-19T06:00:00.000Z"
     },
@@ -55542,31 +55489,6 @@
       "source": "1point3acres",
       "applyUrl": "https://jobs.smartrecruiters.com/AbbVie/3743990016344666-2027-validation-engineering-co-op-jan-july-undergraduate-?oga=true",
       "url": "https://trueinterview.io/jobs/abbvie-2027-validation-engineering-co-op-jan-july-undergraduate-4d3523301ba8",
-      "postedAt": "2026-10-23T00:00:00.000Z",
-      "updatedAt": "2026-10-23T00:00:00.000Z"
-    },
-    {
-      "id": "9a46de49-ac8b-4444-9f63-743be271503a",
-      "company": "Hewlett Packard Enterprise",
-      "title": "Cybersecurity Engineering Intern",
-      "locations": [
-        "Spring, Texas, United States of America"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "IT & Support",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://hpe.wd5.myworkdayjobs.com/Jobsathpe/job/Spring-Texas-United-States-of-America/Cybersecurity-Engineering-Intern_1216080",
-      "url": "https://trueinterview.io/jobs/hewlett-packard-enterprise-cybersecurity-engineering-intern-9a46de49ac8b",
       "postedAt": "2026-10-23T00:00:00.000Z",
       "updatedAt": "2026-10-23T00:00:00.000Z"
     },
