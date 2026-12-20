@@ -5,9 +5,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T18:09:16.482Z",
-  "count": 2077,
+  "listingsChangedAt": "2026-12-20T20:10:13.398Z",
+  "count": 2079,
   "listings": [
+    {
+      "id": "6848c959-c596-4780-b602-29e9b24f75cd",
+      "company": "PROJXON",
+      "title": "Business UI/UX Internship",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "remote",
+      "category": "Other",
+      "family": "Product & Design",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503632023/",
+      "url": "https://trueinterview.io/jobs/projxon-business-ui-ux-internship-6848c959c596",
+      "postedAt": "2026-12-20T19:05:00.000Z",
+      "updatedAt": "2026-12-20T19:05:00.000Z"
+    },
     {
       "id": "a57021d3-de45-4210-8d8b-930895e99066",
       "company": "EntropyDB",
@@ -315,6 +342,31 @@
       "url": "https://trueinterview.io/jobs/niterra-north-america-inc-product-design-engineer-intern-e8675e044ccb",
       "postedAt": "2026-12-19T06:38:00.000Z",
       "updatedAt": "2026-12-19T06:38:00.000Z"
+    },
+    {
+      "id": "719f1ed1-e464-4ff8-b38d-f829a52c48ef",
+      "company": "SetPoint Medical",
+      "title": "Software/Firmware Engineering Internship/Co-Op",
+      "locations": [
+        "Valencia, CA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318/Setpoint-Medical-Corporation/SoftwareFirmware-Engineering-InternshipCoOp",
+      "url": "https://trueinterview.io/jobs/setpoint-medical-software-firmware-engineering-internship-co-op-719f1ed1e464",
+      "postedAt": "2026-12-19T06:00:00.000Z",
+      "updatedAt": "2026-12-19T06:00:00.000Z"
     },
     {
       "id": "88b9501a-f213-47ef-b864-99f4081167e1",
