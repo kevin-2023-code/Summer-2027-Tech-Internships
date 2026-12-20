@@ -5,7 +5,7 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T15:07:19.861Z",
+  "listingsChangedAt": "2026-12-20T16:11:07.876Z",
   "count": 2078,
   "listings": [
     {
@@ -2965,6 +2965,31 @@
       "source": "indeed",
       "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4739148/Newcomb-Boyd-LLP/Mechanical-Engineering-and-Electrical-Engineering-CoOp",
       "url": "https://trueinterview.io/jobs/newcomb-and-boyd-mechanical-engineering-and-electrical-engineering-e84175caacd9",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "e4859641-a823-479d-b38c-d8ad19328f92",
+      "company": "Scout Motors",
+      "title": "Kettering Co-Op, Engineering",
+      "locations": [
+        "Novi, MI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://grnh.se/dajel83o7us",
+      "url": "https://trueinterview.io/jobs/scout-motors-kettering-co-op-engineering-e4859641a823",
       "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
@@ -53747,31 +53772,6 @@
       "url": "https://trueinterview.io/jobs/brelle-engineering-internship-co-op-ed1d1232ca2a",
       "postedAt": "2026-10-21T23:17:57.000Z",
       "updatedAt": "2026-10-21T23:17:57.000Z"
-    },
-    {
-      "id": "d200f49d-1b2b-4e70-bdda-2feea67b815c",
-      "company": "Toshiba Global Commerce Solutions - External",
-      "title": "QA Automation Intern",
-      "locations": [
-        "Guadalajara Office"
-      ],
-      "cities": [],
-      "countries": [
-        "Mexico"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://job-boards.greenhouse.io/toshibaglobalcommercesolutions/jobs/5251239007",
-      "url": "https://trueinterview.io/jobs/toshiba-global-commerce-solutions-external-qa-automation-intern-d200f49d1b2b",
-      "postedAt": "2026-10-21T15:15:58.000Z",
-      "updatedAt": "2026-10-21T15:15:58.000Z"
     }
   ]
 }
