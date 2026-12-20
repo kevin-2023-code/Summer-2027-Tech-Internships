@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T10:07:15.816Z",
-  "count": 2095,
+  "listingsChangedAt": "2026-12-20T11:06:39.793Z",
+  "count": 2084,
   "listings": [
     {
       "id": "a57021d3-de45-4210-8d8b-930895e99066",
@@ -41762,33 +41762,6 @@
       "updatedAt": "2026-11-20T10:16:38.000Z"
     },
     {
-      "id": "1cee05a5-7a0f-4db5-b601-e2b68b58f44c",
-      "company": "Nexthink",
-      "title": "Product Management Intern",
-      "locations": [
-        "Lausanne, Switzerland"
-      ],
-      "cities": [
-        "Lausanne"
-      ],
-      "countries": [
-        "Switzerland"
-      ],
-      "remote": "onsite",
-      "category": "Product & Design",
-      "family": "Product & Design",
-      "role": "Product Manager",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.smartrecruiters.com/Nexthink/744000162689848-product-management-intern",
-      "url": "https://trueinterview.io/jobs/nexthink-product-management-intern-1cee05a57a0f",
-      "postedAt": "2026-11-20T09:27:21.000Z",
-      "updatedAt": "2026-11-20T09:27:21.000Z"
-    },
-    {
       "id": "a99f58cf-db52-4a6e-911e-df0bf470cdb5",
       "company": "Arago Consulting",
       "title": "Software Engineer Intern",
@@ -41812,54 +41785,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.ashbyhq.com/arago/6b00541c-fdf2-4bfd-be7a-4ee74cc100c2",
       "url": "https://trueinterview.io/jobs/arago-consulting-software-engineer-intern-a99f58cfdb52",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "37870cc4-68e6-4141-ac10-2a32941ae091",
-      "company": "Autodesk",
-      "title": "Intern, DevOps - Stagiaire, DevOps",
-      "locations": [
-        "Montréal, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "DevOps Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.autodesk.com/careers/job/1443154637901",
-      "url": "https://trueinterview.io/jobs/autodesk-intern-devops-stagiaire-devops-37870cc468e6",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "be2e920d-2319-4ed1-a888-8a2940d0c0b4",
-      "company": "CARIAD",
-      "title": "Internship - Test Automation (m/f/d)",
-      "locations": [
-        "Ingolstadt, Deutschland"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "QA Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.volkswagen-group.com/cariad/job/Ingolstadt-Internship-Test-Automation-%28mfd%29-85053/1459222333/",
-      "url": "https://trueinterview.io/jobs/cariad-internship-test-automation-m-f-d-be2e920d2319",
       "postedAt": "2026-11-20T06:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
@@ -41941,31 +41866,6 @@
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
     {
-      "id": "82a7e396-23e5-441d-a9fa-0fb2a916ab23",
-      "company": "Green Infrastructure Partners",
-      "title": "Risk Analyst Intern",
-      "locations": [
-        "Markham, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Analyst",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://gipi.wd3.myworkdayjobs.com/en-US/Careers/job/Markham-ON/Risk-Analyst-Intern_R10380",
-      "url": "https://trueinterview.io/jobs/green-infrastructure-partners-risk-analyst-intern-82a7e39623e5",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
       "id": "66a41eeb-464f-4eb9-aef1-29709141df91",
       "company": "Greenheck Group",
       "title": "Product Development Engineer Co-Op",
@@ -42037,106 +41937,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.inria.fr/public/classic/fr/offres/2026-10713",
       "url": "https://trueinterview.io/jobs/inria-internship-active-learning-for-fundational-pde-surrogates-47c714b95bba",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "e8aab170-987c-4fab-953f-7562e0bfdd4f",
-      "company": "Keysight Technologies",
-      "title": "Software Engineering Intern - Veriloga Compiler with Full Coverage Testing suites",
-      "locations": [
-        "Dresden, Deutschland"
-      ],
-      "cities": [],
-      "countries": [],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.keysight.com/jobs/54577/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/keysight-technologies-software-engineering-intern-veriloga-compiler-e8aab170987c",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "6972761f-dba3-4ff8-a6a6-514ad0203782",
-      "company": "Mackenzie Investments",
-      "title": "Winter 2027 Intern – AI Program",
-      "locations": [
-        "Greater Toronto Area, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "AI Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careersen-mackenzieinvestments.icims.com/jobs/6446/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
-      "url": "https://trueinterview.io/jobs/mackenzie-investments-winter-2027-intern-ai-program-6972761fdba3",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "ce58a884-9c06-41f1-a98b-2af2d244ffbf",
-      "company": "Metrea",
-      "title": "Engineering CoOp",
-      "locations": [
-        "Victor, NY"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Embedded Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://grnh.se/zhni4bws9us",
-      "url": "https://trueinterview.io/jobs/metrea-engineering-coop-ce58a8849c06",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "554b1e5c-91ce-49f5-9e90-93224a9d7a3e",
-      "company": "Pernod Ricard",
-      "title": "Internship : Service Delivery Analyst (H/F)",
-      "locations": [
-        "Paris, France"
-      ],
-      "cities": [
-        "Paris"
-      ],
-      "countries": [
-        "France"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "IT & Support",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://www.vitijob.com/stage/115299/internship-service-delivery-analyst-h-f",
-      "url": "https://trueinterview.io/jobs/pernod-ricard-internship-service-delivery-analyst-h-f-554b1e5c91ce",
       "postedAt": "2026-11-20T06:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
@@ -42214,83 +42014,6 @@
       "source": "indeed",
       "applyUrl": "https://jobs.ashbyhq.com/sarvam/0a5bf81d-3370-47e6-88f4-14aa5102ba72",
       "url": "https://trueinterview.io/jobs/sarvam-product-user-research-intern-de7c2e1e2648",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "667780b2-0589-47d3-858b-5c07b7edb21e",
-      "company": "Stadler Rail Group",
-      "title": "Internship Electrical Technician Engineer",
-      "locations": [
-        "Wallisellen, Switzerland"
-      ],
-      "cities": [],
-      "countries": [
-        "Switzerland"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.stadlerrail.ch/offene-stellen/engineering/internship-electrical-technician-engineer/94214402-822f-4ae6-a4f9-6dceaef2a302",
-      "url": "https://trueinterview.io/jobs/stadler-rail-group-internship-electrical-technician-engineer-667780b20589",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "321edba2-6354-4ff6-b122-8b407daf5fb9",
-      "company": "TAIT",
-      "title": "Software Developer Intern",
-      "locations": [
-        "Montréal, Canada"
-      ],
-      "cities": [],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://careers.taittowers.com/en/jobs/18503479-software-developer-intern?tm_job=3971&tm_event=view&tm_company=92544",
-      "url": "https://trueinterview.io/jobs/tait-software-developer-intern-321edba26354",
-      "postedAt": "2026-11-20T06:00:00.000Z",
-      "updatedAt": "2026-11-20T06:00:00.000Z"
-    },
-    {
-      "id": "5011b7e3-088c-4b4e-a34a-5eb9fc3b80a7",
-      "company": "TMX GROUP",
-      "title": "Junior Vulnerability Management Analyst Intern",
-      "locations": [
-        "Toronto, Canada"
-      ],
-      "cities": [
-        "Toronto, ON"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Security Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://tmx.wd3.myworkdayjobs.com/en-US/TMX_Careers/job/Toronto---100-Adelaide-St-W/Junior-Vulnerability-Management-Analyst-Intern_R-6742",
-      "url": "https://trueinterview.io/jobs/tmx-group-junior-vulnerability-management-analyst-intern-5011b7e3088c",
       "postedAt": "2026-11-20T06:00:00.000Z",
       "updatedAt": "2026-11-20T06:00:00.000Z"
     },
