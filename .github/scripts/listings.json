@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T01:08:23.747Z",
-  "count": 2114,
+  "listingsChangedAt": "2026-12-20T02:10:36.887Z",
+  "count": 2111,
   "listings": [
     {
       "id": "a57021d3-de45-4210-8d8b-930895e99066",
@@ -42753,31 +42753,6 @@
       "updatedAt": "2026-11-20T01:27:26.000Z"
     },
     {
-      "id": "1931c93c-9816-4d24-8a0a-fe30e3ca03d2",
-      "company": "LineVision",
-      "title": "Data Engineering Co-op (Spring 2027)",
-      "locations": [
-        "529 Main St, Suite 307, Boston, MA, 02129, US"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4482691?listingId=e85e8980-8325-4e41-9404-be920804d97d",
-      "url": "https://trueinterview.io/jobs/linevision-data-engineering-co-op-spring-2027-1931c93c9816",
-      "postedAt": "2026-11-20T01:25:53.000Z",
-      "updatedAt": "2026-11-20T01:25:53.000Z"
-    },
-    {
       "id": "3ed27593-6448-4d47-932b-88b700300297",
       "company": "Lucidmotors",
       "title": "Product Security Engineering Intern, Summer 2027",
@@ -42801,32 +42776,6 @@
       "url": "https://trueinterview.io/jobs/lucidmotors-product-security-engineering-intern-summer-2027-3ed275936448",
       "postedAt": "2026-11-20T01:12:03.000Z",
       "updatedAt": "2026-11-20T01:12:03.000Z"
-    },
-    {
-      "id": "4e3bf783-135a-4593-92ba-cdd2d126036b",
-      "company": "Gentuity",
-      "title": "Software Engineer Co-Op",
-      "locations": [
-        "142 North Rd, Sudbury, MA, 01776, US",
-        "Sudbury, MA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://recruiting.paylocity.com/Recruiting/Jobs/Details/4679467?listingId=cd0a8019-1baa-483b-b747-35162bd6c49c",
-      "url": "https://trueinterview.io/jobs/gentuity-software-engineer-co-op-4e3bf783135a",
-      "postedAt": "2026-11-20T01:06:04.000Z",
-      "updatedAt": "2026-11-20T01:06:04.000Z"
     },
     {
       "id": "627bfe04-5d3f-4e91-aabd-76bce33e45c3",
@@ -54667,33 +54616,6 @@
       "url": "https://trueinterview.io/jobs/rhoda-ai-software-engineer-intern-rhoda-platform-0fabe698f2e9",
       "postedAt": "2026-10-21T02:10:51.000Z",
       "updatedAt": "2026-10-21T02:10:51.000Z"
-    },
-    {
-      "id": "a3a13d7c-a934-48a2-8bf2-46798d482654",
-      "company": "Rhoda AI",
-      "title": "Software Engineer Intern, Inference",
-      "locations": [
-        "Mountain View"
-      ],
-      "cities": [
-        "Mountain View, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Data & AI",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.ashbyhq.com/rhoda-ai/2de33083-782f-489e-9b91-f40761a36bf4",
-      "url": "https://trueinterview.io/jobs/rhoda-ai-software-engineer-intern-inference-a3a13d7ca934",
-      "postedAt": "2026-10-21T01:58:59.000Z",
-      "updatedAt": "2026-10-21T01:58:59.000Z"
     }
   ]
 }
