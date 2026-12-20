@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-20T20:10:13.398Z",
-  "count": 2079,
+  "listingsChangedAt": "2026-12-20T22:09:56.459Z",
+  "count": 2080,
   "listings": [
+    {
+      "id": "3f3581ed-aa12-468d-91fe-3354e3874869",
+      "company": "Ciround",
+      "title": "Software Engineer Intern",
+      "locations": [
+        "Buffalo, NY"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503615795/",
+      "url": "https://trueinterview.io/jobs/ciround-software-engineer-intern-3f3581edaa12",
+      "postedAt": "2026-12-20T21:27:00.000Z",
+      "updatedAt": "2026-12-20T21:27:00.000Z"
+    },
     {
       "id": "6848c959-c596-4780-b602-29e9b24f75cd",
       "company": "PROJXON",
