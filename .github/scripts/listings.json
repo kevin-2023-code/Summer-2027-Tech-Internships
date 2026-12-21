@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T12:11:36.884Z",
-  "count": 2072,
+  "listingsChangedAt": "2026-12-21T14:08:55.223Z",
+  "count": 2074,
   "listings": [
+    {
+      "id": "40953d58-76c7-4a8d-999d-7ef4e6914c72",
+      "company": "Vusion",
+      "title": "Solution Engineer (Intern)",
+      "locations": [
+        "Alcobendas, Spain"
+      ],
+      "cities": [],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "hybrid",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.smartrecruiters.com/VusionGroupSA/744000168214298-solution-engineer-intern-",
+      "url": "https://trueinterview.io/jobs/vusion-solution-engineer-intern-40953d5876c7",
+      "postedAt": "2026-12-21T11:39:52.000Z",
+      "updatedAt": "2026-12-21T11:39:52.000Z"
+    },
     {
       "id": "8196ea0a-4d35-4355-be38-bcae185adee5",
       "company": "Precision Drilling",
@@ -1884,6 +1909,31 @@
       "url": "https://trueinterview.io/jobs/pkf-o-connor-davies-cybersecurity-intern-summer-2027-7e3cf5060406",
       "postedAt": "2026-12-18T08:14:00.000Z",
       "updatedAt": "2026-12-18T08:14:00.000Z"
+    },
+    {
+      "id": "79bd73f0-4c57-4832-b230-8faabdf5a6f0",
+      "company": "Akamai",
+      "title": "Software Engineering Intern",
+      "locations": [
+        "Spain"
+      ],
+      "cities": [],
+      "countries": [
+        "Spain"
+      ],
+      "remote": "remote",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/4902",
+      "url": "https://trueinterview.io/jobs/akamai-software-engineering-intern-79bd73f04c57",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
     },
     {
       "id": "27a36d9d-1297-4e4c-846f-d2f692e33ed0",
