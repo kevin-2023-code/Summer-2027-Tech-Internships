@@ -5,9 +5,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T09:11:38.282Z",
-  "count": 2072,
+  "listingsChangedAt": "2026-12-21T10:08:27.114Z",
+  "count": 2071,
   "listings": [
+    {
+      "id": "8196ea0a-4d35-4355-be38-bcae185adee5",
+      "company": "Precision Drilling",
+      "title": "Drilling Engineering Intern",
+      "locations": [
+        "Calgary, Canada"
+      ],
+      "cities": [
+        "Calgary, AB"
+      ],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Hardware & Engineering",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://career4.successfactors.com/career?company=precisiondril&career_ns=job_listing&career_job_req_id=34000&lang=en_US&jobPipeline=Indeed",
+      "url": "https://trueinterview.io/jobs/precision-drilling-drilling-engineering-intern-8196ea0a4d35",
+      "postedAt": "2026-12-21T06:00:00.000Z",
+      "updatedAt": "2026-12-21T06:00:00.000Z"
+    },
     {
       "id": "f70b89c3-6a74-4859-93db-62ea63cc41dd",
       "company": "Accenture",
@@ -342,6 +369,31 @@
       "url": "https://trueinterview.io/jobs/exowatt-physical-systems-and-ai-spring-intern-austin-74d3702d5fce",
       "postedAt": "2026-12-19T16:43:00.000Z",
       "updatedAt": "2026-12-19T16:43:00.000Z"
+    },
+    {
+      "id": "1ee4a0c5-5db6-4abd-a726-161f2a963b5f",
+      "company": "Autometrics Manufacturing Technologies Inc",
+      "title": "AI System Engineering Intern (test and validation)",
+      "locations": [
+        "Markham, Canada"
+      ],
+      "cities": [],
+      "countries": [
+        "Canada"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://ca.indeed.com/viewjob?jk=154a2af920bb30ce",
+      "url": "https://trueinterview.io/jobs/autometrics-manufacturing-technologies-inc-ai-system-engineering-1ee4a0c55db6",
+      "postedAt": "2026-12-19T15:51:37.000Z",
+      "updatedAt": "2026-12-19T15:51:37.000Z"
     },
     {
       "id": "c8c11157-78f8-436e-9ca4-6b7b5f2b7540",
@@ -4396,31 +4448,6 @@
       "url": "https://trueinterview.io/jobs/barracuda-data-engineer-intern-ae3da387c368",
       "postedAt": "2026-12-16T17:57:00.000Z",
       "updatedAt": "2026-12-16T17:57:00.000Z"
-    },
-    {
-      "id": "5c4a4e19-58b7-4fde-9dcf-9e1242355b8d",
-      "company": "Amtrak",
-      "title": "Summer 2027 - System Engineer Intern - 90413059 - Wilmington",
-      "locations": [
-        "Wilmington, DE, US, 19801"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://career4.successfactors.com/career?career_ns=job_listing&company=Amtrak&rcm_site_locale=en_US&career_job_req_id=167525",
-      "url": "https://trueinterview.io/jobs/amtrak-summer-2027-system-engineer-intern-90413059-wilmington-5c4a4e1958b7",
-      "postedAt": "2026-12-16T17:33:18.000Z",
-      "updatedAt": "2026-12-16T17:33:18.000Z"
     },
     {
       "id": "d18a7036-bd1b-4e63-9ef9-84e7070e1236",
@@ -8519,33 +8546,6 @@
       "source": "indeed",
       "applyUrl": "https://careersen-mackenzieinvestments.icims.com/jobs/6809/job?indeed-apply-token=73a2d2b2a8d6d5c0a62696875eaebd669103652d3f0c2cd5445d3e66b1592b0f",
       "url": "https://trueinterview.io/jobs/mackenzie-investments-summer-intern-2027-platform-developer-toronto-da160e8d4d8c",
-      "postedAt": "2026-12-14T06:00:00.000Z",
-      "updatedAt": "2026-12-14T06:00:00.000Z"
-    },
-    {
-      "id": "014024d1-5179-48b7-a8df-dcd3a16b43fb",
-      "company": "Mastercard",
-      "title": "Software Engineer Intern, Summer 2027 - Vancouver, Canada",
-      "locations": [
-        "Vancouver, Canada"
-      ],
-      "cities": [
-        "Vancouver, BC"
-      ],
-      "countries": [
-        "Canada"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://ca.indeed.com/viewjob?jk=0787e2db89abb0e9",
-      "url": "https://trueinterview.io/jobs/mastercard-software-engineer-intern-summer-2027-vancouver-canada-014024d15179",
       "postedAt": "2026-12-14T06:00:00.000Z",
       "updatedAt": "2026-12-14T06:00:00.000Z"
     },
@@ -53594,31 +53594,6 @@
       "url": "https://trueinterview.io/jobs/doordash-mechanical-engineering-intern-labs-summer-2027-46bde70e8d62",
       "postedAt": "2026-10-22T15:41:36.000Z",
       "updatedAt": "2026-10-22T15:41:36.000Z"
-    },
-    {
-      "id": "e6becd6b-d7ac-41b7-b80c-85a49e76b7df",
-      "company": "Sika Corporation",
-      "title": "ESG Digitalization Intern – Software & Data Engineering",
-      "locations": [
-        "Zürich, Zurich, Switzerland"
-      ],
-      "cities": [],
-      "countries": [
-        "Switzerland"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Full-Stack Engineer",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/SikaAG/744000157078341-esg-digitalization-intern-software-data-engineering",
-      "url": "https://trueinterview.io/jobs/sika-corporation-esg-digitalization-intern-software-and-data-e6becd6bd7ac",
-      "postedAt": "2026-10-22T09:13:49.000Z",
-      "updatedAt": "2026-10-22T09:13:49.000Z"
     }
   ]
 }
