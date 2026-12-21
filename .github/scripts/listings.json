@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T03:11:07.050Z",
-  "count": 2072,
+  "listingsChangedAt": "2026-12-21T05:09:43.769Z",
+  "count": 2074,
   "listings": [
     {
       "id": "a5a2f3c5-c4e0-48f6-bcfd-0c9d40b0b6a3",
@@ -1780,6 +1780,31 @@
       "updatedAt": "2026-12-18T08:14:00.000Z"
     },
     {
+      "id": "7eaa87b4-ff7f-4d5b-a699-b41528d436ab",
+      "company": "Amazon.com",
+      "title": "2027 Applied Scientist internship - Frontier AI & Robotics, Amazon University Talent Acquisition",
+      "locations": [
+        "Zürich, Switzerland"
+      ],
+      "cities": [],
+      "countries": [
+        "Switzerland"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.amazon.jobs/jobs/10633146/-applied-scientist-internship--frontier-ai--robotics-amazon-university-talent-acquisition?cmpid=DA_INAD200785B",
+      "url": "https://trueinterview.io/jobs/amazon-com-2027-applied-scientist-internship-frontier-ai-7eaa87b4ff7f",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
       "id": "27a36d9d-1297-4e4c-846f-d2f692e33ed0",
       "company": "Crystal Dynamics",
       "title": "Gameplay Engineer Intern [Spring 2027]",
@@ -3122,6 +3147,31 @@
       "source": "indeed",
       "applyUrl": "https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202288.html",
       "url": "https://trueinterview.io/jobs/bmw-group-assembly-process-quality-engineer-co-op-summer-2027-739ae8213a34",
+      "postedAt": "2026-12-17T06:00:00.000Z",
+      "updatedAt": "2026-12-17T06:00:00.000Z"
+    },
+    {
+      "id": "cd6739ab-e3c0-4283-b559-aa05f470427b",
+      "company": "Meta",
+      "title": "Research Scientist Intern, Cross-Form-Factor Wearable Health & Physiological AI",
+      "locations": [
+        "Zürich, Switzerland"
+      ],
+      "cities": [],
+      "countries": [
+        "Switzerland"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Research Scientist",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.metacareers.com/jobs/1584010830440215/",
+      "url": "https://trueinterview.io/jobs/meta-research-scientist-intern-cross-form-factor-wearable-health-cd6739abe3c0",
       "postedAt": "2026-12-17T06:00:00.000Z",
       "updatedAt": "2026-12-17T06:00:00.000Z"
     },
