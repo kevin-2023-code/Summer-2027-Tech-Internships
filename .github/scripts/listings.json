@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T18:10:09.633Z",
+  "listingsChangedAt": "2026-12-21T19:06:55.508Z",
   "count": 2076,
   "listings": [
+    {
+      "id": "87e6d1ac-d123-4936-bcc4-9bfab7c7f342",
+      "company": "Marvell Technology",
+      "title": "AI engineer intern",
+      "locations": [
+        "Petah Tikva, Center District, Israel"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503112421/",
+      "url": "https://trueinterview.io/jobs/marvell-technology-ai-engineer-intern-87e6d1acd123",
+      "postedAt": "2026-12-21T18:13:00.000Z",
+      "updatedAt": "2026-12-21T18:13:00.000Z"
+    },
     {
       "id": "3120e8fb-1fbd-4c8a-80da-023d8ab331ba",
       "company": "Tesla Automation SE & Co. KG",
@@ -105,6 +130,31 @@
       "url": "https://trueinterview.io/jobs/upbound-group-cybersecurity-intern-26cd9a1aca3c",
       "postedAt": "2026-12-21T16:48:00.000Z",
       "updatedAt": "2026-12-21T16:48:00.000Z"
+    },
+    {
+      "id": "32abab36-4a25-43b9-baf2-e3b2cac2c7a2",
+      "company": "Synopsys Inc",
+      "title": "ASIC Digital Design Internship",
+      "locations": [
+        "Yerevan, Yerevan, Armenia"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504580870/",
+      "url": "https://trueinterview.io/jobs/synopsys-inc-asic-digital-design-internship-32abab364a25",
+      "postedAt": "2026-12-21T12:16:00.000Z",
+      "updatedAt": "2026-12-21T12:16:00.000Z"
     },
     {
       "id": "40953d58-76c7-4a8d-999d-7ef4e6914c72",
@@ -30813,31 +30863,6 @@
       "updatedAt": "2026-11-29T18:35:00.000Z"
     },
     {
-      "id": "20f2137f-8cae-4f98-ae98-369be0dba9e8",
-      "company": "Arm",
-      "title": "Software Applications Intern",
-      "locations": [
-        "Taipei, Taipei City, Taiwan"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4479649191/",
-      "url": "https://trueinterview.io/jobs/arm-software-applications-intern-20f2137f8cae",
-      "postedAt": "2026-11-29T17:37:00.000Z",
-      "updatedAt": "2026-11-29T17:37:00.000Z"
-    },
-    {
       "id": "a657cc11-d4e2-4088-b10f-249b7b0b3cba",
       "company": "Marvell Technology",
       "title": "Data Center Silicon Hardware Engineering Intern - BS - 2027 Co-Op",
@@ -53688,33 +53713,6 @@
       "url": "https://trueinterview.io/jobs/rivian-and-volkswagen-group-technologies-electromechanical-design-23480fe83468",
       "postedAt": "2026-10-22T22:20:37.000Z",
       "updatedAt": "2026-10-22T22:21:04.000Z"
-    },
-    {
-      "id": "ad79f562-d143-47fd-813f-61dab7bbeb6a",
-      "company": "Multiply Labs",
-      "title": "Mechanical Engineering Co-op/Intern (Spring 2027)",
-      "locations": [
-        "San Francisco"
-      ],
-      "cities": [
-        "San Francisco, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.lever.co/multiplylabs/4a95d36f-6ea3-4044-a6ab-5c2c1d4997a5",
-      "url": "https://trueinterview.io/jobs/multiply-labs-mechanical-engineering-co-op-intern-spring-2027-ad79f562d143",
-      "postedAt": "2026-10-22T18:25:05.000Z",
-      "updatedAt": "2026-10-22T18:25:05.000Z"
     }
   ]
 }
