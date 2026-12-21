@@ -5,9 +5,86 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T20:08:13.081Z",
-  "count": 2075,
+  "listingsChangedAt": "2026-12-21T21:07:35.032Z",
+  "count": 2077,
   "listings": [
+    {
+      "id": "4c95b18c-74d5-4a16-b9a8-bf0545a20fb1",
+      "company": "Booz Allen Hamilton",
+      "title": "Software Engineer Intern",
+      "locations": [
+        "McLean, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504818805/",
+      "url": "https://trueinterview.io/jobs/booz-allen-hamilton-software-engineer-intern-4c95b18c74d5",
+      "postedAt": "2026-12-21T20:06:00.000Z",
+      "updatedAt": "2026-12-21T20:06:00.000Z"
+    },
+    {
+      "id": "b4e630e0-5c05-4028-9e41-31fbfb674837",
+      "company": "BAE Systems, Inc.",
+      "title": "Software Engineering Intern I, Summer 2027 (Onsite)",
+      "locations": [
+        "Fort Wayne, IN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503121223/",
+      "url": "https://trueinterview.io/jobs/bae-systems-inc-software-engineering-intern-i-summer-2027-onsite-b4e630e05c05",
+      "postedAt": "2026-12-21T19:45:00.000Z",
+      "updatedAt": "2026-12-21T19:45:00.000Z"
+    },
+    {
+      "id": "1c91376a-1464-4357-945e-4b1928e669f8",
+      "company": "Polaris Wireless",
+      "title": "Full-Stack Software Engineering Intern",
+      "locations": [
+        "Santa Clara, CA"
+      ],
+      "cities": [
+        "Santa Clara, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504055108/",
+      "url": "https://trueinterview.io/jobs/polaris-wireless-full-stack-software-engineering-intern-1c91376a1464",
+      "postedAt": "2026-12-21T19:41:00.000Z",
+      "updatedAt": "2026-12-21T19:41:00.000Z"
+    },
     {
       "id": "87e6d1ac-d123-4936-bcc4-9bfab7c7f342",
       "company": "Marvell Technology",
@@ -180,6 +257,31 @@
       "url": "https://trueinterview.io/jobs/vusion-solution-engineer-intern-40953d5876c7",
       "postedAt": "2026-12-21T11:39:52.000Z",
       "updatedAt": "2026-12-21T11:39:52.000Z"
+    },
+    {
+      "id": "f03963c1-3db0-4d47-9c85-5ab826788f22",
+      "company": "BAE Systems USA",
+      "title": "Software Engineering Intern I, Summer 2027 (Onsite)",
+      "locations": [
+        "Fort Wayne, IN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://jobs.baesystems.com/global/en/job/134131BR",
+      "url": "https://trueinterview.io/jobs/bae-systems-usa-software-engineering-intern-i-summer-2027-onsite-f03963c13db0",
+      "postedAt": "2026-12-21T06:00:00.000Z",
+      "updatedAt": "2026-12-21T06:00:00.000Z"
     },
     {
       "id": "531c6a2f-2ad6-4b39-b8ac-f8197f2d3611",
@@ -2449,6 +2551,31 @@
       "source": "indeed",
       "applyUrl": "https://www.tesla.com/careers/search/job/293378",
       "url": "https://trueinterview.io/jobs/tesla-internship-software-engineer-torque-path-and-chassis-controls-51acfd058f05",
+      "postedAt": "2026-12-18T06:00:00.000Z",
+      "updatedAt": "2026-12-18T06:00:00.000Z"
+    },
+    {
+      "id": "baf9ee4d-e812-4d97-82c7-116c59ca5c13",
+      "company": "Tokio Marine Group",
+      "title": "Software Engineering Intern – Application Development - Hybrid, Bala Cynwyd, PA",
+      "locations": [
+        "Bala-Cynwyd, PA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Software",
+      "family": "Software",
+      "role": "Full-Stack Engineer",
+      "seniority": "junior",
+      "level": "experienced",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://careers.tmnas.com/jobs/18592907-software-engineering-intern-application-development-hybrid-bala-cynwyd-pa?tm_job=10001236&tm_event=view&tm_company=1829",
+      "url": "https://trueinterview.io/jobs/tokio-marine-group-software-engineering-intern-application-baf9ee4de812",
       "postedAt": "2026-12-18T06:00:00.000Z",
       "updatedAt": "2026-12-18T06:00:00.000Z"
     },
@@ -7827,32 +7954,6 @@
       "url": "https://trueinterview.io/jobs/cohnreznick-front-end-developer-summer-2027-internship-austin-d63117879c36",
       "postedAt": "2026-12-14T20:17:00.000Z",
       "updatedAt": "2026-12-14T20:17:00.000Z"
-    },
-    {
-      "id": "bfe6d181-5cad-4793-b85d-48e6ea32feb6",
-      "company": "Medpace",
-      "title": "Data Engineer Intern - Summer 2027",
-      "locations": [
-        "Cincinnati, OH",
-        "Cincinnati, Ohio"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Data & AI",
-      "family": "Data & AI",
-      "role": "Data Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.medpace.com/jobs/14444",
-      "url": "https://trueinterview.io/jobs/medpace-data-engineer-intern-summer-2027-bfe6d1815cad",
-      "postedAt": "2026-12-14T20:03:00.000Z",
-      "updatedAt": "2026-12-14T20:03:00.000Z"
     },
     {
       "id": "9b53fdab-5ce2-4f0a-a685-d4167a5fd1f5",
@@ -21375,31 +21476,6 @@
       "source": "linkedin",
       "applyUrl": "https://careers.lifetime.life/job/R-178181/AI-Software-Engineer-Internship",
       "url": "https://trueinterview.io/jobs/life-time-inc-ai-software-engineer-internship-1e90b9ba0156",
-      "postedAt": "2026-12-03T23:25:00.000Z",
-      "updatedAt": "2026-12-03T23:25:00.000Z"
-    },
-    {
-      "id": "c7b91dde-1644-4d9f-a15d-98feed80c56e",
-      "company": "Pacific Defense",
-      "title": "Software Engineering Intern- Mukilteo, WA",
-      "locations": [
-        "Mukilteo, WA"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://apply.workable.com/j/C366B12CAE",
-      "url": "https://trueinterview.io/jobs/pacific-defense-software-engineering-intern-mukilteo-wa-c7b91dde1644",
       "postedAt": "2026-12-03T23:25:00.000Z",
       "updatedAt": "2026-12-03T23:25:00.000Z"
     },
@@ -41670,34 +41746,6 @@
       "url": "https://trueinterview.io/jobs/morrison-maierle-structural-engineer-internship-1f09e6a321b2",
       "postedAt": "2026-11-20T15:11:34.000Z",
       "updatedAt": "2026-11-20T15:11:34.000Z"
-    },
-    {
-      "id": "9b3f8f17-311e-4dec-b873-520cbc7858cf",
-      "company": "Apple",
-      "title": "Intern - Software Development Engineer",
-      "locations": [
-        "Munich, Bavaria-Bayern, 80335, Germany",
-        "München, Deutschland"
-      ],
-      "cities": [
-        "Munich"
-      ],
-      "countries": [
-        "Germany"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "career-sites",
-      "applyUrl": "https://jobs.apple.com/en-us/details/200695453/intern-software-development-engineer",
-      "url": "https://trueinterview.io/jobs/apple-intern-software-development-engineer-9b3f8f17311e",
-      "postedAt": "2026-11-20T14:51:12.000Z",
-      "updatedAt": "2026-11-20T14:51:12.000Z"
     },
     {
       "id": "05979d76-2cb1-4028-a4f2-692555225ac9",
