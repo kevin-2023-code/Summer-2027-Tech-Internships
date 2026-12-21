@@ -5,7 +5,7 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T15:08:05.680Z",
+  "listingsChangedAt": "2026-12-21T16:08:46.199Z",
   "count": 2074,
   "listings": [
     {
@@ -32,6 +32,31 @@
       "url": "https://trueinterview.io/jobs/vusion-solution-engineer-intern-40953d5876c7",
       "postedAt": "2026-12-21T11:39:52.000Z",
       "updatedAt": "2026-12-21T11:39:52.000Z"
+    },
+    {
+      "id": "531c6a2f-2ad6-4b39-b8ac-f8197f2d3611",
+      "company": "Johnson Electric",
+      "title": "Intern - Automation and Data Analyst (Part - Time)",
+      "locations": [
+        "Hong Kong"
+      ],
+      "cities": [],
+      "countries": [
+        "Other"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "Data Analyst",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "indeed",
+      "applyUrl": "https://www.ctgoodjobs.hk/jbt/10369676/indeed/9985/",
+      "url": "https://trueinterview.io/jobs/johnson-electric-intern-automation-and-data-analyst-part-time-531c6a2f2ad6",
+      "postedAt": "2026-12-21T06:00:00.000Z",
+      "updatedAt": "2026-12-21T06:00:00.000Z"
     },
     {
       "id": "8196ea0a-4d35-4355-be38-bcae185adee5",
@@ -53644,33 +53669,6 @@
       "url": "https://trueinterview.io/jobs/abbvie-2027-validation-engineer-co-op-july-dec-undergraduate-8ad6fd4bbd6a",
       "postedAt": "2026-10-22T16:44:39.000Z",
       "updatedAt": "2026-10-22T16:44:39.000Z"
-    },
-    {
-      "id": "46bde70e-8d62-4ec7-aca2-7cff41991f02",
-      "company": "DoorDash",
-      "title": "Mechanical Engineering, Intern - Labs (Summer 2027)",
-      "locations": [
-        "Oakland, CA"
-      ],
-      "cities": [
-        "Oakland, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://job-boards.greenhouse.io/doordashusa/jobs/8313401",
-      "url": "https://trueinterview.io/jobs/doordash-mechanical-engineering-intern-labs-summer-2027-46bde70e8d62",
-      "postedAt": "2026-10-22T15:41:36.000Z",
-      "updatedAt": "2026-10-22T15:41:36.000Z"
     }
   ]
 }
