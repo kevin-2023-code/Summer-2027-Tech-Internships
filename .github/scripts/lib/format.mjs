@@ -77,12 +77,18 @@ export function siteUrl(value, campaign) {
 
 const DAY_MS = 86_400_000;
 
-/** Whole days between `iso` and `now`, or null when there is no usable date. */
+/**
+ * How many calendar days ago `iso` was, or null when there is no usable date.
+ *
+ * Calendar days in UTC, because that is what the tables are sorted by. Counted
+ * in hours, two roles posted on one day read `1d` and `0d` side by side, and
+ * the Age column looks unsorted.
+ */
 export function ageInDays(iso, now) {
   if (typeof iso !== 'string' || iso === '') return null;
   const at = Date.parse(iso);
   if (!Number.isFinite(at)) return null;
-  return Math.max(0, Math.floor((now - at) / DAY_MS));
+  return Math.max(0, Math.floor(now / DAY_MS) - Math.floor(at / DAY_MS));
 }
 
 /**

@@ -9,7 +9,7 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 
-import { ageLabel, asksAdvancedDegree, cellText, flagsOf, locationLabel, markers, safeUrl, siteUrl, tidyTitle } from './lib/format.mjs';
+import { ageInDays, ageLabel, asksAdvancedDegree, cellText, flagsOf, locationLabel, markers, safeUrl, siteUrl, tidyTitle } from './lib/format.mjs';
 import {
   AGGREGATOR_HOSTS,
   anchorOf,
@@ -126,6 +126,14 @@ describe('cells', () => {
     assert.equal(ageLabel(29), '29d');
     assert.equal(ageLabel(30), '1mo');
     assert.equal(ageLabel(213), '7mo');
+  });
+
+  it('counts an age in calendar days, so the roles of one day all say the same', () => {
+    assert.equal(ageInDays('2026-09-13T00:00:00Z', NOW), 0);
+    assert.equal(ageInDays('2026-09-12T23:59:59Z', NOW), 1);
+    assert.equal(ageInDays('2026-09-12T00:00:00Z', NOW), 1);
+    assert.equal(ageInDays('2026-09-14T03:00:00Z', NOW), 0);
+    assert.equal(ageInDays('', NOW), null);
   });
 
   it('says the countries a remote role is remote in', () => {
@@ -357,6 +365,11 @@ describe('selection', () => {
     ];
     assert.deepEqual(sortForDisplay(rows).map((j) => j.id), ['4', '3', '1', '2', '5']);
     assert.deepEqual(sortForDisplay([...rows].reverse()).map((j) => j.id), ['4', '3', '1', '2', '5']);
+    // Read down the column, the ages never go back.
+    const hours = [5, 14, 20, 31, 35, 36, 47, 60, 61];
+    const spread = hours.map((n, i) => job({ id: `${i}`, company: 'ZYXWVUTSR'[i], updatedAt: new Date(NOW - n * 3_600_000).toISOString() }));
+    const ages = sortForDisplay(spread).map((row) => ageInDays(row.updatedAt, NOW));
+    assert.deepEqual(ages, [...ages].sort((a, b) => a - b));
   });
 
   it('puts a role open in two regions in the home list', () => {
