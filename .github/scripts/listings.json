@@ -5,9 +5,61 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-21T23:07:40.481Z",
-  "count": 2076,
+  "listingsChangedAt": "2026-12-22T00:19:44.251Z",
+  "count": 2073,
   "listings": [
+    {
+      "id": "6def2bea-331a-4e1f-bc9a-3121183fd3cf",
+      "company": "State of Wisconsin Investment Board",
+      "title": "UI/UX Intern",
+      "locations": [
+        "Madison, WI"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Other",
+      "family": "Software",
+      "role": "Other",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4469798038/",
+      "url": "https://trueinterview.io/jobs/state-of-wisconsin-investment-board-ui-ux-intern-6def2bea331a",
+      "postedAt": "2026-12-21T23:29:00.000Z",
+      "updatedAt": "2026-12-21T23:29:00.000Z"
+    },
+    {
+      "id": "8144d62a-c0d1-46e2-b960-4b2ad3af4a5a",
+      "company": "Mercedes-Benz Research & Development North America, Inc.",
+      "title": "AI Program Manager Intern",
+      "locations": [
+        "San Jose, CA"
+      ],
+      "cities": [
+        "San Jose, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Product & Design",
+      "family": "Software",
+      "role": "Product Manager",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504892557/",
+      "url": "https://trueinterview.io/jobs/mercedes-benz-research-and-development-north-america-inc-ai-program-8144d62ac0d1",
+      "postedAt": "2026-12-21T22:44:00.000Z",
+      "updatedAt": "2026-12-21T22:44:00.000Z"
+    },
     {
       "id": "4c95b18c-74d5-4a16-b9a8-bf0545a20fb1",
       "company": "Booz Allen Hamilton",
@@ -53571,138 +53623,6 @@
       "url": "https://trueinterview.io/jobs/sap-it-business-systeme-sap-china-ixp-intern-full-stack-ai-native-59e60858c61c",
       "postedAt": "2026-10-23T04:21:03.000Z",
       "updatedAt": "2026-10-23T04:21:03.000Z"
-    },
-    {
-      "id": "1e58caea-c43d-41f7-9d6a-4163ca2c7305",
-      "company": "abbvie",
-      "title": "2027 Project Engineering Co-op (Jan - July) (Undergraduate)",
-      "locations": [
-        "Worcester, MA, United States",
-        "Worcester, Massachusetts, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Hardware & Engineering",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.smartrecruiters.com/AbbVie/3743990016344757-2027-project-engineering-co-op-jan-july-undergraduate-?oga=true",
-      "url": "https://trueinterview.io/jobs/abbvie-2027-project-engineering-co-op-jan-july-undergraduate-1e58caeac43d",
-      "postedAt": "2026-10-23T00:00:00.000Z",
-      "updatedAt": "2026-10-23T00:00:00.000Z"
-    },
-    {
-      "id": "4d352330-1ba8-4e86-87b5-4f95e07bc637",
-      "company": "abbvie",
-      "title": "2027 Validation Engineering Co-Op (Jan-July) (Undergraduate)",
-      "locations": [
-        "Worcester, MA, United States",
-        "Worcester, Massachusetts, United States"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Other",
-      "family": "Quantitative Finance",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.smartrecruiters.com/AbbVie/3743990016344666-2027-validation-engineering-co-op-jan-july-undergraduate-?oga=true",
-      "url": "https://trueinterview.io/jobs/abbvie-2027-validation-engineering-co-op-jan-july-undergraduate-4d3523301ba8",
-      "postedAt": "2026-10-23T00:00:00.000Z",
-      "updatedAt": "2026-10-23T00:00:00.000Z"
-    },
-    {
-      "id": "ee510f37-73e1-4343-97c2-b4d0bf427c61",
-      "company": "opensesame",
-      "title": "AI Product Builder Intern",
-      "locations": [
-        "Remote, Austin",
-        "Remote"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "remote",
-      "category": "Other",
-      "family": "Software",
-      "role": "Other",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://boards.greenhouse.io/opensesame/jobs/8313424?gh_jid=8313424",
-      "url": "https://trueinterview.io/jobs/opensesame-ai-product-builder-intern-ee510f3773e1",
-      "postedAt": "2026-10-23T00:00:00.000Z",
-      "updatedAt": "2026-10-23T00:00:00.000Z"
-    },
-    {
-      "id": "1555a10b-b78a-4c4a-850d-e00b87a00c34",
-      "company": "palantir",
-      "title": "Forward Deployed Software Engineer, Internship - Warp Speed",
-      "locations": [
-        "New York, NY"
-      ],
-      "cities": [
-        "New York, NY"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "new-grad",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "bigtech-careers",
-      "applyUrl": "https://jobs.lever.co/palantir/b3d81928-6c26-432f-8a0a-36602c2eefcb",
-      "url": "https://trueinterview.io/jobs/palantir-forward-deployed-software-engineer-internship-warp-speed-1555a10bb78a",
-      "postedAt": "2026-10-22T00:00:00.000Z",
-      "updatedAt": "2026-10-23T00:00:00.000Z"
-    },
-    {
-      "id": "b6e6dda4-4d09-4cba-8271-2cc3a436a7cc",
-      "company": "skydio",
-      "title": "Frontend Software Engineer Intern - Summer 2027",
-      "locations": [
-        "San Mateo, California, United States"
-      ],
-      "cities": [
-        "San Mateo, CA"
-      ],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Frontend Engineer",
-      "seniority": "junior",
-      "level": "experienced",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "1point3acres",
-      "applyUrl": "https://jobs.ashbyhq.com/skydio/89bb6fee-3cd2-4e0b-a1c2-c73de8c1f9bd/application",
-      "url": "https://trueinterview.io/jobs/skydio-frontend-software-engineer-intern-summer-2027-b6e6dda44d09",
-      "postedAt": "2026-10-23T00:00:00.000Z",
-      "updatedAt": "2026-10-23T00:00:00.000Z"
     }
   ]
 }
