@@ -18,10 +18,12 @@
     "🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)",
     "📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)",
     "🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)",
-    "📦 For every row as JSON, see [listings.json](./.github/scripts/listings.json)"
+    "📦 For every role as a table you can search, see [listings.csv](./listings.csv); as JSON, see [listings.json](./.github/scripts/listings.json)"
   ],
   "files": {
     "home": "README.md",
-    "global": "README-Global.md"
+    "global": "README-Global.md",
+    "offSeason": "README-Off-Season.md",
+    "csv": "listings.csv"
   }
 }

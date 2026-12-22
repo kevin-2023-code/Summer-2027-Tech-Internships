@@ -12,7 +12,7 @@ import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { dirname, join } from 'node:path';
 import { DEFAULT_API_BASE, fetchAllJobs } from './lib/api.mjs';
-import { dedupeByApplication, sortJobs } from './lib/select.mjs';
+import { dedupeByApplication, hasDirectApplyLink, sortJobs, withoutReferrer } from './lib/select.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
 export const LISTINGS_PATH = join(HERE, 'listings.json');
@@ -26,6 +26,31 @@ const CONFIG_PATH = join(HERE, 'config.json');
  * degraded read — thousands to a handful — which no legitimate hour produces.
  */
 const COLLAPSE_FLOOR = 0.5;
+
+/** What a row of listings.json holds: the API's own fields, by name, in this order. */
+const FIELDS = [
+  'id', 'company', 'title', 'locations', 'cities', 'countries', 'remote', 'family', 'category', 'role', 'seniority',
+  'level', 'kind', 'eligibility', 'minYears', 'education', 'pay', 'applyUrl', 'url', 'postedAt', 'updatedAt',
+];
+
+/**
+ * A row as the data file carries it.
+ *
+ * Named fields rather than everything the API sends, so a field added there is
+ * published here on purpose or not at all. `applyUrl` holds an employer's own
+ * page or nothing: a link to another board's copy of a posting is one the list
+ * does not print either.
+ */
+export function publicRow(job) {
+  const row = Object.fromEntries(FIELDS.filter((name) => job[name] !== undefined).map((name) => [name, job[name]]));
+  return { ...row, applyUrl: hasDirectApplyLink(job) ? withoutReferrer(job.applyUrl) : null };
+}
+
+/** The file: what it is, then one row per line, so a diff of it is a list of roles. */
+export function dataFile({ listings, ...about }) {
+  const head = JSON.stringify({ ...about, count: listings.length }, null, 2).replace(/\n}$/, '');
+  return `${head},\n  "listings": [\n${listings.map((row) => `    ${JSON.stringify(row)}`).join(',\n')}\n  ]\n}\n`;
+}
 
 function argValue(flag) {
   const index = process.argv.indexOf(flag);
@@ -43,7 +68,7 @@ async function main() {
   // file is the list itself and not a bag the renderer has to clean up. Two
   // consumers already read it: the renderer, and anyone who would rather have
   // the JSON than the table.
-  const listings = sortJobs(dedupeByApplication(jobs));
+  const listings = sortJobs(dedupeByApplication(jobs)).map(publicRow);
   const allowCollapse = process.argv.includes('--allow-collapse');
   const dropped = jobs.length - listings.length;
 
@@ -89,26 +114,23 @@ async function main() {
 
   await writeFile(
     LISTINGS_PATH,
-    `${JSON.stringify(
-      {
-        // Every field a consumer needs to know what this file IS, before the
-        // rows: which query produced it, when it last MOVED, and from where.
-        source: `${base}/api/v1/jobs`,
-        query: config.query,
-        listingsChangedAt: new Date().toISOString(),
-        count: listings.length,
-        listings,
-      },
-      null,
-      2,
-    )}\n`,
+    dataFile({
+      // Every field a consumer needs to know what this file IS, before the
+      // rows: which query produced it, when it last MOVED, and from where.
+      source: `${base}/api/v1/jobs`,
+      query: config.query,
+      listingsChangedAt: new Date().toISOString(),
+      listings,
+    }),
     'utf8',
   );
 
   console.log(`Wrote ${listings.length} listings (${pages} pages, ${total} reported by the API, ${dropped} duplicate applications folded).`);
 }
 
-main().catch((err) => {
-  console.error(`fetch failed: ${err.message}`);
-  process.exitCode = 1;
-});
+if (process.argv[1] === fileURLToPath(import.meta.url)) {
+  main().catch((err) => {
+    console.error(`fetch failed: ${err.message}`);
+    process.exitCode = 1;
+  });
+}

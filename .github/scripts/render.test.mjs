@@ -9,17 +9,15 @@
 import assert from 'node:assert/strict';
 import { describe, it } from 'node:test';
 
-import { ageLabel, asksAdvancedDegree, escapeHtml, flagsOf, locationLabel, markers, safeUrl, siteUrl } from './lib/format.mjs';
+import { ageLabel, asksAdvancedDegree, cellText, flagsOf, locationLabel, markers, safeUrl, siteUrl, tidyTitle } from './lib/format.mjs';
 import {
   AGGREGATOR_HOSTS,
   anchorOf,
-  CATEGORIES,
   countryUnknown,
   dedupeByApplication,
-  groupByCategory,
+  dedupeByRow,
   hasDirectApplyLink,
   hostOf,
-  inListedField,
   sortForDisplay,
   sortJobs,
   splitByRegion,
@@ -38,7 +36,7 @@ import {
   renderTable,
   replaceBlock,
 } from './lib/markdown.mjs';
-import { companyKey, companyLabel } from './lib/companies.mjs';
+import { companyKey, companyLabel, displayNames, tradingName } from './lib/companies.mjs';
 import { COMPANY_SEGMENTS } from './lib/company-registry.mjs';
 import { BIG_TECH, SECTORS, SIZES, coverage, inSizeCut, segmentOf } from './lib/segments.mjs';
 
@@ -60,8 +58,6 @@ function job(over = {}) {
     seniority: 'new-grad',
     level: 'newgrad',
     kind: 'newgrad',
-    sponsorship: null,
-    source: 'ats-boards',
     applyUrl: 'https://jobs.example.com/1',
     url: 'https://trueinterview.io/jobs/1',
     postedAt: daysAgo(1),
@@ -83,9 +79,34 @@ const page = (over = {}) =>
     ...over,
   });
 
+/** The rows of the tables in a rendering, without their header and rule. */
+const rowsIn = (markdown) => markdown.split('\n').filter((line) => /^\| (?!Company |---)/.test(line));
+
+/** The cells of one row. */
+const cellsOf = (line) => line.split(/(?<!\\)\|/).slice(1, -1).map((cell) => cell.replace(/\u2060/g, '').trim());
+
 describe('cells', () => {
-  it('escapes text a posting controls', () => {
-    assert.equal(escapeHtml('<script>&"'), '&lt;script&gt;&amp;&quot;');
+  it('prints what a posting says, whatever Markdown would make of it', () => {
+    assert.equal(cellText('<script>&'), '&lt;script&gt;&amp;');
+    assert.equal(cellText('Engineer | IoT [2027] *new* a_b_c `x` ~y~ $5'), 'Engineer \\| IoT \\[2027\\] \\*new\\* a\\_b\\_c \\`x\\` \\~y\\~ \\$5');
+    assert.equal(cellText('one\n\ntwo\tthree '), 'one two three');
+    assert.equal(cellText(null), '');
+  });
+
+  it('does not let GitHub link an address or turn a word into a picture', () => {
+    const blank = '\u200b';
+    assert.equal(cellText('see www.acme.com'), `see www.${blank}acme.com`);
+    assert.equal(cellText('at https://acme.com'), `at https://${blank}acme.com`);
+    assert.equal(cellText('mail jobs@acme.com'), `mail jobs@${blank}acme.com`);
+    assert.equal(cellText(':tada: Intern'), `:${blank}tada: Intern`);
+    // None of these is an address or a picture.
+    assert.equal(cellText('CareerStart@SAS: Spring 2027:Technical'), 'CareerStart@SAS: Spring 2027:Technical');
+  });
+
+  it('trims the comma or dash an export left at the end of a title', () => {
+    assert.equal(tidyTitle('Test Engineering Co-Op, Spring 2027,'), 'Test Engineering Co-Op, Spring 2027');
+    assert.equal(tidyTitle('Software Engineer - '), 'Software Engineer');
+    assert.equal(tidyTitle('Engineer (C++)'), 'Engineer (C++)');
   });
 
   it('refuses a URL that is not http(s), however it is spelled', () => {
@@ -107,10 +128,10 @@ describe('cells', () => {
     assert.equal(ageLabel(213), '7mo');
   });
 
-  it('leads with Remote, and names the countries it is remote in', () => {
+  it('says the countries a remote role is remote in', () => {
     assert.equal(
       locationLabel(job({ remote: 'remote', countries: ['United States', 'Canada'], cities: [] })),
-      'Remote — United States, Canada',
+      'Remote (US, Canada)',
     );
     assert.equal(locationLabel(job({ remote: 'remote', countries: ['Other'], cities: [] })), 'Remote');
   });
@@ -146,7 +167,7 @@ describe('cells', () => {
         locations: ['Mountain View, CA, USA', 'Mountain View (US-MTV-EMF680)', 'Mountain View, CA, United States'],
       }),
     );
-    assert.equal(label, 'Mountain View, CA, USA');
+    assert.equal(label, 'Mountain View, CA');
   });
 
   it('falls back to the country, then to a dash, when the posting names no place', () => {
@@ -154,21 +175,21 @@ describe('cells', () => {
     assert.equal(locationLabel(job({ cities: [], locations: [], countries: [] })), '—');
   });
 
-  it('does not say "hybrid" twice when the posting already said it once', () => {
+  it('says "hybrid" once, after the place', () => {
     assert.equal(
       locationLabel(job({ remote: 'hybrid', cities: [], locations: ['Hybrid (UK)'], countries: ['United Kingdom'] })),
-      'Hybrid (UK)',
+      'UK (hybrid)',
     );
     assert.equal(
       locationLabel(job({ remote: 'hybrid', cities: ['Dublin'], locations: ['Dublin'], countries: ['Ireland'] })),
-      'Dublin (hybrid)',
+      'Dublin, Ireland (hybrid)',
     );
   });
 
   it('escapes a location that tries to close the table', () => {
-    const label = locationLabel(job({ cities: [], locations: ['</td></tr></table><script>x</script>'] }));
-    assert.ok(!label.includes('<script>'));
-    assert.ok(!label.includes('</table>'));
+    const label = locationLabel(job({ cities: [], locations: ['</table>|<script>x</script>'] }));
+    assert.ok(!/<(?!br>)/.test(label), label);
+    assert.ok(!/(?<!\\)\|/.test(label), label);
   });
 });
 
@@ -195,11 +216,25 @@ describe('flags', () => {
 
   it('marks only what the row can actually evidence', () => {
     assert.equal(markers(job()), '');
-    assert.equal(markers(job({ bigTech: true })), '🔥');
-    assert.equal(markers(job({ bigTech: true, title: 'Research Intern (PhD)' })), '🔥 🎓');
-    // No row can be flagged for sponsorship or work mode: the field is null on
-    // every row the API returns, and a flag nothing fills is a wrong legend.
-    assert.deepEqual(flagsOf(job({ sponsorship: 'U.S. Citizenship is Required', remote: 'remote' })), []);
+    assert.equal(markers(job({ title: 'Research Intern (PhD)' })), '🎓');
+    assert.equal(markers(job({ eligibility: ['no_sponsorship', 'clearance_required'] })), '🛂 🛡️');
+    assert.equal(markers(job({ eligibility: ['sponsors_visa'] })), '✅');
+    // Read and silent, never read, and a word this file does not know.
+    for (const eligibility of [[], null, undefined, ['something_new']]) assert.equal(markers(job({ eligibility })), '');
+  });
+
+  it('flies the U.S. flag only over a role in the United States', () => {
+    const eligibility = ['citizen_only'];
+    assert.equal(markers(job({ eligibility })), '🇺🇸');
+    assert.equal(markers(job({ eligibility, countries: ['Canada', 'United States'] })), '🇺🇸');
+    assert.equal(markers(job({ eligibility, countries: ['Australia'] })), '🪪');
+    assert.equal(markers(job({ eligibility, countries: [] })), '🪪');
+  });
+
+  it('keeps the mark about the employer out of the role’s own', () => {
+    const bigTech = job({ bigTech: true, title: 'Research Intern (PhD)' });
+    assert.deepEqual(flagsOf(bigTech).map((flag) => flag.emoji), ['🔥', '🎓']);
+    assert.equal(markers(bigTech), '🎓');
   });
 
   it('calls an employer Big Tech only when the registry says so', () => {
@@ -229,6 +264,7 @@ describe('which rows are listed', () => {
       'https://uk.indeed.com/viewjob?jk=1',
       'https://www.efinancialcareers.hk/jobs-1',
       'https://www.glassdoor.co.uk/job-listing/1',
+      'https://apply.example.com/indeed/r-app/1',
     ]) {
       assert.ok(!hasDirectApplyLink(job({ applyUrl })), applyUrl);
     }
@@ -237,6 +273,7 @@ describe('which rows are listed', () => {
   it('does not mistake an employer whose name contains a board for the board', () => {
     assert.ok(hasDirectApplyLink(job({ applyUrl: 'https://careers.notlinkedin.com/1' })));
     assert.ok(hasDirectApplyLink(job({ applyUrl: 'https://indeedflex.example.com/1' })));
+    assert.ok(hasDirectApplyLink(job({ applyUrl: 'https://careers.example.com/jobs/linkedin-ads-engineer' })));
   });
 
   it('leaves out a row with no usable link at all', () => {
@@ -252,13 +289,6 @@ describe('which rows are listed', () => {
       assert.match(host, /^[a-z0-9-]+(\.[a-z0-9-]+)+$/, host);
       assert.ok(!host.startsWith('www.'), host);
     }
-  });
-
-  it('has no section for IT support, and files nothing there under another heading', () => {
-    assert.ok(!inListedField(job({ family: 'IT & Support' })));
-    assert.ok(!inListedField(job({ family: null })));
-    assert.ok(inListedField(job({ family: 'Quantitative Finance' })));
-    assert.deepEqual(groupByCategory([job({ family: 'IT & Support' }), job({ family: 'Healthcare' })]), []);
   });
 
   it('puts an undated posting in no window', () => {
@@ -294,6 +324,16 @@ describe('selection', () => {
   it('never folds rows that have no application URL to compare', () => {
     const kept = dedupeByApplication([job({ id: 'a', applyUrl: null }), job({ id: 'b', applyUrl: null })]);
     assert.equal(kept.length, 2);
+  });
+
+  it('folds two rows a reader could not tell apart, and keeps the newer', () => {
+    const rows = [
+      job({ id: 'new', companyLabel: 'Shield AI', applyUrl: 'https://grnh.se/1' }),
+      job({ id: 'old', companyLabel: 'Shield AI', applyUrl: 'https://job-boards.greenhouse.io/shield/jobs/1', title: 'Software Engineer,' }),
+      job({ id: 'elsewhere', companyLabel: 'Shield AI', cities: [], locations: ['Boston, MA'] }),
+      job({ id: 'other', companyLabel: 'Acme' }),
+    ];
+    assert.deepEqual(dedupeByRow(rows).map((j) => j.id), ['new', 'elsewhere', 'other']);
   });
 
   it('orders the data file newest first, and totally', () => {
@@ -336,68 +376,65 @@ describe('selection', () => {
     assert.ok(countryUnknown(rows[0]));
     assert.ok(countryUnknown(rows[1]));
   });
-
-  it('keeps the category order and drops the sections nothing landed in', () => {
-    const grouped = groupByCategory([
-      job({ family: 'Product & Design' }),
-      job({ family: 'Software' }),
-      job({ family: 'Quantitative Finance' }),
-    ]);
-    assert.deepEqual(grouped.map((b) => b.title), ['Software Engineering', 'Quantitative Finance', 'Product & Design']);
-  });
-
-  it('cuts the list into the five sections, in reading order', () => {
-    assert.deepEqual(CATEGORIES.map((c) => c.family), [
-      'Software',
-      'Data & AI',
-      'Quantitative Finance',
-      'Hardware & Engineering',
-      'Product & Design',
-    ]);
-  });
 });
 
 describe('the table', () => {
-  it('has the five columns, in order', () => {
-    const table = renderTable([job()], NOW);
-    assert.ok(
-      table.includes('<tr><th>Company</th><th>Role</th><th>Location</th><th>Application</th><th>Age</th></tr>'),
+  const table = (jobs, over = {}) => renderTable(jobs, { now: NOW, ...over });
+  const heads = (markdown) => cellsOf(markdown.split('\n')[0]);
+
+  it('has the five columns, in order, and two more when it is asked for them', () => {
+    assert.deepEqual(heads(table([job()])), ['Company', 'Role', 'Location', 'Application', 'Age']);
+    assert.deepEqual(heads(table([job()], { term: true, pay: true })), ['Company', 'Role', 'Location', 'Term', 'Pay', 'Application', 'Age']);
+  });
+
+  it('gives every row as many cells as the header, whatever its title holds', () => {
+    const out = table(
+      [job(), job({ title: 'A | B || C \\| D', company: 'X | Y' }), job({ title: '', company: '', cities: [], locations: [], countries: [] })],
+      { term: true, pay: true },
     );
+    for (const line of out.split('\n')) assert.equal(cellsOf(line).length, 7, line);
   });
 
   it('repeats a company as ↳ and names it again when it changes', () => {
-    const table = renderTable(
-      [job({ company: 'Acme' }), job({ company: 'Acme' }), job({ company: 'Globex' })],
-      NOW,
-    );
-    assert.equal(table.match(/<strong>Acme<\/strong>/g).length, 1);
-    assert.equal(table.match(/<td>↳<\/td>/g).length, 1);
-    assert.ok(table.includes('<strong>Globex</strong>'));
+    const out = rowsIn(table([job({ company: 'Acme' }), job({ company: 'Acme' }), job({ company: 'Globex' })]));
+    assert.deepEqual(out.map((line) => cellsOf(line)[0]), ['**Acme**', '↳', '**Globex**']);
   });
 
-  it('prints the role as plain text with its flags after it', () => {
-    const table = renderTable([job({ title: 'Research Intern (PhD)', bigTech: true })], NOW);
-    assert.ok(table.includes('<td>Research Intern (PhD) 🔥 🎓</td>'));
+  it('prints the employer’s mark before its name and the role’s after its title', () => {
+    const [company, role] = cellsOf(rowsIn(table([job({ title: 'Research Intern (PhD)', bigTech: true })]))[0]);
+    assert.equal(company, '🔥 **Acme**');
+    assert.equal(role, 'Research Intern (PhD) 🎓');
+  });
+
+  it('prints the term and the pay as the posting gives them, or an empty cell', () => {
+    const pay = { min: 45, max: 60, currency: 'USD', period: 'hour', stated: true };
+    const [first, second] = rowsIn(table([job({ title: 'Co-Op, Spring 2027', pay }), job()], { term: true, pay: true }));
+    assert.deepEqual(cellsOf(first).slice(3, 5), ['Spring 2027', '$45–60/hr']);
+    assert.deepEqual(cellsOf(second).slice(3, 5), ['', '']);
   });
 
   it('sends the button to the employer and the icon to the role on the site', () => {
-    const table = renderTable([job({ applyUrl: 'https://jobs.example.com/1?a=1&b=2' })], NOW);
+    const out = table([job({ applyUrl: 'https://jobs.example.com/1?a=1&b=2' })]);
     assert.ok(
-      table.includes(
-        `<td><a href="https://jobs.example.com/1?a=1&amp;b=2"><img src="${APPLY_BUTTON}" alt="Apply" width="70"></a> ` +
-          `<a href="https://trueinterview.io/jobs/1"><img src="${SITE_ICON}" alt="TrueInterview" width="22"></a></td>`,
+      out.includes(
+        `| [![Apply](${APPLY_BUTTON})](https://jobs.example.com/1?a=1&b=2) [![TrueInterview](${SITE_ICON})](https://trueinterview.io/jobs/1) |`,
       ),
     );
     // Exactly two links per row: the title is not one of them.
-    assert.equal(table.match(/<a href=/g).length, 2);
+    assert.equal(out.match(/\]\(https:/g).length, 2);
+  });
+
+  it('writes a link nothing inside it can end', () => {
+    const out = table([job({ applyUrl: 'https://jobs.example.com/a(b)|c' })]);
+    assert.ok(out.includes('](https://jobs.example.com/a%28b%29%7Cc)'), out);
   });
 
   it('tags the site icon with the campaign and leaves the employer button alone', () => {
     const tag = 'utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships';
-    const table = renderTable([job({ applyUrl: 'https://jobs.example.com/1?a=1&b=2' })], NOW, 'summer-2027-tech-internships');
-    assert.ok(table.includes(`<a href="https://trueinterview.io/jobs/1?${tag.replaceAll('&', '&amp;')}">`));
-    assert.ok(table.includes('<a href="https://jobs.example.com/1?a=1&amp;b=2">'));
-    assert.ok(!renderTable([job()], NOW).includes('utm_'));
+    const out = table([job({ applyUrl: 'https://jobs.example.com/1?a=1&b=2' })], { campaign: 'summer-2027-tech-internships' });
+    assert.ok(out.includes(`(https://trueinterview.io/jobs/1?${tag})`));
+    assert.ok(out.includes('(https://jobs.example.com/1?a=1&b=2)'));
+    assert.ok(!table([job()]).includes('utm_'));
   });
 
   it('siteUrl keeps existing parameters and the fragment, and only touches the site', () => {
@@ -411,27 +448,26 @@ describe('the table', () => {
   });
 
   it('renders an unlinkable URL as nothing rather than a dead link', () => {
-    const table = renderTable([job({ applyUrl: 'javascript:alert(1)', url: 'javascript:alert(2)' })], NOW);
-    assert.ok(!table.includes('javascript:'));
-    assert.ok(table.includes('<td>—</td>'));
+    const out = table([job({ applyUrl: 'javascript:alert(1)', url: 'javascript:alert(2)' })]);
+    assert.ok(!out.includes('javascript:'));
+    assert.equal(cellsOf(rowsIn(out)[0])[3], '—');
   });
 
   it('escapes a hostile title instead of rendering it', () => {
-    const table = renderTable([job({ title: 'SWE <img src=x onerror=alert(1)>' })], NOW);
-    assert.ok(!table.includes('<img src=x'));
-    assert.ok(table.includes('&lt;img src=x onerror=alert(1)&gt;'));
+    const out = table([job({ title: 'SWE <img src=x onerror=alert(1)> [x](javascript:alert(1))' })]);
+    assert.ok(!out.includes('<img'));
+    assert.ok(out.includes('&lt;img src=x onerror=alert(1)&gt; \\[x\\](javascript:alert(1))'));
   });
 
   it('puts every row on one line, ending in its age', () => {
-    const table = renderTable([job({ updatedAt: daysAgo(5) }), job({ updatedAt: null })], NOW);
-    const rows = table.split('\n').filter((line) => line.startsWith('<tr><td>'));
+    const rows = rowsIn(table([job({ updatedAt: daysAgo(5) }), job({ updatedAt: null })]));
     assert.equal(rows.length, 2);
-    assert.ok(rows[0].endsWith('<td>5d</td></tr>'));
-    assert.ok(rows[1].endsWith('<td>—</td></tr>'));
+    assert.ok(rows[0].endsWith('| 5d |'));
+    assert.ok(rows[1].endsWith('| — |'));
   });
 
   it('renders nothing at all for no rows, rather than an empty table', () => {
-    assert.equal(renderTable([], NOW), '');
+    assert.equal(table([]), '');
   });
 });
 
@@ -455,7 +491,22 @@ describe('the page', () => {
     const out = page({ jobs: rows, days: 60 });
     assert.ok(out.includes('### Browse 3 roles by category'));
     assert.ok(out.includes('(2)') && out.includes('(1)'));
-    assert.equal(out.split('\n').filter((line) => line.startsWith('<tr><td>')).length, 3);
+    assert.equal(rowsIn(out).length, 3);
+  });
+
+  it('says how many roles of a section went up today', () => {
+    const out = page({ jobs: [...rows, job({ id: 'today', updatedAt: daysAgo(0) })] });
+    assert.match(out, /Software Engineering\]\(#-software-engineering\)\*\* \(3\) · 1 new today$/m);
+    assert.match(out, /Machine Learning\]\([^)]+\)\*\* \(1\)$/m);
+  });
+
+  it('has a Pay column only when enough of its roles state their pay', () => {
+    const pay = { min: 45, max: 60, currency: 'USD', period: 'hour', stated: true };
+    const list = (paid) => Array.from({ length: 10 }, (_, i) => job({ id: `p${i}`, title: `Engineer ${i}`, pay: i < paid ? pay : null }));
+    assert.ok(page({ jobs: list(2) }).includes('| Location | Pay | Application |'));
+    assert.ok(page({ jobs: list(2) }).includes('Pay is read from the posting.'));
+    assert.ok(!page({ jobs: list(1) }).includes('| Pay |'));
+    assert.ok(!page({ jobs: list(1) }).includes('Pay is read from the posting.'));
   });
 
   it('narrows by age, dropping the oldest and stating the window', () => {
@@ -468,20 +519,25 @@ describe('the page', () => {
 
   it('prints the top matter in order: index, product, legend, pointers, window, tables', () => {
     const out = page({ jobs: rows });
-    const order = ['### Browse', 'The product line.', '## Legend', 'Looking for something else?', 'Posted in the last', '<table>'];
+    const order = ['### Browse', 'The product line.', '## Legend', 'Looking for something else?', 'Posted in the last', '| Company |'];
     const positions = order.map((needle) => out.indexOf(needle));
     assert.ok(positions.every((at) => at !== -1), JSON.stringify(positions));
     assert.deepEqual([...positions].sort((a, b) => a - b), positions);
   });
 
-  it('puts in the legend only the flags a printed row carries', () => {
+  it('puts in the legend only the marks a printed row carries', () => {
     const fire = page({ jobs: rows });
     assert.ok(fire.includes('- 🔥 '));
-    assert.ok(!fire.includes('- 🎓 '));
-    const none = page({ jobs: [job()] });
-    assert.ok(!none.includes('## Legend'));
-    // The flags this data cannot fill are in no legend at all.
-    for (const emoji of ['🛂', '🇺🇸', '🔒', '🆕', '🌐']) assert.ok(!fire.includes(emoji), emoji);
+    for (const emoji of ['🎓', '🛂', '🇺🇸', '🪪', '🛡️', '✅']) assert.ok(!fire.includes(emoji), emoji);
+    assert.ok(!page({ jobs: [job()] }).includes('## Legend'));
+    // A mark on a role too old for the page is on no row of it either.
+    assert.ok(!page({ jobs: [job(), job({ updatedAt: daysAgo(40), eligibility: ['no_sponsorship'] })], days: 30 }).includes('🛂'));
+  });
+
+  it('says what a missing mark means as soon as one is there to miss', () => {
+    const silence = 'A role without a visa or citizenship mark';
+    assert.ok(page({ jobs: [job({ eligibility: ['no_sponsorship'] }), job()] }).includes(silence));
+    assert.ok(!page({ jobs: rows }).includes(silence));
   });
 
   it('has none of the things the page used to send a reader away to', () => {
@@ -494,7 +550,7 @@ describe('the page', () => {
   it('says the list is empty rather than rendering an empty page', () => {
     const out = page({ jobs: [job({ updatedAt: daysAgo(90) })], days: 30 });
     assert.ok(out.includes('_No roles with a direct application link were posted in the last 30 days._'));
-    assert.ok(!out.includes('<table>'));
+    assert.equal(rowsIn(out).length, 0);
     assert.ok(out.startsWith(BLOCK_START));
     assert.ok(out.endsWith(BLOCK_END));
   });
@@ -523,7 +579,7 @@ describe('the byte budget', () => {
     assert.ok(Buffer.byteLength(render(days + 1), 'utf8') > maxBytes);
     // Every row inside the window is on the page: nothing was sampled out.
     const expected = many.filter((row) => withinDays(row, days, NOW)).length;
-    assert.equal(render(days).split('\n').filter((line) => line.startsWith('<tr><td>')).length, expected);
+    assert.equal(rowsIn(render(days)).length, expected);
   });
 
   it('fails the run rather than publishing a page no window can fit', () => {
@@ -552,6 +608,18 @@ describe('writing the file', () => {
     const after = page({ jobs: rows, now: NOW + 86_400_000 });
     assert.notEqual(before, after);
     assert.equal(changedBeyondClock(before, after), false);
+  });
+
+  it('does not count yesterday’s new roles no longer being new today', () => {
+    const rows = [job({ id: 'a', updatedAt: daysAgo(0) }), job({ id: 'b', company: 'Globex', updatedAt: daysAgo(9) })];
+    const before = page({ jobs: rows, now: NOW });
+    assert.ok(before.includes('1 new today'));
+    assert.equal(changedBeyondClock(before, page({ jobs: rows, now: NOW + 86_400_000 })), false);
+  });
+
+  it('rewrites a page nothing moved on once its ages are two days old', () => {
+    const rows = [job({ id: 'a', updatedAt: daysAgo(4) })];
+    assert.equal(changedBeyondClock(page({ jobs: rows, now: NOW }), page({ jobs: rows, now: NOW + 2 * 86_400_000 })), true);
   });
 
   it('still counts a role arriving or leaving as a change', () => {
@@ -587,10 +655,57 @@ describe('one employer, one name', () => {
   });
 });
 
+describe('the name a row prints', () => {
+  it('leaves off how a company is registered', () => {
+    for (const [raw, printed] of [
+      ['BAE Systems, Inc.', 'BAE Systems'],
+      ['Podium Systems Private Limited', 'Podium Systems'],
+      ['ROHDE & SCHWARZ GmbH & Co. KG', 'ROHDE & SCHWARZ'],
+      ['Audi Motorsport AG', 'Audi Motorsport'],
+      ['Hewlett Packard Enterprise | HPE', 'Hewlett Packard Enterprise'],
+      // What is left would not be the name.
+      ['SAS', 'SAS'],
+      ['The Nuclear Company', 'The Nuclear Company'],
+      ['Fox Corporation', 'Fox Corporation'],
+    ]) {
+      assert.equal(tradingName(raw), printed, raw);
+    }
+  });
+
+  it('gives a name that came without capitals its own, or the ones a person settled', () => {
+    assert.equal(tradingName('parallel-systems'), 'Parallel Systems');
+    assert.equal(tradingName('geoquip marine'), 'Geoquip Marine');
+    assert.equal(tradingName('raft-company-website'), 'Raft');
+    assert.equal(tradingName('thyssenkrupp'), 'thyssenkrupp');
+  });
+
+  it('is one name for every spelling the list holds, whichever row came first', () => {
+    const spellings = ['SharkNinja', 'Sharkninja', 'Lucidmotors', 'Lucid Motors', 'Intel', 'Intel Corporation', 'Fox Corporation', 'WSP', 'wsp'];
+    const printed = ['SharkNinja', 'SharkNinja', 'Lucid Motors', 'Lucid Motors', 'Intel', 'Intel', 'Fox Corporation', 'WSP', 'WSP'];
+    for (const list of [spellings, [...spellings].reverse()]) {
+      const names = displayNames(list);
+      assert.deepEqual(spellings.map((raw) => names.get(raw)), printed);
+    }
+  });
+
+  it('keeps two names apart when neither is written in Latin letters', () => {
+    const names = displayNames(['株式会社アルファ', '株式会社ベータ', '']);
+    assert.equal(names.get('株式会社アルファ'), '株式会社アルファ');
+    assert.equal(names.get('株式会社ベータ'), '株式会社ベータ');
+    assert.equal(names.get(''), '');
+  });
+});
+
 describe('the company registry', () => {
   it('answers for a company it has never heard of, without guessing', () => {
     assert.deepEqual(segmentOf('Zzz Definitely Not A Real Employer'), { sector: null, size: null });
     assert.deepEqual(segmentOf(''), { sector: null, size: null });
+  });
+
+  it('knows a company by its name, however it is registered', () => {
+    assert.deepEqual(segmentOf('Intel Corporation'), segmentOf('Intel'));
+    assert.deepEqual(segmentOf('Synopsys Inc'), segmentOf('Synopsys'));
+    assert.notEqual(segmentOf('Intel').size, null);
   });
 
   it('is keyed on the slug every other surface files a company under', () => {

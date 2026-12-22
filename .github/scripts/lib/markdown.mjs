@@ -1,15 +1,21 @@
 // Rows in, Markdown out.
 //
 // The README IS the list: every role inside the window on one page a reader
-// can Ctrl+F, in five category sections, newest first. There are no filter
-// pages and no folds — the one thing that bounds the page is GitHub's own
-// rendering limit, and the page meets it by narrowing its AGE WINDOW (see
-// `fitWindow`), never by sampling.
+// can Ctrl+F, in category sections, newest first. There are no filter pages —
+// the one thing that bounds the page is GitHub's own rendering limit, and the
+// page meets it by narrowing its AGE WINDOW (see `fitWindow`), never by
+// sampling.
+//
+// The tables are Markdown rather than HTML: a row is a third shorter, which is
+// what lets the page hold the whole window, and it can be read in a diff.
 //
 // Pure: nothing here reads a file, a clock or the network. `now` travels in.
 
-import { ageInDays, ageLabel, escapeHtml, FLAGS, flagsOf, locationLabel, markers, safeUrl, siteUrl } from './format.mjs';
-import { anchorOf, groupByCategory, sortForDisplay, withinDays } from './select.mjs';
+import { ageInDays, ageLabel, cellText, FLAGS, flagsOf, locationLabel, markers, safeUrl, siteUrl, tidyTitle } from './format.mjs';
+import { payLabel } from './pay.mjs';
+import { groupBySection } from './sections.mjs';
+import { anchorOf, sortForDisplay, withinDays } from './select.mjs';
+import { termLabel } from './terms.mjs';
 
 export const BLOCK_START = '<!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->';
 export const BLOCK_END = '<!-- LISTINGS:END -->';
@@ -24,15 +30,36 @@ export const GITHUB_RENDER_LIMIT = 512_000;
  */
 export const README_MAX_BYTES = 490_000;
 
-/** The Application button and the TrueInterview icon, relative to the READMEs. */
+/**
+ * The Application button and the TrueInterview icon, relative to the READMEs.
+ * Together they are drawn just narrower than the word "Application": a column
+ * is as narrow as its content can be broken, and an icon that does not fit
+ * beside the button drops under it and makes every row twice as tall.
+ */
 export const APPLY_BUTTON = 'assets/apply.svg';
 export const SITE_ICON = 'assets/ti.svg';
 
-/** The Age cell — the last cell of a row — which is a function of the clock
- *  rather than of the listing. */
-const AGE_CELL = /<td>(?:\d+d|\d+mo|—)<\/td><\/tr>/g;
+/**
+ * The share of a page's rows that must state their pay before the page has a
+ * Pay column. Most postings outside the US and Canada state none, and a column
+ * that is empty all the way down is width taken from the ones that are not.
+ */
+const PAY_COLUMN_SHARE = 0.2;
+
+/** The Age cell — the last cell of a row — and the "new today" counts: both are
+ *  a function of the clock rather than of the listings. */
+const AGE_CELL = /\| (\d+d|\d+mo|—) \|$/gm;
+const NEW_TODAY = / · [\d,]+ new today$/gm;
 
 const count = (n) => n.toLocaleString('en-US');
+
+/** Keeps a pay range on one line; the dash in it is otherwise a place to break. */
+const WORD_JOINER = '\u2060';
+
+/** A URL as a Markdown link takes it, with nothing in it that could end the link or the cell. */
+function linkTarget(url) {
+  return url.replace(/[()|\\<>`\s]/g, (char) => `%${char.charCodeAt(0).toString(16).toUpperCase().padStart(2, '0')}`);
+}
 
 /**
  * The Application cell: a button straight to the employer's posting, and a
@@ -47,53 +74,60 @@ function applicationCell(job, campaign) {
   const apply = safeUrl(job.applyUrl);
   const page = siteUrl(safeUrl(job.url), campaign);
   const parts = [];
-  if (apply) {
-    parts.push(`<a href="${escapeHtml(apply)}"><img src="${APPLY_BUTTON}" alt="Apply" width="70"></a>`);
-  }
-  if (page) {
-    parts.push(`<a href="${escapeHtml(page)}"><img src="${SITE_ICON}" alt="TrueInterview" width="22"></a>`);
-  }
+  if (apply) parts.push(`[![Apply](${APPLY_BUTTON})](${linkTarget(apply)})`);
+  if (page) parts.push(`[![TrueInterview](${SITE_ICON})](${linkTarget(page)})`);
   return parts.length ? parts.join(' ') : '—';
 }
 
-/** One row, on one line. `↳` repeats the company above it. */
-function row(job, now, previousCompany, campaign) {
+/** The Company cell. `↳` repeats the company above it. */
+function companyCell(job, previousCompany) {
   const name = job.companyLabel || job.company || '';
-  const company = name && name === previousCompany ? '↳' : `<strong>${escapeHtml(name || '—')}</strong>`;
-  const mark = markers(job);
-  const role = `${escapeHtml(job.title || 'Untitled role')}${mark ? ` ${mark}` : ''}`;
-  return (
-    `<tr><td>${company}</td><td>${role}</td><td>${locationLabel(job)}</td>` +
-    `<td>${applicationCell(job, campaign)}</td><td>${ageLabel(ageInDays(job.updatedAt, now))}</td></tr>`
-  );
+  if (name && name === previousCompany) return '↳';
+  return `${job.bigTech ? '🔥 ' : ''}**${cellText(name) || '—'}**`;
 }
 
-/** One table, in the order given. Empty in means empty out — never a table
- *  with only a header. */
-export function renderTable(jobs, now, campaign) {
+function roleCell(job) {
+  const mark = markers(job);
+  return `${cellText(tidyTitle(job.title)) || 'Untitled role'}${mark ? ` ${mark}` : ''}`;
+}
+
+/**
+ * One table, in the order given. Empty in means empty out — never a table with
+ * only a header.
+ *
+ *   * `term` — print the Term column (the off-season page).
+ *   * `pay`  — print the Pay column.
+ */
+export function renderTable(jobs, { now, campaign, term = false, pay = false }) {
   if (!jobs.length) return '';
+  const line = (cells) => `| ${cells.join(' | ')} |`;
+  const heads = ['Company', 'Role', 'Location', ...(term ? ['Term'] : []), ...(pay ? ['Pay'] : []), 'Application', 'Age'];
   const rows = [];
   let previousCompany = null;
   for (const job of jobs) {
-    rows.push(row(job, now, previousCompany, campaign));
+    rows.push(
+      line([
+        companyCell(job, previousCompany),
+        roleCell(job),
+        locationLabel(job),
+        ...(term ? [termLabel(job.title)] : []),
+        ...(pay ? [payLabel(job).replace('–', `–${WORD_JOINER}`)] : []),
+        applicationCell(job, campaign),
+        ageLabel(ageInDays(job.updatedAt, now)),
+      ]),
+    );
     previousCompany = job.companyLabel || job.company || '';
   }
-  return [
-    '<table>',
-    '<thead>',
-    '<tr><th>Company</th><th>Role</th><th>Location</th><th>Application</th><th>Age</th></tr>',
-    '</thead>',
-    '<tbody>',
-    ...rows,
-    '</tbody>',
-    '</table>',
-  ].join('\n');
+  return [line(heads), line(heads.map((head) => (head === 'Application' ? ':---:' : '---'))), ...rows].join('\n');
 }
 
-/** The legend, holding only the flags at least one printed row carries. */
+/** The legend, holding only the marks at least one printed row carries. */
 function renderLegend(jobs) {
   const used = new Set(jobs.flatMap(flagsOf));
-  const lines = FLAGS.filter((flag) => used.has(flag.id)).map((flag) => `- ${flag.emoji} ${flag.legend}`);
+  const lines = FLAGS.filter((flag) => used.has(flag)).map((flag) => `- ${flag.emoji} ${flag.legend}`);
+  if (jobs.some((job) => job.eligibility?.length)) {
+    lines.push('', 'A role without a visa or citizenship mark is one whose posting does not say, or that has not been read for it yet.');
+  }
   return lines.length ? ['## Legend', '', ...lines, ''] : [];
 }
 
@@ -111,14 +145,17 @@ function renderLegend(jobs) {
  *   * `pointers`   — the "looking for something else" lines, as Markdown.
  *   * `scopeNote`  — which regions this file covers, as a sentence.
  *   * `campaign`   — the utm_campaign that tags links to the site.
+ *   * `term`       — print each role's term in a column.
  */
-export function renderListings({ jobs, now, days, noun, backToTop, product, pointers = [], scopeNote = '', campaign }) {
+export function renderListings({ jobs, now, days, noun, backToTop, product, pointers = [], scopeNote = '', campaign, term = false }) {
   const shown = jobs.filter((job) => withinDays(job, days, now));
-  const buckets = groupByCategory(shown).map((bucket) => ({ ...bucket, jobs: sortForDisplay(bucket.jobs) }));
-  const total = buckets.reduce((sum, bucket) => sum + bucket.jobs.length, 0);
+  const buckets = groupBySection(shown).map((bucket) => ({ ...bucket, jobs: sortForDisplay(bucket.jobs) }));
+  const printed = buckets.flatMap((bucket) => bucket.jobs);
+  const total = printed.length;
+  const pay = printed.filter(payLabel).length >= total * PAY_COLUMN_SHARE;
   const windowLine =
     `_${scopeNote ? `${scopeNote} ` : ''}Posted in the last ${days} ${days === 1 ? 'day' : 'days'}, ` +
-    'each with a direct link to the employer’s own application page. Refreshed hourly._';
+    `each with a direct link to the employer’s own application page. ${pay ? 'Pay is read from the posting. ' : ''}Refreshed hourly._`;
 
   const body = [BLOCK_START, ''];
 
@@ -134,14 +171,18 @@ export function renderListings({ jobs, now, days, noun, backToTop, product, poin
   body.push(`### Browse ${count(total)} ${noun} by category`, '');
   for (const bucket of buckets) {
     const heading = `${bucket.emoji} ${bucket.title}`;
-    body.push(`${bucket.emoji} **[${bucket.title}](#${anchorOf(heading)})** (${count(bucket.jobs.length)})`, '');
+    const today = bucket.jobs.filter((job) => ageInDays(job.updatedAt, now) === 0).length;
+    body.push(
+      `${bucket.emoji} **[${bucket.title}](#${anchorOf(heading)})** (${count(bucket.jobs.length)})` +
+        (today ? ` · ${count(today)} new today` : ''),
+      '',
+    );
   }
   body.push('---', '');
 
   if (product) body.push(product, '');
-  body.push(...renderLegend(buckets.flatMap((bucket) => bucket.jobs)));
-  if (pointers.length) body.push('> **Looking for something else?**', '>', ...pointers.map((line) => `> ${line}  `), ''
-);
+  body.push(...renderLegend(printed));
+  if (pointers.length) body.push('> **Looking for something else?**', '>', ...pointers.map((line) => `> ${line}  `), '');
   body.push(windowLine, '');
 
   for (const bucket of buckets) {
@@ -150,7 +191,7 @@ export function renderListings({ jobs, now, days, noun, backToTop, product, poin
       '',
       `[Back to top](#${backToTop})`,
       '',
-      renderTable(bucket.jobs, now, campaign),
+      renderTable(bucket.jobs, { now, campaign, term, pay }),
       '',
     );
   }
@@ -203,20 +244,29 @@ export function replaceBlock(existing, block) {
   return existing.slice(0, start) + block + existing.slice(end + BLOCK_END.length);
 }
 
+/** The days an Age cell says, near enough to compare two of them. */
+const daysIn = (cell) => (cell.endsWith('mo') ? Number.parseInt(cell, 10) * 30 : Number.parseInt(cell, 10) || 0);
+
 /**
- * Whether two renderings differ in anything about the LISTINGS.
+ * Whether two renderings differ in anything worth committing.
  *
- * The Age cells are excluded: they are a function of the clock, not of the
- * catalog. Without that this returns true on almost every hourly run of a
- * large list even when no row has moved — each posting's age ticks over at its
- * own time of day — and a history where most commits are "the clock advanced"
- * cannot be read for what it is for: when this employer posted, when that one
- * pulled the role.
+ * The Age cells and the "new today" counts are read apart from the rest: they
+ * are a function of the clock, not of the catalog. Without that this returns
+ * true on almost every hourly run of a large list even when no row has moved —
+ * each posting's age ticks over at its own time of day — and a history where
+ * most commits are "the clock advanced" cannot be read for what it is for: when
+ * this employer posted, when that one pulled the role.
  *
- * What is NOT excluded is anything that changes what the page says: a role
+ * But a page nobody rewrites ages in place, so once its ages have fallen two
+ * days behind, that alone is a change.
+ *
+ * What is NOT read apart is anything that changes what the page says: a role
  * arriving, leaving, or ageing out of the window, and the window itself.
  */
 export function changedBeyondClock(before, after) {
-  const strip = (text) => String(text ?? '').replace(AGE_CELL, '<td>·</td></tr>');
-  return strip(before) !== strip(after);
+  const text = [before, after].map((value) => String(value ?? ''));
+  const [was, is] = text.map((value) => value.replace(AGE_CELL, '| · |').replace(NEW_TODAY, ''));
+  if (was !== is) return true;
+  const [then, now] = text.map((value) => [...value.matchAll(AGE_CELL)].map((match) => daysIn(match[1])));
+  return then.some((days, index) => Math.abs(days - now[index]) >= 2);
 }

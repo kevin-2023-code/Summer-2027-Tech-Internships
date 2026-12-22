@@ -1,34 +1,9 @@
-// Which rows go in which file, in which order, under which heading.
+// Which rows go in which file, and in which order.
 //
 // Pure and clock-free like format.mjs: `now` travels in, nothing here reads a
 // clock or the network. All of it is exercised by render.test.mjs.
 
-import { ageInDays, safeUrl } from './format.mjs';
-
-/**
- * The sections a list is cut into, in reading order.
- *
- * Five of the catalog's own technical fields — the API returns `family` from
- * them, so a section can never hold a row the board would file elsewhere. The
- * sixth, `IT & Support` (help desks, desktop support, systems administration),
- * is deliberately not a section: it is a different job search from the one
- * this list is for, and {@link groupByCategory} leaves those rows out rather
- * than filing them under a heading that would bury the rest.
- */
-export const CATEGORIES = [
-  { family: 'Software', emoji: '💻', title: 'Software Engineering' },
-  { family: 'Data & AI', emoji: '🤖', title: 'Data Science, AI & Machine Learning' },
-  { family: 'Quantitative Finance', emoji: '📈', title: 'Quantitative Finance' },
-  { family: 'Hardware & Engineering', emoji: '🔧', title: 'Hardware & Engineering' },
-  { family: 'Product & Design', emoji: '📱', title: 'Product & Design' },
-];
-
-const SECTION_FAMILIES = new Set(CATEGORIES.map((category) => category.family));
-
-/** True when the row's field is one this list prints a section for. */
-export function inListedField(job) {
-  return SECTION_FAMILIES.has(job.family);
-}
+import { ageInDays, locationLabel, safeUrl, tidyTitle } from './format.mjs';
 
 /**
  * Hosts that are a job board or an aggregator rather than an employer.
@@ -76,6 +51,9 @@ export const AGGREGATOR_HOSTS = [
   'ctgoodjobs.hk',
   'careercross.com',
   'arbetsformedlingen.se',
+  'mycareersfuture.gov.sg',
+  'recruit.com.hk',
+  'careers.asq.org',
   'localjobnetwork.com',
   'talentnet.community',
   'apptrkr.com',
@@ -88,6 +66,22 @@ export const AGGREGATOR_HOSTS = [
 
 /** `efinancialcareers.hk`, `.fr`, `.sg`… — one board under many endings. */
 const AGGREGATOR_NAMES = ['efinancialcareers', 'indeed', 'linkedin', 'glassdoor'];
+
+const BOARD_NAME = `(?:${AGGREGATOR_NAMES.join('|')})`;
+const SENT_BY_A_BOARD = new RegExp(`^${BOARD_NAME}\\b|=${BOARD_NAME}\\d*(?:(?:\\+|%20)\\w+)?$`, 'i');
+
+/**
+ * An employer's link without the parameter that says which job board sent the
+ * reader there: `?jobSite=Indeed`, `&gns=Indeed+Free`, `?indeed-apply-token=…`.
+ * Nobody who opens it from this list came from one. The rest of the query stays
+ * exactly as it was, because that is the part that names the job.
+ */
+export function withoutReferrer(url) {
+  return url.replace(/\?([^#]*)/, (_, query) => {
+    const kept = query.split('&').filter((part) => !SENT_BY_A_BOARD.test(part));
+    return kept.length ? `?${kept.join('&')}` : '';
+  });
+}
 
 /** The lowercased host of a URL, without `www.`, or '' when it is not one. */
 export function hostOf(value) {
@@ -107,7 +101,9 @@ export function hasDirectApplyLink(job) {
   const host = hostOf(job.applyUrl);
   if (!host) return false;
   if (AGGREGATOR_HOSTS.some((board) => host === board || host.endsWith(`.${board}`))) return false;
-  const labels = host.split('.');
+  // A path with a board's name in it, `/indeed/apply/42`, is the copy of the
+  // form that a hiring system keeps for that board.
+  const labels = [...host.split('.'), ...new URL(job.applyUrl).pathname.toLowerCase().split('/')];
   return !AGGREGATOR_NAMES.some((name) => labels.includes(name));
 }
 
@@ -176,6 +172,25 @@ export function dedupeByApplication(jobs) {
   return kept;
 }
 
+/**
+ * The rows without the ones a reader could not tell from a newer row: the same
+ * employer, title and places.
+ *
+ * The catalog folds these itself while it can see they are one employer. What
+ * is left is an opening it holds twice under two spellings of the company, once
+ * by the board's own link and once by a tracking link to the same page. `jobs`
+ * carry their `companyLabel` and come newest first.
+ */
+export function dedupeByRow(jobs) {
+  const seen = new Set();
+  return jobs.filter((job) => {
+    const key = [job.companyLabel, tidyTitle(job.title), locationLabel(job)].join('\n').toLowerCase();
+    if (seen.has(key)) return false;
+    seen.add(key);
+    return true;
+  });
+}
+
 /** Newest first, then company, then title — a total order, so no two runs of
  *  the same data can produce two different files. */
 export function sortJobs(jobs) {
@@ -217,19 +232,6 @@ export function splitByRegion(jobs, homeCountries) {
 /** True when the row named no country the catalog recognises. */
 export function countryUnknown(job) {
   return !(job.countries ?? []).some((c) => c && c !== 'Other');
-}
-
-/**
- * Rows grouped into {@link CATEGORIES} order, dropping the empty sections.
- *
- * A row whose field is not one of the five is in no section. Callers that
- * report counts filter with {@link inListedField} first, so the number in a
- * headline is always the number of rows under it.
- */
-export function groupByCategory(jobs) {
-  const buckets = new Map(CATEGORIES.map((c) => [c.family, { ...c, jobs: [] }]));
-  for (const job of jobs) buckets.get(job.family)?.jobs.push(job);
-  return [...buckets.values()].filter((bucket) => bucket.jobs.length > 0);
 }
 
 /** The UTC calendar day a posting went up, as `YYYY-MM-DD`, or '' if undated. */
