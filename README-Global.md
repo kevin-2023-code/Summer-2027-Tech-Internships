@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 296 internships by category
+### Browse 297 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (120) · 1 new today
+💻 **[Software Engineering](#-software-engineering)** (121) · 2 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (88)
 
@@ -47,6 +47,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Check Point Software Technologies** | Software Developer Intern | יפו, Israel | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/CheckPointSoftwareTechnologies2/744000168552439-software-developer-intern) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/check-point-software-technologies-software-developer-intern-916b5409ba28?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **Swiss Re** | Cloud Engineering Intern - Digital Twins Project (Hybrid, m/f/x/d), Madrid (M, ES) | Madrid, Spain (hybrid) | [![Apply](assets/apply.svg)](https://www.swissre.com/careers/job/Cloud-Engineering-Intern-Digital-Twins-Project-Hybrid-m-f-x-d-/1468639333) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/swiss-re-cloud-engineering-intern-digital-twins-project-hybrid-m-f-17d091085fe3?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **CAPITAL FUND MANAGEMENT** | Internship - Quant Platform : Infrastructure visualisation | Paris, France | [![Apply](assets/apply.svg)](https://jobs.cfm.com/job/Paris-Internship-Quant-Platform-Infrastructure-visualisation-75/1381911455/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/capital-fund-management-internship-quant-platform-infrastructure-b0ce034ad0bd?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | ↳ | Internship - Quant Platform : Modern deployment | Paris, France | [![Apply](assets/apply.svg)](https://jobs.cfm.com/job/Paris-Internship-Quant-Platform-Modern-deployment-75/1381903555/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/capital-fund-management-internship-quant-platform-modern-deployment-6ad2d296022c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
