@@ -8,11 +8,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 703 internships by category
+### Browse 708 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (379) · 2 new today
+💻 **[Software Engineering](#-software-engineering)** (383) · 4 new today
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (106)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (107) · 1 new today
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -33,7 +33,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 > **Looking for something else?**
 >
-> 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (52)  
+> 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (53)  
 > 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (297)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
@@ -49,8 +49,12 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
 | **Bessemer Trust** | Software Engineering Intern | Woodbridge, NJ | [![Apply](assets/apply.svg)](https://myjobs.adp.com/confidentialapply/cx/job-details?reqId=5001244571500) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bessemer-trust-software-engineering-intern-e80df25240a2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
+| **Capstone Research Corporation** | Software Engineer Intern | Colorado Springs, CO | [![Apply](assets/apply.svg)](https://capstoneresearchcorp.isolvedhire.com/jobs/1926417-358619.html) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/capstone-research-corporation-software-engineer-intern-9c3a54e06bb4?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
+| **Centerfield** | Software Engineer Intern (6-Month) | Los Angeles, CA | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/centerfield/05e6e18c-e4d6-41a2-bd47-32fe984aa8fb) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/centerfield-software-engineer-intern-6-month-e51709954364?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **PURIS** | Software Engineering Intern | Minneapolis, MN | [![Apply](assets/apply.svg)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029?listingId=7016bea2-43b3-4728-b2d6-ef438a621e35) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/puris-software-engineering-intern-14183d768199?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **BAE Systems** | Software Engineering Intern I, Summer 2027 (Onsite) | Fort Wayne, IN | [![Apply](assets/apply.svg)](https://jobs.baesystems.com/global/en/job/134131BR) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bae-systems-inc-software-engineering-intern-i-summer-2027-onsite-f03963c13db0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| **Booz Allen Hamilton** | Software Engineer Intern | McLean, VA | [![Apply](assets/apply.svg)](https://careers.boozallen.com/careers/JobDetail?jobId=134878) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/booz-allen-hamilton-software-engineer-intern-4c95b18c74d5?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| **Tesla** | Internship, Software Engineer, Integration Tools (Summer 2027) | Palo Alto, CA | [![Apply](assets/apply.svg)](https://www.tesla.com/careers/search/job/293543) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tesla-internship-software-engineer-integration-tools-summer-2027-bf69e4d5016e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2d |
 | **Milwaukee Bucks** | Digital Platforms Developer Intern | Milwaukee, WI | [![Apply](assets/apply.svg)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77d4d61b-4b95-4899-a88f-59c566712325&jobId=575730) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/milwaukee-bucks-digital-platforms-developer-intern-65036c6f610a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 3d |
 | **SetPoint Medical** | Software/Firmware Engineering Internship/Co-Op | Valencia, CA | [![Apply](assets/apply.svg)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318/Setpoint-Medical-Corporation/SoftwareFirmware-Engineering-InternshipCoOp) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/setpoint-medical-software-firmware-engineering-internship-co-op-719f1ed1e464?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 3d |
 | **Tesla** | Internship, Software Engineer, Vehicle UI Development (Summer 2027) | Palo Alto, CA | [![Apply](assets/apply.svg)](https://www.tesla.com/careers/search/job/283995) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tesla-internship-software-engineer-vehicle-ui-development-summer-88b9501af213?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 3d |
@@ -434,6 +438,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Bosch** | Software Engineering Intern – Agentic AI Platform | Sunnyvale, CA | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/BoschGroup/744000168529795-software-engineering-intern-agentic-ai-platform) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bosch-software-engineering-intern-agentic-ai-platform-25d70061d980?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **ARA** | Data Science Intern | Alexandria, VA | [![Apply](assets/apply.svg)](https://recruiting.ultipro.com/app1010arai/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ara-data-science-intern-348b1a16b374?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Western National Insurance Group** | IT Data Engineering Intern | Twin Cities (hybrid) | [![Apply](assets/apply.svg)](https://wnins.wd5.myworkdayjobs.com/WNIG_External_Careers/job/Twin-Cities/IT-Data-Engineering-Intern_JR00020) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/western-national-insurance-group-it-data-engineering-intern-5871bbb435d9?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Landis+Gyr** | Intern - Software Engineering \| IoT &amp; Device Data Analytics | Alpharetta, GA | [![Apply](assets/apply.svg)](https://careers.landisgyr.com/job/Alpharetta-Intern-Software-Engineering-IoT-&-Device-Data-Analytics-GA-30004/1467331833/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/landis-gyr-intern-software-engineering-iot-and-device-data-16260319934d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 5d |
