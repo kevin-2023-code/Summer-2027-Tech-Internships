@@ -8,11 +8,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 703 internships by category
+### Browse 704 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (380) · 2 new today
+💻 **[Software Engineering](#-software-engineering)** (381) · 2 new today
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (105)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (106)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -20,7 +20,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 📱 **[Product & Design](#-product--design)** (10)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (107)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (106)
 
 ---
 
@@ -50,6 +50,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | --- | --- | --- | :---: | --- |
 | **Bessemer Trust** | Software Engineering Intern | Woodbridge, NJ | [![Apply](assets/apply.svg)](https://myjobs.adp.com/confidentialapply/cx/job-details?reqId=5001244571500) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bessemer-trust-software-engineering-intern-e80df25240a2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **PURIS** | Software Engineering Intern | Minneapolis, MN | [![Apply](assets/apply.svg)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029?listingId=7016bea2-43b3-4728-b2d6-ef438a621e35) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/puris-software-engineering-intern-14183d768199?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
+| **Ametek** | QA Engineer Intern | San Diego, CA | [![Apply](assets/apply.svg)](https://career4.successfactors.com/career?career_ns=job_listing&company=ametekinc&rcm_site_locale=en_US&career_job_req_id=216283) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ametek-inc-qa-engineer-intern-d0b70187614b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **BAE Systems** | Software Engineering Intern I, Summer 2027 (Onsite) | Fort Wayne, IN | [![Apply](assets/apply.svg)](https://jobs.baesystems.com/global/en/job/134131BR) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bae-systems-inc-software-engineering-intern-i-summer-2027-onsite-f03963c13db0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Milwaukee Bucks** | Digital Platforms Developer Intern | Milwaukee, WI | [![Apply](assets/apply.svg)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77d4d61b-4b95-4899-a88f-59c566712325&jobId=575730) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/milwaukee-bucks-digital-platforms-developer-intern-65036c6f610a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 3d |
 | **SetPoint Medical** | Software/Firmware Engineering Internship/Co-Op | Valencia, CA | [![Apply](assets/apply.svg)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318/Setpoint-Medical-Corporation/SoftwareFirmware-Engineering-InternshipCoOp) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/setpoint-medical-software-firmware-engineering-internship-co-op-719f1ed1e464?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 3d |
@@ -435,6 +436,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **ARA** | Data Science Intern | Alexandria, VA | [![Apply](assets/apply.svg)](https://recruiting.ultipro.com/app1010arai/JobBoard/07442cec-d18e-4589-ab15-8342edc29af7/OpportunityDetail?opportunityId=39e9c79b-2e4c-4cdb-acc4-6d02f7457b90) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ara-data-science-intern-348b1a16b374?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Western National Insurance Group** | IT Data Engineering Intern | Twin Cities (hybrid) | [![Apply](assets/apply.svg)](https://wnins.wd5.myworkdayjobs.com/WNIG_External_Careers/job/Twin-Cities/IT-Data-Engineering-Intern_JR00020) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/western-national-insurance-group-it-data-engineering-intern-5871bbb435d9?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Landis+Gyr** | Intern - Software Engineering \| IoT &amp; Device Data Analytics | Alpharetta, GA | [![Apply](assets/apply.svg)](https://careers.landisgyr.com/job/Alpharetta-Intern-Software-Engineering-IoT-&-Device-Data-Analytics-GA-30004/1467331833/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/landis-gyr-intern-software-engineering-iot-and-device-data-16260319934d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 5d |
 | **PACCAR** | Data Analyst Intern - Summer 2027 | United States | [![Apply](assets/apply.svg)](https://career5.successfactors.eu/career?career_ns=job_listing&company=paccarinc&rcm_site_locale=en_US&career_job_req_id=74224) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/paccar-data-analyst-intern-summer-2027-a42b4f376ab6?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 5d |
@@ -679,7 +681,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
-| **Precision Drilling** | Drilling Engineering Intern | Calgary, AB, Canada | [![Apply](assets/apply.svg)](https://career4.successfactors.com/career?company=precisiondril&career_ns=job_listing&career_job_req_id=34000&lang=en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/precision-drilling-drilling-engineering-intern-8196ea0a4d35?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Verkada** | Product Design Mechanical Engineer (Summer Co-op) | San Mateo, CA | [![Apply](assets/apply.svg)](https://grnh.se/9h4z4jur7us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/verkada-product-design-mechanical-engineer-summer-co-op-b5e20b819697?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 4d |
 | **BMW Group** | Assembly Process Quality Engineer Co-op (Summer 2027) | Spartanburg, SC | [![Apply](assets/apply.svg)](https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202288.html) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmw-group-assembly-process-quality-engineer-co-op-summer-2027-739ae8213a34?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 5d |
 | **Scout Motors** | Kettering Co-Op, Engineering | Novi, MI | [![Apply](assets/apply.svg)](https://grnh.se/dajel83o7us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/scout-motors-kettering-co-op-engineering-e4859641a823?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 5d |
