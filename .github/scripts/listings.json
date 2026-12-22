@@ -5,9 +5,34 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-22T04:09:57.175Z",
+  "listingsChangedAt": "2026-12-22T05:08:26.924Z",
   "count": 2083,
   "listings": [
+    {
+      "id": "cfb5da1f-b3d1-41b2-b971-95afe07b7c9b",
+      "company": "Twenty-Six Defense",
+      "title": "Intern - Software Engineering",
+      "locations": [
+        "Roanoke, VA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Hardware & Engineering",
+      "role": "Embedded Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504409093/",
+      "url": "https://trueinterview.io/jobs/twenty-six-defense-intern-software-engineering-cfb5da1fb3d1",
+      "postedAt": "2026-12-22T04:09:00.000Z",
+      "updatedAt": "2026-12-22T04:09:00.000Z"
+    },
     {
       "id": "16b81a79-e852-4975-922e-99d3dee69eaa",
       "company": "ASML",
@@ -53861,31 +53886,6 @@
       "url": "https://trueinterview.io/jobs/bosch-production-engineer-intern-7e29cc725f9f",
       "postedAt": "2026-10-23T06:59:50.000Z",
       "updatedAt": "2026-10-23T06:59:50.000Z"
-    },
-    {
-      "id": "59e60858-c61c-465a-8c95-bb05817de179",
-      "company": "SAP IT Business Systeme",
-      "title": "SAP China iXp Intern - Full Stack AI-Native Developer Intern - Shanghai",
-      "locations": [
-        "Shanghai, Pudong New District, China"
-      ],
-      "cities": [],
-      "countries": [
-        "Other"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "ats-boards",
-      "applyUrl": "https://jobs.smartrecruiters.com/SAPITBusinessSysteme/744000157379640-sap-china-ixp-intern-full-stack-ai-native-developer-intern-shanghai",
-      "url": "https://trueinterview.io/jobs/sap-it-business-systeme-sap-china-ixp-intern-full-stack-ai-native-59e60858c61c",
-      "postedAt": "2026-10-23T04:21:03.000Z",
-      "updatedAt": "2026-10-23T04:21:03.000Z"
     }
   ]
 }
