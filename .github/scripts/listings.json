@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-22T08:11:08.100Z",
-  "count": 2082,
+  "listingsChangedAt": "2026-12-22T09:09:14.660Z",
+  "count": 2080,
   "listings": [
     {
       "id": "3c18a7c4-0cbf-4bba-bc45-e230a2d33d80",
@@ -426,7 +426,7 @@
       "updatedAt": "2026-12-21T20:06:00.000Z"
     },
     {
-      "id": "b4e630e0-5c05-4028-9e41-31fbfb674837",
+      "id": "f03963c1-3db0-4d47-9c85-5ab826788f22",
       "company": "BAE Systems, Inc.",
       "title": "Software Engineering Intern I, Summer 2027 (Onsite)",
       "locations": [
@@ -444,10 +444,10 @@
       "level": "newgrad",
       "kind": "intern",
       "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4503121223/",
-      "url": "https://trueinterview.io/jobs/bae-systems-inc-software-engineering-intern-i-summer-2027-onsite-b4e630e05c05",
-      "postedAt": "2026-12-21T19:45:00.000Z",
+      "source": "indeed",
+      "applyUrl": "https://jobs.baesystems.com/global/en/job/134131BR",
+      "url": "https://trueinterview.io/jobs/bae-systems-inc-software-engineering-intern-i-summer-2027-onsite-f03963c13db0",
+      "postedAt": "2026-12-21T06:00:00.000Z",
       "updatedAt": "2026-12-21T19:45:00.000Z"
     },
     {
@@ -649,31 +649,6 @@
       "url": "https://trueinterview.io/jobs/vusion-solution-engineer-intern-40953d5876c7",
       "postedAt": "2026-12-21T11:39:52.000Z",
       "updatedAt": "2026-12-21T11:39:52.000Z"
-    },
-    {
-      "id": "f03963c1-3db0-4d47-9c85-5ab826788f22",
-      "company": "BAE Systems USA",
-      "title": "Software Engineering Intern I, Summer 2027 (Onsite)",
-      "locations": [
-        "Fort Wayne, IN"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "indeed",
-      "applyUrl": "https://jobs.baesystems.com/global/en/job/134131BR",
-      "url": "https://trueinterview.io/jobs/bae-systems-usa-software-engineering-intern-i-summer-2027-onsite-f03963c13db0",
-      "postedAt": "2026-12-21T06:00:00.000Z",
-      "updatedAt": "2026-12-21T06:00:00.000Z"
     },
     {
       "id": "531c6a2f-2ad6-4b39-b8ac-f8197f2d3611",
@@ -35128,31 +35103,6 @@
       "url": "https://trueinterview.io/jobs/central-farm-service-it-intern-2ddf212f850a",
       "postedAt": "2026-11-26T04:00:50.000Z",
       "updatedAt": "2026-11-26T04:00:50.000Z"
-    },
-    {
-      "id": "1282e3db-1548-4509-bde8-b5276faebdba",
-      "company": "MANTECH",
-      "title": "C++ Developer Intern",
-      "locations": [
-        "Lexington Park, MD"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Software Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://careers.mantech.com/en_US/careers/JobDetail/C-Developer-Intern/67268",
-      "url": "https://trueinterview.io/jobs/mantech-cpp-developer-intern-1282e3db1548",
-      "postedAt": "2026-11-26T03:30:00.000Z",
-      "updatedAt": "2026-11-26T03:30:00.000Z"
     },
     {
       "id": "d86c7a57-5e65-4695-a0b4-73c936abf479",
