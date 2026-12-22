@@ -5,9 +5,114 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-22T00:19:44.251Z",
-  "count": 2073,
+  "listingsChangedAt": "2026-12-22T01:10:24.692Z",
+  "count": 2078,
   "listings": [
+    {
+      "id": "e80df252-40a2-4aa4-99d3-6253163d46f7",
+      "company": "Bessemer Trust",
+      "title": "Software Engineering Intern",
+      "locations": [
+        "Woodbridge, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503127641/",
+      "url": "https://trueinterview.io/jobs/bessemer-trust-software-engineering-intern-e80df25240a2",
+      "postedAt": "2026-12-22T00:17:00.000Z",
+      "updatedAt": "2026-12-22T00:17:00.000Z"
+    },
+    {
+      "id": "26a296a2-cf36-4654-afcd-645288a1fdf2",
+      "company": "State Street",
+      "title": "Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027)",
+      "locations": [
+        "Boston, MA",
+        "Quincy, MA"
+      ],
+      "cities": [
+        "Boston, MA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "AI Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4505105996/",
+      "url": "https://trueinterview.io/jobs/state-street-software-engineer-ai-engineering-technology-intern-26a296a2cf36",
+      "postedAt": "2026-12-22T00:17:00.000Z",
+      "updatedAt": "2026-12-22T00:17:00.000Z"
+    },
+    {
+      "id": "14183d76-8199-4784-945c-04369b1935ee",
+      "company": "PURIS",
+      "title": "Software Engineering Intern",
+      "locations": [
+        "Minneapolis, MN"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504889513/",
+      "url": "https://trueinterview.io/jobs/puris-software-engineering-intern-14183d768199",
+      "postedAt": "2026-12-22T00:11:00.000Z",
+      "updatedAt": "2026-12-22T00:11:00.000Z"
+    },
+    {
+      "id": "e5170995-4364-47fb-841a-ba8d8103a804",
+      "company": "Centerfield",
+      "title": "Software Engineer Intern (6-Month)",
+      "locations": [
+        "Los Angeles, CA"
+      ],
+      "cities": [
+        "Los Angeles, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503125765/",
+      "url": "https://trueinterview.io/jobs/centerfield-software-engineer-intern-6-month-e51709954364",
+      "postedAt": "2026-12-22T00:01:00.000Z",
+      "updatedAt": "2026-12-22T00:01:00.000Z"
+    },
     {
       "id": "6def2bea-331a-4e1f-bc9a-3121183fd3cf",
       "company": "State of Wisconsin Investment Board",
@@ -32,6 +137,31 @@
       "url": "https://trueinterview.io/jobs/state-of-wisconsin-investment-board-ui-ux-intern-6def2bea331a",
       "postedAt": "2026-12-21T23:29:00.000Z",
       "updatedAt": "2026-12-21T23:29:00.000Z"
+    },
+    {
+      "id": "731bb81b-e21c-4d28-abea-b2d2fd3ed2e2",
+      "company": "MACOM",
+      "title": "Linear Photonics Software Engineering Intern",
+      "locations": [
+        "Hamilton Township, NJ"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Software Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504885725/",
+      "url": "https://trueinterview.io/jobs/macom-linear-photonics-software-engineering-intern-731bb81be21c",
+      "postedAt": "2026-12-21T23:18:00.000Z",
+      "updatedAt": "2026-12-21T23:18:00.000Z"
     },
     {
       "id": "8144d62a-c0d1-46e2-b960-4b2ad3af4a5a",
