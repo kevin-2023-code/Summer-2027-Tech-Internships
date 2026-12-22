@@ -31,7 +31,7 @@
 > **Looking for something else?**
 >
 > 🏠 For internships in the United States & Canada, see the [main list](./README.md)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (292)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (293)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  

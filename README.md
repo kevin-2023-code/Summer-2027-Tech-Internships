@@ -8,9 +8,9 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 701 internships by category
+### Browse 703 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (378)
+💻 **[Software Engineering](#-software-engineering)** (380) · 2 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (105)
 
@@ -34,7 +34,7 @@ Use this list to find **tech internships** in software engineering, data science
 > **Looking for something else?**
 >
 > 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (53)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (292)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (293)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -48,6 +48,8 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Bessemer Trust** | Software Engineering Intern | Woodbridge, NJ | [![Apply](assets/apply.svg)](https://myjobs.adp.com/confidentialapply/cx/job-details?reqId=5001244571500) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bessemer-trust-software-engineering-intern-e80df25240a2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
+| **PURIS** | Software Engineering Intern | Minneapolis, MN | [![Apply](assets/apply.svg)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029?listingId=7016bea2-43b3-4728-b2d6-ef438a621e35) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/puris-software-engineering-intern-14183d768199?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **BAE Systems** | Software Engineering Intern I, Summer 2027 (Onsite) | Fort Wayne, IN | [![Apply](assets/apply.svg)](https://jobs.baesystems.com/global/en/job/134131BR) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bae-systems-inc-software-engineering-intern-i-summer-2027-onsite-f03963c13db0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Milwaukee Bucks** | Digital Platforms Developer Intern | Milwaukee, WI | [![Apply](assets/apply.svg)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77d4d61b-4b95-4899-a88f-59c566712325&jobId=575730) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/milwaukee-bucks-digital-platforms-developer-intern-65036c6f610a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 3d |
 | **SetPoint Medical** | Software/Firmware Engineering Internship/Co-Op | Valencia, CA | [![Apply](assets/apply.svg)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318/Setpoint-Medical-Corporation/SoftwareFirmware-Engineering-InternshipCoOp) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/setpoint-medical-software-firmware-engineering-internship-co-op-719f1ed1e464?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 3d |

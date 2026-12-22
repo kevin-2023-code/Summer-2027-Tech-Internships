@@ -8,7 +8,7 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 292 internships by category
+### Browse 293 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (117)
 
@@ -20,7 +20,7 @@
 
 📱 **[Product & Design](#-product--design)** (7)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (37)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (38)
 
 ---
 
@@ -340,6 +340,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Parker Hannifin** | Intern Engineering (6 months) | Fribourg, Switzerland | [![Apply](assets/apply.svg)](https://parkercareers.ttcportals.com/jobs/18576753-intern-engineering-6-months?tm_job=70765-1A&tm_event=view&tm_company=1147) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/parker-hannifin-intern-engineering-6-months-1a4ff81fb134?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 8d |
 | **Capgemini Engineering** | Intern Mechanical Engineer | Zaragoza, Spain | [![Apply](assets/apply.svg)](https://www.capgemini.com/jobs/614599-es_ES_SAPBTP/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/capgemini-engineering-intern-mechanical-engineer-19a5299d2e5f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 11d |
 | 🔥 **Amazon** | Mechanical Engineer Intern, RIVR | Zurich, Switzerland | [![Apply](assets/apply.svg)](https://www.amazon.jobs/jobs/10627869/mechanical-engineer-intern-rivr?cmpid=DA_INAD200785B) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-com-mechanical-engineer-intern-rivr-c57e93a7c172?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 12d |
+| **Tesla** | Internship NVH Attributes Engineering | Spain | [![Apply](assets/apply.svg)](https://www.tesla.com/careers/search/job/292325) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tesla-internship-nvh-attributes-engineering-93cacaa4d3d2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 14d |
 | **Flyability** | Methods Engineer Intern | Paudex, Switzerland | [![Apply](assets/apply.svg)](https://apply.workable.com/j/03652DDD46) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/flyability-methods-engineer-intern-e21639b0fc73?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 15d |
 | **Hitachi Energy** | Internship Product Engineer SV | Japan (hybrid) | [![Apply](assets/apply.svg)](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Hitachi-Ibaraki-Japan/Internship-Product-Engineer-SV_R0152407) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hitachi-energy-internship-product-engineer-sv-1acbe39f9abc?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 15d |
 | 🔥 **Amazon** | Data Center Engineering Operations Intern, AWS Infrastructure Operations | Kuala Lumpur, Malaysia | [![Apply](assets/apply.svg)](https://www.amazon.jobs/en/jobs/10618734/data-center-engineering-operations-intern-aws-infrastructure-operations) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-data-center-engineering-operations-intern-aws-infrastructure-5b353fa6f956?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 20d |
