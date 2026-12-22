@@ -102,6 +102,8 @@ export const SIZES = [
 
 const SIZE_BY_ID = new Map(SIZES.map((size) => [size.id, size]));
 
+const REGISTERED = /-(?:inc|incorporated|llc|ltd|limited|gmbh|pte|pty|pvt|private|plc|llp|lp|ag|corp|corporation|company|co|com)$/;
+
 /** The empty answer, shared so callers can compare against one object shape. */
 const UNCLASSIFIED = Object.freeze({ sector: null, size: null });
 
@@ -114,8 +116,10 @@ const UNCLASSIFIED = Object.freeze({ sector: null, size: null });
  * are honest; what would not be honest is filling either in from the row.
  */
 export function segmentOf(company) {
-  const key = companyKey(company);
-  if (!key) return UNCLASSIFIED;
+  let key = companyKey(company);
+  // `intel-corporation` is the registry's `intel`: an ending that says how the
+  // company is registered is not part of who it is.
+  while (key && !COMPANY_SEGMENTS[key] && REGISTERED.test(key)) key = key.replace(REGISTERED, '');
   const entry = COMPANY_SEGMENTS[key];
   if (!entry) return UNCLASSIFIED;
   const sector = SECTOR_BY_ID.has(entry.sector) ? entry.sector : null;

@@ -1,5 +1,5 @@
 name: Edit role
-description: A role that is closed, or a row with the wrong company, location, category or link.
+description: A role that is closed, or a row with the wrong company, location, pay, mark, category or link.
 title: "[Edit role]: company — role"
 labels: ["edit-role"]
 body:
@@ -25,6 +25,9 @@ body:
         - The Apply link is broken or goes to the wrong page
         - Wrong company
         - Wrong location
+        - Wrong pay
+        - Wrong visa, citizenship or clearance mark
+        - Wrong term (summer or off-season)
         - Wrong category
         - Not an internship / not a new-grad role
         - Duplicate of another row

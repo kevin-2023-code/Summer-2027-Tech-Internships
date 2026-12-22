@@ -27,7 +27,7 @@ async function markdownFiles(relative = '.') {
   return found;
 }
 
-/** The link targets in one file that point at something in this repository. */
+/** The link and image targets in one file that point at something in this repository, each once. */
 function relativeLinks(markdown) {
   const targets = [];
   for (const match of markdown.matchAll(/\]\(([^)\s]+)(?:\s+"[^"]*")?\)/g)) {
@@ -38,7 +38,7 @@ function relativeLinks(markdown) {
     if (href.startsWith('../../issues') || href.startsWith('../../pull')) continue;
     targets.push(href.split('#')[0]);
   }
-  return targets.filter(Boolean);
+  return [...new Set(targets.filter(Boolean))];
 }
 
 describe('the links', () => {
@@ -69,7 +69,8 @@ describe('the published pages', () => {
     for (const file of await markdownFiles()) {
       const markdown = await readFile(join(ROOT, file), 'utf8');
       // The same two images repeat on every row, so check each path once.
-      const sources = new Set([...markdown.matchAll(/<img src="([^"]+)"/g)].map((match) => match[1]));
+      const sources = new Set([...markdown.matchAll(/<img src="([^"]+)"|!\[[^\]]*\]\(([^)\s]+)\)/g)].map((match) => match[1] ?? match[2]));
+      if (/^\| Company \|/m.test(markdown)) assert.ok(sources.size >= 2, `${file} shows no button`);
       for (const src of sources) {
         if (/^https?:/.test(src)) continue;
         const target = resolve(join(ROOT, dirname(file)), src);
@@ -85,5 +86,10 @@ describe('the published pages', () => {
       const { size } = await stat(join(ROOT, file));
       assert.ok(size <= 500_000, `${file} is ${size} bytes`);
     }
+  });
+
+  it('come with a table GitHub still shows as one', async () => {
+    const { size } = await stat(join(ROOT, 'listings.csv'));
+    assert.ok(size <= 500_000, `listings.csv is ${size} bytes`);
   });
 });

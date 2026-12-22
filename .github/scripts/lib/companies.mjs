@@ -108,7 +108,43 @@ export const COMPANY_LABELS = new Map(Object.entries({
   'verkada inc.': 'Verkada',
   'verkada inc': 'Verkada',
   'valon mortgage': 'Valon',
+  'amazon.com': 'Amazon',
+  'globalizationpartners': 'G-P',
+  'jpmorganchase': 'JPMorgan',
+  're build': 'Re:Build Manufacturing',
+  're:build manufacturing': 'Re:Build Manufacturing',
+  'samsung semiconductor inc (us)': 'Samsung Semiconductor',
+  'shield': 'Shield AI',
+  'wd': 'Western Digital',
+  'workstream ai': 'Workstream',
+  // Names a posting carries in lower case, as a slug, or misspelled.
+  'a.i. solutions': 'a.i. solutions',
+  'adjoe': 'adjoe',
+  'asm': 'ASM',
+  'axelera-ai': 'Axelera AI',
+  'calicolabs': 'Calico Labs',
+  'fehr-&-peers': 'Fehr & Peers',
+  'gdh': 'GHD',
+  'hpr': 'HPR',
+  'i3': 'i3',
+  'icapital': 'iCapital',
+  'ifm efector inc.': 'ifm efector',
+  'indie': 'indie Semiconductor',
+  'ionos de': 'IONOS',
+  'national information solutions cooperative (nisc': 'NISC',
+  'opusclip': 'OpusClip',
+  'pear vc': 'Pear VC',
+  'raft-company-website': 'Raft',
+  'regent': 'REGENT',
+  'sqa-services': 'SQA Services',
+  'thyssenkrupp': 'thyssenkrupp',
+  'tkda': 'TKDA',
+  'nbcuniversal': 'NBCUniversal',
+  'woven by toyota': 'Woven by Toyota',
 }));
+
+/** The names a human settled, which no rule below re-cases. */
+const CURATED = new Set(COMPANY_LABELS.values());
 
 /** Title-cases a slug-shaped name, keeping known acronyms uppercase. */
 export function titleize(value) {
@@ -132,7 +168,7 @@ export function companyLabel(company) {
   if (!raw) return '';
   const known = COMPANY_LABELS.get(raw.toLowerCase());
   if (known) return known;
-  if (/[A-Z]/.test(raw) || raw.includes(' ')) return raw;
+  if (/\p{Lu}/u.test(raw) || raw.includes(' ')) return raw;
   return titleize(raw.toLowerCase());
 }
 
@@ -151,4 +187,73 @@ export function companyKey(company) {
     .replace(/&/g, ' and ')
     .replace(/[^a-z0-9]+/g, '-')
     .replace(/^-+|-+$/g, '');
+}
+
+/** How a company is registered rather than what it is called. */
+const LEGAL_ENDING =
+  /(?:,\s*|\s+)(?:inc|incorporated|l\.?l\.?c|ltd|limited|gmbh(?:\s*&\s*co\.?(?:\s*kg)?)?|pte|pty|pvt|private|plc|l\.?l\.?p|sas)\.?$|(?:,\s*|\s+)(?:L\.?P|AG|S\.A|B\.?V|N\.?V)\.?$/i;
+
+/**
+ * The name a row prints: {@link companyLabel}, without the paperwork.
+ *
+ * `Podium Systems Private Limited` is Podium Systems to everyone who works
+ * there, and a column of `, Inc.` is width a phone does not have. An ending is
+ * never the whole name (`SAS` is a company), and `Corporation` and `Company`
+ * stay, because Fox Corporation and The Nuclear Company are what they are
+ * called.
+ */
+export function tradingName(company) {
+  // "Hewlett Packard Enterprise | HPE": one employer under two of its names.
+  let name = companyLabel(String(company ?? '').split(/\s+\|\s+/)[0]);
+  while (LEGAL_ENDING.test(name)) name = name.replace(LEGAL_ENDING, '');
+  name = COMPANY_LABELS.get(name.toLowerCase()) ?? name;
+  return CURATED.has(name) || name !== name.toLowerCase() ? name : titleize(name);
+}
+
+/** What two spellings of one employer share: letters and digits, in any script. */
+function employerKey(name) {
+  return name
+    .normalize('NFKD')
+    .replace(/\p{M}/gu, '')
+    .toLowerCase()
+    .replace(/&/g, 'and')
+    .replace(/[^\p{L}\p{N}]+/gu, '');
+}
+
+/** The spelling to print when a list holds several, best first. */
+function bySpelling(a, b) {
+  const curated = (name) => (CURATED.has(name) ? 1 : 0);
+  const shouts = (name) => (name.length > 5 && name === name.toUpperCase() ? 1 : 0);
+  const capitals = (name) => (name.match(/\p{Lu}/gu) ?? []).length;
+  return (
+    curated(b) - curated(a) ||
+    shouts(a) - shouts(b) ||
+    b.split(' ').length - a.split(' ').length ||
+    capitals(b) - capitals(a) ||
+    (a < b ? -1 : 1)
+  );
+}
+
+/**
+ * The name to print for every company of a list, by its raw string.
+ *
+ * Worked out over the whole list, because "one employer, two spellings" is a
+ * fact about two rows: `SharkNinja` and `Sharkninja`, `Lucid Motors` and
+ * `Lucidmotors`, `Intel` and `Intel Corporation` each become one name, whether
+ * or not anyone has added them to the table above.
+ */
+export function displayNames(companies) {
+  const spellings = new Map();
+  const keyOf = new Map();
+  for (const raw of new Set(companies)) {
+    const name = tradingName(raw);
+    const key = employerKey(name) || name;
+    keyOf.set(raw, key);
+    spellings.set(key, [...(spellings.get(key) ?? []), name]);
+  }
+  const best = (key) => {
+    const short = key.replace(/(?:corporation|corp)$/, '');
+    return [...new Set(spellings.get(short !== key && spellings.has(short) ? short : key))].sort(bySpelling)[0];
+  };
+  return new Map([...keyOf].map(([raw, key]) => [raw, best(key)]));
 }
