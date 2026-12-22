@@ -5,9 +5,61 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-22T05:08:26.924Z",
-  "count": 2083,
+  "listingsChangedAt": "2026-12-22T06:13:48.310Z",
+  "count": 2084,
   "listings": [
+    {
+      "id": "3c18a7c4-0cbf-4bba-bc45-e230a2d33d80",
+      "company": "Kaon",
+      "title": "ML Intern",
+      "locations": [
+        "San Francisco, CA"
+      ],
+      "cities": [
+        "San Francisco, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4505141709/",
+      "url": "https://trueinterview.io/jobs/kaon-ml-intern-3c18a7c40cbf",
+      "postedAt": "2026-12-22T05:00:00.000Z",
+      "updatedAt": "2026-12-22T05:00:00.000Z"
+    },
+    {
+      "id": "b5b16be5-a23b-47e6-a6bb-8078583b9f1a",
+      "company": "Entergy",
+      "title": "Summer 2027, Student Intern (Data Scientist/Engineering)",
+      "locations": [
+        "New Orleans, LA"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "Data Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4505128911/",
+      "url": "https://trueinterview.io/jobs/entergy-summer-2027-student-intern-data-scientist-engineering-b5b16be5a23b",
+      "postedAt": "2026-12-22T04:26:00.000Z",
+      "updatedAt": "2026-12-22T04:26:00.000Z"
+    },
     {
       "id": "cfb5da1f-b3d1-41b2-b971-95afe07b7c9b",
       "company": "Twenty-Six Defense",
@@ -31634,31 +31686,6 @@
       "url": "https://trueinterview.io/jobs/arm-ai-applications-team-internship-59d34992b691",
       "postedAt": "2026-11-28T17:18:00.000Z",
       "updatedAt": "2026-11-28T17:18:00.000Z"
-    },
-    {
-      "id": "5d492bec-be7d-4711-bec3-8c91d34e3849",
-      "company": "Marketeq Talent",
-      "title": "AI Frontend Engineer Intern (U.S.A Only)",
-      "locations": [
-        "Miami, FL"
-      ],
-      "cities": [],
-      "countries": [
-        "United States"
-      ],
-      "remote": "onsite",
-      "category": "Software",
-      "family": "Software",
-      "role": "Frontend Engineer",
-      "seniority": "intern",
-      "level": "newgrad",
-      "kind": "intern",
-      "sponsorship": null,
-      "source": "linkedin",
-      "applyUrl": "https://www.linkedin.com/jobs/view/4496038364/",
-      "url": "https://trueinterview.io/jobs/marketeq-talent-ai-frontend-engineer-intern-u-s-a-only-5d492becbe7d",
-      "postedAt": "2026-11-28T17:16:00.000Z",
-      "updatedAt": "2026-11-28T17:16:00.000Z"
     },
     {
       "id": "90aa1d9d-24aa-46ce-a04b-c4c988ebcb87",
