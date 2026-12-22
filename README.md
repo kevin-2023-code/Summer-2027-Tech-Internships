@@ -8,9 +8,9 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 702 internships by category
+### Browse 701 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (379)
+💻 **[Software Engineering](#-software-engineering)** (378)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (105)
 
@@ -393,7 +393,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | ↳ | Rendering Technical Art Intern, League of Legends - Summer 2027 | Los Angeles, CA | [![Apply](assets/apply.svg)](https://www.riotgames.com/en/work-with-us/job/8356830?gh_jid=8356830) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/riot-games-rendering-technical-art-intern-league-of-legends-summer-a84276bac54a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Technical Game Design Intern, League of Legends and Teamfight Tactics - Summer 2027 | Los Angeles, CA | [![Apply](assets/apply.svg)](https://www.riotgames.com/en/work-with-us/job/8356525?gh_jid=8356525) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/riot-games-technical-game-design-intern-league-of-legends-026f877d9e80?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Skydio** | Middleware Software Engineer Intern - Summer 2027 | San Mateo, CA | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/skydio/c85af510-9fe4-4167-a914-c3ab344bef03) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/skydio-middleware-software-engineer-intern-summer-2027-4a8da347d06d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Epic Games** | AI Programmer Intern | Cary, NC | [![Apply](assets/apply.svg)](https://epicgames.com/careers/jobs/6251540004?gh_jid=6251540004) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/epic-games-ai-programmer-intern-0f82e65d36bd?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **InterSystems** | Technical Services Co-op | Boston, MA | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/intersystems/jobs/8200550003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/intersystems-technical-services-co-op-ab131d074b25?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Minitab** | Cybersecurity Intern (Summer 2027) | State College, PA | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/minitab/jobs/8200356003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/minitab-cybersecurity-intern-summer-2027-3b4d44c701f2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **NISC** | Intern - Test Automation | Lake Saint Louis, MO | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/nisc/jobs/8372340) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/national-information-solutions-cooperative-nisc-intern-test-5c770ea056e8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
