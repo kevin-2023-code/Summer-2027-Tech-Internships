@@ -36,38 +36,46 @@ const yearsIn = (title) => [...new Set([...title.matchAll(/\b(20[2-3]\d)\b/g)].m
 
 /**
  * The seasons a title names, each `{ season, year }`. A year can stand anywhere
- * in the title — `Winter Internship - Canada 2027` — so the only year in it
- * dates a season that carries none.
+ * in the title — `Winter Internship - Canada 2027`, `Fall/Spring 2027` — so the
+ * only year in it dates every season that carries none.
  */
 function seasonsOf(title) {
   const found = [];
   for (const match of title.matchAll(SEASON_TERM)) {
     const word = match[2].toLowerCase();
     const season = word === 'autumn' ? 'Fall' : SEASONS.find((name) => name.toLowerCase() === word);
-    const year = yearOf(match[3] ?? match[1]);
-    if (!found.some((term) => term.season === season && (term.year === year || year === null))) found.push({ season, year });
+    found.push({ season, year: yearOf(match[3] ?? match[1]) });
   }
-  const years = yearsIn(title);
-  if (years.length === 1 && found.every((term) => term.year === null)) for (const term of found) term.year = years[0];
-  return found;
+  const years = new Set([...yearsIn(title), ...found.map((term) => term.year).filter(Boolean)]);
+  if (years.size === 1) for (const term of found) term.year ??= [...years][0];
+  // Each season and year once, and no undated season beside a dated one.
+  return found.filter((term, index) =>
+    found.every((other, at) => other.season !== term.season || (other.year === term.year ? at >= index : term.year !== null)),
+  );
 }
 
-/** The months a title names, `{ from, to, year }` with `to` null for a start month alone. */
+/**
+ * The months a title names: `from`, the months it can start in (`Jan/July 2027`
+ * is two of them), `to`, null for a start month alone, and the year it ends in.
+ */
 function monthsOf(title) {
   for (const match of title.matchAll(MONTH_TERM)) {
-    const year = yearOf(match[6] ?? match[4] ?? match[1]);
+    const from = [match[2], match[3]].filter(Boolean).map(monthOf);
     const to = monthOf(match[5]);
+    const started = yearOf(match[4] ?? match[1]);
+    // `Nov 2026 - Feb` runs into the next year; `Nov 2026 - Feb 2027` says so itself.
+    const year = yearOf(match[6]) ?? (started && to !== null && to < from[0] ? started + 1 : started);
     // One month and nothing else is a date only beside a year or the word "start".
     if (to === null && year === null && !/^\W*start/i.test(title.slice(match.index + match[0].length))) continue;
-    return { from: monthOf(match[2]), to, year };
+    return { from, to, year };
   }
   return null;
 }
 
-/** True when the months cover July, or are a summer start on their own. */
+/** True when the months cover July, or name a summer start on their own. */
 function isSummer({ from, to }) {
-  if (to === null) return from >= 4 && from <= 6;
-  return from <= to ? from <= 6 && to >= 6 : from <= 6 || to >= 6;
+  if (to === null) return from.some((month) => month >= 4 && month <= 6);
+  return from[0] <= to ? from[0] <= 6 && to >= 6 : from[0] <= 6 || to >= 6;
 }
 
 /** The term as the off-season page prints it, or '' when the title names none. */
@@ -81,7 +89,8 @@ export function termLabel(title) {
   }
   const months = monthsOf(text);
   if (!months) return '';
-  return [months.to === null ? MONTHS[months.from] : `${MONTHS[months.from]}–${MONTHS[months.to]}`, months.year].filter(Boolean).join(' ');
+  const starts = months.from.map((month) => MONTHS[month]);
+  return [months.to === null ? starts.join(' / ') : `${starts[0]}–${MONTHS[months.to]}`, months.year].filter(Boolean).join(' ');
 }
 
 /** True when the title names a term and no part of it is the summer. */
@@ -114,7 +123,7 @@ export function isOver(title, now) {
   const dated = seasons.filter((term) => term.year !== null);
   if (dated.length) return dated.every((term) => ended(term.year, LAST_MONTH[term.season]));
   const months = seasons.length ? null : monthsOf(text);
-  if (months?.year) return ended(months.to !== null && months.to < months.from ? months.year + 1 : months.year, months.to ?? 11);
+  if (months?.year) return ended(months.year, months.to ?? 11);
   const years = yearsIn(text);
   return years.length > 0 && years.every((year) => ended(year, 11));
 }

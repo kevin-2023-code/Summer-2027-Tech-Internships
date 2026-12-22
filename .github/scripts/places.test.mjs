@@ -47,6 +47,8 @@ describe('one office', () => {
     assert.deepEqual(places('India, Bangalore', ['India']), ['Bangalore, India']);
     assert.deepEqual(places('München', ['Germany']), ['Munich, Germany']);
     assert.deepEqual(places('Singapore, Singapore', ['Singapore']), ['Singapore']);
+    // A country the catalog does not list is still the last of three parts.
+    assert.deepEqual(places('Reykjavík, Capital Region, Iceland'), ['Reykjavík, Iceland']);
   });
 
   it('drops the words that say how the office is attended', () => {
@@ -77,11 +79,13 @@ describe('several', () => {
 
   it('never lends one office the country of another', () => {
     assert.deepEqual(places(['Paris, France', 'Lisboa'], ['France']), ['Paris, France', 'Lisbon']);
+    assert.deepEqual(places('Paris, France; Lisboa', ['France']), ['Paris, France', 'Lisbon']);
     assert.deepEqual(places(['London, ON, Canada', 'London, UK'], ['Canada', 'United Kingdom']), ['London, ON, Canada', 'London, UK']);
   });
 
   it('drops a country once a city in it is named, and prints it when none is', () => {
     assert.deepEqual(places(['United States', 'Austin, TX'], US), ['Austin, TX']);
+    assert.deepEqual(places(['Canada', 'Paris, France']), ['Canada', 'Paris, France']);
     assert.deepEqual(places('USA', US), ['United States']);
     assert.deepEqual(places([], CANADA), ['Canada']);
     assert.deepEqual(places([], []), []);

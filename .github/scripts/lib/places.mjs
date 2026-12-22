@@ -251,6 +251,7 @@ function readPlace(raw, countries, only) {
     // "Amsterdam, Rotterdam", "Toulouse, Occitanie": nothing here says which.
     return { label: parts.map(recase).join(', '), key: fold(parts.join(' ')), country: null };
   }
+  // "Reykjavík, Capital Region, Iceland": the last of three parts is the country.
   if (country === null && parts.length > 2) country = only ?? parts.pop();
   const city = ENGLISH_NAMES.get(fold(parts[0])) ?? recase(parts[0]);
   if (country === null && only && !SEVERAL.test(city)) country = only;
@@ -309,7 +310,10 @@ export function placesOf(job) {
   const countries = namedCountries(job);
   const isCountry = (text) => countryName(text) || countries.some((name) => fold(name) === fold(text));
   const offices = new Set(
-    (job.locations?.length ? job.locations : (job.cities ?? [])).filter((text) => !isCountry(text) && !/\bremote\b/i.test(text)).map(fold),
+    (job.locations?.length ? job.locations : (job.cities ?? []))
+      .flatMap(splitOffices)
+      .filter((text) => !isCountry(text) && !/\bremote\b/i.test(text))
+      .map(fold),
   );
   const only = countries.length === 1 && offices.size <= 1 ? (countryName(countries[0]) ?? countries[0]) : null;
 
@@ -338,7 +342,7 @@ export function placesOf(job) {
     );
   const covered = (whole) =>
     cities.some((place) =>
-      place.country === null ? countries.length <= 1 : place.country === whole.country && (!whole.region || place.region === whole.region),
+      place.country === null ? countries.length === 1 : place.country === whole.country && (!whole.region || place.region === whole.region),
     );
   return kept.flatMap((place) => {
     if (place.whole) return covered(place) ? [] : [place.label];

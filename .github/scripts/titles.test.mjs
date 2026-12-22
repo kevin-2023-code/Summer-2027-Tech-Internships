@@ -82,6 +82,12 @@ describe('an entry-level job', () => {
     assert.ok(entry('Software Engineer, Early-Stage Startup'));
   });
 
+  it('is not part-time work, unless it is offered full time as well', () => {
+    assert.ok(!entry('Part-time Data Engineer Consultant'));
+    assert.ok(!entry('Junior Developer (Part Time)'));
+    assert.ok(entry('Junior Developer (Full-time or Part-time)'));
+  });
+
   it('is not a second-level title or a posting that asks for years', () => {
     assert.ok(!entry('Software Engineer II'));
     assert.ok(!entry('Research Scientist 3'));
@@ -118,7 +124,10 @@ describe('the term of an internship', () => {
       ['Winter Internship - Canada 2027', 'Winter 2027'],
       ['Winter Co-op 2027 - Software Engineering', 'Winter 2027'],
       ['Software Engineer Intern, Autumn 2027', 'Fall 2027'],
+      ['Fall Co-op, Mechanical Engineering - Fall 2027', 'Fall 2027'],
       ['Engineering Intern (Jan 2027)', 'Jan 2027'],
+      ['Engineering Intern (Jan/July 2027)', 'Jan / Jul 2027'],
+      ['Mechanical Lab Engineering Intern (May/June - December 2027)', 'May–Dec 2027'],
       ['Software Engineer Internship - Full-time (Jan - June 2027)', 'Jan–Jun 2027'],
       ['Risk AI Services Off-Cycle Internship (Jul - Dec 27)', 'Jul–Dec'],
       ['Software Engineer Intern, Summer 2027', 'Summer 2027'],
@@ -139,6 +148,7 @@ describe('the term of an internship', () => {
       'Software Engineer Intern, Summer 2027',
       'Co-op (Spring/Summer 2027)',
       'June 2027 Co-Op Software Engineer',
+      'Engineering Intern (Jan/July 2027)',
       'Engineering Intern (January - August 2027)',
       'Fall Detection Algorithms Intern',
     ]) {
@@ -155,5 +165,14 @@ describe('the term of an internship', () => {
     assert.ok(!isOver('Software Engineer Intern', january));
     // Winter 2027 is January to April at one employer and December to March at the next.
     assert.ok(!isOver('Intern - Winter 2027', Date.parse('2027-12-20T00:00:00Z')));
+    // One year for two seasons is the year of both, so the fall is still ahead.
+    assert.ok(!isOver('Co-op (Fall/Spring 2027)', Date.parse('2027-07-01T00:00:00Z')));
+  });
+
+  it('ends in the year its months say, or in the next one when they run past December', () => {
+    for (const title of ['Intern (Nov 2026 - Feb 2027)', 'Intern (Nov - Feb 2027)', 'Intern (Nov 2026 - Feb)']) {
+      assert.ok(!isOver(title, Date.parse('2027-02-20T00:00:00Z')), title);
+      assert.ok(isOver(title, Date.parse('2027-03-01T00:00:00Z')), title);
+    }
   });
 });

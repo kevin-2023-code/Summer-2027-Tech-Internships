@@ -70,7 +70,7 @@ describe('the published pages', () => {
       const markdown = await readFile(join(ROOT, file), 'utf8');
       // The same two images repeat on every row, so check each path once.
       const sources = new Set([...markdown.matchAll(/<img src="([^"]+)"|!\[[^\]]*\]\(([^)\s]+)\)/g)].map((match) => match[1] ?? match[2]));
-      if (file === 'README.md') assert.ok(sources.size >= 2, 'README.md shows no button');
+      if (/^\| Company \|/m.test(markdown)) assert.ok(sources.size >= 2, `${file} shows no button`);
       for (const src of sources) {
         if (/^https?:/.test(src)) continue;
         const target = resolve(join(ROOT, dirname(file)), src);

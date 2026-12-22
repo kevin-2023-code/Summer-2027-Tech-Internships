@@ -3,7 +3,8 @@
 // Pure and clock-free like format.mjs: `now` travels in, nothing here reads a
 // clock or the network. All of it is exercised by render.test.mjs.
 
-import { ageInDays, locationLabel, safeUrl, tidyTitle } from './format.mjs';
+import { ageInDays, safeUrl, tidyTitle } from './format.mjs';
+import { placesOf, remoteLabel } from './places.mjs';
 
 /**
  * Hosts that are a job board or an aggregator rather than an employer.
@@ -115,6 +116,20 @@ export function withinDays(job, days, now) {
 }
 
 /**
+ * True when no shorter window has run out for the role's hiring system.
+ *
+ * `limits` names the systems that do not show the catalog when a role closes,
+ * each with the days its roles stay: `{ 'smartrecruiters.com': 14 }`. About
+ * half of the older ones turn out to be closed, and a reader finds that out one
+ * click too late.
+ */
+export function withinHostLimit(job, limits = {}, now) {
+  const host = hostOf(job.applyUrl);
+  const limit = Object.entries(limits).find(([name]) => host === name || host.endsWith(`.${name}`));
+  return !limit || withinDays(job, limit[1], now);
+}
+
+/**
  * The GitHub anchor for a heading, so the index links at its own sections.
  *
  * GitHub's rule, transcribed: lowercase, drop everything that is not a letter,
@@ -173,20 +188,23 @@ export function dedupeByApplication(jobs) {
 }
 
 /**
- * The rows without the ones a reader could not tell from a newer row: the same
- * employer, title and places.
+ * The rows without the copies of a newer one: the same employer, title and
+ * places, behind a link on another host.
  *
  * The catalog folds these itself while it can see they are one employer. What
  * is left is an opening it holds twice under two spellings of the company, once
- * by the board's own link and once by a tracking link to the same page. `jobs`
- * carry their `companyLabel` and come newest first.
+ * by the board's own link and once by a tracking link to the same page. Two
+ * links on one host are two openings, however alike they read. `jobs` carry
+ * their `companyLabel` and come newest first.
  */
 export function dedupeByRow(jobs) {
-  const seen = new Set();
+  const newest = new Map();
   return jobs.filter((job) => {
-    const key = [job.companyLabel, tidyTitle(job.title), locationLabel(job)].join('\n').toLowerCase();
-    if (seen.has(key)) return false;
-    seen.add(key);
+    const places = job.remote === 'remote' ? [remoteLabel(job, Infinity)] : [job.remote === 'hybrid', ...placesOf(job)];
+    const key = [job.companyLabel, tidyTitle(job.title), ...places].join('\n').toLowerCase();
+    const host = hostOf(job.applyUrl);
+    if (newest.has(key)) return newest.get(key) === host;
+    newest.set(key, host);
     return true;
   });
 }

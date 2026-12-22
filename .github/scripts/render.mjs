@@ -6,11 +6,11 @@
 //
 //   node .github/scripts/render.mjs
 //
-// It rewrites only what is between the LISTINGS markers of the READMEs, and it
-// leaves a file alone entirely when nothing but the clock moved — see
-// `changedBeyondClock`. Those files and listings.csv are the only things it
-// writes: there is no generated directory, so there is nothing for it to prune
-// and nothing it can delete.
+// It rewrites only what is between the LISTINGS markers of the READMEs. Ages and
+// "new today" are counted in calendar days, so when no role has moved a page
+// changes once a day and not once an hour. Those files and listings.csv are the
+// only things it writes: there is no generated directory, so there is nothing
+// for it to prune and nothing it can delete.
 //
 // Which rows are printed (the whole policy, in order):
 //
@@ -19,12 +19,15 @@
 //   2. a field the list has a section for (`sections.mjs`);
 //   3. with `entryLevelOnly` in config.json, an entry-level job (`levels.mjs`);
 //   4. with an off-season file, a term that is not over yet (`terms.mjs`);
-//   5. one row per opening (`dedupeByRow`);
-//   6. the file it belongs to — a winter, spring or fall term in the off-season
+//   5. no older than `maxAgeDaysByHost` allows for its hiring system;
+//   6. one row per opening (`dedupeByRow`);
+//   7. the file it belongs to — a winter, spring or fall term in the off-season
 //      file, the United States and Canada in README.md, everywhere else in
 //      README-Global.md;
-//   7. the age window — `maxAgeDays`, narrowed by `fitWindow` until the file
+//   8. the age window — `maxAgeDays`, narrowed by `fitWindow` until the file
 //      fits GitHub's rendering limit. Narrowed by AGE, never sampled.
+//
+// listings.csv holds the roles those files print, each once.
 //
 // listings.json itself is not filtered: it carries every row the API returned,
 // with an apply link where there is one to the employer.
@@ -35,10 +38,19 @@ import { dirname, join } from 'node:path';
 import { displayNames } from './lib/companies.mjs';
 import { renderCsv } from './lib/csv.mjs';
 import { isEntryLevel } from './lib/levels.mjs';
-import { README_MAX_BYTES, changedBeyondClock, fitWindow, renderListings, replaceBlock } from './lib/markdown.mjs';
+import { README_MAX_BYTES, fitWindow, renderListings, replaceBlock } from './lib/markdown.mjs';
 import { sectionOf } from './lib/sections.mjs';
 import { BIG_TECH, inSizeCut, segmentOf } from './lib/segments.mjs';
-import { anchorOf, countryUnknown, dedupeByRow, hasDirectApplyLink, sortForDisplay, splitByRegion, withinDays } from './lib/select.mjs';
+import {
+  anchorOf,
+  countryUnknown,
+  dedupeByRow,
+  hasDirectApplyLink,
+  sortForDisplay,
+  splitByRegion,
+  withinDays,
+  withinHostLimit,
+} from './lib/select.mjs';
 import { isOffSeason, isOver } from './lib/terms.mjs';
 
 const HERE = dirname(fileURLToPath(import.meta.url));
@@ -78,7 +90,7 @@ async function planReadme({ name, jobs, now, maxDays, block }) {
     next,
     rows: jobs.filter((job) => withinDays(job, days, now)),
     bytes: Buffer.byteLength(next, 'utf8'),
-    changed: changedBeyondClock(existing, next),
+    changed: next !== existing,
   };
 }
 
@@ -102,6 +114,7 @@ function listedRows(listings, config, now) {
   keep('in no section', (all) => all.filter((job) => sectionOf(job) !== null));
   if (config.entryLevelOnly) keep('not entry level', (all) => all.filter(isEntryLevel));
   if (config.files.offSeason) keep('for a term that is over', (all) => all.filter((job) => !isOver(job.title, now)));
+  keep('past the limit of its hiring system', (all) => all.filter((job) => withinHostLimit(job, config.maxAgeDaysByHost, now)));
   keep('the same as a newer row', dedupeByRow);
   return { rows, leftOut };
 }
@@ -160,8 +173,11 @@ async function main() {
   });
   const plans = [homePlan, globalPlan, ...(offSeasonPlan ? [offSeasonPlan] : [])];
 
+  // Each role the pages print, once: one open in two regions is on two of them.
+  const onAPage = new Set(plans.flatMap((page) => page.rows));
   const csvPath = join(ROOT, files.csv);
-  const csvAt = (days) => renderCsv(sortForDisplay(rows.filter((job) => withinDays(job, days, now))), { term: Boolean(files.offSeason) });
+  const csvAt = (days) =>
+    renderCsv(sortForDisplay(rows.filter((job) => onAPage.has(job) && withinDays(job, days, now))), { term: Boolean(files.offSeason) });
   const csv = csvAt(fitWindow({ maxDays, maxBytes: README_MAX_BYTES, render: csvAt }));
   const csvChanged = csv !== (await readFile(csvPath, 'utf8').catch(() => ''));
 

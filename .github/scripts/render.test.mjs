@@ -22,6 +22,7 @@ import {
   sortJobs,
   splitByRegion,
   withinDays,
+  withinHostLimit,
 } from './lib/select.mjs';
 import {
   APPLY_BUTTON,
@@ -30,13 +31,12 @@ import {
   GITHUB_RENDER_LIMIT,
   README_MAX_BYTES,
   SITE_ICON,
-  changedBeyondClock,
   fitWindow,
   renderListings,
   renderTable,
   replaceBlock,
 } from './lib/markdown.mjs';
-import { companyKey, companyLabel, displayNames, tradingName } from './lib/companies.mjs';
+import { COMPANY_LABELS, companyKey, companyLabel, displayNames, tradingName } from './lib/companies.mjs';
 import { COMPANY_SEGMENTS } from './lib/company-registry.mjs';
 import { BIG_TECH, SECTORS, SIZES, coverage, inSizeCut, segmentOf } from './lib/segments.mjs';
 
@@ -306,6 +306,18 @@ describe('which rows are listed', () => {
   });
 });
 
+describe('a hiring system that does not show when a role closes', () => {
+  it('has its roles listed for fewer days, and no other has', () => {
+    const limits = { 'smartrecruiters.com': 14 };
+    const at = (host, days) => withinHostLimit(job({ applyUrl: `https://${host}/acme/1`, updatedAt: daysAgo(days) }), limits, NOW);
+    assert.ok(at('jobs.smartrecruiters.com', 14));
+    assert.ok(!at('jobs.smartrecruiters.com', 15));
+    assert.ok(at('jobs.lever.co', 59));
+    assert.ok(at('notsmartrecruiters.com', 59));
+    assert.ok(withinHostLimit(job({ updatedAt: daysAgo(59) }), undefined, NOW));
+  });
+});
+
 describe('selection', () => {
   it('anchors a heading the way GitHub does, leading hyphen and all', () => {
     assert.equal(anchorOf('💻 Software Engineering'), '-software-engineering');
@@ -342,6 +354,19 @@ describe('selection', () => {
       job({ id: 'other', companyLabel: 'Acme' }),
     ];
     assert.deepEqual(dedupeByRow(rows).map((j) => j.id), ['new', 'elsewhere', 'other']);
+  });
+
+  it('keeps two openings on one host, and two whose places differ past what the cell shows', () => {
+    const remote = (id, last) =>
+      job({ id, remote: 'remote', companyLabel: 'Acme', countries: ['France', 'Germany', 'Spain', last], applyUrl: `https://${id}.example.com/1` });
+    const rows = [
+      job({ id: 'one', companyLabel: 'Amazon', applyUrl: 'https://www.amazon.jobs/jobs/10621265/intern' }),
+      job({ id: 'two', companyLabel: 'Amazon', applyUrl: 'https://www.amazon.jobs/en/jobs/10619681/intern' }),
+      remote('three', 'Japan'),
+      remote('four', 'United States'),
+    ];
+    assert.equal(locationLabel(rows[2]), locationLabel(rows[3]));
+    assert.equal(dedupeByRow(rows).length, 4);
   });
 
   it('orders the data file newest first, and totally', () => {
@@ -595,6 +620,16 @@ describe('the byte budget', () => {
     assert.equal(rowsIn(render(days)).length, expected);
   });
 
+  it('finds that window whether or not the older roles state their pay', () => {
+    const paid = { min: 40, max: 60, currency: 'USD', period: 'hour', stated: true };
+    const rows = Array.from({ length: 200 }, (_, i) => job({ id: `p${i}`, company: `Employer ${i}`, updatedAt: daysAgo(i % 40), pay: i % 40 < 10 ? paid : null }));
+    const at = (days) => page({ jobs: rows, days });
+    const sizes = Array.from({ length: 40 }, (_, i) => Buffer.byteLength(at(i + 1), 'utf8'));
+    for (const maxBytes of [sizes[5], sizes[12], sizes[25]]) {
+      assert.equal(fitWindow({ maxDays: 40, maxBytes, render: at }), sizes.filter((size) => size <= maxBytes).length);
+    }
+  });
+
   it('fails the run rather than publishing a page no window can fit', () => {
     assert.throws(() => fitWindow({ maxDays: 60, maxBytes: 500, render }), /over the 500-byte budget/);
   });
@@ -615,35 +650,14 @@ describe('writing the file', () => {
     assert.throws(() => replaceBlock('# Title\n\nno markers\n', 'block'), /markers are missing/);
   });
 
-  it('does not count an age cell ticking over as a change worth committing', () => {
-    const rows = [job({ id: 'a', updatedAt: daysAgo(4) }), job({ id: 'b', company: 'Globex', updatedAt: daysAgo(9) })];
-    const before = page({ jobs: rows, now: NOW });
-    const after = page({ jobs: rows, now: NOW + 86_400_000 });
-    assert.notEqual(before, after);
-    assert.equal(changedBeyondClock(before, after), false);
-  });
-
-  it('does not count yesterday’s new roles no longer being new today', () => {
+  it('says the same all day, and brings its ages up to date the next', () => {
     const rows = [job({ id: 'a', updatedAt: daysAgo(0) }), job({ id: 'b', company: 'Globex', updatedAt: daysAgo(9) })];
-    const before = page({ jobs: rows, now: NOW });
-    assert.ok(before.includes('1 new today'));
-    assert.equal(changedBeyondClock(before, page({ jobs: rows, now: NOW + 86_400_000 })), false);
-  });
-
-  it('rewrites a page nothing moved on once its ages are two days old', () => {
-    const rows = [job({ id: 'a', updatedAt: daysAgo(4) })];
-    assert.equal(changedBeyondClock(page({ jobs: rows, now: NOW }), page({ jobs: rows, now: NOW + 2 * 86_400_000 })), true);
-  });
-
-  it('still counts a role arriving or leaving as a change', () => {
-    const before = page({ jobs: [job({ id: 'a' })] });
-    const after = page({ jobs: [job({ id: 'a' }), job({ id: 'b', company: 'Globex' })] });
-    assert.equal(changedBeyondClock(before, after), true);
-  });
-
-  it('counts the window itself moving as a change', () => {
-    const rows = [job({ id: 'a' })];
-    assert.equal(changedBeyondClock(page({ jobs: rows, days: 30 }), page({ jobs: rows, days: 29 })), true);
+    const noon = page({ jobs: rows, now: NOW });
+    assert.match(noon, / · 1 new today$/m);
+    assert.equal(page({ jobs: rows, now: NOW + 11 * 3_600_000 }), noon);
+    const tomorrow = page({ jobs: rows, now: NOW + 86_400_000 });
+    assert.doesNotMatch(tomorrow, /new today/);
+    assert.match(tomorrow, /\| 10d \|$/m);
   });
 });
 
@@ -726,6 +740,13 @@ describe('the company registry', () => {
     // will never be found, and nothing anywhere would report it.
     for (const key of Object.keys(COMPANY_SEGMENTS)) {
       assert.equal(companyKey(key), key, `${key} is not a canonical company key`);
+    }
+  });
+
+  it('still knows a company once its name is settled by hand', () => {
+    for (const [raw, label] of COMPANY_LABELS) {
+      const key = raw.replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '');
+      assert.ok(!COMPANY_SEGMENTS[key] || COMPANY_SEGMENTS[companyKey(label)], `${raw} → ${label}`);
     }
   });
 

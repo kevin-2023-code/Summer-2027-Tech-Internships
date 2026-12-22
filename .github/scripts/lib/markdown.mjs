@@ -46,11 +46,6 @@ export const SITE_ICON = 'assets/ti.svg';
  */
 const PAY_COLUMN_SHARE = 0.2;
 
-/** The Age cell — the last cell of a row — and the "new today" counts: both are
- *  a function of the clock rather than of the listings. */
-const AGE_CELL = /\| (\d+d|\d+mo|—) \|$/gm;
-const NEW_TODAY = / · [\d,]+ new today$/gm;
-
 const count = (n) => n.toLocaleString('en-US');
 
 /** Keeps a pay range on one line; the dash in it is otherwise a place to break. */
@@ -152,7 +147,8 @@ export function renderListings({ jobs, now, days, noun, backToTop, product, poin
   const buckets = groupBySection(shown).map((bucket) => ({ ...bucket, jobs: sortForDisplay(bucket.jobs) }));
   const printed = buckets.flatMap((bucket) => bucket.jobs);
   const total = printed.length;
-  const pay = printed.filter(payLabel).length >= total * PAY_COLUMN_SHARE;
+  // Asked of the whole population, so that a page only ever grows with its window.
+  const pay = jobs.filter(payLabel).length >= jobs.length * PAY_COLUMN_SHARE;
   const windowLine =
     `_${scopeNote ? `${scopeNote} ` : ''}Posted in the last ${days} ${days === 1 ? 'day' : 'days'}, ` +
     `each with a direct link to the employer’s own application page. ${pay ? 'Pay is read from the posting. ' : ''}Refreshed hourly._`;
@@ -242,31 +238,4 @@ export function replaceBlock(existing, block) {
     );
   }
   return existing.slice(0, start) + block + existing.slice(end + BLOCK_END.length);
-}
-
-/** The days an Age cell says, near enough to compare two of them. */
-const daysIn = (cell) => (cell.endsWith('mo') ? Number.parseInt(cell, 10) * 30 : Number.parseInt(cell, 10) || 0);
-
-/**
- * Whether two renderings differ in anything worth committing.
- *
- * The Age cells and the "new today" counts are read apart from the rest: they
- * are a function of the clock, not of the catalog. Without that this returns
- * true on almost every hourly run of a large list even when no row has moved —
- * each posting's age ticks over at its own time of day — and a history where
- * most commits are "the clock advanced" cannot be read for what it is for: when
- * this employer posted, when that one pulled the role.
- *
- * But a page nobody rewrites ages in place, so once its ages have fallen two
- * days behind, that alone is a change.
- *
- * What is NOT read apart is anything that changes what the page says: a role
- * arriving, leaving, or ageing out of the window, and the window itself.
- */
-export function changedBeyondClock(before, after) {
-  const text = [before, after].map((value) => String(value ?? ''));
-  const [was, is] = text.map((value) => value.replace(AGE_CELL, '| · |').replace(NEW_TODAY, ''));
-  if (was !== is) return true;
-  const [then, now] = text.map((value) => [...value.matchAll(AGE_CELL)].map((match) => daysIn(match[1])));
-  return then.some((days, index) => Math.abs(days - now[index]) >= 2);
 }
