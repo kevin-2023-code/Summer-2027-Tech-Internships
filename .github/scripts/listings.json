@@ -5,9 +5,36 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-22T01:10:24.692Z",
-  "count": 2078,
+  "listingsChangedAt": "2026-12-22T02:11:14.985Z",
+  "count": 2081,
   "listings": [
+    {
+      "id": "96911a4e-2830-4600-a331-e080ff9e909f",
+      "company": "GEICO",
+      "title": "AI Applied Research & Machine Learning Internship (PhD)",
+      "locations": [
+        "Palo Alto, CA"
+      ],
+      "cities": [
+        "Palo Alto, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Data & AI",
+      "family": "Software",
+      "role": "Machine Learning Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4504071625/",
+      "url": "https://trueinterview.io/jobs/geico-ai-applied-research-and-machine-learning-internship-phd-96911a4e2830",
+      "postedAt": "2026-12-22T00:51:00.000Z",
+      "updatedAt": "2026-12-22T00:51:00.000Z"
+    },
     {
       "id": "e80df252-40a2-4aa4-99d3-6253163d46f7",
       "company": "Bessemer Trust",
@@ -114,6 +141,31 @@
       "updatedAt": "2026-12-22T00:01:00.000Z"
     },
     {
+      "id": "434bc869-11a4-4ea2-bc3e-a50cc46085c8",
+      "company": "Cisco",
+      "title": "Site Reliability Engineer I (Intern) - United States",
+      "locations": [
+        "Durham, NC"
+      ],
+      "cities": [],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Software",
+      "family": "Software",
+      "role": "Site Reliability Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4505107485/",
+      "url": "https://trueinterview.io/jobs/cisco-site-reliability-engineer-i-intern-united-states-434bc86911a4",
+      "postedAt": "2026-12-21T23:38:00.000Z",
+      "updatedAt": "2026-12-21T23:38:00.000Z"
+    },
+    {
       "id": "6def2bea-331a-4e1f-bc9a-3121183fd3cf",
       "company": "State of Wisconsin Investment Board",
       "title": "UI/UX Intern",
@@ -162,6 +214,33 @@
       "url": "https://trueinterview.io/jobs/macom-linear-photonics-software-engineering-intern-731bb81be21c",
       "postedAt": "2026-12-21T23:18:00.000Z",
       "updatedAt": "2026-12-21T23:18:00.000Z"
+    },
+    {
+      "id": "182a5600-1c81-49b9-ae63-def742dae194",
+      "company": "Motional",
+      "title": "2027 Research Engineering Intern – PhD – Infrastructure (ML Evaluation)",
+      "locations": [
+        "Boston, MA"
+      ],
+      "cities": [
+        "Boston, MA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "hybrid",
+      "category": "Data & AI",
+      "family": "Data & AI",
+      "role": "Machine Learning Engineer",
+      "seniority": "new-grad",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4503135346/",
+      "url": "https://trueinterview.io/jobs/motional-2027-research-engineering-intern-phd-infrastructure-ml-182a56001c81",
+      "postedAt": "2026-12-21T22:56:00.000Z",
+      "updatedAt": "2026-12-21T22:56:00.000Z"
     },
     {
       "id": "8144d62a-c0d1-46e2-b960-4b2ad3af4a5a",
