@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 291 internships by category
+### Browse 292 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (116)
+💻 **[Software Engineering](#-software-engineering)** (117)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (88)
 
@@ -47,6 +47,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| 🔥 **eBay** | Intern SWE, Hadoop Platform | Dublin, Ireland | [![Apply](assets/apply.svg)](https://jobs.ebayinc.com/us/en/job/R0077963) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ebay-intern-swe-hadoop-platform-26b9a5b71569?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Vusion** | Solution Engineer (Intern) | Alcobendas, Spain (hybrid) | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/VusionGroupSA/744000168214298-solution-engineer-intern-) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/vusion-solution-engineer-intern-40953d5876c7?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Superhuman** | Software Engineer, Intern, Summer 2027 | Berlin, Germany (hybrid) | [![Apply](assets/apply.svg)](https://superhuman.com/company/careers/jobs?ashby_jid=e981057f-bde5-46fb-b86e-8654e8379e56) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/superhuman-software-engineer-intern-summer-2027-d5b29b7bc9d9?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 3d |
 | **Akamai** | Software Engineering Intern | Remote (Spain) | [![Apply](assets/apply.svg)](https://fa-extu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/4902) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/akamai-software-engineering-intern-79bd73f04c57?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 4d |
