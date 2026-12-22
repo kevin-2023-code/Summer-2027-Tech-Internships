@@ -8,7 +8,7 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 53 off-season internships by category
+### Browse 52 off-season internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (19)
 
@@ -18,7 +18,7 @@
 
 📱 **[Product & Design](#-product--design)** (2)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (12)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (11)
 
 ---
 
@@ -31,7 +31,7 @@
 > **Looking for something else?**
 >
 > 🏠 For internships in the United States & Canada, see the [main list](./README.md)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (293)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (296)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -125,7 +125,6 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 | **J.D. Irving** | Chemical Engineering Student - Lake Utopia Paper - 8 Month Co-op - Winter 2027 | Utopia, NB, Canada | Winter 2027 | [![Apply](assets/apply.svg)](https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13071) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/j-d-irving-limited-chemical-engineering-student-lake-utopia-paper-8-beed7efcbd5e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Western Magnetics** | Engineering Intern (Jan 2027) | South San Francisco | Jan 2027 | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/westmag/590ae373-6aab-4d70-a9c9-9b3c08e48408) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/western-magnetics-engineering-intern-jan-2027-9b1e4703c001?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Commonwealth Fusion Systems** | Intern - Cryogenics Engineer - Spring 2027 | Devens, MA | Spring 2027 | [![Apply](assets/apply.svg)](https://jobs.lever.co/cfsenergy/12638cfd-8bad-40b5-88b4-1fe3b21aec8f) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/commonwealth-fusion-systems-intern-cryogenics-engineer-spring-2027-9d1cae1a990d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Path Robotics** | Manufacturing Design Engineering Internship - Spring 2027 | Columbus, OH | Spring 2027 | [![Apply](assets/apply.svg)](https://boards.greenhouse.io/pathrobotics/jobs/8911569002?gh_jid=8911569002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/path-robotics-manufacturing-design-engineering-internship-spring-95db14410fa3?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 <!-- LISTINGS:END -->
 

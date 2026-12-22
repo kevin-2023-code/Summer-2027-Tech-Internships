@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 293 internships by category
+### Browse 296 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (117)
+💻 **[Software Engineering](#-software-engineering)** (120) · 1 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (88)
 
@@ -47,6 +47,9 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Swiss Re** | Cloud Engineering Intern - Digital Twins Project (Hybrid, m/f/x/d), Madrid (M, ES) | Madrid, Spain (hybrid) | [![Apply](assets/apply.svg)](https://www.swissre.com/careers/job/Cloud-Engineering-Intern-Digital-Twins-Project-Hybrid-m-f-x-d-/1468639333) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/swiss-re-cloud-engineering-intern-digital-twins-project-hybrid-m-f-17d091085fe3?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
+| **CAPITAL FUND MANAGEMENT** | Internship - Quant Platform : Infrastructure visualisation | Paris, France | [![Apply](assets/apply.svg)](https://jobs.cfm.com/job/Paris-Internship-Quant-Platform-Infrastructure-visualisation-75/1381911455/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/capital-fund-management-internship-quant-platform-infrastructure-b0ce034ad0bd?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| ↳ | Internship - Quant Platform : Modern deployment | Paris, France | [![Apply](assets/apply.svg)](https://jobs.cfm.com/job/Paris-Internship-Quant-Platform-Modern-deployment-75/1381903555/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/capital-fund-management-internship-quant-platform-modern-deployment-6ad2d296022c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | 🔥 **eBay** | Intern SWE, Hadoop Platform | Dublin, Ireland | [![Apply](assets/apply.svg)](https://jobs.ebayinc.com/us/en/job/R0077963) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ebay-intern-swe-hadoop-platform-26b9a5b71569?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Vusion** | Solution Engineer (Intern) | Alcobendas, Spain (hybrid) | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/VusionGroupSA/744000168214298-solution-engineer-intern-) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/vusion-solution-engineer-intern-40953d5876c7?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Superhuman** | Software Engineer, Intern, Summer 2027 | Berlin, Germany (hybrid) | [![Apply](assets/apply.svg)](https://superhuman.com/company/careers/jobs?ashby_jid=e981057f-bde5-46fb-b86e-8654e8379e56) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/superhuman-software-engineer-intern-summer-2027-d5b29b7bc9d9?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 3d |

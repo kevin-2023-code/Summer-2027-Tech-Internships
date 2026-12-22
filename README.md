@@ -8,9 +8,9 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 704 internships by category
+### Browse 703 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (381) · 2 new today
+💻 **[Software Engineering](#-software-engineering)** (379) · 2 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (106)
 
@@ -20,7 +20,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 📱 **[Product & Design](#-product--design)** (10)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (106)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (107)
 
 ---
 
@@ -33,8 +33,8 @@ Use this list to find **tech internships** in software engineering, data science
 
 > **Looking for something else?**
 >
-> 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (53)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (293)  
+> 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (52)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (296)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -50,7 +50,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | --- | --- | --- | :---: | --- |
 | **Bessemer Trust** | Software Engineering Intern | Woodbridge, NJ | [![Apply](assets/apply.svg)](https://myjobs.adp.com/confidentialapply/cx/job-details?reqId=5001244571500) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bessemer-trust-software-engineering-intern-e80df25240a2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **PURIS** | Software Engineering Intern | Minneapolis, MN | [![Apply](assets/apply.svg)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4748029?listingId=7016bea2-43b3-4728-b2d6-ef438a621e35) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/puris-software-engineering-intern-14183d768199?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
-| **Ametek** | QA Engineer Intern | San Diego, CA | [![Apply](assets/apply.svg)](https://career4.successfactors.com/career?career_ns=job_listing&company=ametekinc&rcm_site_locale=en_US&career_job_req_id=216283) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ametek-inc-qa-engineer-intern-d0b70187614b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **BAE Systems** | Software Engineering Intern I, Summer 2027 (Onsite) | Fort Wayne, IN | [![Apply](assets/apply.svg)](https://jobs.baesystems.com/global/en/job/134131BR) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bae-systems-inc-software-engineering-intern-i-summer-2027-onsite-f03963c13db0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Milwaukee Bucks** | Digital Platforms Developer Intern | Milwaukee, WI | [![Apply](assets/apply.svg)](https://workforcenow.adp.com/mascsr/default/mdf/recruitment/recruitment.html?cid=77d4d61b-4b95-4899-a88f-59c566712325&jobId=575730) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/milwaukee-bucks-digital-platforms-developer-intern-65036c6f610a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 3d |
 | **SetPoint Medical** | Software/Firmware Engineering Internship/Co-Op | Valencia, CA | [![Apply](assets/apply.svg)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4746318/Setpoint-Medical-Corporation/SoftwareFirmware-Engineering-InternshipCoOp) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/setpoint-medical-software-firmware-engineering-internship-co-op-719f1ed1e464?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 3d |
@@ -428,7 +427,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Skydio** | Autonomy Engineer Intern, Simulation &amp; Robotics, 2027 (HQ) | San Mateo, CA<br>Zurich, Switzerland | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/skydio/6f5caf41-fa1d-4208-9bdc-82c72e5d3f17/application) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/skydio-autonomy-engineer-intern-simulation-and-robotics-2027-hq-217e1d51b6d1?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Trace3** | Solutions Architect Intern | Dallas, TX | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/trace3/jobs/8328124) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/trace3-solutions-architect-intern-a7a1012ea96b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Skydio** | Autonomy Engineer Intern, 2027 | San Mateo, CA | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/skydio/d39c46ce-a4e9-45d2-99bf-17e3b7dac34b/application) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/skydio-autonomy-engineer-intern-2027-de1ebd895535?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Telus Digital** | Software Engineering Intern/Co-op (Canada) - Summer 2027 | Vancouver, BC, Canada (hybrid) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/telus-digital/63b0654a-9849-4d74-bc3f-94b2ccceb2c2) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/telus-digital-software-engineering-intern-co-op-canada-summer-2027-3b9066a7774f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 🤖 Data Science, AI & Machine Learning
 
@@ -681,6 +679,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Ametek** | QA Engineer Intern | San Diego, CA | [![Apply](assets/apply.svg)](https://career4.successfactors.com/career?career_ns=job_listing&company=ametekinc&rcm_site_locale=en_US&career_job_req_id=216283) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ametek-inc-qa-engineer-intern-d0b70187614b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Verkada** | Product Design Mechanical Engineer (Summer Co-op) | San Mateo, CA | [![Apply](assets/apply.svg)](https://grnh.se/9h4z4jur7us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/verkada-product-design-mechanical-engineer-summer-co-op-b5e20b819697?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 4d |
 | **BMW Group** | Assembly Process Quality Engineer Co-op (Summer 2027) | Spartanburg, SC | [![Apply](assets/apply.svg)](https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202288.html) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmw-group-assembly-process-quality-engineer-co-op-summer-2027-739ae8213a34?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 5d |
 | **Scout Motors** | Kettering Co-Op, Engineering | Novi, MI | [![Apply](assets/apply.svg)](https://grnh.se/dajel83o7us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/scout-motors-kettering-co-op-engineering-e4859641a823?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 5d |
