@@ -5,8 +5,8 @@
     "family": "tech",
     "postedWithinDays": 60
   },
-  "listingsChangedAt": "2026-12-22T03:09:26.985Z",
-  "count": 2082,
+  "listingsChangedAt": "2026-12-22T04:09:57.175Z",
+  "count": 2083,
   "listings": [
     {
       "id": "16b81a79-e852-4975-922e-99d3dee69eaa",
@@ -34,6 +34,33 @@
       "url": "https://trueinterview.io/jobs/asml-internship-optical-imaging-product-engineer-16b81a79e852",
       "postedAt": "2026-12-22T01:56:00.000Z",
       "updatedAt": "2026-12-22T01:56:00.000Z"
+    },
+    {
+      "id": "b6916f7b-6ec8-4133-9f2b-a0f2edf7c974",
+      "company": "Verkada",
+      "title": "Hardware Engineer (Summer Co-Op 2027)",
+      "locations": [
+        "San Mateo, CA"
+      ],
+      "cities": [
+        "San Mateo, CA"
+      ],
+      "countries": [
+        "United States"
+      ],
+      "remote": "onsite",
+      "category": "Hardware & Engineering",
+      "family": "Hardware & Engineering",
+      "role": "Hardware Engineer",
+      "seniority": "intern",
+      "level": "newgrad",
+      "kind": "intern",
+      "sponsorship": null,
+      "source": "linkedin",
+      "applyUrl": "https://www.linkedin.com/jobs/view/4505127170/",
+      "url": "https://trueinterview.io/jobs/verkada-hardware-engineer-summer-co-op-2027-b6916f7b6ec8",
+      "postedAt": "2026-12-22T01:52:00.000Z",
+      "updatedAt": "2026-12-22T01:52:00.000Z"
     },
     {
       "id": "96911a4e-2830-4600-a331-e080ff9e909f",
