@@ -4,8 +4,8 @@
 // listings always render the same table, which is what makes an hourly commit
 // a diff of what CHANGED rather than a diff of when it ran.
 //
-// The input is a scrape of other people's job postings. Every string in it was
-// written by someone outside this project, so nothing below prints one without
+// The input is employers' job postings. Every string in it was written by
+// someone outside this project, so nothing below prints one without
 // escaping it, and nothing turns one into a link without first checking the
 // scheme. A `javascript:` "apply" URL in a README is a supply-chain bug with a
 // hyperlink on it.

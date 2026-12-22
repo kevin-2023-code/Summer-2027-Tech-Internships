@@ -273,6 +273,8 @@ describe('which rows are listed', () => {
       'https://www.efinancialcareers.hk/jobs-1',
       'https://www.glassdoor.co.uk/job-listing/1',
       'https://apply.example.com/indeed/r-app/1',
+      'https://www.example.com/bbs/thread-1-1-1.html',
+      'https://forum.example.com/t/1',
     ]) {
       assert.ok(!hasDirectApplyLink(job({ applyUrl })), applyUrl);
     }

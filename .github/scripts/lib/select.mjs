@@ -46,7 +46,6 @@ export const AGGREGATOR_HOSTS = [
   'levels.fyi',
   'ycombinator.com',
   'workatastartup.com',
-  '1point3acres.com',
   'internsg.com',
   'free-work.com',
   'ctgoodjobs.hk',
@@ -67,6 +66,9 @@ export const AGGREGATOR_HOSTS = [
 
 /** `efinancialcareers.hk`, `.fr`, `.sg`… — one board under many endings. */
 const AGGREGATOR_NAMES = ['efinancialcareers', 'indeed', 'linkedin', 'glassdoor'];
+
+/** Parts of a link that mark a discussion thread rather than an application form. */
+const FORUM_NAMES = ['bbs', 'forum', 'forums'];
 
 const BOARD_NAME = `(?:${AGGREGATOR_NAMES.join('|')})`;
 const SENT_BY_A_BOARD = new RegExp(`^${BOARD_NAME}\\b|=${BOARD_NAME}\\d*(?:(?:\\+|%20)\\w+)?$`, 'i');
@@ -105,7 +107,7 @@ export function hasDirectApplyLink(job) {
   // A path with a board's name in it, `/indeed/apply/42`, is the copy of the
   // form that a hiring system keeps for that board.
   const labels = [...host.split('.'), ...new URL(job.applyUrl).pathname.toLowerCase().split('/')];
-  return !AGGREGATOR_NAMES.some((name) => labels.includes(name));
+  return ![...AGGREGATOR_NAMES, ...FORUM_NAMES].some((name) => labels.includes(name));
 }
 
 /** True when the row was posted (or re-posted) inside `days` days. An undated
