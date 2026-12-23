@@ -8,7 +8,7 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 53 off-season internships by category
+### Browse 52 off-season internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (20)
 
@@ -18,7 +18,7 @@
 
 📱 **[Product & Design](#-product--design)** (2)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (11)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (10)
 
 ---
 
@@ -122,7 +122,6 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 | Company | Role | Location | Term | Pay | Application | Age |
 | --- | --- | --- | --- | --- | :---: | --- |
 | **Teradyne** | Mechanical Engineering Co-Op, Spring 2027 🛂 | North Reading, MA | Spring 2027 | $26–⁠47/hr | [![Apply](assets/apply.svg)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Mechanical-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1459141800/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/teradyne-mechanical-engineering-co-op-spring-2027-2e071daacf73?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 7d |
-| **Eaton** | Co-op: Design Engineer Fall 2027 🛂 🇺🇸 | Jackson, MS | Fall 2027 | $22–⁠28/hr | [![Apply](assets/apply.svg)](https://career41.sapsf.com/career?company=eatoncorpo&career_ns=job_listing&career_job_req_id=79433&lang=en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/eaton-co-op-design-engineer-fall-2027-64db8eb933d3?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 8d |
 | **NanoPath** | Diagnostics R&amp;D Engineering Co-op (Jan '27 Start) | Cambridge, MA | Jan 2027 |  | [![Apply](assets/apply.svg)](https://grnh.se/fdsdp8jd5us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nanopath-diagnostics-r-and-d-engineering-co-op-jan-27-start-35a8ece13eaa?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 19d |
 | **Zimmer Biomet** | 2027 Spring Co-Op, Mechanical Engineering 🛂 | Austin, TX | Spring 2027 |  | [![Apply](assets/apply.svg)](https://careers.zimmerbiomet.com/us/en/job/ZBUZBRUS13957EXTERNALENUS/2027-Spring-Co-Op-Mechanical-Engineering) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/zimmer-biomet-2027-spring-co-op-mechanical-engineering-d01168375090?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 21d |
 | **Emerson** | Advanced Manufacturing Engineering Co-op - Spring 2027 🛂 | Elyria, OH | Spring 2027 |  | [![Apply](assets/apply.svg)](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014747) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/emerson-advanced-manufacturing-engineering-co-op-spring-2027-25b781faa03f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 23d |
