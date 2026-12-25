@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 289 internships by category
+### Browse 290 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (117)
+💻 **[Software Engineering](#-software-engineering)** (118)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (88)
 
@@ -90,6 +90,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | ↳ | Intern Java developer | Minsk (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/idt/d4dc771d-2089-4515-9d92-d5e89ad5a7a6) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/idt-corporation-intern-java-developer-331ea3bbe03c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 21d |
 | ↳ | Intern Node.js Full-stack Engineer | Minsk (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/idt/a4793ec1-5dbb-4452-8490-af38d1444c2d) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/idt-corporation-intern-node-js-full-stack-engineer-e3f3b4d3a205?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 21d |
 | **Labcorp** | Intern - Associate Data Analyst | India | [![Apply](assets/apply.svg)](https://careers.labcorp.com/intern-associate-data-analyst/job/2638244) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/labcorp-intern-associate-data-analyst-6de4a73bdefb?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 21d |
+| ↳ | Intern - Software Development Associate | India | [![Apply](assets/apply.svg)](https://careers.labcorp.com/intern-software-development-associate/job/2638444) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/labcorp-intern-software-development-associate-629f1e9107d0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 21d |
 | 🔥 **Oracle** | Intern Software Engineer | Zapopan, Mexico | [![Apply](assets/apply.svg)](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/jobsearch/job/352861) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/oracle-intern-software-engineer-9707f559fa92?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 21d |
 | **Sambanova** | Cloud Platform Engineer Intern (India) | India | [![Apply](assets/apply.svg)](https://grnh.se/i4w20j0y4us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sambanova-cloud-platform-engineer-intern-india-cd65c1ba08b2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 21d |
 | **GoFundMe** | Software Engineer Intern, Summer 2027 | Remote | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/gofundme/jobs/8380406) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gofundme-software-engineer-intern-summer-2027-c6373036728c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
