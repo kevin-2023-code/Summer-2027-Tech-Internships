@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 54 off-season internships by category
+### Browse 53 off-season internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (21)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (8)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (7)
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (12)
 
@@ -37,7 +37,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 > **Looking for something else?**
 >
 > 🏠 For internships in the United States & Canada, see the [main list](./README.md)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (290)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (289)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -86,7 +86,6 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 | **4AG Robotics** | Multidisciplinary Data Analyst Co-op Student (Winter 2027) | Remote (British Columbia, CA) (hybrid) | Winter 2027 | $4,333–⁠5,373/mo | [![Apply](assets/apply.svg)](https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/4ag-robotics-multidisciplinary-data-analyst-co-op-student-winter-bb125b833691?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | **Accenture** | Winter Internship - Canada 2027 | Ottawa, ON, Canada | Winter 2027 | C$25/hr | [![Apply](assets/apply.svg)](https://accenture.wd103.myworkdayjobs.com/avanadecareers/job/Ottawa-150-Elgin-St-Corp/Winter-Internship---Canada-2027_R00371984) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/accenture-winter-internship-canada-2027-c7bfa6989844?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 24d |
 | **PwC** | Risk Services - Risk AI Services Off-Cycle Internship (Jul - Dec 27) | Singapore | Jul–Dec |  | [![Apply](assets/apply.svg)](https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Risk-Services---Risk-AI-Services-Off-Cycle-Internship--Jul---Dec-27-_777042WD) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pwc-risk-services-risk-ai-services-off-cycle-internship-jul-dec-27-1e1ff4bd32c0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 24d |
-| **LINEVISION** | Grid Data Operations Analyst Co-op (Spring 2027) | Boston, MA | Spring 2027 |  | [![Apply](assets/apply.svg)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4686445/LineVision-Inc/Grid-Data-Operations-Analyst-Coop-Spring-2027) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/linevision-grid-data-operations-analyst-co-op-spring-2027-528290764b5b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 
 ## 🔧 Hardware & Electrical Engineering
 
