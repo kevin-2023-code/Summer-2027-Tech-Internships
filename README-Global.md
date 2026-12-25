@@ -8,7 +8,7 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 290 internships by category
+### Browse 289 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (117)
 
@@ -16,7 +16,7 @@
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (14)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (26)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (25)
 
 📱 **[Product & Design](#-product--design)** (8)
 
@@ -305,7 +305,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Harmattan Ai** | GNC Engineer Intern - Robust RL | Lausanne, Switzerland | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/harmattan-ai/d6df2892-5045-47e6-ae96-851f5e613e5c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/harmattan-ai-gnc-engineer-intern-robust-rl-b05733102507?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | 🔥 **KLA** | Electrical AI Robotic Engineer (Internship) | Singapore | [![Apply](assets/apply.svg)](https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Singapore-Singapore/Electrical-AI-Robotic-Engineer--Internship-_2643499) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/kla-electrical-ai-robotic-engineer-internship-0c62fb26a158?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | 🔥 **AMD** | 2027 Term 2 Internship - Server Debug, Test &amp; Optimization | Bedok, Singapore | [![Apply](assets/apply.svg)](https://careers.amd.com/jobs/103683/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amd-2027-term-2-internship-server-debug-test-and-optimization-d7c580da3d48?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| ↳ | 2027 Term 2 Internship – Device Analysis of Advanced technology node Microprocessors | Bedok, Singapore | [![Apply](assets/apply.svg)](https://careers.amd.com/jobs/103684/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amd-2027-term-2-internship-device-analysis-of-advanced-technology-670131d113b8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Texas Instruments** | Product/Test Engineer Summer Internship Program | New Taipei City, Taiwan | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25015213) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-product-test-engineer-summer-internship-program-59eca2b6fa18?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Harmattan Ai** | Mechatronics Engineer Intern - Automated UAV Calibration | Lausanne, Switzerland | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/harmattan-ai/e797faf2-88d4-48ff-8a8d-917b50ed207e) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/harmattan-ai-mechatronics-engineer-intern-automated-uav-calibration-9cf5d8c60e82?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Mechatronics Engineer Intern- Sensor Integration and Test | Lausanne, Switzerland | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/harmattan-ai/d7fcdbdc-6977-42b0-aa1d-0c2b518c8fcd) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/harmattan-ai-mechatronics-engineer-intern-sensor-integration-8a9b5e5472c5?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |

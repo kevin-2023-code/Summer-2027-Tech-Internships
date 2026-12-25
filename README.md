@@ -8,7 +8,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 740 internships by category
+### Browse 739 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (402)
 
@@ -20,7 +20,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 📱 **[Product & Design](#-product--design)** (14)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (108)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (107)
 
 ---
 
@@ -41,7 +41,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 > **Looking for something else?**
 >
 > 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (53)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (290)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (289)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -776,7 +776,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Shield AI** | June 2027 Co-op - Mission Systems Engineering - 5813 | Dallas, TX | $35–⁠75/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/shield/7378153f-32ca-426c-a157-8069d5b284c8) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/shield-june-2027-co-op-mission-systems-engineering-5813-8ac8726152f3?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Senra Systems** | Emerging Talent - Manufacturing Engineering Intern Summer 2027 | Redondo Beach, CA | $30/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/senrasystems/jobs/5482256008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/senra-systems-emerging-talent-manufacturing-engineering-intern-914e5d5c0661?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Aon3d Careers** | Mechanical Designer Intern | Montreal, QC, Canada |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/aon3d/jobs/4504779009) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/aon3d-careers-mechanical-designer-intern-1715473cd80c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Greenheck Group** | Product Development Engineer Co-Op | Marion, NC | $22–⁠28/hr | [![Apply](assets/apply.svg)](https://greenheckgroup.myworkdayjobs.com/External/job/Marion-NC/Product-Development-Engineer-Co-Op_JR104708) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/greenheck-group-product-development-engineer-co-op-66a41eeb464f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Morrison Maierle** | Mechanical Engineer Internship | Bozeman, MT | $25–⁠28/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/morrisonmaierle/jobs/4516853009) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/morrison-maierle-mechanical-engineer-internship-4ea0f86c0182?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Pacific Fusion** | Summer 2027 Mechanical Engineering - Precision Positioning and Alignment Internship | San Leandro, CA | $30–⁠48/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/pacificfusion/jobs/4515017009) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pacific-fusion-summer-2027-mechanical-engineering-precision-6abf0824ddd0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Shield AI** | 2027 June Co-Op - Engineering Intern - 6460 - 6466 - 6377 | Seattle, WA<br>San Diego, CA | $35–⁠75/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/shield/87aa1797-09c6-4d1b-84ec-f07e3eb959d7) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/shield-ai-2027-june-co-op-engineering-intern-6460-6466-6377-1080f2ac3433?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
