@@ -8,9 +8,9 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 739 internships by category
+### Browse 738 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (402)
+💻 **[Software Engineering](#-software-engineering)** (401)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (121)
 
@@ -175,8 +175,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Tesla** | Internship, Software Engineer, Build &amp; Simulation Platform (Summer 2027) 🛂 | Palo Alto, CA | $42–⁠59/hr | [![Apply](assets/apply.svg)](https://www.tesla.com/careers/search/job/285811) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tesla-internship-software-engineer-build-and-simulation-platform-11f24646116c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 11d |
 | **Northrop Grumman** | 2027 Intern Software Engineer 🇺🇸 🛡️ | Melbourne, FL | $19–⁠34/hr | [![Apply](assets/apply.svg)](https://jobs.northropgrumman.com/careers/job/1340075847061?code=JB-17946&domain=ngc.com) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/northrop-grumman-2027-intern-software-engineer-8a723ee0198a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 12d |
 | ↳ | 2027 Software Engineer Intern - Chantilly VA 🇺🇸 🛡️ | Chantilly, VA | $22–⁠39/hr | [![Apply](assets/apply.svg)](https://jobs.northropgrumman.com/careers/job/1340075838261?code=JB-17946&domain=ngc.com) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/northrop-grumman-2027-software-engineer-intern-chantilly-va-a0f652649c90?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 12d |
-| 🔥 **Oracle** | Intern Conversion - Application Software Engineer 🛂 | United States | $61K–⁠132.4K/yr | [![Apply](assets/apply.svg)](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353769) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/oracle-intern-conversion-application-software-engineer-6a5511d37800?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 13d |
-| ↳ | Intern Conversion - Platform Software Engineer 🛂 | United States | $70.1K–⁠148.3K/yr | [![Apply](assets/apply.svg)](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353768) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/oracle-intern-conversion-platform-software-engineer-7d462832317c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 13d |
+| 🔥 **Oracle** | Intern Conversion - Platform Software Engineer 🛂 | United States | $70.1K–⁠148.3K/yr | [![Apply](assets/apply.svg)](https://eeho.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/353768) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/oracle-intern-conversion-platform-software-engineer-7d462832317c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 13d |
 | **AlayaCare** | Intern - Fullstack Developer (Python - Summer 2027) | Greater Montreal Area, Canada (hybrid) |  | [![Apply](assets/apply.svg)](https://grnh.se/h585fc8u2us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/alayacare-intern-fullstack-developer-python-summer-2027-00d5c0da9aa4?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 14d |
 | **APEX Analytix** | Application Developer Internship | Greensboro, NC |  | [![Apply](assets/apply.svg)](https://ats.rippling.com/apexanalytix-careers/jobs/e3635442-1882-49d9-b0d3-b8343a7c062a) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apexanalytix-application-developer-internship-42e909b62d86?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 14d |
 | **Asana** | Software Engineer Intern | Warsaw, Poland<br>Vancouver, BC, Canada<br>Reykjavík, Iceland (hybrid) |  | [![Apply](assets/apply.svg)](https://grnh.se/kisfuqp51us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/asana-software-engineer-intern-665ac152f009?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 14d |

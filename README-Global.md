@@ -10,7 +10,7 @@
 
 ### Browse 289 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (117)
+💻 **[Software Engineering](#-software-engineering)** (116)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (88)
 
@@ -18,7 +18,7 @@
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (25)
 
-📱 **[Product & Design](#-product--design)** (8)
+📱 **[Product & Design](#-product--design)** (9)
 
 🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (37)
 
@@ -167,7 +167,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Brevo** | Forward Deployed Engineer Intern | Paris, France | [![Apply](assets/apply.svg)](https://jobs.lever.co/brevo/68d1927e-c983-49e3-8f17-ac2576dcb5ae) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/brevo-forward-deployed-engineer-intern-f972e8402962?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Pigment** | Internship - Software Engineer (Back, Fullstack) | Paris, France | [![Apply](assets/apply.svg)](https://jobs.lever.co/pigment/d29b429b-81a5-43f1-abe3-344b8defea7a) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pigment-internship-software-engineer-back-fullstack-cc7f6e04e5eb?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **OpusClip** | Customer Experience Test Automation Intern | Burnaby | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/opusclip/6906926b-eb37-4b68-ad17-5383fbda7818/application) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/opusclip-customer-experience-test-automation-intern-5f83d76e6161?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Moloco** | Machine Learning Engineer Intern (3-month Internship) | Seoul, South Korea | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/moloco/jobs/8044892003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/moloco-machine-learning-engineer-intern-3-month-internship-e5b9c767d9cc?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 🤖 Data Science, AI & Machine Learning
 
@@ -325,6 +324,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | --- | --- | --- | :---: | --- |
 | **Nestlé** | UX Design Intern | Orbe, Switzerland | [![Apply](assets/apply.svg)](https://jobdetails.nestle.com/job/Orbe-UX-Design-Intern/1467846033/?feedId=392933) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nestle-ux-design-intern-41a7a42eb922?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 7d |
 | **Bending Spoons** | Product manager, summer intern, Madrid | Madrid, Spain | [![Apply](assets/apply.svg)](https://jobs.bendingspoons.com/positions/6b1ffc86629bf572ca702979) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-product-manager-summer-intern-madrid-208268a202fe?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 11d |
+| **IDT Corporation** | Intern Technical Product Manager/ BA | Minsk (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/idt/d08942bd-83ae-49d4-b252-18dcf4e66d3f) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/idt-corporation-intern-technical-product-manager-ba-691b803c2978?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 21d |
 | **Doctolib** | Product Marketing &amp; UX/UI Intern (x/f/m) - Milan | Milan (hybrid) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/doctolib/476f15c8-a4a8-4696-9205-70701e3fa22f) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/doctolib-product-marketing-and-ux-ui-intern-x-f-m-milan-2ad6a4da9076?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | **SE3** | Design Working Student / Intern | Munich, Germany | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/se3/ec3cdffe-3f5f-42df-9241-d9a0556d6e04) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/se3-design-working-student-intern-d4fd3e5ce35a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Zynga** | AI Artist Intern (UI) - Socialpoint | Barcelona, Spain | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/zyngacareers/jobs/6269988004) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/zynga-ai-artist-intern-ui-socialpoint-d963359d34ae?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
