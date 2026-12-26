@@ -8,13 +8,13 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 52 off-season internships by category
+### Browse 51 off-season internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (21)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (7)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (12)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (11)
 
 📱 **[Product & Design](#-product--design)** (3)
 
@@ -101,7 +101,6 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 | **AES Corporation** | Co-op - T&amp;D standards Power Systems - (Fall 2027) | Indianapolis, IN | Fall 2027 |  | [![Apply](assets/apply.svg)](https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Dayton-OH/Co-op---T-D-standards-Power-Systems----Fall-2027-_R1064780) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/aes-corporation-co-op-t-and-d-standards-power-systems-fall-2027-73327f9d3b19?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | **Shield AI** | Electrical Engineering - 2027 January Co-Op | Dallas, TX | Jan 2027 | $35–⁠65/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/shield/7c6f4d6d-fac0-4d71-9d4e-7581db11dc33) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/shield-ai-electrical-engineering-2027-january-co-op-33504da466b2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Graymatter Robotics** | Robotics Engineering Intern: Systems &amp; Applications - Winter '27 - January Start | Los Angeles | Winter 2027 | $30–⁠40/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/graymatter-robotics/347cbb66-c542-4c41-bdfc-3f9fa242b20b) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/graymatter-robotics-robotics-engineering-intern-systems-f47d9129d4de?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **LINEVISION** | Sensor Hardware Test and Validation Co-op (Spring 2027) | Boston, MA | Spring 2027 |  | [![Apply](assets/apply.svg)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4686427/LineVision-Inc/Sensor-Hardware-Test-and-Validation-Coop-Spring-2027) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/linevision-sensor-hardware-test-and-validation-co-op-spring-2027-78c43e3069e8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Commonwealth Fusion Systems** | Intern - Electrical Engineer - Spring 2027 | Devens, MA | Spring 2027 | $25–⁠38/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/commonwealth-fusion-systems-intern-electrical-engineer-spring-2027-1eb1bc4c1264?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Intern - Electrical Engineer, RF Heating Systems - Spring 2027 | Devens, MA | Spring 2027 | $25–⁠38/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/cfsenergy/a3a36962-1f34-40d3-b138-401b4e0c24e0) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/commonwealth-fusion-systems-intern-electrical-engineer-rf-heating-96e7ccfcabe6?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **SharkNinja** | Spring 2027: Product Test Engineering Co-op (January through June) | Needham, MA | Spring 2027 | $28–⁠34/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4726209006) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sharkninja-spring-2027-product-test-engineering-co-op-january-6a26f4896b94?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
