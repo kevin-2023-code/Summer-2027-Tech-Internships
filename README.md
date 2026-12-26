@@ -8,7 +8,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 744 internships by category
+### Browse 743 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (403)
 
@@ -20,7 +20,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 📱 **[Product & Design](#-product--design)** (15)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (104)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (103)
 
 ---
 
@@ -731,7 +731,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
 | **Dauch** | Quality Engineering College Co-op | Auburn Hills, MI |  | [![Apply](assets/apply.svg)](https://aampower.wd1.myworkdayjobs.com/AAM-Career-Site/job/Auburn-Hills-MI/Quality-Engineering-College-Co-op_JREQ-227314-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dauch-quality-engineering-college-co-op-87d31c07730a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 4d |
-| **Thermo Fisher Scientific** | Manufacturing Engineer Co-Op 🛂 | Marietta, OH | $15–⁠25/hr | [![Apply](assets/apply.svg)](https://jobs.thermofisher.com/global/en/job/R-01380393/Manufacturing-Engineer-Co-Op) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/thermo-fisher-scientific-manufacturing-engineer-co-op-b22285d48324?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 4d |
+| **Thermo Fisher Scientific** | Manufacturing Engineer Co-Op 🛂 | Marietta, OH<br>Lexington, KY | $15–⁠25/hr | [![Apply](assets/apply.svg)](https://jobs.thermofisher.com/global/en/job/R-01380393/Manufacturing-Engineer-Co-Op) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/thermo-fisher-scientific-manufacturing-engineer-co-op-b22285d48324?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 4d |
 | **Verkada** | Product Design Mechanical Engineer (Summer Co-op) ✅ | San Mateo, CA | $45/hr | [![Apply](assets/apply.svg)](https://grnh.se/9h4z4jur7us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/verkada-product-design-mechanical-engineer-summer-co-op-b5e20b819697?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 8d |
 | **BMW Group** | Assembly Process Quality Engineer Co-op (Summer 2027) | Spartanburg, SC |  | [![Apply](assets/apply.svg)](https://www.bmwgroup.jobs/en/jobfinder/job-description-copy.202288.html) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmw-group-assembly-process-quality-engineer-co-op-summer-2027-739ae8213a34?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 9d |
 | **Scout Motors** | Kettering Co-Op, Engineering 🛂 | Novi, MI |  | [![Apply](assets/apply.svg)](https://grnh.se/dajel83o7us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/scout-motors-kettering-co-op-engineering-e4859641a823?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 9d |
@@ -833,7 +833,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Commonwealth Fusion Systems** | Intern - Mechanical and Magnet Engineer - Spring or Summer 2027 | Devens, MA | $25–⁠38/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/cfsenergy/2edaad6a-3def-479e-992e-b0c333b9022f) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/commonwealth-fusion-systems-intern-mechanical-and-magnet-engineer-98f7208f2ca4?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Hut 8** | Mechanical Engineering Intern, Data Center Infrastructure | Miami, FL |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/hut8/jobs/5467189008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hut-8-mechanical-engineering-intern-data-center-infrastructure-6c338bec7041?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Evr** | May 2027 Mechanical Engineering Co-op | Sparwood, BC, Canada<br>Elkford, BC, Canada | $4,867–⁠6,167/mo | [![Apply](assets/apply.svg)](https://jobs.lever.co/evr/d67574c7-5d34-4d4b-83ae-3ef92fb77806) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/evr-may-2027-mechanical-engineering-co-op-5b4585742e37?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Scout AI** | Mechanical Engineer Intern (Summer 2027) 🇺🇸 | Sunnyvale, CA | $41–⁠65/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/scout-ai/fba467c4-30e8-4ee1-8ac9-20b48e132076) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/scout-ai-mechanical-engineer-intern-summer-2027-1ca220f20430?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 <!-- LISTINGS:END -->
 
