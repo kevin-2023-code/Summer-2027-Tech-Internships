@@ -8,7 +8,7 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 49 off-season internships by category
+### Browse 48 off-season internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (19)
 
@@ -18,7 +18,7 @@
 
 📱 **[Product & Design](#-product--design)** (3)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (9)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (8)
 
 ---
 
@@ -127,7 +127,6 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 | **Sunday** | Manufacturing Engineering Intern (Winter 2027) | Redwood City, CA | Winter 2027 | $35/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/sunday/fc993997-fb7f-4977-bdff-f09c51d96bf6) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sunday-manufacturing-engineering-intern-winter-2027-a28a50e10dab?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Figure** | Integration &amp; Test - Mechanical Engineering Intern \[Winter 2027\] | San Jose, CA | Winter 2027 | $40–⁠45/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/figureai/jobs/4726631006) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/figure-integration-and-test-mechanical-engineering-intern-winter-63ea73a7e608?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **J.D. Irving** | Chemical Engineering Student - Lake Utopia Paper - 8 Month Co-op - Winter 2027 | Utopia, NB, Canada | Winter 2027 |  | [![Apply](assets/apply.svg)](https://hcpd.fa.ca2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/13071) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/j-d-irving-limited-chemical-engineering-student-lake-utopia-paper-8-beed7efcbd5e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Western Magnetics** | Engineering Intern (Jan 2027) 🛂 | South San Francisco | Jan 2027 |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/westmag/590ae373-6aab-4d70-a9c9-9b3c08e48408) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/western-magnetics-engineering-intern-jan-2027-9b1e4703c001?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 <!-- LISTINGS:END -->
 
