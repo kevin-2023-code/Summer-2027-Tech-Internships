@@ -8,7 +8,7 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 288 internships by category
+### Browse 287 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (115)
 
@@ -20,7 +20,7 @@
 
 📱 **[Product & Design](#-product--design)** (9)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (37)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (36)
 
 ---
 
@@ -357,7 +357,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | ↳ | Intern - Probe Equipment Technician | Singapore | [![Apply](assets/apply.svg)](https://careers.micron.com/careers/job/45785041) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/micron-technology-intern-probe-equipment-technician-fed6c5f7b655?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | **GE Aerospace** | Manufacturing Engineer Internship | Singapore | [![Apply](assets/apply.svg)](https://careers.geaerospace.com/global/en/job/R5043770/Manufacturing-Engineer-Internship) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ge-aerospace-manufacturing-engineer-internship-a7dffe81282b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **NOV** | Vacation Intern - Engineering Student | Port Elizabeth, South Africa | [![Apply](assets/apply.svg)](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/45933) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nov-vacation-intern-engineering-student-83ea581feec2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| 🔥 **AMD** | 2027 Term 2 Internship – SLT Platform Engineer | Bedok, Singapore | [![Apply](assets/apply.svg)](https://careers.amd.com/jobs/103673/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amd-2027-term-2-internship-slt-platform-engineer-82f7086f2f42?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Flowserve** | Engineering intern | Pozuelo de Alarcón, Spain | [![Apply](assets/apply.svg)](https://flowserve.wd1.myworkdayjobs.com/applied/job/Pozuelo-de-Alarcn-Spain/Engineering-intern_R-22197) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/flowserve-engineering-intern-deefc964f9cc?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Lonza** | Internship EMR 80-100% (m/f/d) | Visp, Switzerland | [![Apply](assets/apply.svg)](https://www.lonza.com/jobs/R81183) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lonza-internship-emr-80-100-m-f-d-d723a40bf3df?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Airbus** | Discover I 2027-2028 / Applying the V-Model in a Real-World Space Mission Development Internship | Getafe, Spain | [![Apply](assets/apply.svg)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Getafe-Area/Discover-I-2027-2028---Applying-the-V-Model-in-a-Real-World-Space-Mission-Development-Internship_JR10456589) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/airbus-discover-i-2027-2028-applying-the-v-model-in-a-real-world-8cd3dbdb7050?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
