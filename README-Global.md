@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 287 internships by category
+### Browse 285 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (115)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (89)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (88)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (14)
 
@@ -20,7 +20,7 @@
 
 📱 **[Product & Design](#-product--design)** (9)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (36)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (35)
 
 ---
 
@@ -225,7 +225,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Harmattan Ai** | Inertial Navigation Engineer Intern | Lausanne, Switzerland | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/harmattan-ai/e1341aa3-00bb-4c76-8f6a-6c20ec489c57) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/harmattan-ai-inertial-navigation-engineer-intern-ed7c4b62463d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **KLA** | AI/ML Engineer (Internship) | Singapore | [![Apply](assets/apply.svg)](https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Singapore-Singapore/AI-ML-Engineer--Internship-_2643698) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/kla-ai-ml-engineer-internship-62692f4af892?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Lucid Motors** | Business Analyst Intern | Amsterdam, Netherlands | [![Apply](assets/apply.svg)](https://grnh.se/6p945rd07us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lucid-motors-business-analyst-intern-f1fc79df6911?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Verisk** | 2027 Summer Internship Program - Integration Analyst Intern | London, UK | [![Apply](assets/apply.svg)](https://fa-ewmy-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/4213) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/verisk-2027-summer-internship-program-integration-analyst-intern-a7a53fc981ea?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Wiremind** | Data Engineer (M/F) - Internship - Paris | Paris, France | [![Apply](assets/apply.svg)](https://wiremind-1714146283.teamtailor.com/jobs/8800469-data-engineer-m-f-internship-paris) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wiremind-data-engineer-m-f-internship-paris-f812dcbdfbb5?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **GeoComply** | Data Analyst Intern | Ho Chi Minh, Vietnam (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/geocomply-2/11ad6237-db76-46e5-8ee9-43db2855fa22) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/geocomply-data-analyst-intern-a429e82a8136?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **HawkCell** | Data Science Intern - Product &amp; Engineering | Lyon, France | [![Apply](assets/apply.svg)](https://ats.rippling.com/hawkcell-careers/jobs/0cd8d5a5-e048-461e-8a67-91ed6c941ff3) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hawkcell-data-science-intern-product-and-engineering-a74961c57146?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
@@ -281,7 +280,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Tower Research Capital** | Quantitative Research Internship - 6 Months, Central Execution Research | London, UK | [![Apply](assets/apply.svg)](https://www.tower-research.com/open-positions/?gh_jid=8113986) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tower-research-capital-quantitative-research-internship-6-months-c5042bf09c17?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Optiver** | Quantitative Trading Internship (Summer 2027 - Shanghai) | Shanghai, China | [![Apply](assets/apply.svg)](https://www.optiver.com/join-us/jobs/8623923002/?gh_jid=8623923002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/optiver-quantitative-trading-internship-summer-2027-shanghai-58583ed90dcc?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Quantitative Trading Internship (Taiwan) - 2027 | Singapore<br>Taipei, Taiwan | [![Apply](assets/apply.svg)](https://www.optiver.com/join-us/jobs/8642260002/?gh_jid=8642260002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/optiver-quantitative-trading-internship-taiwan-2027-5a79bfe899f6?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Keyrock** | Quantitative Analyst Intern (Digital Assets Market Making - HFT) - Brussels | London OR Brussels<br>Brussels | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/Keyrock/2665c2ed-9131-46d9-9a05-564e7a719d33) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/keyrock-quantitative-analyst-intern-digital-assets-market-making-a78fda976bed?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
+| **Keyrock** | Quantitative Analyst Intern (Digital Assets Market Making - HFT) - Brussels | Remote (UK) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/Keyrock/2665c2ed-9131-46d9-9a05-564e7a719d33) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/keyrock-quantitative-analyst-intern-digital-assets-market-making-a78fda976bed?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Pinely** | Quantitative Researcher (Intern) | Amsterdam, Netherlands | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/pinely/82ea865e-5e9b-4943-b4eb-34c5ace3d416) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pinely-quantitative-researcher-intern-461925296a5c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 
 ## 🔧 Hardware & Electrical Engineering
@@ -355,7 +354,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | ↳ | Intern - FAC Mechanical | Singapore | [![Apply](assets/apply.svg)](https://careers.micron.com/careers/job/45785383) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/micron-technology-intern-fac-mechanical-43038676df98?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | ↳ | Intern - Manufacturing CVD Technician | Singapore | [![Apply](assets/apply.svg)](https://careers.micron.com/careers/job/45785458) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/micron-technology-intern-manufacturing-cvd-technician-1f9f4e9f3566?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | ↳ | Intern - Probe Equipment Technician | Singapore | [![Apply](assets/apply.svg)](https://careers.micron.com/careers/job/45785041) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/micron-technology-intern-probe-equipment-technician-fed6c5f7b655?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
-| **GE Aerospace** | Manufacturing Engineer Internship | Singapore | [![Apply](assets/apply.svg)](https://careers.geaerospace.com/global/en/job/R5043770/Manufacturing-Engineer-Internship) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ge-aerospace-manufacturing-engineer-internship-a7dffe81282b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **NOV** | Vacation Intern - Engineering Student | Port Elizabeth, South Africa | [![Apply](assets/apply.svg)](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/45933) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nov-vacation-intern-engineering-student-83ea581feec2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Flowserve** | Engineering intern | Pozuelo de Alarcón, Spain | [![Apply](assets/apply.svg)](https://flowserve.wd1.myworkdayjobs.com/applied/job/Pozuelo-de-Alarcn-Spain/Engineering-intern_R-22197) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/flowserve-engineering-intern-deefc964f9cc?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Lonza** | Internship EMR 80-100% (m/f/d) | Visp, Switzerland | [![Apply](assets/apply.svg)](https://www.lonza.com/jobs/R81183) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lonza-internship-emr-80-100-m-f-d-d723a40bf3df?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |

@@ -37,7 +37,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 > **Looking for something else?**
 >
 > 🏠 For internships in the United States & Canada, see the [main list](./README.md)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (287)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (285)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -111,7 +111,7 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 | --- | --- | --- | --- | --- | :---: | --- |
 | **News Corp** | Spring 2027 Internship Program - Product Designer Intern | Barcelona, Spain | Spring 2027 | €10/hr | [![Apply](assets/apply.svg)](https://careers.newscorp.com/barcelona-esp/spring-2027-internship-program-product-designer-intern/ED3EE15D473944909609EF2404DD2961/job/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/news-corp-spring-2027-internship-program-product-designer-intern-451b3f4bf56a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 15d |
 | **Roche** | Internship in the Cardiometabolic International Business Team - Core Lab (as of 1st March 2026 for 12 months in Rotkreuz) as an International Product Manager (IPM) | Zug, Switzerland | Mar 2026 |  | [![Apply](assets/apply.svg)](https://careers.roche.com/de/de/job/202611-130660) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/roche-internship-in-the-cardiometabolic-international-business-team-20c368bbe087?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 16d |
-| **SharkNinja** | Spring 2027:Technical Project Management Co-op (January to June) | Needham, MA | Spring 2027 | $27–⁠36/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721697006) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sharkninja-spring-2027-technical-project-management-co-op-january-a5f1dd5f63b5?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
+| **SharkNinja** | Spring 2027:Technical Project Management Co-op (January to June) | Needham, MA (hybrid) | Spring 2027 | $27–⁠36/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4721697006) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sharkninja-spring-2027-technical-project-management-co-op-january-a5f1dd5f63b5?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 
 ## 🏭 Mechanical, Manufacturing & Other Engineering
 
