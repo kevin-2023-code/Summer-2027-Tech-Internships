@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 51 off-season internships by category
+### Browse 50 off-season internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (21)
+💻 **[Software Engineering](#-software-engineering)** (20)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (7)
 
@@ -68,7 +68,6 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 | **Aires** | Winter/Spring 2027 Application Support IT Co-op | Remote (US) | Winter / Spring 2027 |  | [![Apply](assets/apply.svg)](https://jobs.dayforcehcm.com/en-US/aires/CANDIDATEPORTAL/jobs/3011) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/aires-winter-spring-2027-application-support-it-co-op-270123614e24?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 26d |
 | **ABB** | Software Intern - Winter 2027 | Dorval, QC, Canada | Winter 2027 |  | [![Apply](assets/apply.svg)](https://abb.wd3.myworkdayjobs.com/external_career_page/job/Dorval-Quebec-Canada/Software-Intern---Winter-2027_JR00053791) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/abb-software-intern-winter-2027-939e1b1ae981?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **G-P** | Software Engineering Intern (6-Month Placement: January – June 2027) | Remote (Ireland) | Jan–Jun 2027 |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/globalizationpartners/jobs/8205550003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/globalizationpartners-software-engineering-intern-6-month-placement-4513bd9bbc9e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **PACCAR** | 2027 Spring Internship: Vehicle Software Integration Engineer | Sunnyvale, CA | Spring 2027 | $33–⁠39/hr | [![Apply](assets/apply.svg)](https://jobs.paccar.com/job/Sunnyvale-2027-Spring-Internship-Vehicle-Software-Integration-Engineer-CA-94089/1459888133/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/paccar-2027-spring-internship-vehicle-software-integration-engineer-8cf7f24340ec?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Skydio** | Hardware In Loop (HIL) Software Engineer Intern - Winter 2027 | San Mateo, CA | Winter 2027 |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/skydio-hardware-in-loop-hil-software-engineer-intern-winter-2027-1c90629d2e37?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Brave** | Software Engineering Intern - Waterloo University - Winter Session | Canada | Winter |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/brave/jobs/8360001) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/brave-software-engineering-intern-waterloo-university-winter-b300fe4ac784?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Varda Space Industries** | Site Reliability Internship - Spring 2027 | El Segundo, CA | Spring 2027 |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/vardaspace/jobs/7824814003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/varda-space-industries-site-reliability-internship-spring-2027-1616fa043fed?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
