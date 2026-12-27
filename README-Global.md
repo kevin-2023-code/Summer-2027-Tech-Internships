@@ -8,15 +8,15 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 280 internships by category
+### Browse 278 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (110)
+💻 **[Software Engineering](#-software-engineering)** (109)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (90)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (14)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (25)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (24)
 
 📱 **[Product & Design](#-product--design)** (10)
 
@@ -116,7 +116,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **ClanX** | Fullstack Developer Intern - Mumbai | India | [![Apply](assets/apply.svg)](https://jobs.clanx.ai/o/fullstack-developer-intern-mumbai) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/clanx-fullstack-developer-intern-mumbai-f5e0955ca52e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | **Amazon Web Services** | 2027 Software Dev Engineer Internship, AWS EC2 | Berlin, Germany | [![Apply](assets/apply.svg)](https://www.amazon.jobs/jobs/10615428/-software-dev-engineer-internship-aws-ec?cmpid=DA_INAD200785B) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-web-services-2027-software-dev-engineer-internship-aws-ec2-613f62c81d15?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Micron Technology** | Intern - Probe Automation | Singapore | [![Apply](assets/apply.svg)](https://careers.micron.com/careers/job/45785328) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/micron-technology-intern-probe-automation-e8e0929d8f18?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Tesla** | Data Analytics Engineering Internship (m/f/d) - Gigafactory Berlin-Brandenburg | Grünheide (Mark), Germany | [![Apply](assets/apply.svg)](https://www.tesla.com/careers/search/job/291447) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tesla-data-analytics-engineering-internship-m-f-d-gigafactory-d2d1034afc68?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Blue Machines AI** | Forward Deployed Engineer - Intern | India | [![Apply](assets/apply.svg)](https://apply.workable.com/j/DD0B0D32D5) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/blue-machines-ai-forward-deployed-engineer-intern-32a585e788e4?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Cloud 1 Web Solutions** | Web Designer (Interns) | India | [![Apply](assets/apply.svg)](https://cloud1.me/web-designer/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cloud-1-web-solutions-web-designer-interns-5d8187af0ede?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Texas Instruments** | DevOps SW Engineer for WiFi &amp; MCU System-on-Chip Hardware Development Group Intern | Ra'anana, Israel<br>רעננה, Israel | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25014498) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-devops-sw-engineer-for-wifi-and-mcu-system-7b2f1cf77a1a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
@@ -297,7 +296,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Auterion** | GNC Intern | Munich, Germany (hybrid) | [![Apply](assets/apply.svg)](https://grnh.se/z2l1ej3h2us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/auterion-gnc-intern-9766cb056cc5?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Harmattan Ai** | Drone System Validation Engineer Intern | Paris<br>Lausanne | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/harmattan-ai/74931833-01b9-4787-ac03-141347db1408) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/harmattan-ai-drone-system-validation-engineer-intern-0afed8caad37?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Honeywell** | Intern Bachelors Embedded Eng | India | [![Apply](assets/apply.svg)](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/161642) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/honeywell-intern-bachelors-embedded-eng-d6235ade993c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **ABB** | Internship mobile robotics software development | Gilching, Germany | [![Apply](assets/apply.svg)](https://abb.wd3.myworkdayjobs.com/External_Career_Page/job/Gilching-Bavaria-Germany/Internship-mobile-robotics-software-development_JR00054304) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/abb-internship-mobile-robotics-software-development-d3715c948082?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Harmattan Ai** | GNC Engineer Intern - Robust RL | Lausanne, Switzerland | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/harmattan-ai/d6df2892-5045-47e6-ae96-851f5e613e5c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/harmattan-ai-gnc-engineer-intern-robust-rl-b05733102507?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **KLA** | Electrical AI Robotic Engineer (Internship) | Singapore | [![Apply](assets/apply.svg)](https://kla.wd1.myworkdayjobs.com/en-US/Search/job/Singapore-Singapore/Electrical-AI-Robotic-Engineer--Internship-_2643499) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/kla-electrical-ai-robotic-engineer-internship-0c62fb26a158?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **AMD** | 2027 Term 2 Internship - Server Debug, Test &amp; Optimization | Bedok, Singapore | [![Apply](assets/apply.svg)](https://careers.amd.com/jobs/103683/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amd-2027-term-2-internship-server-debug-test-and-optimization-d7c580da3d48?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
