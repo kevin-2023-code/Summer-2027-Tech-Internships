@@ -8,7 +8,7 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 260 internships by category
+### Browse 259 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (101)
 
@@ -20,7 +20,7 @@
 
 📱 **[Product & Design](#-product--design)** (12)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (26)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (25)
 
 ---
 
@@ -335,7 +335,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Skyworks Solutions** | Visual Inspection (VI) Equipment Engineering Intern | Singapore | [![Apply](assets/apply.svg)](https://careers.skyworksinc.com/job/Visual-Inspection-%28VI%29-Equipment-Engineering-Intern/79165-en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/skyworks-solutions-visual-inspection-vi-equipment-engineering-65de34a3008b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 28d |
 | **NOV** | Vacation Intern - Engineering Student | Port Elizabeth, South Africa | [![Apply](assets/apply.svg)](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/45933) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nov-vacation-intern-engineering-student-83ea581feec2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Flowserve** | Engineering intern | Pozuelo de Alarcón, Spain | [![Apply](assets/apply.svg)](https://flowserve.wd1.myworkdayjobs.com/applied/job/Pozuelo-de-Alarcn-Spain/Engineering-intern_R-22197) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/flowserve-engineering-intern-deefc964f9cc?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Airbus** | Discover I 2027-2028 / Applying the V-Model in a Real-World Space Mission Development Internship | Getafe, Spain | [![Apply](assets/apply.svg)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Getafe-Area/Discover-I-2027-2028---Applying-the-V-Model-in-a-Real-World-Space-Mission-Development-Internship_JR10456589) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/airbus-discover-i-2027-2028-applying-the-v-model-in-a-real-world-8cd3dbdb7050?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Texas Instruments** | Manufacturing Process Engineer Intern | New Taipei City, Taiwan | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25015216) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-manufacturing-process-engineer-intern-fb9163c50909?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Packaging Engineering Intern 🛂 | New Taipei City, Taiwan | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25015964) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-packaging-engineering-intern-78bd126eb245?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Emerson** | Demo Engineer Intern | Debrecen, Hungary | [![Apply](assets/apply.svg)](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013688) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/emerson-demo-engineer-intern-06df14a2a04d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |

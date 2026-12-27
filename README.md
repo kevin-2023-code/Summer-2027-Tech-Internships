@@ -8,11 +8,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 716 internships by category
+### Browse 715 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (390) · 1 new today
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (134)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (133)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (7)
 
@@ -41,7 +41,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 > **Looking for something else?**
 >
 > 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (46)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (260)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (259)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -554,7 +554,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Lucid Motors** | Sales Strategy, Planning &amp; Analytics Intern | Amsterdam, NH |  | [![Apply](assets/apply.svg)](https://lucidmotors.com/careers/search/5306856007?gh_jid=5306856007) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lucidmotors-sales-strategy-planning-and-analytics-intern-2d4a91fc684d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **SambaNova Systems** | Machine Learning Engineer Intern | Austin, TX<br>San Jose, CA |  | [![Apply](assets/apply.svg)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sambanova-systems-machine-learning-engineer-intern-7a9bbf350134?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Texas Instruments** | Web Marketing Intern - Digital Experience Analytics | Dallas, TX |  | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020507) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-web-marketing-intern-digital-experience-analytics-6e226f57ea47?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Wyvern** | Data Science Intern | Remote (Canada) | $22–⁠26/hr | [![Apply](assets/apply.svg)](https://ht-jobs.net/f3g6ns8?s=in) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wyvern-data-science-intern-814004f28bee?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **PatientPoint - Invite Only** | Data Engineer Intern | Cincinnati, OH (hybrid) |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4755910005) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/patientpoint-invite-only-data-engineer-intern-86494fce82d1?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **ASRC Federal** | Super Intelligence Engineering Intern 🇺🇸 🛡️ | Aberdeen Proving Ground, MD |  | [![Apply](assets/apply.svg)](https://jobs.dayforcehcm.com/en-US/asrcfh/CANDIDATEPORTAL/jobs/31988) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/asrc-federal-super-intelligence-engineering-intern-d0e014466841?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Capital Technology Group** | Summer Internship - Data Engineering and Data Science | Silver Spring, MD (hybrid) |  | [![Apply](assets/apply.svg)](https://boards.greenhouse.io/capitaltg/jobs/5307074007?gh_jid=5307074007) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/capital-technology-group-summer-internship-data-engineering-da5c92e37582?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
