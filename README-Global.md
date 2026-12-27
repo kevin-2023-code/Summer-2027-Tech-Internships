@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 259 internships by category
+### Browse 258 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (101)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (88)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (86)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (12)
 
@@ -20,7 +20,7 @@
 
 📱 **[Product & Design](#-product--design)** (12)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (25)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (26) · 1 new today
 
 ---
 
@@ -214,14 +214,12 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Europcar Mobility Group** | Business Analyst Intern (Intership 6 months) | Paris, France | [![Apply](assets/apply.svg)](https://europcar.wd103.myworkdayjobs.com/en-US/EuropcarCareerPage/job/Paris/Business-Analyst-Intern--Intership-6-months-_JR116370) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/europcar-mobility-group-business-analyst-intern-intership-6-months-104937d24ce2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Harmattan Ai** | Inertial Navigation Engineer Intern | Lausanne, Switzerland | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/harmattan-ai/e1341aa3-00bb-4c76-8f6a-6c20ec489c57) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/harmattan-ai-inertial-navigation-engineer-intern-ed7c4b62463d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **GeoComply** | Data Analyst Intern | Ho Chi Minh, Vietnam (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/geocomply-2/11ad6237-db76-46e5-8ee9-43db2855fa22) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/geocomply-data-analyst-intern-a429e82a8136?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **HawkCell** | Data Science Intern - Product &amp; Engineering | Lyon, France | [![Apply](assets/apply.svg)](https://ats.rippling.com/hawkcell-careers/jobs/0cd8d5a5-e048-461e-8a67-91ed6c941ff3) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hawkcell-data-science-intern-product-and-engineering-a74961c57146?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Natixis** | Internship - 6 months - Data analyst F/M - NIM | Paris, France | [![Apply](assets/apply.svg)](https://recrutement.natixis.com/en/job/internship-6-months-data-analyst-f-m-nim) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/natixis-internship-6-months-data-analyst-f-m-nim-cb8bc355e193?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Nokia** | Student Intern - Data Viz &amp; UX | South Africa | [![Apply](assets/apply.svg)](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40388) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nokia-student-intern-data-viz-and-ux-a9a22c8b4f12?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Student Intern – AI and Innovation | South Africa | [![Apply](assets/apply.svg)](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40392) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nokia-student-intern-ai-and-innovation-30828d4e8252?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **OPmobility** | INTERNSHIP - Artificial Intelligence Engineer (M/F) | Sainte-Julie, France | [![Apply](assets/apply.svg)](https://careers.opmobility.com/job/Sainte-Julie-France-INTERNSHIP-Artificial-Intelligence-Engineer-%28MF%29/1460580533/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/opmobility-internship-artificial-intelligence-engineer-m-f-e2dc73102718?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Wayfair** | Machine Learning Intern | India | [![Apply](assets/apply.svg)](https://wayfair.avature.net/careers?folderId=21687) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wayfair-machine-learning-intern-cf7feead6b7a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Hong Kong Productivity Council** | Intern, (Tech) HealthTech and TCM | Hong Kong | [![Apply](assets/apply.svg)](https://careers.hkpc.org/job/Intern%2C-%28Tech%29-HealthTech-and-TCM/1370822966/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hong-kong-productivity-council-intern-tech-healthtech-and-tcm-d3423434d998?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Jet Aviation** | Internship - AI Engineering - 6 months | Basel, Switzerland | [![Apply](assets/apply.svg)](https://jobs.jetaviation.com/job/Basel-Internship-AI-Engineering-6-months-BS-4030/1378380357/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/jet-aviation-internship-ai-engineering-6-months-9ffb88d183da?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Mistral AI** | AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD) 🎓 | Paris, France | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mistral-ai-ai-scientist-agentic-engineering-ai4engineering-14178ae01132?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Woven by Toyota** | Applied Machine Learning Engineer (Internship) | Tokyo, Japan (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/woven-by-toyota/32514b0d-47b7-45d8-b62a-3910e7bd22f1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/woven-by-toyota-applied-machine-learning-engineer-internship-2a5a2c793374?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Junior ML Platform Engineer, AD (Internship) | Tokyo, Japan | [![Apply](assets/apply.svg)](https://jobs.lever.co/woven-by-toyota/0246a3d2-2a48-4bcd-9726-876322867986) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/woven-by-toyota-junior-ml-platform-engineer-ad-internship-32ad920f8770?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
@@ -320,6 +318,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Caterpillar** | Engineering and Project Management 12 Month Industrial Placement Scheme | Shrewsbury, UK | [![Apply](assets/apply.svg)](https://careers.caterpillar.com/en/jobs/r0000388704/engineering-and-project-management-12-month-industrial-placement-scheme/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/caterpillar-engineering-and-project-management-12-month-industrial-5672a7d59388?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **Parker Hannifin** | Intern Engineering (6 months) | Fribourg, Switzerland | [![Apply](assets/apply.svg)](https://parkercareers.ttcportals.com/jobs/18576753-intern-engineering-6-months?tm_job=70765-1A&tm_event=view&tm_company=1147) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/parker-hannifin-intern-engineering-6-months-1a4ff81fb134?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 13d |
 | **Capgemini Engineering** | Intern Mechanical Engineer | Zaragoza, Spain | [![Apply](assets/apply.svg)](https://www.capgemini.com/jobs/614599-es_ES_SAPBTP/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/capgemini-engineering-intern-mechanical-engineer-19a5299d2e5f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 16d |
 | 🔥 **Amazon** | Mechanical Engineer Intern, RIVR | Zurich, Switzerland | [![Apply](assets/apply.svg)](https://www.amazon.jobs/jobs/10627869/mechanical-engineer-intern-rivr?cmpid=DA_INAD200785B) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-com-mechanical-engineer-intern-rivr-c57e93a7c172?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 17d |
