@@ -8,11 +8,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 743 internships by category
+### Browse 744 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (404)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (133)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (134)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (7)
 
@@ -41,7 +41,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 > **Looking for something else?**
 >
 > 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (48)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (287)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (293)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -493,6 +493,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Instacart** | Machine Learning Engineer, PhD Intern 🎓 | Remote (US) |  | [![Apply](assets/apply.svg)](https://instacart.careers/job/?gh_jid=8487902) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/instacart-machine-learning-engineer-phd-intern-68ff79638d64?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 11d |
 | **Netradyne** | AI Research &amp; Engineering Intern-1 | San Diego, CA (hybrid) |  | [![Apply](assets/apply.svg)](https://grnh.se/8ipr64tu5us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/netradyne-ai-research-and-engineering-intern-1-26b58f17d597?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 11d |
 | **TerraPower** | AI Developer Intern 🇺🇸 | Bellevue, WA | $23–⁠29/hr | [![Apply](assets/apply.svg)](https://grnh.se/900kzfym9us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/terrapower-ai-developer-intern-5d15a172b2f4?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 11d |
+| **Woven by Toyota** | Machine Learning Platform Engineer (Internship) | Palo Alto, CA | $30–⁠55/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/woven-by-toyota-machine-learning-platform-engineer-internship-5a5f023bd4f1?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 11d |
 | **WPS** | Data &amp; AI Governance Analyst Intern- Summer 2027 🇺🇸 | Madison, WI (hybrid) | $20–⁠22/hr | [![Apply](assets/apply.svg)](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wps-data-and-ai-governance-analyst-intern-summer-2027-5038a9a9de00?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 11d |
 | **APEX Analytix** | AI Engineer Intern | Greensboro, NC |  | [![Apply](assets/apply.svg)](https://ats.rippling.com/apexanalytix-careers/jobs/bf0a87a4-6760-454e-adad-3c6164cfacc7) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apex-analytix-ai-engineer-intern-88e948235581?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 12d |
 | **CSL** | ECP Co-Op - Data Engineering | King of Prussia, PA |  | [![Apply](assets/apply.svg)](https://jobs.csl.com/en/jobs/ecp-co-op-data-engineering-en-r-294916) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/csl-ecp-co-op-data-engineering-d0e6ec9fb7b1?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 12d |
