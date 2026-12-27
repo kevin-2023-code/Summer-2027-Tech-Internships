@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 261 internships by category
+### Browse 260 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (102)
+💻 **[Software Engineering](#-software-engineering)** (101)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (88)
 
@@ -118,7 +118,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Cloud 1 Web Solutions** | Web Designer (Interns) | India | [![Apply](assets/apply.svg)](https://cloud1.me/web-designer/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cloud-1-web-solutions-web-designer-interns-5d8187af0ede?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Texas Instruments** | DevOps SW Engineer for WiFi &amp; MCU System-on-Chip Hardware Development Group Intern | Ra'anana, Israel<br>רעננה, Israel | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25014498) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-devops-sw-engineer-for-wifi-and-mcu-system-7b2f1cf77a1a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Voodoo** | Game Developer - Midcore Games - Internship | Paris, France<br>Lisbon | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/voodoo/637d0e52-5ee7-49ec-90e4-9675a1ab6dce) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/voodoo-game-developer-midcore-games-internship-fcdd25ec5823?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **EGIDE** | Software Engineer Intern -image processing application | Paris, France | [![Apply](assets/apply.svg)](https://egide.teamtailor.com/jobs/8794804-software-engineer-intern-image-processing-application) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/egide-software-engineer-intern-image-processing-application-6c55dd293cd2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Formlabs** | Software Engineer Intern (Full stack) | Budapest, Hungary | [![Apply](assets/apply.svg)](https://careers.formlabs.com/job/8416639/apply/?gh_jid=8416639) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/formlabs-software-engineer-intern-full-stack-20851de4b107?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Moloco** | QA Engineer Intern (3-month Internship) | Seoul, South Korea | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/moloco/jobs/8215108003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/moloco-qa-engineer-intern-3-month-internship-0570b19987d8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Opensesame** | Software Engineering Internship - Summer 2027 | Remote | [![Apply](assets/apply.svg)](https://boards.greenhouse.io/opensesame/jobs/8418272?gh_jid=8418272) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/opensesame-software-engineering-internship-summer-2027-98911ae3d1e4?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
