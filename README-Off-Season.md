@@ -8,13 +8,13 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 48 off-season internships by category
+### Browse 46 off-season internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (19)
+💻 **[Software Engineering](#-software-engineering)** (18)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (7)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (11)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (10)
 
 📱 **[Product & Design](#-product--design)** (3)
 
@@ -37,7 +37,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 > **Looking for something else?**
 >
 > 🏠 For internships in the United States & Canada, see the [main list](./README.md)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (293)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (288)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -64,7 +64,6 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 | **Manulife** | Spring Co-op 2027 - Software Engineering, Security &amp; Operations | Boston, MA (hybrid) | Spring 2027 | $52.7K–⁠70.2K/yr | [![Apply](assets/apply.svg)](https://manulife.wd3.myworkdayjobs.com/MFCJH_AdminJobs/job/Boston-Massachusetts/Spring-Co-op-2027---Software-Engineering--Security---Operations_JR26091121-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/manulife-spring-co-op-2027-software-engineering-security-af9dbef40faa?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 24d |
 | ↳ | Winter Co-op 2027 - Software Engineering | Toronto, ON, Canada (hybrid) | Winter 2027 | C$52.7K–⁠70.2K/yr | [![Apply](assets/apply.svg)](https://manulife.wd3.myworkdayjobs.com/MFCJH_AdminJobs/job/Toronto-Ontario/Winter-Co-op-2027---Software-Engineering_JR26081663-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/manulife-winter-co-op-2027-software-engineering-b6ef5d42b052?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 24d |
 | **FEG** | Software Engineering Intern (Spring 2027) 🛂 | Cincinnati, OH | Spring 2027 |  | [![Apply](assets/apply.svg)](https://www.feg.com/careers?gnk=job&gni=8a7885a8a1f5f45301a2330ca75402ea) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/feg-software-engineering-intern-spring-2027-dce0294980b2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 26d |
-| **State Street** | Software Engineer Internship - Full-time (Jan - June 2027) | Quincy, MA | Jan–Jun 2027 | $41.6K–⁠65K/yr | [![Apply](assets/apply.svg)](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Quincy-Massachusetts/Software-Engineer-Internship---Full-time--Jan---June-2027-_R-801732) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/state-street-software-engineer-internship-full-time-jan-june-2027-2b7fbfc0e589?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 26d |
 | **Aires** | Winter/Spring 2027 Application Support IT Co-op | Remote (US) | Winter / Spring 2027 |  | [![Apply](assets/apply.svg)](https://jobs.dayforcehcm.com/en-US/aires/CANDIDATEPORTAL/jobs/3011) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/aires-winter-spring-2027-application-support-it-co-op-270123614e24?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 27d |
 | **G-P** | Software Engineering Intern (6-Month Placement: January – June 2027) | Remote (Ireland) | Jan–Jun 2027 |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/globalizationpartners/jobs/8205550003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/globalizationpartners-software-engineering-intern-6-month-placement-4513bd9bbc9e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Skydio** | Hardware In Loop (HIL) Software Engineer Intern - Winter 2027 | San Mateo, CA | Winter 2027 |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/skydio-hardware-in-loop-hil-software-engineer-intern-winter-2027-1c90629d2e37?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
@@ -96,7 +95,6 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 | **Sunday** | Robotics Systems Engineering Intern - Spring 2027 | Redwood City, CA | Spring 2027 | $35/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sunday-robotics-systems-engineering-intern-spring-2027-a3058daa400c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 23d |
 | **Teradyne** | Test Engineering Co-Op, Spring 2027 🛂 | North Reading, MA | Spring 2027 | $26–⁠47/hr | [![Apply](assets/apply.svg)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Test-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1454985300/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/teradyne-test-engineering-co-op-spring-2027-b5239da97a87?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 26d |
 | **WSP** | Electrical Engineering (Substation) Intern - Spring 2027 | Fort Worth, TX | Spring 2027 |  | [![Apply](assets/apply.svg)](https://emit.fa.ca3.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_2001/job/100052) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wsp-electrical-engineering-substation-intern-spring-2027-8a32c9c9cdf3?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 26d |
-| **AES Corporation** | Co-op - T&amp;D standards Power Systems - (Fall 2027) | Indianapolis, IN | Fall 2027 |  | [![Apply](assets/apply.svg)](https://aes.wd1.myworkdayjobs.com/AES_US/job/US-Dayton-OH/Co-op---T-D-standards-Power-Systems----Fall-2027-_R1064780) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/aes-corporation-co-op-t-and-d-standards-power-systems-fall-2027-73327f9d3b19?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Shield AI** | Electrical Engineering - 2027 January Co-Op | Dallas, TX | Jan 2027 | $35–⁠65/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/shield/7c6f4d6d-fac0-4d71-9d4e-7581db11dc33) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/shield-ai-electrical-engineering-2027-january-co-op-33504da466b2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Graymatter Robotics** | Robotics Engineering Intern: Systems &amp; Applications - Winter '27 - January Start | Los Angeles | Winter 2027 | $30–⁠40/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/graymatter-robotics/347cbb66-c542-4c41-bdfc-3f9fa242b20b) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/graymatter-robotics-robotics-engineering-intern-systems-f47d9129d4de?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Commonwealth Fusion Systems** | Intern - Electrical Engineer - Spring 2027 | Devens, MA | Spring 2027 | $25–⁠38/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/cfsenergy/7d1080e7-395c-41ea-b166-641094725747) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/commonwealth-fusion-systems-intern-electrical-engineer-spring-2027-1eb1bc4c1264?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
