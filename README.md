@@ -8,9 +8,9 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 740 internships by category
+### Browse 741 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (403)
+💻 **[Software Engineering](#-software-engineering)** (404)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (133)
 
@@ -236,6 +236,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **G2** | AI Engineering Intern | Chicago, IL | $24/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/G2/95a9509c-ef18-4386-af96-f9ba88eb8537) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/g2-ai-engineering-intern-68a42d284ee3?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 19d |
 | **General Dynamics Mission Systems** | ServiceNow SRE Engineer Intern 🇺🇸 🛡️ | Dedham, MA |  | [![Apply](assets/apply.svg)](https://careers-gdms.icims.com/jobs/78114/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/general-dynamics-mission-systems-servicenow-sre-engineer-intern-5d1762927cbf?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 19d |
 | **Global Payments** | Cyber Security Intern-3 🛂 | Columbus, GA |  | [![Apply](assets/apply.svg)](https://tsys.wd1.myworkdayjobs.com/TSYS/job/COLUMBUS-GEORGIA/Cyber-Security-Intern-3_R0077518) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/global-payments-cyber-security-intern-3-88f7840d2230?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 19d |
+| **Honeywell Technologies** | Global Cyber Security Software Intern (Masters) 🛂 🇺🇸 🎓 | Atlanta, GA |  | [![Apply](assets/apply.svg)](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/161427) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/honeywell-technologies-global-cyber-security-software-intern-b5e22438c538?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 19d |
 | **Innovative Defense Technologies** | Tactical Software Engineer Intern - JobID-0363 🇺🇸 🛡️ | Mount Laurel, NJ | $28–⁠34/hr | [![Apply](assets/apply.svg)](https://idtus.pinpointhq.com/postings/2fa23021-c1b0-454c-9db3-23a6312a8ff4) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/innovative-defense-technologies-tactical-software-engineer-intern-36987b63791e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 19d |
 | **Kentucky Farm Bureau Mutual Insurance** | Application Programmer Analyst Intern | Louisville, KY | $20–⁠38/hr | [![Apply](assets/apply.svg)](https://careers-kyfb.icims.com/jobs/2482/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/kentucky-farm-bureau-mutual-insurance-application-programmer-f5637825a43c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 19d |
 | **Mercury** | Software Engineering Intern - Summer 2027 | San Francisco, CA<br>New York, NY |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/mercury/jobs/6284031004) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mercury-software-engineering-intern-summer-2027-3402c2c1a78c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 19d |
