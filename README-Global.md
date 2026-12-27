@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 285 internships by category
+### Browse 287 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (112)
+💻 **[Software Engineering](#-software-engineering)** (113)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (91)
 
@@ -18,7 +18,7 @@
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (24)
 
-📱 **[Product & Design](#-product--design)** (9)
+📱 **[Product & Design](#-product--design)** (10)
 
 🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (35)
 
@@ -64,6 +64,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | 🔥 **Amazon** | Software Dev Engineer Intern - AI (Summer 2027), Amazon Devices &amp; Services | Taipei City, Taiwan | [![Apply](assets/apply.svg)](https://www.amazon.jobs/en/jobs/10632879/software-dev-engineer-intern-ai-summer-2027-amazon-devices-services) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-software-dev-engineer-intern-ai-summer-2027-amazon-devices-7cd37225195b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 9d |
 | 🔥 **Apple** | Software Engineer Intern – AI &amp; Data Platforms (AiDP), London 🛂 | London, UK | [![Apply](assets/apply.svg)](https://jobs.apple.com/en-us/details/200699899/software-engineer-intern-ai-data-platforms-aidp-london) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apple-software-engineer-intern-ai-and-data-platforms-aidp-london-937ce0fd0bf1?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 9d |
 | ↳ | AI Developer Intern - LLM | Shanghai, China | [![Apply](assets/apply.svg)](https://jobs.apple.com/en-us/details/200698698/ai-developer-intern-llm) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apple-ai-developer-intern-llm-bcf58593f47f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 10d |
+| **Woven by Toyota** | Software Engineer, Applied Robot Learning (FY27 Internship) 🛂 | Tokyo, Japan | [![Apply](assets/apply.svg)](https://jobs.lever.co/woven-by-toyota/5ecb5df1-95b2-41c6-9743-d7dc3b82bad8) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/woven-by-toyota-software-engineer-applied-robot-learning-fy27-0cc300ae5e40?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 11d |
 | 🔥 **Amazon** | 2027 Software Dev Engineer Intern - Amman, Jordan | Amman, Jordan | [![Apply](assets/apply.svg)](https://www.amazon.jobs/en/jobs/10629217/2027-software-dev-engineer-intern-amman-jordan) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-2027-software-dev-engineer-intern-amman-jordan-0543749ec343?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 12d |
 | **CMA CGM** | IT Project Manager / Forward Deployed Engineer Intern - AI &amp; Automation | Marseille, France (hybrid) | [![Apply](assets/apply.svg)](https://jobs.cmacgm-group.com/job-invite/589380/?locale=en_GB) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cma-cgm-it-project-manager-forward-deployed-engineer-intern-ai-23c60861fe79?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 12d |
 | 🔥 **Amazon** | SDE I Intern, Amazon University Talent Acquisition | <details><summary><strong>5 locations</strong></summary>Bengaluru, India<br>Hyderabad, India<br>Pune, India<br>Chennai, India<br>New Delhi, India</details> | [![Apply](assets/apply.svg)](https://www.amazon.jobs/en/jobs/10627794/sde-i-intern-amazon-university-talent-acquisition) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-sde-i-intern-amazon-university-talent-acquisition-e0325c286c7d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 13d |
@@ -321,6 +322,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
 | **Nestlé** | UX Design Intern | Orbe, Switzerland | [![Apply](assets/apply.svg)](https://jobdetails.nestle.com/job/Orbe-UX-Design-Intern/1467846033/?feedId=392933) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nestle-ux-design-intern-41a7a42eb922?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 9d |
+| **Emma The Sleep Company** | UX Design Intern | Remote (Portugal) | [![Apply](assets/apply.svg)](https://jobs.lever.co/emma-sleep/62288105-2325-467a-b6e4-f43129de7123) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/emma-the-sleep-company-ux-design-intern-45a85befbe84?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 10d |
 | **Bending Spoons** | Product manager, summer intern, Madrid | Madrid, Spain | [![Apply](assets/apply.svg)](https://jobs.bendingspoons.com/positions/6b1ffc86629bf572ca702979) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-product-manager-summer-intern-madrid-208268a202fe?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 13d |
 | **IDT Corporation** | Intern Technical Product Manager/ BA | Minsk (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/idt/d08942bd-83ae-49d4-b252-18dcf4e66d3f) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/idt-corporation-intern-technical-product-manager-ba-691b803c2978?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 23d |
 | **Doctolib** | Product Marketing &amp; UX/UI Intern (x/f/m) - Milan | Milan (hybrid) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/doctolib/476f15c8-a4a8-4696-9205-70701e3fa22f) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/doctolib-product-marketing-and-ux-ui-intern-x-f-m-milan-2ad6a4da9076?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 24d |
