@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 46 off-season internships by category
+### Browse 45 off-season internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (18)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (7)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (6)
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (10)
 
@@ -37,7 +37,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 > **Looking for something else?**
 >
 > 🏠 For internships in the United States & Canada, see the [main list](./README.md)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (286)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (282)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -76,7 +76,6 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 
 | Company | Role | Location | Term | Pay | Application | Age |
 | --- | --- | --- | --- | --- | :---: | --- |
-| **State Street** | Software Engineer/AI Engineering, Technology Intern - Full-time Internship (Jan - June 2027) | Boston, MA<br>Quincy, MA | Jan–Jun 2027 | $41.6K–⁠65K/yr | [![Apply](assets/apply.svg)](https://statestreet.wd1.myworkdayjobs.com/en-US/Global/job/Boston-Massachusetts/Software-Engineer-AI-Engineering--Technology-Intern---Full-time-Internship--Jan---June-2027-_R-802460) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/state-street-software-engineer-ai-engineering-technology-intern-26a296a2cf36?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 5d |
 | **CSL** | Co-Op Data Science / Analytics - Spring 2027 | King of Prussia, PA | Spring 2027 |  | [![Apply](assets/apply.svg)](https://jobs.csl.com/en/jobs/co-op-data-science-analytics-spring-2027-en-r-294684) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/csl-co-op-data-science-analytics-spring-2027-3fb953449b85?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 9d |
 | **News Corp** | Spring 2027 Internship Program - Machine Learning Engineer Intern | Barcelona, Spain | Spring 2027 | €10/hr | [![Apply](assets/apply.svg)](https://careers.newscorp.com/barcelona-esp/spring-2027-internship-program-machine-learning-engineer-intern/38C03687A3604D038454DB9E76962FB9/job/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/news-corp-spring-2027-internship-program-machine-learning-engineer-3e2f74c0ed6c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 16d |
 | **Cboe Global Markets** | Data Analyst Intern, Equities Execution Consulting – Winter 2027 (Co-op/Internship), Toronto | Toronto, ON, Canada | Winter 2027 |  | [![Apply](assets/apply.svg)](https://careers.cboe.com/us/en/job/R-4895/Data-Analyst-Intern-Equities-Execution-Consulting-Winter-2027-Co-op-Internship-Toronto) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cboe-global-markets-data-analyst-intern-equities-execution-24497b707520?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 20d |
