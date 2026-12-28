@@ -8,11 +8,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 694 internships by category
+### Browse 692 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (381)
+💻 **[Software Engineering](#-software-engineering)** (380)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (128)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (127)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (7)
 
@@ -41,7 +41,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 > **Looking for something else?**
 >
 > 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (45)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (250)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (245)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -356,7 +356,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Toyota Research Institute** | Robotics Intern, Mobile Manipulation | Los Altos, CA (hybrid) | $45–⁠65/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/toyota-research-institute-robotics-intern-mobile-manipulation-273c90bcabe9?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 28d |
 | **Trimble** | Firmware Engineering Intern | Dayton, OH | $21–⁠27/hr | [![Apply](assets/apply.svg)](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/trimble-inc-firmware-engineering-intern-51604cffd875?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 28d |
 | **Yazaki** | Intern, Software Engineer, EI Software | Canton, MI |  | [![Apply](assets/apply.svg)](https://careers.yazaki.com/job/Canton-Intern%2C-Software-Engineer%2C-EI-Software-MI/1379130155/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/yazaki-intern-software-engineer-ei-software-2001c7a73c87?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 28d |
-| **Canadian National Railway** | Intern-Stage Onboard and Network Developer - Développeur de systèmes de bord et de réseau | Montreal, QC, Canada<br>Remote (hybrid) |  | [![Apply](assets/apply.svg)](https://careers.cn.ca/job/Intern-Stage-Onboard-and-Network-Developer-D%C3%A9veloppeur-de-syst%C3%A8mes-de-bord-et-de-r%C3%A9seau/1626-en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/canadian-national-railway-intern-stage-onboard-and-network-45e0b060ebff?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Stevens Capital Management** | Developer Internship | Radnor, PA |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/scm/jobs/721888) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/stevens-capital-management-developer-internship-d9e0632cf4bd?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Apex** | Flight Software Engineering Internship (Summer 2027) 🇺🇸 | Los Angeles, CA | $45/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/apex-technology-inc/744ea544-2601-4e58-8fac-94ea300653e3) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apex-flight-software-engineering-internship-summer-2027-f331ba99654e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Software Engineering, Operating Systems Internship (Summer 2027) 🇺🇸 | Los Angeles, CA | $45/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apex-software-engineering-operating-systems-internship-summer-2027-58f3339560f7?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
@@ -537,7 +536,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | 🔥 **Micron Technology** | Intern - Product Development AI | Boise, ID |  | [![Apply](assets/apply.svg)](https://careers.micron.com/careers/job/45389641) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/micron-technology-intern-product-development-ai-39180bc27509?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 28d |
 | **PatientPoint - Invite Only** | Data Governance Engineer Intern | Cincinnati, OH (hybrid) |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4758455005) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/patientpoint-invite-only-data-governance-engineer-intern-8bac0f1c57e1?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 28d |
 | 🔥 **Texas Instruments** | Systems Engineering Intern - Edge AI | Dallas, TX |  | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016332) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-systems-engineering-intern-edge-ai-76f7d12673cd?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 28d |
-| **Canadian National Railway** | Intern-Stage Energy Management - Network Operations - Gestion de l'énergie - Exploitation du réseau | Montreal, QC, Canada<br>Remote (hybrid) |  | [![Apply](assets/apply.svg)](https://careers.cn.ca/job/Intern-Stage-Energy-Management-Network-Operations-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau/1589-fr_CA) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/canadian-national-railway-intern-stage-energy-management-network-4d60867296d5?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Lucid Motors** | Sales Strategy, Planning &amp; Analytics Intern | Amsterdam, NH |  | [![Apply](assets/apply.svg)](https://lucidmotors.com/careers/search/5306856007?gh_jid=5306856007) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lucidmotors-sales-strategy-planning-and-analytics-intern-2d4a91fc684d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **SambaNova Systems** | Machine Learning Engineer Intern | Austin, TX<br>San Jose, CA |  | [![Apply](assets/apply.svg)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sambanova-systems-machine-learning-engineer-intern-7a9bbf350134?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Texas Instruments** | Web Marketing Intern - Digital Experience Analytics | Dallas, TX |  | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020507) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-web-marketing-intern-digital-experience-analytics-6e226f57ea47?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
