@@ -8,9 +8,9 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 691 internships by category
+### Browse 690 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (380)
+💻 **[Software Engineering](#-software-engineering)** (379)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (127)
 
@@ -433,7 +433,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Ensco** | Information Security Intern 🇺🇸 | Melbourne, FL | $20–⁠27/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/ensco/jobs/5467125008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ensco-inc-information-security-intern-09f722947c5f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Garda Capital Partners** | Infrastructure Engineer Intern | Wayzata, MN | $40/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/gardacp/jobs/6239821004) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/garda-capital-partners-infrastructure-engineer-intern-30d476ae3361?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Decagon** | Engineering Intern (Summer 2027) | San Francisco, CA | $3,000/wk | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/decagon/16529089-a048-4bc3-8456-3f197135e00b) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/decagon-engineering-intern-summer-2027-cbd519d4c0ec?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
-| **DRW** | Software Developer Intern | <details><summary><strong>4 locations</strong></summary>Amsterdam, Netherlands<br>London, UK<br>Montreal, QC, Canada<br>Chicago, IL</details> |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/drweng/jobs/7991196) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/drw-software-developer-intern-38f0b8dfdc0c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 | **Two Six Technologies** | Systems Software Engineering Intern 🇺🇸 | Arlington, VA | $25–⁠40/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/two-six-technologies-systems-software-engineering-intern-2b67b2dd4bc9?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 🤖 Data Science, AI & Machine Learning
