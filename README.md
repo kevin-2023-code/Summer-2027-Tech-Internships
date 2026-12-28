@@ -8,13 +8,13 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 690 internships by category
+### Browse 688 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (379)
+💻 **[Software Engineering](#-software-engineering)** (378)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (127)
 
-📈 **[Quantitative Finance](#-quantitative-finance)** (7)
+📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (66)
 
@@ -432,7 +432,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | ↳ | Cybersecurity Internship Summer2027 - Federal | Fairfax, VA<br>Irvine, CA | $27/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/tevora/2ad5ba33-3c2a-4e51-a5ab-e5632adb0e0d) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tevora-cybersecurity-internship-summer2027-federal-2949ba0be429?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Ensco** | Information Security Intern 🇺🇸 | Melbourne, FL | $20–⁠27/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/ensco/jobs/5467125008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ensco-inc-information-security-intern-09f722947c5f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Garda Capital Partners** | Infrastructure Engineer Intern | Wayzata, MN | $40/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/gardacp/jobs/6239821004) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/garda-capital-partners-infrastructure-engineer-intern-30d476ae3361?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Decagon** | Engineering Intern (Summer 2027) | San Francisco, CA | $3,000/wk | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/decagon/16529089-a048-4bc3-8456-3f197135e00b) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/decagon-engineering-intern-summer-2027-cbd519d4c0ec?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 | **Two Six Technologies** | Systems Software Engineering Intern 🇺🇸 | Arlington, VA | $25–⁠40/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/twosixtechnologies/jobs/6236518004) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/two-six-technologies-systems-software-engineering-intern-2b67b2dd4bc9?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 🤖 Data Science, AI & Machine Learning
@@ -581,7 +580,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Stevens Capital Management** | Quantitative Research Analyst Internship | Radnor, PA |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/scm/jobs/721895) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/stevens-capital-management-quantitative-research-analyst-internship-79b0c69be54a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **AQR Capital Management** | 2027 PhD Summer Associate, Machine Learning Research 🎓 | Greenwich, CT |  | [![Apply](assets/apply.svg)](https://careers.aqr.com/jobs?gh_jid=8224708&gh_jid=8224708) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/aqr-capital-management-2027-phd-summer-associate-machine-learning-88642dc7b0e9?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **DV Trading** | Quantitative Risk Intern - Summer 2027 | Chicago, IL | $35–⁠40/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/dvtrading/jobs/4719118005) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dv-trading-llc-quantitative-risk-intern-summer-2027-26f068b71939?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **DRW** | Quantitative Trading Analyst Intern | London, UK<br>Chicago, IL |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/drweng/jobs/7957243) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/drw-quantitative-trading-analyst-intern-38b872a1175e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 🔧 Hardware & Electrical Engineering
 
