@@ -8,7 +8,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 686 internships by category
+### Browse 684 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (377)
 
@@ -16,11 +16,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (64)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (63)
 
 📱 **[Product & Design](#-product--design)** (14)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (97)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (96)
 
 ---
 
@@ -650,7 +650,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | ↳ | Hardware Engineer Intern, Vehicle Systems \[Summer 2027\] | Foster City, CA | $6,500–⁠8,500/mo | [![Apply](assets/apply.svg)](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/zoox-hardware-engineer-intern-vehicle-systems-summer-2027-a603a2a49f45?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Base Power** | Manufacturing Test Engineering Intern | Austin, TX |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/base-power/0594dd17-1291-4802-90fb-14e0d775d2d6) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/base-power-manufacturing-test-engineering-intern-8f56921b500d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Commonwealth Fusion Systems** | Intern - R&amp;D Test Engineer - Spring or Summer 2027 | Devens, MA<br>Somerville, MA | $25–⁠38/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/cfsenergy/41725c72-2242-4ae4-815a-21064d7d7d05) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/commonwealth-fusion-systems-intern-r-and-d-test-engineer-spring-a41694510a8b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Hut 8** | Electrical Engineering Intern, Data Center Infrastructure | Miami, FL |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/hut8/jobs/5467197008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hut-8-electrical-engineering-intern-data-center-infrastructure-d8f3b1cf2b5f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 📱 Product & Design
 
@@ -775,7 +774,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **BHE (Berkshire Hathaway Energy)** | Intern - Gas Engineering | <details><summary><strong>6 locations</strong></summary>Davenport, IA<br>Sioux City, IA<br>Sioux Falls, SD<br>Cedar Rapids, IA<br>Waterloo, IA<br>Des Moines, IA</details> |  | [![Apply](assets/apply.svg)](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10006003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bhe-berkshire-hathaway-energy-intern-gas-engineering-6c93b97f075b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Emerson** | Mechanical Engineer Co-op July-December 🛂 | Mansfield, MA | $24–⁠28/hr | [![Apply](assets/apply.svg)](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012073) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/emerson-mechanical-engineer-co-op-july-december-3134dc4f7af7?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Commonwealth Fusion Systems** | Intern - Mechanical and Magnet Engineer - Spring or Summer 2027 | Devens, MA | $25–⁠38/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/cfsenergy/2edaad6a-3def-479e-992e-b0c333b9022f) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/commonwealth-fusion-systems-intern-mechanical-and-magnet-engineer-98f7208f2ca4?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Hut 8** | Mechanical Engineering Intern, Data Center Infrastructure | Miami, FL |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/hut8/jobs/5467189008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hut-8-mechanical-engineering-intern-data-center-infrastructure-6c338bec7041?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 <!-- LISTINGS:END -->
 
