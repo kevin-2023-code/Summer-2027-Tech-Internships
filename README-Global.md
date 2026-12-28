@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 253 internships by category
+### Browse 252 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (100)
+💻 **[Software Engineering](#-software-engineering)** (99)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (83)
 
@@ -112,7 +112,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Qube Research &amp; Technologies** | 2027 – Placement Year Internship, Networks Site Reliability Engineer | London, UK | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/qube-research-and-technologies-2027-placement-year-internship-70941319b181?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 28d |
 | **Sereact** | R&amp;D Intern – Humanoid Robotics &amp; Physical AI | Stuttgart Schockenriedstr. 17 | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/sereact/66e3b240-9f1d-4ab1-8911-297df65cb5b8) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sereact-gmbh-r-and-d-intern-humanoid-robotics-and-physical-ai-c5fa1e1876ce?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 28d |
 | **ClanX** | Fullstack Developer Intern - Mumbai | India | [![Apply](assets/apply.svg)](https://jobs.clanx.ai/o/fullstack-developer-intern-mumbai) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/clanx-fullstack-developer-intern-mumbai-f5e0955ca52e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Amazon Web Services** | 2027 Software Dev Engineer Internship, AWS EC2 | Berlin, Germany | [![Apply](assets/apply.svg)](https://www.amazon.jobs/jobs/10615428/-software-dev-engineer-internship-aws-ec?cmpid=DA_INAD200785B) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-web-services-2027-software-dev-engineer-internship-aws-ec2-613f62c81d15?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Blue Machines AI** | Forward Deployed Engineer - Intern | India | [![Apply](assets/apply.svg)](https://apply.workable.com/j/DD0B0D32D5) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/blue-machines-ai-forward-deployed-engineer-intern-32a585e788e4?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Cloud 1 Web Solutions** | Web Designer (Interns) | India | [![Apply](assets/apply.svg)](https://cloud1.me/web-designer/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cloud-1-web-solutions-web-designer-interns-5d8187af0ede?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Texas Instruments** | DevOps SW Engineer for WiFi &amp; MCU System-on-Chip Hardware Development Group Intern | Ra'anana, Israel<br>רעננה, Israel | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25014498) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-devops-sw-engineer-for-wifi-and-mcu-system-7b2f1cf77a1a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |

@@ -8,11 +8,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 697 internships by category
+### Browse 694 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (382)
+💻 **[Software Engineering](#-software-engineering)** (381)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (129)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (128)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (7)
 
@@ -20,7 +20,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 📱 **[Product & Design](#-product--design)** (14)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (99)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (98)
 
 ---
 
@@ -41,7 +41,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 > **Looking for something else?**
 >
 > 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (45)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (253)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (252)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -360,7 +360,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Stevens Capital Management** | Developer Internship | Radnor, PA |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/scm/jobs/721888) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/stevens-capital-management-developer-internship-d9e0632cf4bd?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Apex** | Flight Software Engineering Internship (Summer 2027) 🇺🇸 | Los Angeles, CA | $45/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/apex-technology-inc/744ea544-2601-4e58-8fac-94ea300653e3) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apex-flight-software-engineering-internship-summer-2027-f331ba99654e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Software Engineering, Operating Systems Internship (Summer 2027) 🇺🇸 | Los Angeles, CA | $45/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/apex-technology-inc/3ce65300-2818-4601-9ee4-34a3c012d915) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apex-software-engineering-operating-systems-internship-summer-2027-58f3339560f7?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Ciena** | Automation engineer - Global Technical Support Intern | Ottawa, ON, Canada | $25–⁠34/hr | [![Apply](assets/apply.svg)](https://ciena.wd5.myworkdayjobs.com/en-US/Careers/job/Ottawa/Automation-engineer---Global-Technical-Support-Intern_R032186) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ciena-automation-engineer-global-technical-support-intern-c03f1abc917e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Lucid Motors** | Salesforce Engineer Intern | Amsterdam, NH |  | [![Apply](assets/apply.svg)](https://lucidmotors.com/careers/search/5306844007?gh_jid=5306844007) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lucidmotors-salesforce-engineer-intern-4ee41f7a4366?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Xona Space Systems** | Software Engineering (Engineering Productivity) Intern 🇺🇸 🛡️ | Burlingame, CA | $40–⁠45/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/xona-space/d3549244-52e2-4894-87f9-99fc8cbe26ab) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/xona-space-systems-software-engineering-engineering-productivity-b02a05759fce?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Coinbase** | Security Engineer Intern | New York, NY (hybrid) | $60/hr | [![Apply](assets/apply.svg)](https://www.coinbase.com/careers/positions/8415869?gh_jid=8415869) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/coinbase-security-engineer-intern-cb61bfc74532?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
@@ -539,7 +538,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **PatientPoint - Invite Only** | Data Governance Engineer Intern | Cincinnati, OH (hybrid) |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4758455005) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/patientpoint-invite-only-data-governance-engineer-intern-8bac0f1c57e1?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 28d |
 | 🔥 **Texas Instruments** | Systems Engineering Intern - Edge AI | Dallas, TX |  | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016332) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-systems-engineering-intern-edge-ai-76f7d12673cd?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 28d |
 | **Canadian National Railway** | Intern-Stage Energy Management - Network Operations - Gestion de l'énergie - Exploitation du réseau | Montreal, QC, Canada<br>Remote (hybrid) |  | [![Apply](assets/apply.svg)](https://careers.cn.ca/job/Intern-Stage-Energy-Management-Network-Operations-Gestion-de-l'%C3%A9nergie-Exploitation-du-r%C3%A9seau/1589-fr_CA) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/canadian-national-railway-intern-stage-energy-management-network-4d60867296d5?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **CAE** | C-GSS-157 Business Intelligence and Applied AI Intern - Sustainable Procurement | Remote (Canada) |  | [![Apply](assets/apply.svg)](https://cae.wd3.myworkdayjobs.com/en-US/career/job/Montreal-St-Laurent/C-GSS-157-Business-Intelligence-and-Applied-AI-Intern---Sustainable-Procurement_124528) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cae-c-gss-157-business-intelligence-and-applied-ai-intern-e134a8c9a2d4?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Lucid Motors** | Sales Strategy, Planning &amp; Analytics Intern | Amsterdam, NH |  | [![Apply](assets/apply.svg)](https://lucidmotors.com/careers/search/5306856007?gh_jid=5306856007) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lucidmotors-sales-strategy-planning-and-analytics-intern-2d4a91fc684d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **SambaNova Systems** | Machine Learning Engineer Intern | Austin, TX<br>San Jose, CA |  | [![Apply](assets/apply.svg)](https://sambanova.ai/sambanova-available-positions/?gh_jid=6271395004) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sambanova-systems-machine-learning-engineer-intern-7a9bbf350134?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Texas Instruments** | Web Marketing Intern - Digital Experience Analytics | Dallas, TX |  | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020507) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-web-marketing-intern-digital-experience-analytics-6e226f57ea47?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
@@ -734,7 +732,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **BHE (Berkshire Hathaway Energy)** | Intern - Electric Distribution Engineering | Sioux City, IA<br>Council Bluffs, IA |  | [![Apply](assets/apply.svg)](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10006133) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bhe-berkshire-hathaway-energy-intern-electric-distribution-1324f7d534f2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Intern - Gas Transmission Engineering | Cedar Rapids, IA |  | [![Apply](assets/apply.svg)](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10006048) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bhe-berkshire-hathaway-energy-intern-gas-transmission-engineering-f374d3f21fab?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Eversource Energy** | 2027 Co-op: Substation Design Engineering 🛂 | Westwood, MA | $21–⁠32/hr | [![Apply](assets/apply.svg)](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Westwood-MA/XMLNAME-2027-Co-op--Substation-Design-Engineering_R-031701) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/eversource-energy-2027-co-op-substation-design-engineering-fb7aa92930ff?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Gradian Thermal Solutions** | Engineering Co-op - Manufacturing | Dayton, MN | $25–⁠35/hr | [![Apply](assets/apply.svg)](https://www.paycomonline.net/v4/ats/web.php/portal/EB2A55FA0A897310807AFC4275E4A880/jobs/195963) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gradian-thermal-solutions-engineering-co-op-manufacturing-3cde4c5d6af4?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Apex** | Mechanical Ground Systems Engineering Internship (Summer 2027) 🇺🇸 | Los Angeles, CA | $45/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/apex-technology-inc/e34724bd-0db2-4433-9352-7ad49d37e627) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apex-mechanical-ground-systems-engineering-internship-summer-2027-9d8668858b6e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Shield AI** | June 2027 Co-op - Mission Systems Engineering - 5813 | Dallas, TX | $35–⁠75/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/shield/7378153f-32ca-426c-a157-8069d5b284c8) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/shield-june-2027-co-op-mission-systems-engineering-5813-8ac8726152f3?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Senra Systems** | Emerging Talent - Manufacturing Engineering Intern Summer 2027 | Redondo Beach, CA | $30/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/senrasystems/jobs/5482256008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/senra-systems-emerging-talent-manufacturing-engineering-intern-914e5d5c0661?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
