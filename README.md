@@ -8,7 +8,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 688 internships by category
+### Browse 687 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (378)
 
@@ -16,7 +16,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (66)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (65)
 
 📱 **[Product & Design](#-product--design)** (14)
 
@@ -652,7 +652,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Commonwealth Fusion Systems** | Intern - R&amp;D Test Engineer - Spring or Summer 2027 | Devens, MA<br>Somerville, MA | $25–⁠38/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/cfsenergy/41725c72-2242-4ae4-815a-21064d7d7d05) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/commonwealth-fusion-systems-intern-r-and-d-test-engineer-spring-a41694510a8b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Base Power** | Power Systems Engineering Intern | Austin, TX |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/base-power/8397f115-7806-4911-a12b-6231852c3443) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/base-power-power-systems-engineering-intern-693533d54906?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 | **Hut 8** | Electrical Engineering Intern, Data Center Infrastructure | Miami, FL |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/hut8/jobs/5467197008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hut-8-electrical-engineering-intern-data-center-infrastructure-d8f3b1cf2b5f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
-| **Neuralink** | Electrical Engineer Intern, Implant Embedded Systems | Austin, TX<br>San Francisco, CA<br>South San Francisco, CA |  | [![Apply](assets/apply.svg)](https://boards.greenhouse.io/neuralink/jobs/7702527003?gh_jid=7702527003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/neuralink-electrical-engineer-intern-implant-embedded-systems-67394d40d12a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 📱 Product & Design
 
