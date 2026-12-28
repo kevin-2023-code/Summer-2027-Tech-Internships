@@ -8,7 +8,7 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 243 internships by category
+### Browse 242 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (96)
 
@@ -18,7 +18,7 @@
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (20)
 
-📱 **[Product & Design](#-product--design)** (12)
+📱 **[Product & Design](#-product--design)** (11)
 
 🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (25)
 
@@ -295,7 +295,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **G-P** | Product Management Intern – AI &amp; Analytics | Remote (India) | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/globalizationpartners/jobs/8207500003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/globalizationpartners-product-management-intern-ai-and-analytics-dc2d59029fee?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Thatgamecompany** | Game Designer Intern | China - Shanghai | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/thatgamecompany/b4b954bd-475a-422f-85fc-b47c32c55c19) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/thatgamecompany-game-designer-intern-a5af0777cf18?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Texas Instruments** | Project Management &amp; Product Engineering Intern m/f/d 🛂 | Freising, Germany | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25013093) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-project-management-and-product-engineering-intern-270f7012808e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Reonic** | AI Product Manager Intern - (AI x Greentech) (m/f/d) | Augsburg, Germany | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/reonic/1f2083ea-7dba-47ff-8429-f4bed27e224c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/reonic-ai-product-manager-intern-ai-x-greentech-m-f-d-327138e6000b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 🏭 Mechanical, Manufacturing & Other Engineering
 

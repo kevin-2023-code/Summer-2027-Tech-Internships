@@ -8,7 +8,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 692 internships by category
+### Browse 691 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (380)
 
@@ -20,7 +20,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 📱 **[Product & Design](#-product--design)** (14)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (98)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (97)
 
 ---
 
@@ -41,7 +41,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 > **Looking for something else?**
 >
 > 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (45)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (243)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (242)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -729,7 +729,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Skyworks Solutions** | Modeling Engineer Summer/Fall Co-Op (June-Dec '27) | Irvine, CA | $29–⁠49/hr | [![Apply](assets/apply.svg)](https://careers.skyworksinc.com/job/Modeling-Engineer-SummerFall-Co-Op-%28June-Dec-'27%29/79157-en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/skyworks-solutions-modeling-engineer-summer-fall-co-op-june-dec-27-173cb3d26137?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 28d |
 | **BHE (Berkshire Hathaway Energy)** | Intern - Electric Distribution Engineering | Sioux City, IA<br>Council Bluffs, IA |  | [![Apply](assets/apply.svg)](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10006133) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bhe-berkshire-hathaway-energy-intern-electric-distribution-1324f7d534f2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Intern - Gas Transmission Engineering | Cedar Rapids, IA |  | [![Apply](assets/apply.svg)](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10006048) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bhe-berkshire-hathaway-energy-intern-gas-transmission-engineering-f374d3f21fab?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Eversource Energy** | 2027 Co-op: Substation Design Engineering 🛂 | Westwood, MA | $21–⁠32/hr | [![Apply](assets/apply.svg)](https://eversource.wd1.myworkdayjobs.com/ExternalSite/job/Westwood-MA/XMLNAME-2027-Co-op--Substation-Design-Engineering_R-031701) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/eversource-energy-2027-co-op-substation-design-engineering-fb7aa92930ff?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Apex** | Mechanical Ground Systems Engineering Internship (Summer 2027) 🇺🇸 | Los Angeles, CA | $45/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/apex-technology-inc/e34724bd-0db2-4433-9352-7ad49d37e627) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apex-mechanical-ground-systems-engineering-internship-summer-2027-9d8668858b6e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Shield AI** | June 2027 Co-op - Mission Systems Engineering - 5813 | Dallas, TX | $35–⁠75/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/shield/7378153f-32ca-426c-a157-8069d5b284c8) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/shield-june-2027-co-op-mission-systems-engineering-5813-8ac8726152f3?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Senra Systems** | Emerging Talent - Manufacturing Engineering Intern Summer 2027 | Redondo Beach, CA | $30/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/senrasystems/jobs/5482256008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/senra-systems-emerging-talent-manufacturing-engineering-intern-914e5d5c0661?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
