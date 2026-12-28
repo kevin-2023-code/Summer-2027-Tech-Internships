@@ -8,13 +8,13 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 242 internships by category
+### Browse 241 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (96)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (78)
 
-📈 **[Quantitative Finance](#-quantitative-finance)** (12)
+📈 **[Quantitative Finance](#-quantitative-finance)** (11)
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (20)
 
@@ -249,7 +249,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Optiver** | Quantitative Trading Internship (Summer 2027 - Shanghai) | Shanghai, China | [![Apply](assets/apply.svg)](https://www.optiver.com/join-us/jobs/8623923002/?gh_jid=8623923002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/optiver-quantitative-trading-internship-summer-2027-shanghai-58583ed90dcc?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Quantitative Trading Internship (Taiwan) - 2027 | Singapore<br>Taipei, Taiwan | [![Apply](assets/apply.svg)](https://www.optiver.com/join-us/jobs/8642260002/?gh_jid=8642260002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/optiver-quantitative-trading-internship-taiwan-2027-5a79bfe899f6?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Keyrock** | Quantitative Analyst Intern (Digital Assets Market Making - HFT) - Brussels | Remote (UK) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/Keyrock/2665c2ed-9131-46d9-9a05-564e7a719d33) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/keyrock-quantitative-analyst-intern-digital-assets-market-making-a78fda976bed?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Pinely** | Quantitative Researcher (Intern) | Amsterdam, Netherlands | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/pinely/82ea865e-5e9b-4943-b4eb-34c5ace3d416) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pinely-quantitative-researcher-intern-461925296a5c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 🔧 Hardware & Electrical Engineering
 
