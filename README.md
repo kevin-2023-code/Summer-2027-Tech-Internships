@@ -8,11 +8,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 688 internships by category
+### Browse 691 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (377)
+💻 **[Software Engineering](#-software-engineering)** (379) · 2 new today
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (130) · 3 new today
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (131) · 4 new today
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -55,6 +55,8 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **Maximus** | Software Engineering Intern, Digital Solutions | Princeton, NJ |  | [![Apply](assets/apply.svg)](https://maximus.avature.net/careers/Job-Description?folderId=45786) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/maximus-software-engineering-intern-digital-solutions-14edda3558a0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
+| **Trinzic** | Software Application Developer Intern for GOES-R Series Satellites | Remote (US) | $20–⁠30/hr | [![Apply](assets/apply.svg)](https://careers.trinzic.com/us/en/job/R3002570) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/trinzic-software-application-developer-intern-for-goes-r-series-977a88d20aa8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **CLEAR** | Engineering Intern | New York, NY | $50/hr | [![Apply](assets/apply.svg)](https://grnh.se/af7gqj2q1us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/clear-engineering-intern-dfd528d1662a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **CLERA** | Product Engineer Intern, Mobile | United States (hybrid) |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/Clera/07b5eb62-a8b8-418e-87a3-b18a9201b20a) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/clera-product-engineer-intern-mobile-4ebee29bf73f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Chartway Credit Union** | Summer Internship - Core Developer | Virginia Beach, VA |  | [![Apply](assets/apply.svg)](https://chartway.csod.com/ux/ats/careersite/8/home/requisition/2372?c=chartway) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/chartway-credit-union-summer-internship-core-developer-179ec9a288ec?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 4d |
@@ -441,6 +443,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | --- | --- | --- | --- | :---: | --- |
 | **Applied Technical Services** | Summer Internship - Agentic AI Developer | Atlanta Metropolitan Area<br>Marietta, GA | $18/hr | [![Apply](assets/apply.svg)](https://www.paycomonline.net/v4/ats/web.php/portal/1821C6983D9BA3ADEDFE39848C720B8F/jobs/420564) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/applied-technical-services-llc-summer-internship-agentic-ai-81cf09d28b03?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | 🔥 **Intel** | AI Software Engineering Summer Intern | Phoenix, AZ | $133.5K/yr | [![Apply](assets/apply.svg)](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/intel-ai-software-engineering-summer-intern-414b6ee914ca?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
+| **PPL Corporation** | Summer 2027 (Hybrid) - AI Solutions Engineering Intern | Louisville, KY (hybrid) |  | [![Apply](assets/apply.svg)](https://careers.pplweb.com/job-invite/623/?locale=en%5fUS) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ppl-corporation-summer-2027-hybrid-ai-solutions-engineering-intern-7f2b25ca2467?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **RDV Corporation** | IT Data Analyst Intern | Grand Rapids, MI |  | [![Apply](assets/apply.svg)](https://recruiting.ultipro.com/RDV1000RDVC/JobBoard/77c03b95-8610-4af8-9b9b-1cfed32aa9ed/OpportunityDetail?opportunityId=3be9fbe5-4118-4abb-8e72-7dfc8fd8682c&postingId=e0d88757-c1e7-4cd2-8f10-9535b545403d) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rdv-corporation-it-data-analyst-intern-905c8b4ce060?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **Guardant Health** | AI/Data Science Intern | Palo Alto, CA |  | [![Apply](assets/apply.svg)](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/guardant-health-ai-data-science-intern-50f176edd072?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 4d |
 | ↳ | Machine Learning Intern | Palo Alto, CA (hybrid) |  | [![Apply](assets/apply.svg)](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Machine-Learning-Intern_R-101683-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/guardant-health-machine-learning-intern-93251a6b520d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 4d |
