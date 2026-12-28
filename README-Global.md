@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 255 internships by category
+### Browse 253 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (100)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (84)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (83)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (12)
 
@@ -20,7 +20,7 @@
 
 📱 **[Product & Design](#-product--design)** (12)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (26)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (25)
 
 ---
 
@@ -214,7 +214,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **GeoComply** | Data Analyst Intern | Ho Chi Minh, Vietnam (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/geocomply-2/11ad6237-db76-46e5-8ee9-43db2855fa22) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/geocomply-data-analyst-intern-a429e82a8136?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Nokia** | Student Intern - Data Viz &amp; UX | South Africa | [![Apply](assets/apply.svg)](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40388) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nokia-student-intern-data-viz-and-ux-a9a22c8b4f12?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Student Intern – AI and Innovation | South Africa | [![Apply](assets/apply.svg)](https://fa-evmr-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/40392) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nokia-student-intern-ai-and-innovation-30828d4e8252?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **OPmobility** | INTERNSHIP - Artificial Intelligence Engineer (M/F) | Sainte-Julie, France | [![Apply](assets/apply.svg)](https://careers.opmobility.com/job/Sainte-Julie-France-INTERNSHIP-Artificial-Intelligence-Engineer-%28MF%29/1460580533/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/opmobility-internship-artificial-intelligence-engineer-m-f-e2dc73102718?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Wayfair** | Machine Learning Intern | India | [![Apply](assets/apply.svg)](https://wayfair.avature.net/careers?folderId=21687) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wayfair-machine-learning-intern-cf7feead6b7a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Mistral AI** | AI Scientist - Agentic Engineering - AI4Engineering - (Internship, Masters or PhD) 🎓 | Paris, France | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/mistral.ai/f2443351-6105-44fb-8024-f31b9ba60d0b) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mistral-ai-ai-scientist-agentic-engineering-ai4engineering-14178ae01132?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Woven by Toyota** | Applied Machine Learning Engineer (Internship) | Tokyo, Japan (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/woven-by-toyota/32514b0d-47b7-45d8-b62a-3910e7bd22f1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/woven-by-toyota-applied-machine-learning-engineer-internship-2a5a2c793374?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
@@ -329,7 +328,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | 🔥 **Intel** | Industrial/Manufacturing Engineering Intern | Leixlip, Ireland | [![Apply](assets/apply.svg)](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Ireland-Leixlip/Industrial-Manufacturing-Engineering-Intern_JR0289615) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/intel-corporation-industrial-manufacturing-engineering-intern-82909e21e568?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 28d |
 | **Skyworks Solutions** | Visual Inspection (VI) Equipment Engineering Intern | Singapore | [![Apply](assets/apply.svg)](https://careers.skyworksinc.com/job/Visual-Inspection-%28VI%29-Equipment-Engineering-Intern/79165-en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/skyworks-solutions-visual-inspection-vi-equipment-engineering-65de34a3008b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | **NOV** | Vacation Intern - Engineering Student | Port Elizabeth, South Africa | [![Apply](assets/apply.svg)](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/45933) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nov-vacation-intern-engineering-student-83ea581feec2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Flowserve** | Engineering intern | Pozuelo de Alarcón, Spain | [![Apply](assets/apply.svg)](https://flowserve.wd1.myworkdayjobs.com/applied/job/Pozuelo-de-Alarcn-Spain/Engineering-intern_R-22197) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/flowserve-engineering-intern-deefc964f9cc?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Texas Instruments** | Manufacturing Process Engineer Intern | New Taipei City, Taiwan | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25015216) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-manufacturing-process-engineer-intern-fb9163c50909?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Packaging Engineering Intern 🛂 | New Taipei City, Taiwan | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25015964) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-packaging-engineering-intern-78bd126eb245?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Emerson** | Demo Engineer Intern | Debrecen, Hungary | [![Apply](assets/apply.svg)](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26013688) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/emerson-demo-engineer-intern-06df14a2a04d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
