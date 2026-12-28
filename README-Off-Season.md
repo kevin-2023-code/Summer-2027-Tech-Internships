@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 46 off-season internships by category
+### Browse 45 off-season internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (19)
+💻 **[Software Engineering](#-software-engineering)** (18)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (6)
 
@@ -66,7 +66,6 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 | **FEG** | Software Engineering Intern (Spring 2027) 🛂 | Cincinnati, OH | Spring 2027 |  | [![Apply](assets/apply.svg)](https://www.feg.com/careers?gnk=job&gni=8a7885a8a1f5f45301a2330ca75402ea) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/feg-software-engineering-intern-spring-2027-dce0294980b2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 27d |
 | **Aires** | Winter/Spring 2027 Application Support IT Co-op | Pittsburgh, PA<br>Remote (hybrid) | Winter / Spring 2027 |  | [![Apply](assets/apply.svg)](https://jobs.dayforcehcm.com/en-US/aires/CANDIDATEPORTAL/jobs/3011) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/aires-winter-spring-2027-application-support-it-co-op-270123614e24?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 28d |
 | **G-P** | Software Engineering Intern (6-Month Placement: January – June 2027) | Remote (Ireland) | Jan–Jun 2027 |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/globalizationpartners/jobs/8205550003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/globalizationpartners-software-engineering-intern-6-month-placement-4513bd9bbc9e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **ifm efector** | BPM / Robotics Process Automation - Winter Intern | Malvern, PA | Winter |  | [![Apply](assets/apply.svg)](https://secure7.saashr.com/ta/6208043.careers?ShowJob=654804500) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ifm-efector-inc-bpm-robotics-process-automation-winter-intern-f916bb1be2f8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Skydio** | Hardware In Loop (HIL) Software Engineer Intern - Winter 2027 | San Mateo, CA | Winter 2027 |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/skydio-hardware-in-loop-hil-software-engineer-intern-winter-2027-1c90629d2e37?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Brave** | Software Engineering Intern - Waterloo University - Winter Session | Remote (Canada) | Winter |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/brave/jobs/8360001) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/brave-software-engineering-intern-waterloo-university-winter-b300fe4ac784?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Varda Space Industries** | Site Reliability Internship - Spring 2027 | El Segundo, CA | Spring 2027 |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/vardaspace/jobs/7824814003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/varda-space-industries-site-reliability-internship-spring-2027-1616fa043fed?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
