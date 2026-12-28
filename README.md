@@ -8,11 +8,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 687 internships by category
+### Browse 688 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (378)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (127)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (128) · 1 new today
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -440,6 +440,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **Applied Technical Services** | Summer Internship - Agentic AI Developer | Atlanta Metropolitan Area<br>Marietta, GA | $18/hr | [![Apply](assets/apply.svg)](https://www.paycomonline.net/v4/ats/web.php/portal/1821C6983D9BA3ADEDFE39848C720B8F/jobs/420564) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/applied-technical-services-llc-summer-internship-agentic-ai-81cf09d28b03?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **Guardant Health** | AI/Data Science Intern | Palo Alto, CA |  | [![Apply](assets/apply.svg)](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/AI-Data-Science-Intern_R-101701-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/guardant-health-ai-data-science-intern-50f176edd072?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 4d |
 | ↳ | Machine Learning Intern | Palo Alto, CA (hybrid) |  | [![Apply](assets/apply.svg)](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Machine-Learning-Intern_R-101683-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/guardant-health-machine-learning-intern-93251a6b520d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 4d |
 | **Summit Credit Union** | Summer 2027 - Data Analyst Internship | Cottage Grove, WI |  | [![Apply](assets/apply.svg)](https://recruiting.ultipro.com/SUM1007SUMCU/JobBoard/e30746ba-96e7-4dbb-8472-b4993f78eb75/OpportunityDetail?opportunityId=5be5edf2-807b-4b50-94ea-b60118282351) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/summit-credit-union-summer-2027-data-analyst-internship-4bff1989c58c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 4d |
