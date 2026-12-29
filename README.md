@@ -8,17 +8,17 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 701 internships by category
+### Browse 703 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (385)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (134)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (135)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (63)
 
-📱 **[Product & Design](#-product--design)** (14)
+📱 **[Product & Design](#-product--design)** (15)
 
 🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (99)
 
@@ -41,7 +41,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 > **Looking for something else?**
 >
 > 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (45)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (238)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (235)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -448,6 +448,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
 | **Applied Technical Services** | Summer Internship - Agentic AI Developer | Atlanta Metropolitan Area<br>Marietta, GA | $18/hr | [![Apply](assets/apply.svg)](https://www.paycomonline.net/v4/ats/web.php/portal/1821C6983D9BA3ADEDFE39848C720B8F/jobs/420564) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/applied-technical-services-llc-summer-internship-agentic-ai-81cf09d28b03?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| **AriensCo** | Data Scientist Intern 🛂 | Brillion, WI |  | [![Apply](assets/apply.svg)](https://arienscompany.wd5.myworkdayjobs.com/en-US/External/job/Ariens-BW-Office-Building-The-Foundry/Data-Scientist-Intern_R-04360) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ariensco-data-scientist-intern-17112af702e3?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **BMO Financial Group** | Data Analyst Intern, Summer 2027 (Co-op/Internship) - 4 months | Toronto, ON, Canada | $45K–⁠100K/yr | [![Apply](assets/apply.svg)](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmo-financial-group-data-analyst-intern-summer-2027-co-op-b672899ad9d1?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | ↳ | Data Scientist Intern, Summer 2027 (Co-op/Internship) - 4 months | Toronto, ON, Canada | $55K–⁠115K/yr | [![Apply](assets/apply.svg)](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmo-financial-group-data-scientist-intern-summer-2027-co-op-a3233a94329e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Cologix** | Summer Internship: Business Intelligence &amp; Data Analytics 🛂 | Remote (US) | $23/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cologix-inc-summer-internship-business-intelligence-and-data-d2ca4f82bb8a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
@@ -671,6 +672,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **AriensCo** | Product Management Intern 🛂 | Brillion, WI |  | [![Apply](assets/apply.svg)](https://arienscompany.wd5.myworkdayjobs.com/en-US/External/job/WI---Brillion/Product-Management-Intern_R-04353) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ariensco-product-management-intern-15aef94c779a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | 🔥 **Amazon** | Product Manager Technical (PMT) Intern - Summer 2027 | Vancouver, BC, Canada |  | [![Apply](assets/apply.svg)](https://www.amazon.jobs/jobs/10637588/product-manager-technical-pmt-intern--summer-?cmpid=DA_INAD200785B) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-com-product-manager-technical-pmt-intern-summer-2027-f7acb131952c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 5d |
 | **ProCogia** | Product Management Intern | Vancouver, BC, Canada |  | [![Apply](assets/apply.svg)](https://grnh.se/4x3chdss8us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/procogia-product-management-intern-1f25b97623dd?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 15d |
 | **RBC** | 2027 Summer - CDO, Product Management Analyst Intern (4 Months) | Toronto, ON, Canada |  | [![Apply](assets/apply.svg)](https://jobs.rbc.com/ca/en/job/R-0000194773) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rbc-2027-summer-cdo-product-management-analyst-intern-4-months-47ee873149d0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 15d |

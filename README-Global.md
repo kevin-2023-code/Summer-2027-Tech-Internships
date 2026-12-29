@@ -8,19 +8,19 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 238 internships by category
+### Browse 235 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (95)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (76)
 
-📈 **[Quantitative Finance](#-quantitative-finance)** (11)
+📈 **[Quantitative Finance](#-quantitative-finance)** (10)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (20)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (19)
 
 📱 **[Product & Design](#-product--design)** (11)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (25)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (24)
 
 ---
 
@@ -236,7 +236,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
 | **Allianz** | Intern, Equity AP - Limited to 6 months | Hong Kong | [![Apply](assets/apply.svg)](https://careers.allianz.com/global/en/job/110941) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/allianz-intern-equity-ap-limited-to-6-months-83ec1297f793?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
-| **S&amp;P Global** | Index Design Intern | India | [![Apply](assets/apply.svg)](https://spgi.wd5.myworkdayjobs.com/en-US/SPGI_Careers/job/Mumbai-Maharastra/Index-Design-Intern_332682-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/s-and-p-global-index-design-intern-fe51beb2c298?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Keyrock** | DeFi Quant Trader Intern (Credit) - London | Remote (UK) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/keyrock-defi-quant-trader-intern-credit-london-5dedd64bc83e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Innovation Quant Developer Intern (DeFi/Corporate Development) - London | Remote (UK) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/keyrock-innovation-quant-developer-intern-defi-corporate-64d70c6c0a7a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **ExodusPoint Capital** | Quantitative Internship – Hong Kong | Hong Kong | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/exoduspoint/jobs/8943351002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/exoduspoint-capital-quantitative-internship-hong-kong-2a4527d7c1b2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
@@ -260,7 +259,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | 🔥 **Amazon** | Electronics Engineer Intern, RIVR | Zurich, Switzerland | [![Apply](assets/apply.svg)](https://www.amazon.jobs/jobs/10627868/electronics-engineer-intern-rivr?cmpid=DA_INAD200785B) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-com-electronics-engineer-intern-rivr-20417efa3925?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 19d |
 | **QuantumDiamonds** | RF Engineering Intern (f/m/d) | Munich, Germany | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/quantumdiamonds/5e9f9c9a-a027-4f2c-814a-20febbc508d8) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/quantumdiamonds-rf-engineering-intern-f-m-d-229a98b0d5f2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | 🔥 **Analog Devices** | RF &amp; Embedded Software Intern | Munich, Germany | [![Apply](assets/apply.svg)](https://analogdevices.wd1.myworkdayjobs.com/en-US/External/job/Germany-Munich-Otl-Aicher-Strasse/RF---Embedded-Software-Intern_R267086) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/analog-devices-rf-and-embedded-software-intern-7cb0da6975fe?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
-| 🔥 **Apple** | Internship - Cellular RF Transmitter Systems Engineering | Munich, Germany | [![Apply](assets/apply.svg)](https://jobs.apple.com/en-us/details/200697040-1731?board_id=JB001) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apple-internship-cellular-rf-transmitter-systems-engineering-fdfd8a2a2dfc?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Harmattan Ai** | Drone System Validation Engineer Intern | Paris<br>Lausanne | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/harmattan-ai/74931833-01b9-4787-ac03-141347db1408) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/harmattan-ai-drone-system-validation-engineer-intern-0afed8caad37?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | GNC Engineer Intern - Robust RL | Lausanne, Switzerland | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/harmattan-ai/d6df2892-5045-47e6-ae96-851f5e613e5c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/harmattan-ai-gnc-engineer-intern-robust-rl-b05733102507?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Texas Instruments** | Product/Test Engineer Summer Internship Program | New Taipei City, Taiwan | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25015213) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-product-test-engineer-summer-internship-program-59eca2b6fa18?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
@@ -311,7 +309,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Airbus** | #MAIR2027 Stress Methods F&amp;DT Internship | Getafe, Spain | [![Apply](assets/apply.svg)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Getafe-Area/XMLNAME--MAIR2027-Stress-Methods-F-DT-Internship_JR10460780) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/airbus-mair2027-stress-methods-f-and-dt-internship-f93d72eaf461?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | ↳ | #MAIR2027 Stress Methods Internship | Getafe, Spain | [![Apply](assets/apply.svg)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Getafe-Area/XMLNAME--MAIR2027-Stress-Methods-Internship_JR10457308) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/airbus-mair2027-stress-methods-internship-d10263abc01e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | 🔥 **Intel** | Industrial/Manufacturing Engineering Intern | Leixlip, Ireland | [![Apply](assets/apply.svg)](https://intel.wd1.myworkdayjobs.com/en-US/External/job/Ireland-Leixlip/Industrial-Manufacturing-Engineering-Intern_JR0289615) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/intel-corporation-industrial-manufacturing-engineering-intern-82909e21e568?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
-| **Skyworks Solutions** | Visual Inspection (VI) Equipment Engineering Intern | Singapore | [![Apply](assets/apply.svg)](https://careers.skyworksinc.com/job/Visual-Inspection-%28VI%29-Equipment-Engineering-Intern/79165-en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/skyworks-solutions-visual-inspection-vi-equipment-engineering-65de34a3008b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **NOV** | Vacation Intern - Engineering Student | Port Elizabeth, South Africa | [![Apply](assets/apply.svg)](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/45933) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nov-vacation-intern-engineering-student-83ea581feec2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Texas Instruments** | Manufacturing Process Engineer Intern | New Taipei City, Taiwan | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25015216) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-manufacturing-process-engineer-intern-fb9163c50909?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Packaging Engineering Intern 🛂 | New Taipei City, Taiwan | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25015964) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-packaging-engineering-intern-78bd126eb245?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
