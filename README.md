@@ -8,11 +8,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 696 internships by category
+### Browse 701 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (382)
+💻 **[Software Engineering](#-software-engineering)** (385)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (132)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (134)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -55,6 +55,9 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **BMO Financial Group** | Junior Mainframe Developer, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON, Canada | $45K–⁠100K/yr | [![Apply](assets/apply.svg)](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmo-financial-group-junior-mainframe-developer-summer-2027-co-op-53b298d6952c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| ↳ | Junior Software Developer, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON, Canada | $45K–⁠100K/yr | [![Apply](assets/apply.svg)](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmo-financial-group-junior-software-developer-summer-2027-co-op-802c4f77fcc2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| ↳ | Software Developer, Summer 2027 (Co-op/Internship) - 8 Months | Toronto, ON, Canada | $55.5K–⁠120K/yr | [![Apply](assets/apply.svg)](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmo-financial-group-software-developer-summer-2027-co-op-internship-bef53e61c96e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Codal** | Full Stack Software Engineer Intern - Summer 2027 Internship | Chicago, IL (hybrid) | $27–⁠34/hr | [![Apply](assets/apply.svg)](https://grnh.se/vq45f3ec8us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/codal-full-stack-software-engineer-intern-summer-2027-internship-e2b4d29bd9b6?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Cologix** | Data Center AI and Software Development Intern 🛂 | Remote (US) | $23/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cologix-inc-data-center-ai-and-software-development-intern-b261343e4e31?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Core4ce** | Cyber Defense Research Intern | Remote (US) |  | [![Apply](assets/apply.svg)](https://jobs.silkroad.com/Core4ce/Careers/jobs/1513) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/core4ce-cyber-defense-research-intern-dfb023259bf8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
@@ -445,6 +448,8 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
 | **Applied Technical Services** | Summer Internship - Agentic AI Developer | Atlanta Metropolitan Area<br>Marietta, GA | $18/hr | [![Apply](assets/apply.svg)](https://www.paycomonline.net/v4/ats/web.php/portal/1821C6983D9BA3ADEDFE39848C720B8F/jobs/420564) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/applied-technical-services-llc-summer-internship-agentic-ai-81cf09d28b03?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| **BMO Financial Group** | Data Analyst Intern, Summer 2027 (Co-op/Internship) - 4 months | Toronto, ON, Canada | $45K–⁠100K/yr | [![Apply](assets/apply.svg)](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmo-financial-group-data-analyst-intern-summer-2027-co-op-b672899ad9d1?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| ↳ | Data Scientist Intern, Summer 2027 (Co-op/Internship) - 4 months | Toronto, ON, Canada | $55K–⁠115K/yr | [![Apply](assets/apply.svg)](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Data-Scientist-Intern--Summer-2027--Co-op-Internship----4-months_R260032703-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmo-financial-group-data-scientist-intern-summer-2027-co-op-a3233a94329e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Cologix** | Summer Internship: Business Intelligence &amp; Data Analytics 🛂 | Remote (US) | $23/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cologix-inc-summer-internship-business-intelligence-and-data-d2ca4f82bb8a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | 🔥 **Intel** | AI Software Engineering Summer Intern | Phoenix, AZ | $133.5K/yr | [![Apply](assets/apply.svg)](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/intel-ai-software-engineering-summer-intern-414b6ee914ca?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **PPL Corporation** | Summer 2027 (Hybrid) - AI Solutions Engineering Intern | Louisville, KY<br>Allentown, PA (hybrid) |  | [![Apply](assets/apply.svg)](https://careers.pplweb.com/job-invite/623/?locale=en%5fUS) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ppl-corporation-summer-2027-hybrid-ai-solutions-engineering-intern-7f2b25ca2467?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
