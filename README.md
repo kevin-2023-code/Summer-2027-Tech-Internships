@@ -8,11 +8,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 688 internships by category
+### Browse 693 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (378) · 1 new today
+💻 **[Software Engineering](#-software-engineering)** (382) · 4 new today
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (131)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (132) · 1 new today
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -40,8 +40,8 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (45)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (236)  
+> 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (46)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (239)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -56,11 +56,15 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
 | **Core4ce Careers** | Cyber Defense Research Intern | Remote (US) |  | [![Apply](assets/apply.svg)](https://jobs.silkroad.com/Core4ce/Careers/jobs/1513/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/core4ce-careers-cyber-defense-research-intern-80d563658b4d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
+| **Forj Medical** | Design Software Engineering Intern - Summer 2027 🛂 | Saint Paul, MN | $22/hr | [![Apply](assets/apply.svg)](https://jobs.dayforcehcm.com/en-US/minnetronix/CANDIDATEPORTAL/jobs/1085) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/forj-medical-design-software-engineering-intern-summer-2027-08d94dec7351?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
+| ↳ | Software Engineering Intern - Summer 2027 🛂 | St Paul, MN<br>Vadnais Heights, MN | $22/hr | [![Apply](assets/apply.svg)](https://jobs.dayforcehcm.com/en-US/minnetronix/CANDIDATEPORTAL/jobs/1073) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/forj-medical-software-engineering-intern-summer-2027-8bf8567e1f6c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
+| **Precision Strip** | Software Developer Intern | Minster, OH |  | [![Apply](assets/apply.svg)](https://www.applicantpro.com/openings/precisionstrip/jobs/4320706-76502) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/precision-strip-software-developer-intern-5afbcb92188b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **BMO Financial Group** | Junior Mainframe Developer, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON, Canada | $45K–⁠100K/yr | [![Apply](assets/apply.svg)](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmo-financial-group-junior-mainframe-developer-summer-2027-co-op-53b298d6952c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | ↳ | Junior Software Developer, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON, Canada | $45K–⁠100K/yr | [![Apply](assets/apply.svg)](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmo-financial-group-junior-software-developer-summer-2027-co-op-802c4f77fcc2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | ↳ | Software Developer, Summer 2027 (Co-op/Internship) - 8 Months | Toronto, ON, Canada | $55.5K–⁠120K/yr | [![Apply](assets/apply.svg)](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031597-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmo-financial-group-software-developer-summer-2027-co-op-internship-bef53e61c96e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Codal** | Full Stack Software Engineer Intern - Summer 2027 Internship | Chicago, IL (hybrid) | $27–⁠34/hr | [![Apply](assets/apply.svg)](https://grnh.se/vq45f3ec8us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/codal-full-stack-software-engineer-intern-summer-2027-internship-e2b4d29bd9b6?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **CoxHealth** | General Intern – IT Software Engineer | Springfield, MO |  | [![Apply](assets/apply.svg)](https://coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/coxhealth-general-intern-it-software-engineer-51aab1096346?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| **Jack Henry &amp; Associates** | AI Platform Support Engineer, Intern - Summer 2027 🛂 🇺🇸 | Springfield, MO | $25/hr | [![Apply](assets/apply.svg)](https://careers.jackhenry.com/job/springfield/ai-platform-support-engineer-intern-summer-2027/42859/105208027792) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/jack-henry-and-associates-ai-platform-support-engineer-intern-e3901a5c67db?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Maximus** | Software Engineering Intern, Digital Solutions | Princeton, NJ |  | [![Apply](assets/apply.svg)](https://maximus.avature.net/careers/Job-Description?folderId=45786) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/maximus-software-engineering-intern-digital-solutions-14edda3558a0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Trinzic** | Software Application Developer Intern for GOES-R Series Satellites | Remote (US) | $20–⁠30/hr | [![Apply](assets/apply.svg)](https://careers.trinzic.com/us/en/job/R3002570) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/trinzic-software-application-developer-intern-for-goes-r-series-977a88d20aa8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **CLEAR** | Engineering Intern | New York, NY | $50/hr | [![Apply](assets/apply.svg)](https://grnh.se/af7gqj2q1us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/clear-engineering-intern-dfd528d1662a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2d |
@@ -440,6 +444,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **Philips** | Intern – Data AI/ML Engineering – Plymouth, MN – Summer 2027 🛂 | Plymouth, MN | $33–⁠36/hr | [![Apply](assets/apply.svg)](https://philips.wd3.myworkdayjobs.com/en-US/jobs-and-careers/job/Plymouth-Minnesota-United-States/Intern---Data-AI-ML-Engineering---Plymouth--MN---Summer-2027_590404) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/philips-intern-data-ai-ml-engineering-plymouth-mn-summer-2027-897b17b5d54a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **Applied Technical Services** | Summer Internship - Agentic AI Developer | Atlanta Metropolitan Area<br>Marietta, GA | $18/hr | [![Apply](assets/apply.svg)](https://www.paycomonline.net/v4/ats/web.php/portal/1821C6983D9BA3ADEDFE39848C720B8F/jobs/420564) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/applied-technical-services-llc-summer-internship-agentic-ai-81cf09d28b03?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **AriensCo** | Data Scientist Intern 🛂 | Brillion, WI |  | [![Apply](assets/apply.svg)](https://arienscompany.wd5.myworkdayjobs.com/en-US/External/job/Ariens-BW-Office-Building-The-Foundry/Data-Scientist-Intern_R-04360) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ariensco-data-scientist-intern-17112af702e3?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **BMO Financial Group** | Data Analyst Intern, Summer 2027 (Co-op/Internship) - 4 months | Toronto, ON, Canada | $45K–⁠100K/yr | [![Apply](assets/apply.svg)](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Data-Analyst-Intern--Summer-2027--Co-op-Internship----4-months_R260032707-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmo-financial-group-data-analyst-intern-summer-2027-co-op-b672899ad9d1?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
