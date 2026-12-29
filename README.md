@@ -8,7 +8,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 696 internships by category
+### Browse 695 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (381) · 1 new today
 
@@ -16,7 +16,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (63)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (62)
 
 📱 **[Product & Design](#-product--design)** (14)
 
@@ -658,7 +658,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | ↳ | Hardware Engineer Intern, Vehicle Development \[Summer 2027\] | Foster City, CA | $6,500–⁠8,500/mo | [![Apply](assets/apply.svg)](https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/zoox-hardware-engineer-intern-vehicle-development-summer-2027-98721d5b63e9?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Hardware Engineer Intern, Vehicle Systems \[Summer 2027\] | Foster City, CA | $6,500–⁠8,500/mo | [![Apply](assets/apply.svg)](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/zoox-hardware-engineer-intern-vehicle-systems-summer-2027-a603a2a49f45?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Base Power** | Manufacturing Test Engineering Intern | Austin, TX |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/base-power/0594dd17-1291-4802-90fb-14e0d775d2d6) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/base-power-manufacturing-test-engineering-intern-8f56921b500d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
-| **Commonwealth Fusion Systems** | Intern - R&amp;D Test Engineer - Spring or Summer 2027 | Devens, MA<br>Somerville, MA | $25–⁠38/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/cfsenergy/41725c72-2242-4ae4-815a-21064d7d7d05) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/commonwealth-fusion-systems-intern-r-and-d-test-engineer-spring-a41694510a8b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 📱 Product & Design
 
