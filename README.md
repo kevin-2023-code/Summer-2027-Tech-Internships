@@ -8,11 +8,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 698 internships by category
+### Browse 696 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (382) · 1 new today
+💻 **[Software Engineering](#-software-engineering)** (381) · 1 new today
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (134)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (133)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -264,7 +264,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **ArcBest** | Intern, Software Engineer | Fort Smith, AR |  | [![Apply](assets/apply.svg)](https://arcbest.avature.net/careersmarketplace/JobDetail?id=30201) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/arcbest-intern-software-engineer-3c19ae42a81e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | **Crane ChemPharma &amp; Energy** | Software Engineer Intern | Saddle Brook, NJ |  | [![Apply](assets/apply.svg)](https://cranecompany.wd5.myworkdayjobs.com/en-US/Careers/job/Saddle-Brook-New-Jersey/Software-Engineer-Intern_JR103045) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/crane-chempharma-and-energy-software-engineer-intern-553bab582cb5?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | **Ericsson** | Integration Engineer Intern 🛂 | Plano, TX |  | [![Apply](assets/apply.svg)](https://ericsson.eightfold.ai/careers/job/563121777394821) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ericsson-integration-engineer-intern-206ae9d83e68?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
-| **Firefly Aerospace** | Internship - Software Engineering - Summer 2027 🇺🇸 | Cedar Park, TX<br>Leander, TX |  | [![Apply](assets/apply.svg)](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Cedar-Park-TX/Internship---Software-Engineering---Summer-2027_JR100491) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/firefly-aerospace-internship-software-engineering-summer-2027-1e55239b129d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | **Heartflow** | Software Development Intern (Reporting and Visualization), Summer 2027 | San Francisco, CA | $45–⁠60/hr | [![Apply](assets/apply.svg)](https://grnh.se/qw8uo7ov4us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/heartflow-software-development-intern-reporting-and-visualization-5df0bf0082b1?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | 🔥 **Microsoft** | Software Engineer: Intern Opportunities for University Students, CoreAI, Redmond, WA | Redmond, WA | $5,690–⁠11.2K/mo | [![Apply](assets/apply.svg)](https://apply.careers.microsoft.com/careers/job/1970393557114913?domain=microsoft.com) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/microsoft-software-engineer-intern-opportunities-for-university-2e443913206d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | 🔥 **Motorola Solutions** | Test Automation Engineer, Co-Op | Vancouver, BC, Canada | C$45.6K–⁠66K/yr | [![Apply](assets/apply.svg)](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Vancouver-Canada/Test-Automation-Engineer--Co-Op_R71479) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/motorola-solutions-test-automation-engineer-co-op-75b5873140f4?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
@@ -577,7 +576,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Divergent** | Summer 2027 Production Business Intelligence Intern | Torrance, CA | $39–⁠45/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/divergent/jobs/5393537008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/divergent-summer-2027-production-business-intelligence-intern-5e690104a12f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Flagship Pioneering** | Flagship Pioneering ML Internship | Cambridge, MA | $7,000–⁠9,000/mo | [![Apply](assets/apply.svg)](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8782467002?gh_jid=8782467002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/flagship-pioneering-inc-flagship-pioneering-ml-internship-6dcf782ac9b7?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Firework** | Data Engineer Intern | San Mateo, CA | $20–⁠25/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/fireworkhq/36722fbd-2705-4beb-83aa-1884068eaa09) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/firework-data-engineer-intern-b4006aadeddf?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Fussball Club Cincinnati LLC (“FC Cincinnati”)** | Data Analyst Intern | Cincinnati, OH |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/fccincinnati/jobs/8105405003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/fussball-club-cincinnati-llc-fc-cincinnati-data-analyst-intern-d535199289f8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 📈 Quantitative Finance
 
