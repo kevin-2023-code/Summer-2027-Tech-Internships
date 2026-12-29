@@ -8,11 +8,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 690 internships by category
+### Browse 696 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (378)
+💻 **[Software Engineering](#-software-engineering)** (382)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (131)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (132)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -20,7 +20,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 📱 **[Product & Design](#-product--design)** (14)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (98)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (99)
 
 ---
 
@@ -55,6 +55,10 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **Codal** | Full Stack Software Engineer Intern - Summer 2027 Internship | Chicago, IL (hybrid) | $27–⁠34/hr | [![Apply](assets/apply.svg)](https://grnh.se/vq45f3ec8us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/codal-full-stack-software-engineer-intern-summer-2027-internship-e2b4d29bd9b6?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| **Cologix** | Data Center AI and Software Development Intern 🛂 | Remote (US) | $23/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/cologix/c623c1e7-6951-46bf-abd7-9504ccb8c6b9) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cologix-inc-data-center-ai-and-software-development-intern-b261343e4e31?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| **Core4ce** | Cyber Defense Research Intern | Remote (US) |  | [![Apply](assets/apply.svg)](https://jobs.silkroad.com/Core4ce/Careers/jobs/1513) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/core4ce-cyber-defense-research-intern-dfb023259bf8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| **CoxHealth** | General Intern – IT Software Engineer | Springfield, MO |  | [![Apply](assets/apply.svg)](https://coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/coxhealth-general-intern-it-software-engineer-51aab1096346?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Maximus** | Software Engineering Intern, Digital Solutions | Princeton, NJ |  | [![Apply](assets/apply.svg)](https://maximus.avature.net/careers/Job-Description?folderId=45786) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/maximus-software-engineering-intern-digital-solutions-14edda3558a0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Trinzic** | Software Application Developer Intern for GOES-R Series Satellites | Remote (US) | $20–⁠30/hr | [![Apply](assets/apply.svg)](https://careers.trinzic.com/us/en/job/R3002570) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/trinzic-software-application-developer-intern-for-goes-r-series-977a88d20aa8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **CLEAR** | Engineering Intern | New York, NY | $50/hr | [![Apply](assets/apply.svg)](https://grnh.se/af7gqj2q1us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/clear-engineering-intern-dfd528d1662a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2d |
@@ -441,6 +445,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
 | **Applied Technical Services** | Summer Internship - Agentic AI Developer | Atlanta Metropolitan Area<br>Marietta, GA | $18/hr | [![Apply](assets/apply.svg)](https://www.paycomonline.net/v4/ats/web.php/portal/1821C6983D9BA3ADEDFE39848C720B8F/jobs/420564) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/applied-technical-services-llc-summer-internship-agentic-ai-81cf09d28b03?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| **Cologix** | Summer Internship: Business Intelligence &amp; Data Analytics 🛂 | Remote (US) | $23/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/cologix/f1f41a6a-05d0-45d2-9c69-a32a69b39ade) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cologix-inc-summer-internship-business-intelligence-and-data-d2ca4f82bb8a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | 🔥 **Intel** | AI Software Engineering Summer Intern | Phoenix, AZ | $133.5K/yr | [![Apply](assets/apply.svg)](https://intel.wd1.myworkdayjobs.com/en-US/External/job/US-Arizona-Phoenix/AI-Software-Engineering-Summer-Intern_JR0288283) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/intel-ai-software-engineering-summer-intern-414b6ee914ca?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **PPL Corporation** | Summer 2027 (Hybrid) - AI Solutions Engineering Intern | Louisville, KY<br>Allentown, PA (hybrid) |  | [![Apply](assets/apply.svg)](https://careers.pplweb.com/job-invite/623/?locale=en%5fUS) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ppl-corporation-summer-2027-hybrid-ai-solutions-engineering-intern-7f2b25ca2467?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **RDV Corporation** | IT Data Analyst Intern | Grand Rapids, MI |  | [![Apply](assets/apply.svg)](https://recruiting.ultipro.com/RDV1000RDVC/JobBoard/77c03b95-8610-4af8-9b9b-1cfed32aa9ed/OpportunityDetail?opportunityId=3be9fbe5-4118-4abb-8e72-7dfc8fd8682c&postingId=e0d88757-c1e7-4cd2-8f10-9535b545403d) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rdv-corporation-it-data-analyst-intern-905c8b4ce060?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
@@ -683,6 +688,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
 | **Brookfield Renewable** | Intern, Performance Engineering | New York, NY | $25/hr | [![Apply](assets/apply.svg)](https://recruiting.ultipro.com/BRO5000/JobBoard/8a85f2ba-487c-4082-bfb9-ef9393d416f4/OpportunityDetail?opportunityId=5a95900a-03d5-4572-8cd8-3d0e14eae5f8&postingId=f74b9a49-a5d1-4499-9f2c-f55905b76ab8) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/brookfield-renewable-intern-performance-engineering-611b04ef17a8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| **Rennscot MFG** | Subtractive Manufacturing Engineering Co-Op - Summer 2027 🇺🇸 | Woburn, MA | $19–⁠24/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/rennscotmfg/0c0177de-1077-4567-93eb-ed1be70c0781) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rennscot-mfg-subtractive-manufacturing-engineering-co-op-summer-41a84fcd8e86?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Dauch** | Quality Engineering College Co-op | Auburn Hills, MI |  | [![Apply](assets/apply.svg)](https://aampower.wd1.myworkdayjobs.com/AAM-Career-Site/job/Auburn-Hills-MI/Quality-Engineering-College-Co-op_JREQ-227314-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dauch-quality-engineering-college-co-op-87d31c07730a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 7d |
 | **Thermo Fisher Scientific** | Manufacturing Engineer Co-Op 🛂 | Marietta, OH<br>Lexington, KY | $15–⁠25/hr | [![Apply](assets/apply.svg)](https://jobs.thermofisher.com/global/en/job/R-01380393/Manufacturing-Engineer-Co-Op) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/thermo-fisher-scientific-manufacturing-engineer-co-op-b22285d48324?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 7d |
 | **Verkada** | Product Design Mechanical Engineer (Summer Co-op) ✅ | San Mateo, CA | $45/hr | [![Apply](assets/apply.svg)](https://grnh.se/9h4z4jur7us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/verkada-product-design-mechanical-engineer-summer-co-op-b5e20b819697?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 11d |
