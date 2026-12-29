@@ -8,11 +8,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 695 internships by category
+### Browse 694 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (381) · 1 new today
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (133)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (132)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
@@ -511,8 +511,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Give and Go Prepared Foods (a Mondelēz Company)** | Data Analyst Intern | Toronto, ON, Canada |  | [![Apply](assets/apply.svg)](https://jobs.dayforcehcm.com/en-US/gnghcm/CANDIDATEPORTAL/jobs/6745) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/give-and-go-prepared-foods-a-mondelez-company-data-analyst-intern-5ea105ca591c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 21d |
 | **GRVTY** | AI Scientist Intern 🇺🇸 | Cambridge, MA | $25–⁠28/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/grvty/jobs/4538647009) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/grvty-ai-scientist-intern-1ccc31b64210?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 21d |
 | **Innovative Defense Technologies** | AI Software Engineer Intern 🇺🇸 🛡️ | Mount Laurel, NJ<br>Arlington, VA | $28–⁠34/hr | [![Apply](assets/apply.svg)](https://idtus.pinpointhq.com/en/postings/fd4036d0-0fe6-48d7-bdc5-fae2764ed960) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/innovative-defense-technologies-ai-software-engineer-intern-6e90c4f2290f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 21d |
-| **Samsung Semiconductor** | Intern, Generative AI Software Engineer | San Jose, CA | $28–⁠68/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8227801003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/samsung-semiconductor-intern-generative-ai-software-engineer-25d5a5755334?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 21d |
-| ↳ | Intern, Generative AI Software Engineer | San Diego, CA | $28–⁠68/hr | [![Apply](assets/apply.svg)](https://grnh.se/6y2leh423us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/samsung-semiconductor-inc-us-intern-generative-ai-software-engineer-5931f710e530?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 21d |
+| **Samsung Semiconductor** | Intern, Generative AI Software Engineer | San Diego, CA | $28–⁠68/hr | [![Apply](assets/apply.svg)](https://grnh.se/6y2leh423us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/samsung-semiconductor-inc-us-intern-generative-ai-software-engineer-5931f710e530?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 21d |
 | **iCapital** | Data Governance, Engineering and Analytics - Summer 2027 Intern 🛂 | New York, NY |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/icapitalnetwork/jobs/8958773002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/icapital-data-governance-engineering-and-analytics-summer-2027-7ac3c7155e6b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | **Saputo** | Intern, Business Intelligence Analyst Finance &amp; HR Solutions | Montreal, QC, Canada |  | [![Apply](assets/apply.svg)](https://saputo.wd5.myworkdayjobs.com/en-US/Saputo_External_Careers/job/Montral-QC/Intern--Business-Intelligence-Analyst-Finance---HR-Solutions_JR68380) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/saputo-intern-business-intelligence-analyst-finance-and-hr-f2e971bffc10?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | **Waymo** | 2027 Summer Intern, MS/PhD, Waymo Planner Technology - Machine Learning Engineer 🎓 | Mountain View, CA (hybrid) | $70/hr | [![Apply](assets/apply.svg)](https://careers.withwaymo.com/jobs?gh_jid=8458009) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/waymo-2027-summer-intern-ms-phd-waymo-planner-technology-machine-ac35e66449b0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
