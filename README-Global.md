@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 235 internships by category
+### Browse 236 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (95)
+💻 **[Software Engineering](#-software-engineering)** (96) · 1 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (76)
 
@@ -18,7 +18,7 @@
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (19)
 
-📱 **[Product & Design](#-product--design)** (11)
+📱 **[Product & Design](#-product--design)** (11) · 1 new today
 
 🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (24)
 
@@ -50,6 +50,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Bending Spoons** | Software engineer, summer intern, Madrid | Madrid, Spain | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1af28df11523eacc0006a9) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-software-engineer-summer-intern-madrid-0a743f15a11f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | 🔥 **Apple** | Software Engineer Intern - Core OS | Shanghai, China | [![Apply](assets/apply.svg)](https://jobs.apple.com/en-us/details/200702434/software-engineer-intern-core-os) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apple-software-engineer-intern-core-os-878e80e787bd?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 5d |
 | ↳ | Software Development/iOS Accessibility QA Engineer Intern | Beijing, China | [![Apply](assets/apply.svg)](https://jobs.apple.com/en-us/details/200702468/software-development-ios-accessibility-qa-engineer-intern) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apple-software-development-ios-accessibility-qa-engineer-intern-0ca753ce7aff?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 6d |
 | **Woven by Toyota** | Embedded Software Engineer, Arene (FY27 Internship) | Tokyo, Japan | [![Apply](assets/apply.svg)](https://jobs.lever.co/woven-by-toyota/41da139a-0177-4968-b879-e8d4338affbc) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/woven-by-toyota-embedded-software-engineer-arene-fy27-internship-b2bb52b46263?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 6d |
@@ -278,9 +279,9 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Bending Spoons** | Product manager, summer intern, Madrid | Madrid, Spain | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1ffc86629bf572ca702979) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-product-manager-summer-intern-madrid-a344050063a0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **Nestlé** | UX Design Intern | Orbe, Switzerland | [![Apply](assets/apply.svg)](https://jobdetails.nestle.com/job/Orbe-UX-Design-Intern/1467846033/?feedId=392933) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nestle-ux-design-intern-41a7a42eb922?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 11d |
 | **Emma The Sleep Company** | UX Design Intern | Remote (Portugal) | [![Apply](assets/apply.svg)](https://jobs.lever.co/emma-sleep/62288105-2325-467a-b6e4-f43129de7123) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/emma-the-sleep-company-ux-design-intern-45a85befbe84?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 12d |
-| **Bending Spoons** | Product manager, summer intern, Madrid | Madrid, Spain | [![Apply](assets/apply.svg)](https://jobs.bendingspoons.com/positions/6b1ffc86629bf572ca702979) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-product-manager-summer-intern-madrid-208268a202fe?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 15d |
 | **Roche** | Internship: International Product Manager Intern in Neurology (12 months in Rotkreuz) | Zug, Switzerland | [![Apply](assets/apply.svg)](https://careers.roche.com/de/de/job/202611-130294) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/roche-internship-international-product-manager-intern-in-neurology-e2e1edc98161?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | **IDT Corporation** | Intern Technical Product Manager/ BA | Minsk (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/idt/d08942bd-83ae-49d4-b252-18dcf4e66d3f) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/idt-corporation-intern-technical-product-manager-ba-691b803c2978?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 25d |
 | **Doctolib** | Product Marketing &amp; UX/UI Intern (x/f/m) - Milan | Milan (hybrid) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/doctolib/476f15c8-a4a8-4696-9205-70701e3fa22f) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/doctolib-product-marketing-and-ux-ui-intern-x-f-m-milan-2ad6a4da9076?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 26d |

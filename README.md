@@ -8,9 +8,9 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 690 internships by category
+### Browse 688 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (379) · 1 new today
+💻 **[Software Engineering](#-software-engineering)** (378) · 1 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (131)
 
@@ -20,7 +20,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 📱 **[Product & Design](#-product--design)** (14)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (99)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (98)
 
 ---
 
@@ -41,7 +41,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 > **Looking for something else?**
 >
 > 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (45)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (235)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (236)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -433,7 +433,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | ↳ | Cybersecurity Internship Summer 2027 - Systems and Organizations Controls (SOC) | Irvine, CA<br>Fairfax, VA | $27/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/tevora/4e3b7ae3-cb18-4c76-815c-0014e3c7598c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tevora-cybersecurity-internship-summer-2027-systems-3f6b9d035c01?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Cybersecurity Internship Summer 2027 - Threat | Irvine, CA<br>Fairfax, VA | $27/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/tevora/5acd8859-ba7f-4996-9503-13a231376758) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tevora-cybersecurity-internship-summer-2027-threat-aedbecde8469?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Cybersecurity Internship Summer2027 - Federal | Fairfax, VA<br>Irvine, CA | $27/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/tevora/2ad5ba33-3c2a-4e51-a5ab-e5632adb0e0d) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tevora-cybersecurity-internship-summer2027-federal-2949ba0be429?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Garda Capital Partners** | Infrastructure Engineer Intern | Wayzata, MN | $40/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/gardacp/jobs/6239821004) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/garda-capital-partners-infrastructure-engineer-intern-30d476ae3361?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 🤖 Data Science, AI & Machine Learning
 
@@ -779,7 +778,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Clean Harbors** | Mechanical Engineer Intern - Summer 2027 | Wichita, KS<br>El Dorado, AR |  | [![Apply](assets/apply.svg)](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/168312) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/clean-harbors-mechanical-engineer-intern-summer-2027-5a81c659bb08?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **BHE (Berkshire Hathaway Energy)** | Intern - Gas Engineering | <details><summary><strong>6 locations</strong></summary>Davenport, IA<br>Sioux City, IA<br>Sioux Falls, SD<br>Cedar Rapids, IA<br>Waterloo, IA<br>Des Moines, IA</details> |  | [![Apply](assets/apply.svg)](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10006003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bhe-berkshire-hathaway-energy-intern-gas-engineering-6c93b97f075b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Emerson** | Mechanical Engineer Co-op July-December 🛂 | Mansfield, MA | $24–⁠28/hr | [![Apply](assets/apply.svg)](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26012073) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/emerson-mechanical-engineer-co-op-july-december-3134dc4f7af7?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Commonwealth Fusion Systems** | Intern - Mechanical and Magnet Engineer - Spring or Summer 2027 | Devens, MA | $25–⁠38/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/cfsenergy/2edaad6a-3def-479e-992e-b0c333b9022f) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/commonwealth-fusion-systems-intern-mechanical-and-magnet-engineer-98f7208f2ca4?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 <!-- LISTINGS:END -->
 
