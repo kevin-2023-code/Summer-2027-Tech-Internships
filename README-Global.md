@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 241 internships by category
+### Browse 238 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (96)
+💻 **[Software Engineering](#-software-engineering)** (95)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (78)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (76)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (11)
 
@@ -145,7 +145,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Back Market** | Software Engineer Intern | Paris<br>Barcelona (hybrid) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/backmarket/154e6aa0-dbeb-4521-8135-3304118c822b) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/back-market-software-engineer-intern-de5fc62c924a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Alan** | Security Associate - Internship | Remote (France) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/alan/a725479a-de87-45d9-afe6-e3273dc6d704) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/alan-security-associate-internship-ea5aec697fad?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Brevo** | Forward Deployed Engineer Intern | Paris, France | [![Apply](assets/apply.svg)](https://jobs.lever.co/brevo/68d1927e-c983-49e3-8f17-ac2576dcb5ae) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/brevo-forward-deployed-engineer-intern-f972e8402962?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Pigment** | Internship - Software Engineer (Back, Fullstack) | Paris, France (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/pigment/d29b429b-81a5-43f1-abe3-344b8defea7a) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pigment-internship-software-engineer-back-fullstack-cc7f6e04e5eb?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 🤖 Data Science, AI & Machine Learning
 
@@ -229,8 +228,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Enterpret** | Machine Learning Intern | Bengaluru, India (hybrid) | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/enterpret/jobs/7723230003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/enterpret-machine-learning-intern-03b656ea8f22?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Qube Research &amp; Technologies** | 2027 - Internship, Business Data Analytics | London, UK | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/qube-research-and-technologies-2027-internship-business-data-d4bc225bdb68?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Perplexity** | Internship - Search Machine Learning Engineer | London, UK<br>Belgrade, Serbia | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/perplexity-internship-search-machine-learning-engineer-b172fcf29b9f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Doctolib** | Machine Learning Engineer Intern (x/f/m) | Paris<br>Levallois-Perret, France (hybrid) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/doctolib/1a05fc07-99a5-4148-8b34-2b644d9ed030) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/doctolib-machine-learning-engineer-intern-x-f-m-0ef67355c422?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
-| **Pigment** | Data Scientist Internship | Paris, France (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/pigment/3401c965-2e1a-426d-8d58-9ca56c5054bf) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pigment-data-scientist-internship-c7a2145c11aa?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 📈 Quantitative Finance
 
