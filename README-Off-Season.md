@@ -8,7 +8,7 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 46 off-season internships by category
+### Browse 47 off-season internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (19)
 
@@ -18,7 +18,7 @@
 
 📱 **[Product & Design](#-product--design)** (3)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (8)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (9)
 
 ---
 
@@ -37,7 +37,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 > **Looking for something else?**
 >
 > 🏠 For internships in the United States & Canada, see the [main list](./README.md)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (240)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (242)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -117,6 +117,7 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 
 | Company | Role | Location | Term | Pay | Application | Age |
 | --- | --- | --- | --- | --- | :---: | --- |
+| **Precision CastParts** | Manufacturing Engineer Co-Op, Fall 2027 🇺🇸 | Niskayuna, NY | Fall 2027 | $20–⁠22/hr | [![Apply](assets/apply.svg)](https://pcctalentacquisitionportal.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-7/candidate/so/pm/1/pl/3/opp/25537-Manufacturing-Engineer-Co-Op-Fall-2027/en-GB) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/precision-castparts-manufacturing-engineer-co-op-fall-2027-b804d1bb090c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Teradyne** | Mechanical Engineering Co-Op, Spring 2027 🛂 | North Reading, MA | Spring 2027 | $26–⁠47/hr | [![Apply](assets/apply.svg)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Mechanical-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1459141800/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/teradyne-mechanical-engineering-co-op-spring-2027-2e071daacf73?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 14d |
 | **NanoPath** | Diagnostics R&amp;D Engineering Co-op (Jan '27 Start) | Cambridge, MA | Jan 2027 |  | [![Apply](assets/apply.svg)](https://grnh.se/fdsdp8jd5us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nanopath-diagnostics-r-and-d-engineering-co-op-jan-27-start-35a8ece13eaa?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 26d |
 | **Zimmer Biomet** | 2027 Spring Co-Op, Mechanical Engineering 🛂 | Austin, TX | Spring 2027 |  | [![Apply](assets/apply.svg)](https://careers.zimmerbiomet.com/us/en/job/ZBUZBRUS13957EXTERNALENUS/2027-Spring-Co-Op-Mechanical-Engineering) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/zimmer-biomet-2027-spring-co-op-mechanical-engineering-d01168375090?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 28d |

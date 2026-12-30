@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 240 internships by category
+### Browse 242 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (99)
+💻 **[Software Engineering](#-software-engineering)** (100)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (76)
 
@@ -18,7 +18,7 @@
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (19)
 
-📱 **[Product & Design](#-product--design)** (12)
+📱 **[Product & Design](#-product--design)** (13)
 
 🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (24)
 
@@ -50,7 +50,8 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
-| **Bending Spoons** | Software engineer, summer intern, Madrid | Madrid, Spain | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1af28df11523eacc0006a9) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-software-engineer-summer-intern-madrid-0a743f15a11f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| **Bending Spoons** | Software engineer, summer intern, London | London, UK | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1af2dd917559da834794c7) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-software-engineer-summer-intern-london-09a030c59002?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| ↳ | Software engineer, summer intern, Madrid | Madrid, Spain | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1af28df11523eacc0006a9) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-software-engineer-summer-intern-madrid-0a743f15a11f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | ↳ | Software engineer, summer intern, Warsaw | Warsaw, Poland | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1af2c3f11523eacc0006ac) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-software-engineer-summer-intern-warsaw-2db53f57128d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **OVHcloud** | Internship Software Developer | Wrocław, Poland | [![Apply](assets/apply.svg)](https://careers.ovhcloud.com/job/WROC%C5%81AW-Internship-Software-Developer-53-332/1469580733/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ovhcloud-internship-software-developer-aae7d7f482ec?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Universal Stream Solution** | Python Developer Intern | Gujarat, India | [![Apply](assets/apply.svg)](https://www.universalstreamsolution.com/career) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/universal-stream-solution-llc-python-developer-intern-547c8fabf4af?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
@@ -282,7 +283,8 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
-| **Bending Spoons** | Product manager, summer intern, Madrid | Madrid, Spain | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1ffc86629bf572ca702979) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-product-manager-summer-intern-madrid-a344050063a0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| **Bending Spoons** | Product manager, summer intern, London | London, UK | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1ffc5e791fdb8d4d0fbc00) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-product-manager-summer-intern-london-563e1905265b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| ↳ | Product manager, summer intern, Madrid | Madrid, Spain | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1ffc86629bf572ca702979) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-product-manager-summer-intern-madrid-a344050063a0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | ↳ | Product manager, summer intern, Warsaw | Warsaw, Poland | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1ffca7af86d679bd9c0351) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-product-manager-summer-intern-warsaw-5b0e0e44784a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Nestlé** | UX Design Intern | Orbe, Switzerland | [![Apply](assets/apply.svg)](https://jobdetails.nestle.com/job/Orbe-UX-Design-Intern/1467846033/?feedId=392933) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nestle-ux-design-intern-41a7a42eb922?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 12d |
 | **Emma The Sleep Company** | UX Design Intern | Remote (Portugal) | [![Apply](assets/apply.svg)](https://jobs.lever.co/emma-sleep/62288105-2325-467a-b6e4-f43129de7123) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/emma-the-sleep-company-ux-design-intern-45a85befbe84?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 13d |
