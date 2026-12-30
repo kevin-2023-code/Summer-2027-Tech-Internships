@@ -8,15 +8,15 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 685 internships by category
+### Browse 688 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (376)
+💻 **[Software Engineering](#-software-engineering)** (378)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (129)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (6)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (61)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (62)
 
 📱 **[Product & Design](#-product--design)** (15)
 
@@ -40,8 +40,8 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (47)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (243)  
+> 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (48)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (244)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -60,6 +60,8 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | ↳ | Software Engineering Intern - Summer 2027 🛂 | St Paul, MN<br>Vadnais Heights, MN | $22/hr | [![Apply](assets/apply.svg)](https://jobs.dayforcehcm.com/en-US/minnetronix/CANDIDATEPORTAL/jobs/1073) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/forj-medical-software-engineering-intern-summer-2027-8bf8567e1f6c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Precision Strip** | Software Developer Intern | Minster, OH |  | [![Apply](assets/apply.svg)](https://www.applicantpro.com/openings/precisionstrip/jobs/4320706-76502) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/precision-strip-software-developer-intern-5afbcb92188b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Redwire Space** | Summer Simulation Software Engineering Intern 🇺🇸 🛡️ | Denver, CO | $28–⁠36/hr | [![Apply](assets/apply.svg)](https://careers.redwirespace.com/apply/?gnk=job&gni=8a7887a1a2397e2501a28aa5fbd24e59) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/redwire-space-summer-simulation-software-engineering-intern-32da623fa25c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| **Woven by Toyota** | Software Engineer, Embedded (Internship) | Palo Alto, CA<br>Ann Arbor, MI | $30–⁠55/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/woven-by-toyota/a732926c-44b0-460a-81da-e68eb4e73f02) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/woven-by-toyota-software-engineer-embedded-internship-59a7eec5e03a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| ↳ | Software Engineer, Tooling (Internship) | Ann Arbor, MI |  | [![Apply](assets/apply.svg)](https://jobs.lever.co/woven-by-toyota/2560d437-1b0f-4fdf-80be-c2e9a1b13296) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/woven-by-toyota-software-engineer-tooling-internship-b9019d9bf16a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **BMO Financial Group** | Junior Mainframe Developer, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON, Canada | $45K–⁠100K/yr | [![Apply](assets/apply.svg)](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Junior-Mainframe-Developer--Summer-2027--Co-op-Internship----4-Months_R260031620-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmo-financial-group-junior-mainframe-developer-summer-2027-co-op-53b298d6952c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2d |
 | ↳ | Junior Software Developer, Summer 2027 (Co-op/Internship) - 4 Months | Toronto, ON, Canada | $45K–⁠100K/yr | [![Apply](assets/apply.svg)](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----4-Months_R260031562-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmo-financial-group-junior-software-developer-summer-2027-co-op-802c4f77fcc2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2d |
 | ↳ | Junior Software Developer, Summer 2027 (Co-op/Internship) - 8 Months | Toronto, ON, Canada | $45K–⁠100K/yr | [![Apply](assets/apply.svg)](https://bmo.wd3.myworkdayjobs.com/en-US/External/job/Toronto-ON-CAN/Junior-Software-Developer--Summer-2027--Co-op-Internship----8-Months_R260031565-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmo-financial-group-junior-software-developer-summer-2027-co-op-9e3da9974cda?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2d |
@@ -587,6 +589,7 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **Commonwealth Fusion Systems** | Intern - Microwave Engineer - Summer 2027 🛂 | Devens, MA | $25–⁠38/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/cfsenergy/8a8ad837-3770-444f-8c5b-ae2cf883da77) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/commonwealth-fusion-systems-intern-microwave-engineer-summer-2027-8674364bc875?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Verkada** | Hardware Engineer (Summer Co-Op 2027) ✅ | San Mateo, CA | $45/hr | [![Apply](assets/apply.svg)](https://grnh.se/dyffzll67us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/verkada-hardware-engineer-summer-co-op-2027-b6916f7b6ec8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 8d |
 | **Vollrath Company** | Electrical Engineer Co-op (Summer/Fall 2027) | Sheboygan, WI |  | [![Apply](assets/apply.svg)](https://recruiting2.ultipro.com/VOL1011VOLL/JobBoard/e142c41a-f095-494d-bc42-b7d3da36be37/OpportunityDetail?opportunityId=20e4ee52-7e6d-4983-9b75-af8fbc5734e8&postingId=2441fa18-567c-4e4f-927e-d4520b08ada8) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/vollrath-company-electrical-engineer-co-op-summer-fall-2027-b60b9893bcf6?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 8d |
 | **Apex Clean Energy** | Electrical Engineering Summer Associate | Charlottesville, VA | $19–⁠29/hr | [![Apply](assets/apply.svg)](https://jobs.smartrecruiters.com/ApexCleanEnergy/744000167964223-electrical-engineering-summer-associate) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apex-clean-energy-electrical-engineering-summer-associate-3a13ce2fa03e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 12d |
