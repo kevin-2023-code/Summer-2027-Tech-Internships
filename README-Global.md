@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 237 internships by category
+### Browse 234 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (97)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (77)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (76)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (9)
 
@@ -20,7 +20,7 @@
 
 📱 **[Product & Design](#-product--design)** (13)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (23)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (21)
 
 ---
 
@@ -202,7 +202,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | ↳ | Data Engineer Intern (sandwich placement year) | London, UK (hybrid) | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/engelhart/jobs/8430171) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/engelhart-data-engineer-intern-sandwich-placement-year-6f4e3d351a95?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | **Woven by Toyota** | AI / ML Engineer, Digital Twin Platform (Internship) | Tokyo, Japan | [![Apply](assets/apply.svg)](https://jobs.lever.co/woven-by-toyota/e56cc0db-ba40-4899-b618-fc17fb82f4b8) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/woven-by-toyota-ai-ml-engineer-digital-twin-platform-internship-ab4c000dfe98?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | **Coco** | ML Engineer Internship | LA (hybrid) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/cocodelivery/16c75d81-08af-4d95-8dfe-15fc0516b57a) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/coco-ml-engineer-internship-208ee19eff26?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **SAS** | Analytical Consultant Intern\| CareerStart Internship Program 2027 | Madrid, Spain (hybrid) | [![Apply](assets/apply.svg)](https://global-sas.icims.com/jobs/43415/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sas-analytical-consultant-intern-careerstart-internship-program-19c1a7cd8e17?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Celonis** | Intern AI Solutions &amp; Value Engineering (Agentic Customer Journey) | Madrid, Spain (hybrid) | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/celonis/jobs/8213877003?gh_jid=8213877003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/celonis-intern-ai-solutions-and-value-engineering-agentic-customer-aff40421ae75?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Voodoo** | Product Data Analyst - Midcore &amp; Puzzle Games - Internship | Paris, France<br>Lisbon | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/voodoo/517d9ff3-7632-4225-a31e-3f1da873d157) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/voodoo-product-data-analyst-midcore-and-puzzle-games-internship-ae8fa41db4ca?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Harmattan Ai** | Inertial Navigation Engineer Intern | Lausanne, Switzerland | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/harmattan-ai/e1341aa3-00bb-4c76-8f6a-6c20ec489c57) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/harmattan-ai-inertial-navigation-engineer-intern-ed7c4b62463d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
@@ -310,8 +309,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | 🔥 **Amazon** | Data Center Engineering Operations Intern, AWS Infrastructure Operations | Kuala Lumpur, Malaysia | [![Apply](assets/apply.svg)](https://www.amazon.jobs/en/jobs/10618734/data-center-engineering-operations-intern-aws-infrastructure-operations) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-data-center-engineering-operations-intern-aws-infrastructure-5b353fa6f956?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 28d |
 | ↳ | Data Center Operations Tech Intern | Kuala Lumpur, Malaysia | [![Apply](assets/apply.svg)](https://www.amazon.jobs/en/jobs/10617526/data-center-operations-tech-intern) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-data-center-operations-tech-intern-c454779d482c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | **ICEYE** | Engineering Intern - HAPS | Valencia, Spain | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/iceye/f3bec424-a9e4-47b9-8377-e1c1ff80aa61) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/iceye-engineering-intern-haps-378d519ac924?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
-| **Airbus** | #MAIR2027 Stress Methods F&amp;DT Internship | Getafe, Spain | [![Apply](assets/apply.svg)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Getafe-Area/XMLNAME--MAIR2027-Stress-Methods-F-DT-Internship_JR10460780) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/airbus-mair2027-stress-methods-f-and-dt-internship-f93d72eaf461?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| ↳ | #MAIR2027 Stress Methods Internship | Getafe, Spain | [![Apply](assets/apply.svg)](https://ag.wd3.myworkdayjobs.com/en-US/Airbus/job/Getafe-Area/XMLNAME--MAIR2027-Stress-Methods-Internship_JR10457308) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/airbus-mair2027-stress-methods-internship-d10263abc01e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **NOV** | Vacation Intern - Engineering Student | Port Elizabeth, South Africa | [![Apply](assets/apply.svg)](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/45933) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nov-vacation-intern-engineering-student-83ea581feec2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Texas Instruments** | Manufacturing Process Engineer Intern 🛂 | New Taipei City, Taiwan | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25015216) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-manufacturing-process-engineer-intern-fb9163c50909?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Packaging Engineering Intern 🛂 | New Taipei City, Taiwan | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25015964) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-packaging-engineering-intern-78bd126eb245?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
