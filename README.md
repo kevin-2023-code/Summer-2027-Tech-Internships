@@ -8,17 +8,17 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 670 internships by category
+### Browse 668 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (369)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (128)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (127)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (5)
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (58)
 
-📱 **[Product & Design](#-product--design)** (14)
+📱 **[Product & Design](#-product--design)** (13)
 
 🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (96)
 
@@ -525,7 +525,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Wayve** | Intern, Spatial AI | Vancouver, BC, Canada<br>Sunnyvale, CA | C$190K/yr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wayve-intern-spatial-ai-6b8b01abc0b1?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | **Zoox** | PhD Data Scientist Intern \[Summer 2027\] 🎓 | Boston, MA<br>Foster City, CA | $8,500–⁠10.5K/mo | [![Apply](assets/apply.svg)](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/zoox-phd-data-scientist-intern-summer-2027-c6824b746e67?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | **MarshBerry** | Data Analyst Intern - Summer 2027 | Woodmere, OH (hybrid) |  | [![Apply](assets/apply.svg)](https://recruiting.ultipro.com/MAR1036MBCI/JobBoard/0127d5ea-e4e8-48ee-a74a-cc71dcd13133/OpportunityDetail?opportunityId=1178919c-6558-4196-9917-1fd1764c024e) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/marshberry-data-analyst-intern-summer-2027-470378ec0174?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| 🔥 **Micron Technology** | Intern - Product Development AI | Boise, ID |  | [![Apply](assets/apply.svg)](https://careers.micron.com/careers/job/45389641) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/micron-technology-intern-product-development-ai-39180bc27509?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **PatientPoint - Invite Only** | Data Governance Engineer Intern | Cincinnati, OH (hybrid) |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4758455005) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/patientpoint-invite-only-data-governance-engineer-intern-8bac0f1c57e1?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Texas Instruments** | Systems Engineering Intern - Edge AI | Dallas, TX |  | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016332) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-systems-engineering-intern-edge-ai-76f7d12673cd?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Lucid Motors** | Sales Strategy, Planning &amp; Analytics Intern | Amsterdam, NH |  | [![Apply](assets/apply.svg)](https://lucidmotors.com/careers/search/5306856007?gh_jid=5306856007) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lucidmotors-sales-strategy-planning-and-analytics-intern-2d4a91fc684d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
@@ -652,7 +651,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Duolingo** | Technical Animator, Thrive Intern | Pittsburgh, PA | $34–⁠36/hr | [![Apply](assets/apply.svg)](https://careers.duolingo.com/jobs/8974266002?gh_jid=8974266002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/duolingo-technical-animator-thrive-intern-4e6ef2f388eb?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 23d |
 | **QuEra Computing** | Internship – Technical Product Management | Boston, MA |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/queracomputinginc/jobs/5495037008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/quera-computing-inc-internship-technical-product-management-506582a40bec?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Illumio** | Technical Product Management Intern | Sunnyvale, CA | $37/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/illumio/37c87203-d74b-40f9-8ce6-30559f1594af) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/illumio-technical-product-management-intern-7ba84f9321f3?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Addepar** | Technical Product Management Intern (ADX) - Summer 2027 🛂 | New York, NY |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/addepar1/jobs/8910324002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/addepar-technical-product-management-intern-adx-summer-2027-116da000a859?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **GM Financial** | Intern - Product Owner 🛂 | Arlington, TX (hybrid) |  | [![Apply](assets/apply.svg)](https://fa-exvu-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/261247) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/gm-financial-intern-product-owner-79c0923c997e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Zoox** | Service Designer Intern \[Summer 2027\] | Foster City, CA | $5,500–⁠7,500/mo | [![Apply](assets/apply.svg)](https://jobs.lever.co/zoox/9fdd6600-099c-45e3-beab-f0ec7dbc296a) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/zoox-service-designer-intern-summer-2027-892be69e6a20?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Parspec** | Product Management Intern, Agentic AI | San Mateo, CA (hybrid) |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/parspec/aa7b7f63-b31f-47fa-a711-b76d93028e56) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/parspec-product-management-intern-agentic-ai-0d4adf46d88e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
