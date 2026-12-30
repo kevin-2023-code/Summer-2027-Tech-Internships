@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 235 internships by category
+### Browse 234 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (98) · 1 new today
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (76)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (75)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (9)
 
@@ -231,7 +231,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Dell Technologies** | Data &amp; AI Intern | Bratislava, Slovakia | [![Apply](assets/apply.svg)](https://iawmqy.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/careers/job/300848) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dell-technologies-data-and-ai-intern-ebcf9fe4ecab?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Enterpret** | Machine Learning Intern | Bengaluru, India (hybrid) | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/enterpret/jobs/7723230003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/enterpret-machine-learning-intern-03b656ea8f22?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Qube Research &amp; Technologies** | 2027 - Internship, Business Data Analytics | London, UK | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/qube-research-and-technologies-2027-internship-business-data-d4bc225bdb68?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Perplexity** | Internship - Search Machine Learning Engineer | London, UK<br>Belgrade, Serbia | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/Perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/perplexity-internship-search-machine-learning-engineer-b172fcf29b9f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 📈 Quantitative Finance
 
