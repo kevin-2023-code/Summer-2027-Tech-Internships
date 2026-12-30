@@ -8,13 +8,13 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 687 internships by category
+### Browse 686 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (377)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (129)
 
-📈 **[Quantitative Finance](#-quantitative-finance)** (6)
+📈 **[Quantitative Finance](#-quantitative-finance)** (5)
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (62)
 
@@ -580,7 +580,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Merqube** | Financial Engineering Intern | New York, NY | $25–⁠30/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/merqube/jobs/4734604006) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/merqube-inc-financial-engineering-intern-a93b47311eb6?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 23d |
 | **Stevens Capital Management** | Quantitative Research Analyst Internship | Radnor, PA |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/scm/jobs/721895) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/stevens-capital-management-quantitative-research-analyst-internship-79b0c69be54a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **AQR Capital Management** | 2027 PhD Summer Associate, Machine Learning Research 🎓 | Greenwich, CT |  | [![Apply](assets/apply.svg)](https://careers.aqr.com/jobs?gh_jid=8224708&gh_jid=8224708) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/aqr-capital-management-2027-phd-summer-associate-machine-learning-88642dc7b0e9?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **DV Trading** | Quantitative Risk Intern - Summer 2027 | Chicago, IL | $35–⁠40/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/dvtrading/jobs/4719118005) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dv-trading-llc-quantitative-risk-intern-summer-2027-26f068b71939?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 🔧 Hardware & Electrical Engineering
 
