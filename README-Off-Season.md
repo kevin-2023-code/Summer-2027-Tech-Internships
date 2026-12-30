@@ -10,7 +10,7 @@
 
 ### Browse 48 off-season internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (19) · 1 new today
+💻 **[Software Engineering](#-software-engineering)** (18)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (7) · 1 new today
 
@@ -18,7 +18,7 @@
 
 📱 **[Product & Design](#-product--design)** (3)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (9)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (10) · 1 new today
 
 ---
 
@@ -51,7 +51,6 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 
 | Company | Role | Location | Term | Pay | Application | Age |
 | --- | --- | --- | --- | --- | :---: | --- |
-| **Falcata** | Computer Engineering Spring Intern 🛡️ | Plymouth, MA | Spring |  | [![Apply](assets/apply.svg)](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/falcata-computer-engineering-spring-intern-39529b01aa6a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **Teradyne** | Software Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA) 🛂 | North Reading, MA | Spring 2027 | $26–⁠47/hr | [![Apply](assets/apply.svg)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1461696400/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/teradyne-software-engineering-co-op-spring-2027-teradyne-north-a79190643682?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Crystal Dynamics** | Gameplay Engineer Intern \[Spring 2027\] | Remote (US) | Spring 2027 | $22–⁠25/hr | [![Apply](assets/apply.svg)](https://grnh.se/2t6v3m0i5us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/crystal-dynamics-gameplay-engineer-intern-spring-2027-27a36d9d1297?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 12d |
 | 🔥 **Motorola Solutions** | Intern - Applications Engineer I - Software (Spring 2027) 🇺🇸 | Los Angeles, CA | Spring 2027 | $29–⁠35/hr | [![Apply](assets/apply.svg)](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Los-Angeles-CA/Intern---Applications-Engineer-I---Software--Spring-2027-_R71752) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/motorola-solutions-intern-applications-engineer-i-software-spring-acd24b1f4d00?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 12d |
@@ -118,6 +117,7 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 
 | Company | Role | Location | Term | Pay | Application | Age |
 | --- | --- | --- | --- | --- | :---: | --- |
+| **Falcata** | Computer Engineering Spring Intern 🇺🇸 🛡️ | Plymouth, MA | Spring |  | [![Apply](assets/apply.svg)](https://tsc.wd12.myworkdayjobs.com/en-US/TSC-Careers/job/Plymouth-MA/Computer-Engineering-Spring-Intern_JR2877-2) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/falcata-computer-engineering-spring-intern-39529b01aa6a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **Precision CastParts** | Manufacturing Engineer Co-Op, Fall 2027 🇺🇸 | Niskayuna, NY | Fall 2027 | $20–⁠22/hr | [![Apply](assets/apply.svg)](https://pcctalentacquisitionportal.tal.net/vx/lang-en-GB/mobile-0/appcentre-1/brand-7/candidate/so/pm/1/pl/3/opp/25537-Manufacturing-Engineer-Co-Op-Fall-2027/en-GB) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/precision-castparts-manufacturing-engineer-co-op-fall-2027-b804d1bb090c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Teradyne** | Mechanical Engineering Co-Op, Spring 2027 🛂 | North Reading, MA | Spring 2027 | $26–⁠47/hr | [![Apply](assets/apply.svg)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Mechanical-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1459141800/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/teradyne-mechanical-engineering-co-op-spring-2027-2e071daacf73?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 14d |
 | **NanoPath** | Diagnostics R&amp;D Engineering Co-op (Jan '27 Start) | Cambridge, MA | Jan 2027 |  | [![Apply](assets/apply.svg)](https://grnh.se/fdsdp8jd5us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nanopath-diagnostics-r-and-d-engineering-co-op-jan-27-start-35a8ece13eaa?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 26d |
