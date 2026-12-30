@@ -8,13 +8,13 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 48 off-season internships by category
+### Browse 49 off-season internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (18) · 1 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (7) · 1 new today
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (10)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (11) · 1 new today
 
 📱 **[Product & Design](#-product--design)** (3)
 
@@ -90,6 +90,7 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 
 | Company | Role | Location | Term | Pay | Application | Age |
 | --- | --- | --- | --- | --- | :---: | --- |
+| **Teradyne** | Design and Verification Engineering Co-Op, Spring 2027 🛂 | North Reading, MA | Spring 2027 | $26–⁠47/hr | [![Apply](assets/apply.svg)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-and-Verification-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1461920800/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/teradyne-design-and-verification-engineering-co-op-spring-2027-0bc94e2d87e0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **Zimmer Biomet** | 2027 Spring Co-Op, Surgical Development Engineer (Hardware/Electrical Engineering Focus) 🛂 | Broadview Heights, OH | Spring 2027 |  | [![Apply](assets/apply.svg)](https://careers.zimmerbiomet.com/us/en/job/ZBUZBRUS14045EXTERNALENUS/2027-Spring-Co-Op-Surgical-Development-Engineer-Hardware-Electrical-Engineering-Focus) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/zimmer-biomet-2027-spring-co-op-surgical-development-engineer-3f32aca57805?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | **Jacobs** | Electrical Engineering Co-op - Spring 2027 🛂 | Boston, MA (hybrid) | Spring 2027 | $42K–⁠62.4K/yr | [![Apply](assets/apply.svg)](https://careers.jacobs.com/en_US/careers/JobDetail/Electrical-Engineering-Co-op-Spring-2027/49361) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/jacobs-electrical-engineering-co-op-spring-2027-c4c3f73adec8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 23d |
 | **Sunday** | Robotics Systems Engineering Intern - Spring 2027 | Redwood City, CA | Spring 2027 | $35/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sunday-robotics-systems-engineering-intern-spring-2027-a3058daa400c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 26d |

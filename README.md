@@ -8,9 +8,9 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 664 internships by category
+### Browse 667 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (366)
+💻 **[Software Engineering](#-software-engineering)** (367) · 2 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (126)
 
@@ -18,7 +18,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (58)
 
-📱 **[Product & Design](#-product--design)** (13)
+📱 **[Product & Design](#-product--design)** (15) · 2 new today
 
 🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (96)
 
@@ -40,7 +40,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (48)  
+> 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (49)  
 > 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (234)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
@@ -55,6 +55,8 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **Haemonetics** | Internship - DevOps (Hybrid, Boston) 🛂 | Boston, MA (hybrid) | $21–⁠36/hr | [![Apply](assets/apply.svg)](https://haemonetics.wd5.myworkdayjobs.com/en-US/HAE/job/Boston-MA/Internship---DevOps--Hybrid--Boston-_R11353) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/haemonetics-internship-devops-hybrid-boston-5ab0274a82aa?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
+| 🔥 **Palo Alto Networks** | Intern - Software Engineer 🛂 | Santa Clara, CA |  | [![Apply](assets/apply.svg)](https://paloaltonetworks.wd5.myworkdayjobs.com/v3d8g2l6s9y4x1m7/job/Office---USA---CA---Headquarters/Intern---Software-Engineer_JR-022487) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/palo-alto-networks-intern-software-engineer-e19958e63047?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **Core4ce Careers** | Cyber Defense Research Intern | Remote (US) |  | [![Apply](assets/apply.svg)](https://jobs.silkroad.com/Core4ce/Careers/jobs/1513) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/core4ce-careers-cyber-defense-research-intern-dfb023259bf8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Forj Medical** | Design Software Engineering Intern - Summer 2027 🛂 | Saint Paul, MN<br>St Paul, MN | $22/hr | [![Apply](assets/apply.svg)](https://jobs.dayforcehcm.com/en-US/minnetronix/CANDIDATEPORTAL/jobs/1085) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/forj-medical-design-software-engineering-intern-summer-2027-08d94dec7351?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | ↳ | Software Engineering Intern - Summer 2027 🛂 | St Paul, MN<br>Vadnais Heights, MN | $22/hr | [![Apply](assets/apply.svg)](https://jobs.dayforcehcm.com/en-US/minnetronix/CANDIDATEPORTAL/jobs/1073) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/forj-medical-software-engineering-intern-summer-2027-8bf8567e1f6c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
@@ -352,7 +354,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Honeywell Technologies** | Intern Bachelors Software Engineer 🛂 🇺🇸 | Des Moines, IA | $20–⁠45/hr | [![Apply](assets/apply.svg)](https://ibqbjb.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/requisitions/preview/158336) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/honeywell-technologies-intern-bachelors-software-engineer-09bf8ce45d93?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Netic** | Software Engineer, Intern | San Francisco, CA | $145K–⁠175K/yr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/netic-software-engineer-intern-b3cdacba85a2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **NISC** | Intern - Technical Application Analyst (Financials Software, SQL) | Mandan, ND (hybrid) |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/nisc/jobs/8430969) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/national-information-solutions-cooperative-nisc-intern-technical-a268d686dd6a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Ralliant** | Software Platform Engineering Intern (Summer 2027) | Beaverton, OR | $25–⁠35/hr | [![Apply](assets/apply.svg)](https://ralliant.eightfold.ai/careers/job/1133916926493) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ralliant-software-platform-engineering-intern-summer-2027-47fd948a531a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Signet Jewelers** | AWS Developer Intern | Greater Cleveland<br>Akron, OH (hybrid) | $18–⁠20/hr | [![Apply](assets/apply.svg)](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/signet-jewelers-aws-developer-intern-fe6d7661a1ea?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Developer Intern | Greater Cleveland<br>Akron, OH (hybrid) | $18–⁠20/hr | [![Apply](assets/apply.svg)](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/signet-jewelers-developer-intern-5820d0f182fd?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Thrivent** | Associate Software Engineer - Junior Intern Summer 2027 🛂 | Remote (US) | $25–⁠28/hr | [![Apply](assets/apply.svg)](https://thrivent.wd5.myworkdayjobs.com/External/job/Remote-Minnesota/Associate-Software-Engineer---Junior-Intern-Summer-2027_REQ-48334) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/thrivent-associate-software-engineer-junior-intern-summer-2027-b02f5d38dc4d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
@@ -638,6 +639,8 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **Muon Space** | Product Management Intern-Information Systems (Summer 2027) 🇺🇸 | San Jose, CA | $40–⁠50/hr | [![Apply](assets/apply.svg)](https://grnh.se/3wyjio2a7us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/muon-space-product-management-intern-information-systems-summer-d9cc9acf0c20?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
+| **TE Connectivity** | Product Manager Intern | Middletown, NJ (hybrid) | $21–⁠45/hr | [![Apply](assets/apply.svg)](https://careers.te.com/job/Product-Manager-Intern/162543-en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/te-connectivity-product-manager-intern-c2990b891d1a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | 🔥 **Salesforce** | Summer 2027 Intern - Product Management, Enterprise Security | Bellevue, WA<br>San Francisco, CA<br>Seattle, WA | $43–⁠52/hr | [![Apply](assets/apply.svg)](https://salesforce.wd12.myworkdayjobs.com/en-US/External_Career_Site/job/California---San-Francisco/Summer-2027-Intern---Product-Management--Enterprise-Security_JR353085) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/salesforce-summer-2027-intern-product-management-enterprise-b6b75b7d1d31?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **AriensCo** | Product Management Intern 🛂 | Brillion, WI |  | [![Apply](assets/apply.svg)](https://arienscompany.wd5.myworkdayjobs.com/en-US/External/job/WI---Brillion/Product-Management-Intern_R-04353) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ariensco-product-management-intern-15aef94c779a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2d |
 | 🔥 **Amazon** | Product Manager Technical (PMT) Intern - Summer 2027 | Vancouver, BC, Canada |  | [![Apply](assets/apply.svg)](https://www.amazon.jobs/jobs/10637588/product-manager-technical-pmt-intern--summer-?cmpid=DA_INAD200785B) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-com-product-manager-technical-pmt-intern-summer-2027-f7acb131952c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 6d |
