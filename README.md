@@ -8,19 +8,19 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 686 internships by category
+### Browse 682 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (377)
+💻 **[Software Engineering](#-software-engineering)** (376)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (129)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (5)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (62)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (60)
 
 📱 **[Product & Design](#-product--design)** (15)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (98)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (97)
 
 ---
 
@@ -40,8 +40,8 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (47)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (240)  
+> 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (48)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (237)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -262,7 +262,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Kentucky Farm Bureau Mutual Insurance** | Application Programmer Analyst Intern | Louisville, KY | $20–⁠38/hr | [![Apply](assets/apply.svg)](https://careers-kyfb.icims.com/jobs/2482/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/kentucky-farm-bureau-mutual-insurance-application-programmer-f5637825a43c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | **Mercury** | Software Engineering Intern - Summer 2027 | San Francisco, CA<br>New York, NY |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/mercury/jobs/6284031004) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mercury-software-engineering-intern-summer-2027-3402c2c1a78c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | **Miru Smart Technologies Corp.** | Software Developer Co-op | Vancouver, BC, Canada | C$3,750–⁠5,000/mo | [![Apply](assets/apply.svg)](https://secure.collage.co/jobs/mirucareers/67666) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/miru-smart-technologies-corp-software-developer-co-op-541c2ac83a28?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
-| **OCLC** | Security Engineer Intern | Dublin, OH (hybrid) |  | [![Apply](assets/apply.svg)](https://oclc.wd1.myworkdayjobs.com/en-US/OCLC_Careers/job/Dublin-OH--Hybrid/Security-Engineer-Intern_R0003992) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/oclc-security-engineer-intern-9e9bb4cf9cc3?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | 🔥 **Synopsys** | Summer 2027: R&amp;D Software Engineering Intern, RedHawk-SC | Austin, TX (hybrid) |  | [![Apply](assets/apply.svg)](https://careers.synopsys.com/job/austin/summer-2027-r-and-d-software-engineering-intern-redhawk-sc/44408/104313244480) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/synopsys-inc-summer-2027-r-and-d-software-engineering-intern-2b3fa95d4fe7?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | **T-Mobile** | Summer 2027 Product Owner Internship 🛂 | Bellevue, WA<br>Overland Park, KS | $27–⁠50/hr | [![Apply](assets/apply.svg)](https://careers.t-mobile.com/summer-2027-product-owner-internship/job/4E3334E169D80B3F980AD1D933C12338) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/t-mobile-summer-2027-product-owner-internship-72b595add2ed?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | **Tesla** | Internship, Engineering Automation Software Engineer, Vehicle Engineering (Summer 2027) | Palo Alto, CA | $20–⁠50/hr | [![Apply](assets/apply.svg)](https://www.tesla.com/careers/search/job/291577) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tesla-internship-engineering-automation-software-engineer-vehicle-610efa35cdf5?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
@@ -621,8 +620,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Alfa Laval** | HSS Automation Engineer Intern | Warminster, PA (hybrid) |  | [![Apply](assets/apply.svg)](https://alfalaval.wd3.myworkdayjobs.com/en-US/Alfa_Laval_jobs/job/Warminster-PA/HSS-Automation-Engineer-Intern_JR0049960) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/alfa-laval-hss-automation-engineer-intern-bba694e21d76?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | **Anduril Industries** | 2027 Optical Engineer Intern 🇺🇸 | Boulder, CO<br>Waltham, MA | $28–⁠45/hr | [![Apply](assets/apply.svg)](https://boards.greenhouse.io/andurilindustries/jobs/5313298007?gh_jid=5313298007) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/anduril-industries-2027-optical-engineer-intern-1b87198921a3?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | **Keysight Technologies** | Signal Monitoring &amp; Signal Intelligence Internship 🛂 | Santa Rosa, CA | $38–⁠41/hr | [![Apply](assets/apply.svg)](https://jobs.keysight.com/jobs/59379/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/keysight-technologies-signal-monitoring-and-signal-intelligence-9132753ea606?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Nexteer Automotive** | Electrical Hardware Engineer (Electronic Control Unit) Co-Op - 2027 | Saginaw, MI |  | [![Apply](assets/apply.svg)](https://jobs.nexteer.com/job/Saginaw-Electrical-Hardware-Engineer-%28Electronic-Control-Unit%29-Co-Op-2027-MI/1454429200/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nexteer-automotive-electrical-hardware-engineer-electronic-control-7a248e4ae4ac?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **RW ELECTRIC** | Electrical Power Systems Analyst - Intern | Kingston, Canada | C$60K–⁠65K/yr | [![Apply](assets/apply.svg)](https://grnh.se/9ofnn8vb9us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rw-electric-electrical-power-systems-analyst-intern-1e1855ba790f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **The Hunton Group** | Building Automation System Graphics Engineer Intern | Houston, TX |  | [![Apply](assets/apply.svg)](https://www.paycomonline.net/v4/ats/web.php/portal/B9B76F0F5687564F77A0D23AABC0F928/jobs/124335) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/the-hunton-group-building-automation-system-graphics-engineer-b4dcc05c20db?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Shield AI** | 2027 Summer Intern - X-BAT Engineering Avionics - 5923 | Dallas, TX | $35–⁠75/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/shield/aa894b5e-8101-4980-a716-785ce34e1286) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/shield-ai-2027-summer-intern-x-bat-engineering-avionics-5923-d419c1ea0a2e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Neuralink** | Electrical Test Engineer Intern | South San Francisco, CA |  | [![Apply](assets/apply.svg)](https://boards.greenhouse.io/neuralink/jobs/8197808003?gh_jid=8197808003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/neuralink-electrical-test-engineer-intern-982fd8638207?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
@@ -723,7 +720,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **NOV** | Engineering Intern (Oil &amp; Gas Industry) | Midland, TX<br>Odessa, TX |  | [![Apply](assets/apply.svg)](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/45917) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nov-engineering-intern-oil-and-gas-industry-873cc36e55e6?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | **Re:Build Manufacturing** | Mechanical Engineering Co-op (Summer-Fall 2027) 🇺🇸 | Rochester, NY | $25–⁠30/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/rebuildmanufacturing/jobs/4759158005) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/re-build-manufacturing-mechanical-engineering-co-op-summer-fall-8fcaf09869cb?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | **Parker Hannifin** | Engineering Analysis Co-op - Summer &amp; Fall 2027 🇺🇸 | Mentor, OH |  | [![Apply](assets/apply.svg)](https://parkercareers.ttcportals.com/jobs/18527186-engineering-analysis-co-op-summer-and-fall-2027?tm_job=70683-1A&tm_event=view&tm_company=1147) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/parker-hannifin-engineering-analysis-co-op-summer-and-fall-2027-0ba4866520ca?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Skyworks Solutions** | Modeling Engineer Summer/Fall Co-Op (June-Dec '27) | Irvine, CA | $29–⁠49/hr | [![Apply](assets/apply.svg)](https://careers.skyworksinc.com/job/Modeling-Engineer-SummerFall-Co-Op-%28June-Dec-'27%29/79157-en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/skyworks-solutions-modeling-engineer-summer-fall-co-op-june-dec-27-173cb3d26137?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **BHE (Berkshire Hathaway Energy)** | Intern - Electric Distribution Engineering | Sioux City, IA<br>Council Bluffs, IA |  | [![Apply](assets/apply.svg)](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10006133) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bhe-berkshire-hathaway-energy-intern-electric-distribution-1324f7d534f2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Intern - Gas Transmission Engineering | Cedar Rapids, IA |  | [![Apply](assets/apply.svg)](https://fa-essf-saasfaprod1.fa.ocs.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/10006048) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bhe-berkshire-hathaway-energy-intern-gas-transmission-engineering-f374d3f21fab?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Apex** | Mechanical Ground Systems Engineering Internship (Summer 2027) 🇺🇸 | Los Angeles, CA | $45/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/apex-technology-inc/e34724bd-0db2-4433-9352-7ad49d37e627) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apex-mechanical-ground-systems-engineering-internship-summer-2027-9d8668858b6e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
