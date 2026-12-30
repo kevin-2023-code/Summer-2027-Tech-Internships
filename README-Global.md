@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 239 internships by category
+### Browse 240 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (98)
+💻 **[Software Engineering](#-software-engineering)** (99)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (76)
 
@@ -53,6 +53,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Bending Spoons** | Software engineer, summer intern, Madrid | Madrid, Spain | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1af28df11523eacc0006a9) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-software-engineer-summer-intern-madrid-0a743f15a11f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | ↳ | Software engineer, summer intern, Warsaw | Warsaw, Poland | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1af2c3f11523eacc0006ac) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-software-engineer-summer-intern-warsaw-2db53f57128d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **OVHcloud** | Internship Software Developer | Wrocław, Poland | [![Apply](assets/apply.svg)](https://careers.ovhcloud.com/job/WROC%C5%81AW-Internship-Software-Developer-53-332/1469580733/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ovhcloud-internship-software-developer-aae7d7f482ec?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| **Universal Stream Solution** | Python Developer Intern | Gujarat, India | [![Apply](assets/apply.svg)](https://www.universalstreamsolution.com/career) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/universal-stream-solution-llc-python-developer-intern-547c8fabf4af?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | 🔥 **Apple** | Software Engineer Intern - Core OS | Shanghai, China | [![Apply](assets/apply.svg)](https://jobs.apple.com/en-us/details/200702434/software-engineer-intern-core-os) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apple-software-engineer-intern-core-os-878e80e787bd?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 6d |
 | ↳ | Software Development/iOS Accessibility QA Engineer Intern | Beijing, China | [![Apply](assets/apply.svg)](https://jobs.apple.com/en-us/details/200702468/software-development-ios-accessibility-qa-engineer-intern) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apple-software-development-ios-accessibility-qa-engineer-intern-0ca753ce7aff?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 7d |
 | **Woven by Toyota** | Embedded Software Engineer, Arene (FY27 Internship) | Tokyo, Japan | [![Apply](assets/apply.svg)](https://jobs.lever.co/woven-by-toyota/41da139a-0177-4968-b879-e8d4338affbc) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/woven-by-toyota-embedded-software-engineer-arene-fy27-internship-b2bb52b46263?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 7d |
