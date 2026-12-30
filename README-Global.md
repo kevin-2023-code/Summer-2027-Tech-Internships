@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 244 internships by category
+### Browse 243 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (100)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (78)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (77)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (10)
 
@@ -157,7 +157,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
-| **Bitdeer Technologies Group** | Research Engineer-Physical AI(Intern) | Singapore | [![Apply](assets/apply.svg)](https://bitdeer.breezy.hr/p/c38d8b5de232-research-engineer-physical-ai-intern) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bitdeer-technologies-group-research-engineer-physical-ai-intern-d4ed09e7180b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Infineon Technologies** | Internship - Data Engineering &amp; Analytics | Singapore | [![Apply](assets/apply.svg)](https://jobs.infineon.com/careers/job/563808972683487?domain=infineon.com) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/infineon-technologies-internship-data-engineering-and-analytics-21a23960d62b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **CLERA** | AI Engineering Intern 🛂 | Munich, Germany | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/Clera/dffbd50d-bd50-4a83-aa13-d36567d89c48) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/clera-ai-engineering-intern-5ccd76fb9592?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 5d |
 | **Woven by Toyota** | Data Engineer, Arene (FY27 Internship) | Tokyo, Japan | [![Apply](assets/apply.svg)](https://jobs.lever.co/woven-by-toyota/53a909f7-fa9e-46dd-8fec-b9cb0a1f8dd3) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/woven-by-toyota-data-engineer-arene-fy27-internship-7f0aa77100a0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 7d |
