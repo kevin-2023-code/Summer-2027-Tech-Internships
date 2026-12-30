@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 234 internships by category
+### Browse 235 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (97)
+💻 **[Software Engineering](#-software-engineering)** (98) · 1 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (76)
 
@@ -51,6 +51,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **BMAT Music Innovators** | Software Engineering Intern - Orchestra Tour 2027 | Barcelona, Spain (hybrid) | [![Apply](assets/apply.svg)](https://apply.workable.com/j/121AE9FE06) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmat-music-innovators-software-engineering-intern-orchestra-tour-4dd789aff802?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **Bending Spoons** | Software engineer, summer intern, London | London, UK | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1af2dd917559da834794c7) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-software-engineer-summer-intern-london-09a030c59002?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | ↳ | Software engineer, summer intern, Madrid | Madrid, Spain | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1af28df11523eacc0006a9) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-software-engineer-summer-intern-madrid-0a743f15a11f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | ↳ | Software engineer, summer intern, Warsaw | Warsaw, Poland | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1af2c3f11523eacc0006ac) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-software-engineer-summer-intern-warsaw-2db53f57128d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
