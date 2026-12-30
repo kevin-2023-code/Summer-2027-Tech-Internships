@@ -8,9 +8,9 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 688 internships by category
+### Browse 687 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (378)
+💻 **[Software Engineering](#-software-engineering)** (377)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (129)
 
@@ -40,8 +40,8 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 
 > **Looking for something else?**
 >
-> 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (48)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (242)  
+> 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (47)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (240)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -363,7 +363,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Ralliant** | Software Platform Engineering Intern (Summer 2027) | Beaverton, OR | $25–⁠35/hr | [![Apply](assets/apply.svg)](https://ralliant.eightfold.ai/careers/job/1133916926493) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ralliant-software-platform-engineering-intern-summer-2027-47fd948a531a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Signet Jewelers** | AWS Developer Intern | Greater Cleveland<br>Akron, OH (hybrid) | $18–⁠20/hr | [![Apply](assets/apply.svg)](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/AWS-Developer-Intern_REQ_84730-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/signet-jewelers-aws-developer-intern-fe6d7661a1ea?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Developer Intern | Greater Cleveland<br>Akron, OH (hybrid) | $18–⁠20/hr | [![Apply](assets/apply.svg)](https://signetjewelers.wd1.myworkdayjobs.com/SignetCorporateCareers/job/Support-Center---Akron-OH/Developer-Intern_REQ_84731) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/signet-jewelers-developer-intern-5820d0f182fd?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Symbotic** | Co-op - Robot Perception | Wilmington, MA | $32–⁠44/hr | [![Apply](assets/apply.svg)](https://symbotic.wd504.myworkdayjobs.com/Symbotic/job/USA-Wilmington--MA---HQ/Co-op---Robot-Perception_R8113-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/symbotic-co-op-robot-perception-fdaef6e9b95f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Thrivent** | Associate Software Engineer - Junior Intern Summer 2027 🛂 | Remote (US) | $25–⁠28/hr | [![Apply](assets/apply.svg)](https://thrivent.wd5.myworkdayjobs.com/External/job/Remote-Minnesota/Associate-Software-Engineer---Junior-Intern-Summer-2027_REQ-48334) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/thrivent-associate-software-engineer-junior-intern-summer-2027-b02f5d38dc4d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Toyota Research Institute** | Robotics Intern, Mobile Manipulation | Los Altos, CA (hybrid) | $45–⁠65/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/tri/6bd01d1f-bad6-45f3-984a-4ec2eefa6b72) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/toyota-research-institute-robotics-intern-mobile-manipulation-273c90bcabe9?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Trimble** | Firmware Engineering Intern | Dayton, OH | $21–⁠27/hr | [![Apply](assets/apply.svg)](https://trimble.wd1.myworkdayjobs.com/en-US/TrimbleCareers/job/US---OH-Dayton/Firmware-Engineering-Intern_R58163) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/trimble-inc-firmware-engineering-intern-51604cffd875?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |

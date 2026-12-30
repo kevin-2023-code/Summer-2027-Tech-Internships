@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 48 off-season internships by category
+### Browse 47 off-season internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (19)
+💻 **[Software Engineering](#-software-engineering)** (18)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (7) · 1 new today
 
@@ -37,7 +37,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 > **Looking for something else?**
 >
 > 🏠 For internships in the United States & Canada, see the [main list](./README.md)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (242)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (240)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -65,7 +65,6 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 | **Manulife** | Spring Co-op 2027 - Software Engineering, Security &amp; Operations | Boston, MA (hybrid) | Spring 2027 | $52.7K–⁠70.2K/yr | [![Apply](assets/apply.svg)](https://manulife.wd3.myworkdayjobs.com/MFCJH_AdminJobs/job/Boston-Massachusetts/Spring-Co-op-2027---Software-Engineering--Security---Operations_JR26091121-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/manulife-spring-co-op-2027-software-engineering-security-af9dbef40faa?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 27d |
 | ↳ | Winter Co-op 2027 - Software Engineering | Toronto, ON, Canada (hybrid) | Winter 2027 | C$52.7K–⁠70.2K/yr | [![Apply](assets/apply.svg)](https://manulife.wd3.myworkdayjobs.com/MFCJH_AdminJobs/job/Toronto-Ontario/Winter-Co-op-2027---Software-Engineering_JR26081663-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/manulife-winter-co-op-2027-software-engineering-b6ef5d42b052?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 27d |
 | **FEG** | Software Engineering Intern (Spring 2027) 🛂 | Cincinnati, OH | Spring 2027 |  | [![Apply](assets/apply.svg)](https://www.feg.com/careers?gnk=job&gni=8a7885a8a1f5f45301a2330ca75402ea) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/feg-software-engineering-intern-spring-2027-dce0294980b2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
-| **Aires** | Winter/Spring 2027 Application Support IT Co-op | Pittsburgh, PA<br>Remote (hybrid) | Winter / Spring 2027 |  | [![Apply](assets/apply.svg)](https://jobs.dayforcehcm.com/en-US/aires/CANDIDATEPORTAL/jobs/3011) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/aires-winter-spring-2027-application-support-it-co-op-270123614e24?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **G-P** | Software Engineering Intern (6-Month Placement: January – June 2027) | Remote (Ireland) | Jan–Jun 2027 |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/globalizationpartners/jobs/8205550003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/globalizationpartners-software-engineering-intern-6-month-placement-4513bd9bbc9e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Skydio** | Hardware In Loop (HIL) Software Engineer Intern - Winter 2027 | San Mateo, CA | Winter 2027 |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/skydio-hardware-in-loop-hil-software-engineer-intern-winter-2027-1c90629d2e37?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Brave** | Software Engineering Intern - Waterloo University - Winter Session | Remote (Canada) | Winter |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/brave/jobs/8360001) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/brave-software-engineering-intern-waterloo-university-winter-b300fe4ac784?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |

@@ -8,13 +8,13 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 242 internships by category
+### Browse 240 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (98)
+💻 **[Software Engineering](#-software-engineering)** (97)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (78)
 
-📈 **[Quantitative Finance](#-quantitative-finance)** (10)
+📈 **[Quantitative Finance](#-quantitative-finance)** (9)
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (19)
 
@@ -112,7 +112,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Esri** | R&amp;D Internship – Developer Technology | Barcelona, ES | [![Apply](assets/apply.svg)](https://www.esri.com/careers/5298905007?gh_jid=5298905007) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/esri-r-and-d-internship-developer-technology-755064b18b62?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **IDT Corporation** | Intern Full-Stack QA Engineer (Java) | Minsk (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/idt/5cfbf0b4-23fa-45bd-aede-a0bc66085d56) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/idt-corporation-intern-full-stack-qa-engineer-java-5c2ea20ede19?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Intern Manual QA Engineer | Minsk (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/idt/d2abaad1-34ad-41f3-a58b-92992aaaa3d8) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/idt-corporation-intern-manual-qa-engineer-957ebb22a361?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| 🔥 **NVIDIA** | Software Engineer Intern - Test Infrastructure | Würselen, Germany | [![Apply](assets/apply.svg)](https://nvidia.wd5.myworkdayjobs.com/en-US/NVIDIAExternalCareerSite/job/Germany-Wuerselen/Software-Engineer-Intern---Test-Infrastructure_JR2030593) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nvidia-software-engineer-intern-test-infrastructure-c0e24b95e265?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Qube Research &amp; Technologies** | 2027 – Placement Year Internship, Networks Site Reliability Engineer | London, UK | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8964939002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/qube-research-and-technologies-2027-placement-year-internship-70941319b181?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Sereact** | R&amp;D Intern – Humanoid Robotics &amp; Physical AI | Stuttgart Schockenriedstr. 17 | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/sereact/66e3b240-9f1d-4ab1-8911-297df65cb5b8) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sereact-gmbh-r-and-d-intern-humanoid-robotics-and-physical-ai-c5fa1e1876ce?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Texas Instruments** | DevOps SW Engineer for WiFi &amp; MCU System-on-Chip Hardware Development Group Intern | Ra'anana, Israel<br>רעננה, Israel | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25014498) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-devops-sw-engineer-for-wifi-and-mcu-system-7b2f1cf77a1a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
@@ -241,7 +240,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
-| **Allianz** | Intern, Equity AP - Limited to 6 months | Hong Kong | [![Apply](assets/apply.svg)](https://careers.allianz.com/global/en/job/110941) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/allianz-intern-equity-ap-limited-to-6-months-83ec1297f793?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Keyrock** | DeFi Quant Trader Intern (Credit) - London | Remote (UK) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/keyrock-defi-quant-trader-intern-credit-london-5dedd64bc83e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Innovation Quant Developer Intern (DeFi/Corporate Development) - London | Remote (UK) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/keyrock-innovation-quant-developer-intern-defi-corporate-64d70c6c0a7a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **ExodusPoint Capital** | Quantitative Internship – Hong Kong | Hong Kong | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/exoduspoint/jobs/8943351002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/exoduspoint-capital-quantitative-internship-hong-kong-2a4527d7c1b2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
