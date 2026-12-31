@@ -8,9 +8,9 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 646 internships by category
+### Browse 645 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (351) · 3 new today
+💻 **[Software Engineering](#-software-engineering)** (350) · 3 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (124)
 
@@ -243,7 +243,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **L3Harris Technologies** | Intern, Software/Cloud Engineer | Melbourne, FL |  | [![Apply](assets/apply.svg)](https://career-hcm20.ns2cloud.com/career?career_ns=job_listing&company=L3HHCM20&rcm_site_locale=en_US&career_job_req_id=38368) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/l3harris-technologies-intern-software-cloud-engineer-0a86b1612ce0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | **Lockheed Martin** | Job Title: Cyber Security Intern 🇺🇸 🛡️ | Cherry Hill, NJ | $23–⁠32/hr | [![Apply](assets/apply.svg)](https://lockheed.jobs.hr.cloud.sap/job/Cyber-Security-Intern/27121-en_US) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lockheed-martin-job-title-cyber-security-intern-38a1c14aff31?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | **M.C. Dean** | Software Engineer Intern 2026 - 2027 (Tysons, VA) | Tysons, VA | $18–⁠28/hr | [![Apply](assets/apply.svg)](https://careers.mcdean.com/jobs/35389/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/m-c-dean-inc-software-engineer-intern-2026-2027-tysons-va-56e02ba5a442?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
-| 🔥 **Motorola Solutions** | Audio Software Engineering Intern (Summer 2027) 🛂 🇺🇸 | Plantation, FL (hybrid) |  | [![Apply](assets/apply.svg)](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Plantation-FL/Audio-Software-Engineering-Intern--Summer-2027-_R71567) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/motorola-solutions-audio-software-engineering-intern-summer-2027-edb4ae389c71?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | **Persona AI** | Intern, Manipulation Engineer | Houston, TX |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/persona.ai/1e8d195c-e28e-423d-a06a-9eeb401ed4fc) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/persona-ai-intern-manipulation-engineer-cc6e0836318a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | ↳ | Intern, Reinforcement Learning Engineer | Pensacola, FL |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/persona.ai/2a136483-0d0c-4de3-a433-d4878b75dfcb) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/persona-ai-intern-reinforcement-learning-engineer-c29728865d31?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | **PIMCO** | 2027 Summer Intern - Technology Analyst, Software Engineering | Austin, TX | $53/hr | [![Apply](assets/apply.svg)](https://jobs.workable.com/view/bg2NR6Rtsxn9tDKyzTR6kw/2027-summer-intern---technology-analyst%2C-software-engineering-in-austin-at-pimco) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pimco-2027-summer-intern-technology-analyst-software-engineering-c16f8bd2714e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
