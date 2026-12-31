@@ -8,9 +8,9 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 657 internships by category
+### Browse 656 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (358)
+💻 **[Software Engineering](#-software-engineering)** (357)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (126)
 
@@ -335,7 +335,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Oceaneering** | 2027 Software Engineering Intern | Hanover, MD (hybrid) |  | [![Apply](assets/apply.svg)](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/11988) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/oceaneering-2027-software-engineering-intern-6dc3830648ac?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **QTS** | Summer 2027 Internship: Software Engineering &amp; DevOps 🇺🇸 | Ashburn, VA | $20–⁠30/hr | [![Apply](assets/apply.svg)](https://qtsdatacenters.wd5.myworkdayjobs.com/en-US/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/qts-summer-2027-internship-software-engineering-and-devops-ccd94c70c8a3?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Ralliant** | Software Architecture Intern (Summer 2027) | Beaverton, OR (hybrid) | $25–⁠30/hr | [![Apply](assets/apply.svg)](https://ralliant.eightfold.ai/careers/job/1133916626160) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ralliant-software-architecture-intern-summer-2027-fb5e31be84c2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Red River Employees Federal Credit Union** | Technology Intern | Texarkana, TX |  | [![Apply](assets/apply.svg)](https://recruiting.paylocity.com/Recruiting/Jobs/Details/4698386?listingId=74ef971b-05d3-4849-861c-dde32ab3e92d) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/red-river-employees-federal-credit-union-technology-intern-759749e4ec63?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Rivian and Volkswagen Group Technologies** | Technical Program Management Intern (Summer 2027) | Palo Alto, CA<br>Irvine, CA | $38–⁠51/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/rivianvw.tech/7dabfc30-b9b7-4227-a6f8-38f169f599aa) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rivian-and-volkswagen-group-technologies-technical-program-53483af18150?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Robinhood** | Enterprise Security Intern (Summer 2027) | Menlo Park, CA (hybrid) |  | [![Apply](assets/apply.svg)](https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/robinhood-enterprise-security-intern-summer-2027-8e79a4397d37?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Software Engineering Intern, iOS (Summer 2027) | Menlo Park, CA (hybrid) |  | [![Apply](assets/apply.svg)](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/robinhood-software-engineering-intern-ios-summer-2027-3f8c8c053d59?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
