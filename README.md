@@ -8,9 +8,9 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 643 internships by category
+### Browse 642 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (348) · 3 new today
+💻 **[Software Engineering](#-software-engineering)** (347) · 3 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (124)
 
@@ -365,7 +365,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Pebl** | ENGINTS1 - DevSecOps Intern | Palo Alto, CA | $28–⁠40/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/pebl/10c7b7d7-835c-46a9-b107-81577ed3c4a0) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pebl-engints1-devsecops-intern-a67a06e4ff4c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Roblox** | \[Summer 2027 Canada\] Software Engineer Intern, Engine | Vancouver, BC, Canada (hybrid) | $52/hr | [![Apply](assets/apply.svg)](https://careers.roblox.com/jobs/8386080?gh_jid=8386080) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/roblox-summer-2027-canada-software-engineer-intern-engine-a274652e0618?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Galaxy Digital** | 2027 Site Reliability Engineer Intern-Afton, Texas | Afton, TX |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/galaxydigitalservices/jobs/6265138004) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/galaxy-digital-2027-site-reliability-engineer-intern-afton-texas-60e80b3c6de0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Samsung Semiconductor** | Intern, SSD Firmware Engineer | San Jose, CA | $28–⁠68/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8208662003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/samsung-semiconductor-intern-ssd-firmware-engineer-2d1dc0032f7c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Illumio** | Security and Compliance Analyst Intern | Sunnyvale, CA | $37/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/illumio/8013747a-938c-41ef-9d5b-7b6188ae0b5c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/illumio-security-and-compliance-analyst-intern-07a5556dd7c7?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Warp** | Member of Technical Staff Intern - Robotics Learning | South San Francisco |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/warp-sciences/addb09af-18ab-4aa1-a7b5-861f8485e9a9) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/warp-member-of-technical-staff-intern-robotics-learning-fdcb3b7a3838?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Reliable Robotics Corporation** | Displays Engineer Intern (Summer 2027) | Mountain View, CA | $128K/yr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/reliable-robotics/6112c488-7072-4ce3-8c0f-645faa0e7cf9) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/reliable-robotics-corporation-displays-engineer-intern-summer-2027-cdec0bfcbfee?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
