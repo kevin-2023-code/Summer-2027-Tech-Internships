@@ -8,9 +8,9 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 656 internships by category
+### Browse 655 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (359) · 3 new today
+💻 **[Software Engineering](#-software-engineering)** (358) · 3 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (124)
 
@@ -333,7 +333,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Anduril Industries** | 2027 Business Systems Engineer Intern - AES | Costa Mesa, CA |  | [![Apply](assets/apply.svg)](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/anduril-industries-2027-business-systems-engineer-intern-aes-b153d09d5823?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **CACI International** | Digital Signal Processing Intern - Summer 2027 🛂 🛡️ | Sterling, VA | $45.9K–⁠91.9K/yr | [![Apply](assets/apply.svg)](https://searchcareers.caci.com/careers/job/1443154863182) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/caci-international-digital-signal-processing-intern-summer-2027-543ba00ae5c1?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Formlabs** | Business Systems Engineer Intern (Summer 2027) | Somerville, MA | $1,375–⁠1,825/wk | [![Apply](assets/apply.svg)](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/formlabs-business-systems-engineer-intern-summer-2027-972b540b3a05?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| 🔥 **Intel** | Compiler Engineer Graduate Intern | Folsom, CA (hybrid) | $111.1K/yr | [![Apply](assets/apply.svg)](https://intel.wd1.myworkdayjobs.com/External/job/US-California-Folsom/Compiler-Engineer-Graduate-Intern_JR0287520) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/intel-compiler-engineer-graduate-intern-1d7f2fb1c2d6?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Oceaneering** | 2027 Software Engineering Intern | Hanover, MD (hybrid) |  | [![Apply](assets/apply.svg)](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/11988) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/oceaneering-2027-software-engineering-intern-6dc3830648ac?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **QTS** | Summer 2027 Internship: Software Engineering &amp; DevOps 🇺🇸 | Ashburn, VA | $20–⁠30/hr | [![Apply](assets/apply.svg)](https://qtsdatacenters.wd5.myworkdayjobs.com/en-US/qts/job/US-VA-Ashburn-3-DC2/Summer-2027-Internship--Software-Engineering---DevOps_R2026-2591) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/qts-summer-2027-internship-software-engineering-and-devops-ccd94c70c8a3?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Ralliant** | Software Architecture Intern (Summer 2027) | Beaverton, OR (hybrid) | $25–⁠30/hr | [![Apply](assets/apply.svg)](https://ralliant.eightfold.ai/careers/job/1133916626160) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ralliant-software-architecture-intern-summer-2027-fb5e31be84c2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
