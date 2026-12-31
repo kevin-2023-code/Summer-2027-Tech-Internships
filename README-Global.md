@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 235 internships by category
+### Browse 236 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (99)
+💻 **[Software Engineering](#-software-engineering)** (100)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (75)
 
@@ -54,6 +54,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | --- | --- | --- | :---: | --- |
 | **Aspen Technology** | Intern- Chemical Engineering | Maharashtra, India | [![Apply](assets/apply.svg)](https://aspentech.wd5.myworkdayjobs.com/en-US/aspentech/job/Pune-EMR/Intern--Chemical-Engineering_R10080) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/aspen-technology-intern-chemical-engineering-d2a13386225b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **BMAT Music Innovators** | Software Engineering Intern - Orchestra Tour 2027 | Barcelona, Spain (hybrid) | [![Apply](assets/apply.svg)](https://apply.workable.com/j/121AE9FE06) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmat-music-innovators-software-engineering-intern-orchestra-tour-4dd789aff802?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| **StraitsX** | Software Engineer Intern, Transaction Experience | Singapore | [![Apply](assets/apply.svg)](https://grnh.se/pyse4yk2teu) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/straitsx-software-engineer-intern-transaction-experience-61bf2fcdf94c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Bending Spoons** | Software engineer, summer intern, London | London, UK | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1af2dd917559da834794c7) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-software-engineer-summer-intern-london-09a030c59002?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2d |
 | ↳ | Software engineer, summer intern, Madrid | Madrid, Spain | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1af28df11523eacc0006a9) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-software-engineer-summer-intern-madrid-0a743f15a11f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2d |
 | ↳ | Software engineer, summer intern, Warsaw | Warsaw, Poland | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1af2c3f11523eacc0006ac) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-software-engineer-summer-intern-warsaw-2db53f57128d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2d |
