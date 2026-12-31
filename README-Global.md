@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 236 internships by category
+### Browse 234 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (100)
+💻 **[Software Engineering](#-software-engineering)** (98)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (75)
 
@@ -109,8 +109,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Graphcore** | Cloud Software Engineering Intern 🛂 | Gdańsk, Poland | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/graphcore/jobs/8959826002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/graphcore-cloud-software-engineering-intern-77fc5dd5d26a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | **Pennylane** | Software Engineering Internship (CI, AI Security &amp; Engineering Factory) | Lyon<br>Paris<br>Bordeaux (hybrid) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/pennylane/89761a58-17dc-46a1-a5ce-ecc1e6aec93c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pennylane-sas-software-engineering-internship-ci-ai-security-41abd3843faa?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | **Engelhart** | Application Support Intern (software engineering sandwich placement year) | London, UK (hybrid) | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/engelhart/jobs/8429192) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/engelhart-application-support-intern-software-engineering-sandwich-9fa377375f80?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Fox Corporation** | Intern- Video Engineer | India | [![Apply](assets/apply.svg)](https://fox.wd1.myworkdayjobs.com/en-US/Domestic/job/IND-KA-Bengaluru/Intern--Video-Engineer_R50034404) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/fox-corporation-intern-video-engineer-4392472ba6dc?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| ↳ | Intern- Video Engineering | India | [![Apply](assets/apply.svg)](https://fox.wd1.myworkdayjobs.com/en-US/Domestic/job/IND-KA-Bengaluru/Intern--Video-Engineering_R50034403) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/fox-corporation-intern-video-engineering-1d01187b95ed?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Richpanel** | Full Stack Developer Intern | India | [![Apply](assets/apply.svg)](https://apply.workable.com/j/508B920E5F) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/richpanel-full-stack-developer-intern-7b03d2eb9699?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Agoda** | \[Tech Cooperative Internship 2027\] Software Engineer in Back End intern (6 months) | Singapore | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/agoda/jobs/8416604) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/agoda-tech-cooperative-internship-2027-software-engineer-in-back-10f6e69bb335?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Esri** | R&amp;D Internship – Developer Technology | Barcelona, ES | [![Apply](assets/apply.svg)](https://www.esri.com/careers/5298905007?gh_jid=5298905007) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/esri-r-and-d-internship-developer-technology-755064b18b62?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
