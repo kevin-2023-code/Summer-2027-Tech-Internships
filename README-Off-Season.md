@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 49 off-season internships by category
+### Browse 48 off-season internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (18)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (7)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (6)
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (11)
 
@@ -37,7 +37,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 > **Looking for something else?**
 >
 > 🏠 For internships in the United States & Canada, see the [main list](./README.md)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (234)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (235)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -81,7 +81,6 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 | **News Corp** | Spring 2027 Internship Program - Machine Learning Engineer Intern | Barcelona, Spain | Spring 2027 | €10/hr | [![Apply](assets/apply.svg)](https://careers.newscorp.com/barcelona-esp/spring-2027-internship-program-machine-learning-engineer-intern/38C03687A3604D038454DB9E76962FB9/job/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/news-corp-spring-2027-internship-program-machine-learning-engineer-3e2f74c0ed6c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 20d |
 | **Cboe Global Markets** | Data Analyst Intern, Equities Execution Consulting – Winter 2027 (Co-op/Internship), Toronto | Toronto, ON, Canada | Winter 2027 |  | [![Apply](assets/apply.svg)](https://careers.cboe.com/us/en/job/R-4895/Data-Analyst-Intern-Equities-Execution-Consulting-Winter-2027-Co-op-Internship-Toronto) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cboe-global-markets-data-analyst-intern-equities-execution-24497b707520?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 24d |
 | **4AG Robotics** | Multidisciplinary Data Analyst Co-op Student (Winter 2027) | Remote (British Columbia, CA) (hybrid) | Winter 2027 | $4,333–⁠5,373/mo | [![Apply](assets/apply.svg)](https://ats.rippling.com/4ag/jobs/c2c0e361-db18-452c-a7b2-d41f4ec0aacc) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/4ag-robotics-multidisciplinary-data-analyst-co-op-student-winter-bb125b833691?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 28d |
-| **Accenture** | Winter Internship - Canada 2027 | Ottawa, ON, Canada | Winter 2027 | C$25/hr | [![Apply](assets/apply.svg)](https://accenture.wd103.myworkdayjobs.com/avanadecareers/job/Ottawa-150-Elgin-St-Corp/Winter-Internship---Canada-2027_R00371984) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/accenture-winter-internship-canada-2027-c7bfa6989844?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **PwC** | Risk Services - Risk AI Services Off-Cycle Internship (Jul - Dec 27) 🛂 | Singapore | Jul–Dec |  | [![Apply](assets/apply.svg)](https://pwc.wd3.myworkdayjobs.com/en-US/Global_Campus_Careers/job/Singapore/Risk-Services---Risk-AI-Services-Off-Cycle-Internship--Jul---Dec-27-_777042WD) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/pwc-risk-services-risk-ai-services-off-cycle-internship-jul-dec-27-1e1ff4bd32c0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 
 ## 🔧 Hardware & Electrical Engineering

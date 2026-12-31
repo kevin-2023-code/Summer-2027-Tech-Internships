@@ -8,7 +8,7 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 234 internships by category
+### Browse 235 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (98)
 
@@ -18,7 +18,7 @@
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (18)
 
-📱 **[Product & Design](#-product--design)** (13)
+📱 **[Product & Design](#-product--design)** (14)
 
 🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (21)
 
@@ -30,6 +30,7 @@
 
 - 🔥 Big Tech — a technology company with 10,000+ employees
 - 🛂 Does not offer visa sponsorship
+- 🪪 Open only to citizens of the country, and at some employers its permanent residents
 - ✅ Offers visa sponsorship
 - 🎓 The title asks for an advanced degree (Master's or PhD)
 
@@ -279,6 +280,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **The Cigna Group** | User Experience Design -Co-Op/Intern (Non-US Only)- HIH 🪪 | Telangana, India | [![Apply](assets/apply.svg)](https://jobs.thecignagroup.com/us/en/job/CIGNUS26013786EXTERNALENUS/User-Experience-Design-Co-Op-Intern-Non-US-Only-HIH) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/the-cigna-group-user-experience-design-co-op-intern-non-us-only-hih-17be69f97a0e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Bending Spoons** | Product manager, summer intern, London | London, UK | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1ffc5e791fdb8d4d0fbc00) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-product-manager-summer-intern-london-563e1905265b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2d |
 | ↳ | Product manager, summer intern, Madrid | Madrid, Spain | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1ffc86629bf572ca702979) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-product-manager-summer-intern-madrid-a344050063a0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2d |
 | ↳ | Product manager, summer intern, Warsaw | Warsaw, Poland | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1ffca7af86d679bd9c0351) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-product-manager-summer-intern-warsaw-5b0e0e44784a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2d |
@@ -299,6 +301,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Aspen Technology** | Intern- Chemical Engineering | Maharashtra, India | [![Apply](assets/apply.svg)](https://aspentech.wd5.myworkdayjobs.com/en-US/aspentech/job/Pune-EMR/Intern--Chemical-Engineering_R10080) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/aspen-technology-intern-chemical-engineering-d2a13386225b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Caterpillar** | Engineering and Project Management 12 Month Industrial Placement Scheme | Shrewsbury, UK | [![Apply](assets/apply.svg)](https://careers.caterpillar.com/en/jobs/r0000388704/engineering-and-project-management-12-month-industrial-placement-scheme/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/caterpillar-engineering-and-project-management-12-month-industrial-5672a7d59388?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 4d |
 | **Parker Hannifin** | Intern Engineering (6 months) | Fribourg, Switzerland | [![Apply](assets/apply.svg)](https://parkercareers.ttcportals.com/jobs/18576753-intern-engineering-6-months?tm_job=70765-1A&tm_event=view&tm_company=1147) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/parker-hannifin-intern-engineering-6-months-1a4ff81fb134?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 17d |
 | **Capgemini Engineering** | Intern Mechanical Engineer | Zaragoza, Spain | [![Apply](assets/apply.svg)](https://www.capgemini.com/jobs/614599-es_ES_SAPBTP/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/capgemini-engineering-intern-mechanical-engineer-19a5299d2e5f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 20d |
@@ -307,7 +310,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Flyability** | Methods Engineer Intern | Paudex, Switzerland | [![Apply](assets/apply.svg)](https://apply.workable.com/j/03652DDD46) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/flyability-methods-engineer-intern-e21639b0fc73?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 24d |
 | **Hitachi Energy** | Internship Product Engineer SV | Japan (hybrid) | [![Apply](assets/apply.svg)](https://hitachi.wd1.myworkdayjobs.com/en-US/hitachi/job/Hitachi-Ibaraki-Japan/Internship-Product-Engineer-SV_R0152407) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/hitachi-energy-internship-product-engineer-sv-1acbe39f9abc?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 24d |
 | 🔥 **Amazon** | Data Center Engineering Operations Intern, AWS Infrastructure Operations | Kuala Lumpur, Malaysia | [![Apply](assets/apply.svg)](https://www.amazon.jobs/en/jobs/10618734/data-center-engineering-operations-intern-aws-infrastructure-operations) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-data-center-engineering-operations-intern-aws-infrastructure-5b353fa6f956?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
-| ↳ | Data Center Operations Tech Intern | Kuala Lumpur, Malaysia | [![Apply](assets/apply.svg)](https://www.amazon.jobs/en/jobs/10617526/data-center-operations-tech-intern) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amazon-data-center-operations-tech-intern-c454779d482c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **ICEYE** | Engineering Intern - HAPS | Valencia, Spain | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/iceye/f3bec424-a9e4-47b9-8377-e1c1ff80aa61) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/iceye-engineering-intern-haps-378d519ac924?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **NOV** | Vacation Intern - Engineering Student | Port Elizabeth, South Africa | [![Apply](assets/apply.svg)](https://egay.fa.us6.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/job/45933) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nov-vacation-intern-engineering-student-83ea581feec2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Texas Instruments** | Manufacturing Process Engineer Intern 🛂 | New Taipei City, Taiwan | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25015216) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-manufacturing-process-engineer-intern-fb9163c50909?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
