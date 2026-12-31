@@ -8,11 +8,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 655 internships by category
+### Browse 656 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (357)
+💻 **[Software Engineering](#-software-engineering)** (359) · 2 new today
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (125)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (124)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (5)
 
@@ -41,7 +41,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 > **Looking for something else?**
 >
 > 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (47)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (234)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (235)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -55,6 +55,8 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 
 | Company | Role | Location | Pay | Application | Age |
 | --- | --- | --- | --- | :---: | --- |
+| **Nuro** | 2027 Summer Intern, Embedded Software Engineer | Mountain View, CA |  | [![Apply](assets/apply.svg)](https://grnh.se/czp5gkw91us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nuro-2027-summer-intern-embedded-software-engineer-81dafc402692?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
+| **SAIC** | Junior Embedded Software Engineer Intern 🇺🇸 🛡️ | Panama City Beach, FL | $40K–⁠80K/yr | [![Apply](assets/apply.svg)](https://jobs.saic.com/jobs/18609659-junior-embedded-software-engineer-intern?bid=336&tm_company=2520&tm_event=view&tm_job=2620251) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/saic-junior-embedded-software-engineer-intern-45558fef08f5?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 0d |
 | **Haemonetics** | Internship - DevOps (Hybrid, Boston) 🛂 | Boston, MA (hybrid) | $21–⁠36/hr | [![Apply](assets/apply.svg)](https://haemonetics.wd5.myworkdayjobs.com/en-US/HAE/job/Boston-MA/Internship---DevOps--Hybrid--Boston-_R11353) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/haemonetics-internship-devops-hybrid-boston-5ab0274a82aa?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | 🔥 **Palo Alto Networks** | Intern - Software Engineer 🛂 | Santa Clara, CA |  | [![Apply](assets/apply.svg)](https://paloaltonetworks.wd5.myworkdayjobs.com/v3d8g2l6s9y4x1m7/job/Office---USA---CA---Headquarters/Intern---Software-Engineer_JR-022487) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/palo-alto-networks-intern-software-engineer-e19958e63047?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Core4ce Careers** | Cyber Defense Research Intern | Remote (US) |  | [![Apply](assets/apply.svg)](https://jobs.silkroad.com/Core4ce/Careers/jobs/1513) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/core4ce-careers-cyber-defense-research-intern-dfb023259bf8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2d |
@@ -480,7 +482,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | 🔥 **Cisco** | Software Engineer Data &amp; AI I (Intern) – United States | Fulton, MD |  | [![Apply](assets/apply.svg)](https://careers.cisco.com/global/en/job/2033704) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/cisco-software-engineer-data-and-ai-i-intern-united-states-64507211b951?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 21d |
 | **Mackenzie Investments** | Summer Intern 2027 - Data Science (Toronto Office) | Greater Toronto Area, Canada (hybrid) | $49K–⁠51K/yr | [![Apply](assets/apply.svg)](https://careersen-mackenzieinvestments.icims.com/jobs/6746/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/mackenzie-investments-summer-intern-2027-data-science-toronto-d6e8cc555fea?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 21d |
 | **Rockwell Automation** | Co-op, Robotics Research – Computer Vision (Summer 2027) 🛂 | Waterloo, ON, Canada | $20–⁠32/hr | [![Apply](assets/apply.svg)](https://rockwellautomation.wd1.myworkdayjobs.com/en-US/External_Rockwell_Automation/job/Waterloo-Ontario-Canada/Co-op--Robotics-Research---Computer-Vision--Summer-2027-_R26-9111-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rockwell-automation-co-op-robotics-research-computer-vision-summer-d829c22fddfa?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 21d |
-| **EPRI** | Energy Supply Student Internship: Data Analytics and Data Science | Charlotte, NC | $16–⁠29/hr | [![Apply](assets/apply.svg)](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Data-Analytics-and-Data-Science--_REQ-4209) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/epri-energy-supply-student-internship-data-analytics-and-data-912f2a287f3c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | **Iridium** | Data Engineering Internship – Summer 2027 🇺🇸 | Chandler, AZ (hybrid) | $26/hr | [![Apply](assets/apply.svg)](https://careers-iridium.icims.com/jobs/5353/data-engineering-internship-%E2%80%93-summer-2027/job?in_iframe=1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/iridium-data-engineering-internship-summer-2027-51e60c9f13b4?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | **Lucid Motors** | Intern, IT AI Engineering, Summer 2027 🛂 | Newark, CA | $41–⁠57/hr | [![Apply](assets/apply.svg)](https://grnh.se/v48nh4ke7us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lucid-motors-intern-it-ai-engineering-summer-2027-215cf130f829?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |
 | **Persona AI** | Intern, Machine Learning Engineer | Houston, TX |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/persona.ai/ed9a7425-9798-471e-b46a-fefd59570630) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/persona-ai-intern-machine-learning-engineer-16536b881aab?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 22d |

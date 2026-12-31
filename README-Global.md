@@ -8,17 +8,17 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 234 internships by category
+### Browse 235 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (98)
+💻 **[Software Engineering](#-software-engineering)** (99)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (75)
 
-📈 **[Quantitative Finance](#-quantitative-finance)** (9)
+📈 **[Quantitative Finance](#-quantitative-finance)** (10)
 
 🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (18)
 
-📱 **[Product & Design](#-product--design)** (14)
+📱 **[Product & Design](#-product--design)** (13)
 
 🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (20)
 
@@ -54,6 +54,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | --- | --- | --- | :---: | --- |
 | **Aspen Technology** | Intern- Chemical Engineering | Maharashtra, India | [![Apply](assets/apply.svg)](https://aspentech.wd5.myworkdayjobs.com/en-US/aspentech/job/Pune-EMR/Intern--Chemical-Engineering_R10080) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/aspen-technology-intern-chemical-engineering-d2a13386225b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **BMAT Music Innovators** | Software Engineering Intern - Orchestra Tour 2027 | Barcelona, Spain (hybrid) | [![Apply](assets/apply.svg)](https://apply.workable.com/j/121AE9FE06) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmat-music-innovators-software-engineering-intern-orchestra-tour-4dd789aff802?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
+| **SolarWinds** | Solutions Engineering Intern | Cork, Ireland | [![Apply](assets/apply.svg)](https://grnh.se/7t4bbohk5us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/solarwinds-solutions-engineering-intern-4fe653972f88?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **StraitsX** | Software Engineer Intern, Transaction Experience | Singapore | [![Apply](assets/apply.svg)](https://grnh.se/pyse4yk2teu) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/straitsx-software-engineer-intern-transaction-experience-61bf2fcdf94c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Bending Spoons** | Software engineer, summer intern, London | London, UK | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1af2dd917559da834794c7) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-software-engineer-summer-intern-london-09a030c59002?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2d |
 | ↳ | Software engineer, summer intern, Madrid | Madrid, Spain | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1af28df11523eacc0006a9) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-software-engineer-summer-intern-madrid-0a743f15a11f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2d |
@@ -239,6 +240,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **ENGIE** | Intern - Weather &amp; Energy Trader | La Garenne-Colombes, France | [![Apply](assets/apply.svg)](https://jobs.engie.com/default/job/Intern-Weather-&-Energy-Trader/76711-fr_FR) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/engie-intern-weather-and-energy-trader-cd7a8bbc07bd?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Keyrock** | DeFi Quant Trader Intern (Credit) - London | Remote (UK) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/Keyrock/959a9226-816b-4894-80e6-feaa79018d03) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/keyrock-defi-quant-trader-intern-credit-london-5dedd64bc83e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Innovation Quant Developer Intern (DeFi/Corporate Development) - London | Remote (UK) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/Keyrock/99a38fdd-4250-42b9-a92b-5c0f48d563fd) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/keyrock-innovation-quant-developer-intern-defi-corporate-64d70c6c0a7a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **ExodusPoint Capital** | Quantitative Internship – Hong Kong | Hong Kong | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/exoduspoint/jobs/8943351002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/exoduspoint-capital-quantitative-internship-hong-kong-2a4527d7c1b2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
@@ -289,7 +291,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **Roche** | Internship: International Product Manager Intern in Neurology (12 months in Rotkreuz) | Zug, Switzerland | [![Apply](assets/apply.svg)](https://careers.roche.com/de/de/job/202611-130294) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/roche-internship-international-product-manager-intern-in-neurology-e2e1edc98161?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 24d |
 | **IDT Corporation** | Intern Technical Product Manager/ BA | Minsk (hybrid) | [![Apply](assets/apply.svg)](https://jobs.lever.co/idt/d08942bd-83ae-49d4-b252-18dcf4e66d3f) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/idt-corporation-intern-technical-product-manager-ba-691b803c2978?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 27d |
 | **Doctolib** | Product Marketing &amp; UX/UI Intern (x/f/m) - Milan | Milan (hybrid) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/doctolib/476f15c8-a4a8-4696-9205-70701e3fa22f) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/doctolib-product-marketing-and-ux-ui-intern-x-f-m-milan-2ad6a4da9076?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 28d |
-| **BNY** | 2027 BNY Summer Internship Program - Product Management - Hong Kong | Hong Kong | [![Apply](assets/apply.svg)](https://eofe.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_3001/requisitions/preview/84560) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bny-2027-bny-summer-internship-program-product-management-hong-kong-f68e950a9753?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Zynga** | AI Artist Intern (UI) - Socialpoint | Barcelona, Spain (hybrid) | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/zyngacareers/jobs/6269988004) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/zynga-ai-artist-intern-ui-socialpoint-d963359d34ae?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **G-P** | Product Management Intern – AI &amp; Analytics | Remote (India) | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/globalizationpartners/jobs/8207500003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/globalizationpartners-product-management-intern-ai-and-analytics-dc2d59029fee?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Thatgamecompany** | Game Designer Intern | China - Shanghai | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/thatgamecompany/b4b954bd-475a-422f-85fc-b47c32c55c19) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/thatgamecompany-game-designer-intern-a5af0777cf18?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
