@@ -10,7 +10,7 @@
 
 ### Browse 235 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (98)
+💻 **[Software Engineering](#-software-engineering)** (99)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (75)
 
@@ -20,7 +20,7 @@
 
 📱 **[Product & Design](#-product--design)** (14)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (21)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (20)
 
 ---
 
@@ -52,6 +52,7 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
+| **Aspen Technology** | Intern- Chemical Engineering | Maharashtra, India | [![Apply](assets/apply.svg)](https://aspentech.wd5.myworkdayjobs.com/en-US/aspentech/job/Pune-EMR/Intern--Chemical-Engineering_R10080) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/aspen-technology-intern-chemical-engineering-d2a13386225b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **BMAT Music Innovators** | Software Engineering Intern - Orchestra Tour 2027 | Barcelona, Spain (hybrid) | [![Apply](assets/apply.svg)](https://apply.workable.com/j/121AE9FE06) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bmat-music-innovators-software-engineering-intern-orchestra-tour-4dd789aff802?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Bending Spoons** | Software engineer, summer intern, London | London, UK | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1af2dd917559da834794c7) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-software-engineer-summer-intern-london-09a030c59002?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2d |
 | ↳ | Software engineer, summer intern, Madrid | Madrid, Spain | [![Apply](assets/apply.svg)](https://opportunities.bendingspoons.com/positions/6b1af28df11523eacc0006a9) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/bending-spoons-software-engineer-summer-intern-madrid-0a743f15a11f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2d |
@@ -301,7 +302,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 
 | Company | Role | Location | Application | Age |
 | --- | --- | --- | :---: | --- |
-| **Aspen Technology** | Intern- Chemical Engineering | Maharashtra, India | [![Apply](assets/apply.svg)](https://aspentech.wd5.myworkdayjobs.com/en-US/aspentech/job/Pune-EMR/Intern--Chemical-Engineering_R10080) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/aspen-technology-intern-chemical-engineering-d2a13386225b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1d |
 | **Caterpillar** | Engineering and Project Management 12 Month Industrial Placement Scheme | Shrewsbury, UK | [![Apply](assets/apply.svg)](https://careers.caterpillar.com/en/jobs/r0000388704/engineering-and-project-management-12-month-industrial-placement-scheme/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/caterpillar-engineering-and-project-management-12-month-industrial-5672a7d59388?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 4d |
 | **Parker Hannifin** | Intern Engineering (6 months) | Fribourg, Switzerland | [![Apply](assets/apply.svg)](https://parkercareers.ttcportals.com/jobs/18576753-intern-engineering-6-months?tm_job=70765-1A&tm_event=view&tm_company=1147) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/parker-hannifin-intern-engineering-6-months-1a4ff81fb134?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 17d |
 | **Capgemini Engineering** | Intern Mechanical Engineer | Zaragoza, Spain | [![Apply](assets/apply.svg)](https://www.capgemini.com/jobs/614599-es_ES_SAPBTP/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/capgemini-engineering-intern-mechanical-engineer-19a5299d2e5f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 20d |
