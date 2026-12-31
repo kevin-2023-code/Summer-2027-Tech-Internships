@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 234 internships by category
+### Browse 233 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (98)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (75)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (74)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (10)
 
@@ -199,7 +199,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | 🔥 **Apple** | Computer Vision / Machine Learning Intern (Video Reasoning &amp; Photography Intelligence) | Beijing, China | [![Apply](assets/apply.svg)](https://jobs.apple.com/en-us/details/200697411/computer-vision-machine-learning-intern-video-reasoning-photography-intelligence) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apple-computer-vision-machine-learning-intern-video-reasoning-ff06364b54aa?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | ↳ | Machine Learning Engineer Intern, Video Generation | Beijing, China | [![Apply](assets/apply.svg)](https://jobs.apple.com/en-us/details/200697433/machine-learning-engineer-intern-video-generation) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apple-machine-learning-engineer-intern-video-generation-c4c3da8f984c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | **Rocket Factory Augsburg** | Intern (m/f/d) Propulsion Test Data Engineer | Augsburg, Germany | [![Apply](assets/apply.svg)](https://grnh.se/jep3lqy2teu) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rocket-factory-augsburg-ag-intern-m-f-d-propulsion-test-data-30c4e60fded4?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
-| 🔥 **Apple** | Machine Learning Research Intern (PhD), Science of Training, Cambridge UK 🎓 | Cambridge, UK | [![Apply](assets/apply.svg)](https://jobs.apple.com/en-us/details/200697050/machine-learning-research-intern-phd-science-of-training-cambridge-uk) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/apple-machine-learning-research-intern-phd-science-of-training-af9d3906b142?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Engelhart** | AI &amp; Agentic Platform Intern (AI &amp; software engineering sandwich placement year) | London, UK (hybrid) | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/engelhart/jobs/8429849) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/engelhart-ai-and-agentic-platform-intern-ai-and-software-fe5c75ad0c57?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Data Engineer Intern (sandwich placement year) | London, UK (hybrid) | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/engelhart/jobs/8430171) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/engelhart-data-engineer-intern-sandwich-placement-year-6f4e3d351a95?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Woven by Toyota** | AI / ML Engineer, Digital Twin Platform (Internship) | Tokyo, Japan | [![Apply](assets/apply.svg)](https://jobs.lever.co/woven-by-toyota/e56cc0db-ba40-4899-b618-fc17fb82f4b8) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/woven-by-toyota-ai-ml-engineer-digital-twin-platform-internship-ab4c000dfe98?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |

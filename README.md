@@ -8,9 +8,9 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 645 internships by category
+### Browse 643 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (350) · 3 new today
+💻 **[Software Engineering](#-software-engineering)** (348) · 3 new today
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (124)
 
@@ -41,7 +41,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 > **Looking for something else?**
 >
 > 🍂 For winter, spring and fall terms, see [README-Off-Season.md](./README-Off-Season.md) (45)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (234)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (233)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -327,7 +327,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **RFA Engineering** | Software Engineering Intern - Summer 2027 | Dubuque, IA | $24–⁠28/hr | [![Apply](assets/apply.svg)](https://recruiting2.ultipro.com/rfa1000rfae/JobBoard/c6360fd1-bd6a-45b8-984f-6d7b65050c8b/OpportunityDetail?opportunityId=1037753a-6f29-4796-93b0-ca64925643cc) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rfa-engineering-software-engineering-intern-summer-2027-995a316e6c15?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | **Sagesure** | UX Research Intern 🛂 | Jersey City, NJ |  | [![Apply](assets/apply.svg)](https://www.sagesure.com/careers/current-job-openings/?gh_jid=4728685006) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sagesure-ux-research-intern-634e835b6c84?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
 | **Spotlight** | Software Development Intern | Kansas City, MO |  | [![Apply](assets/apply.svg)](https://careers.spotlightar.com/jobs/751591-software-development-intern) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/spotlight-software-development-intern-1521f0c30adc?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
-| **Amentum** | DOD SkillBridge Intern - Software Engineering | Houston, TX |  | [![Apply](assets/apply.svg)](https://www.amentumcareers.com/jobs/dod-skillbridge-intern-software-engineering-houston-texas-united-states) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/amentum-dod-skillbridge-intern-software-engineering-fff0ef9d3582?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Anduril Industries** | 2027 Business Systems Engineer Intern - AES | Costa Mesa, CA |  | [![Apply](assets/apply.svg)](https://boards.greenhouse.io/andurilindustries/jobs/5275848007?gh_jid=5275848007) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/anduril-industries-2027-business-systems-engineer-intern-aes-b153d09d5823?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Formlabs** | Business Systems Engineer Intern (Summer 2027) | Somerville, MA | $1,375–⁠1,825/wk | [![Apply](assets/apply.svg)](https://careers.formlabs.com/job/8434896/apply/?gh_jid=8434896) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/formlabs-business-systems-engineer-intern-summer-2027-972b540b3a05?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Oceaneering** | 2027 Software Engineering Intern | Hanover, MD (hybrid) |  | [![Apply](assets/apply.svg)](https://ebfr.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_xx/requisitions/preview/11988) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/oceaneering-2027-software-engineering-intern-6dc3830648ac?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
@@ -335,7 +334,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Rivian and Volkswagen Group Technologies** | Technical Program Management Intern (Summer 2027) | Palo Alto, CA<br>Irvine, CA | $38–⁠51/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/rivianvw.tech/7dabfc30-b9b7-4227-a6f8-38f169f599aa) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rivian-and-volkswagen-group-technologies-technical-program-53483af18150?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Robinhood** | Enterprise Security Intern (Summer 2027) | Menlo Park, CA (hybrid) |  | [![Apply](assets/apply.svg)](https://boards.greenhouse.io/robinhood/jobs/8383312?t=gh_src=&gh_jid=8383312) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/robinhood-enterprise-security-intern-summer-2027-8e79a4397d37?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Software Engineering Intern, iOS (Summer 2027) | Menlo Park, CA (hybrid) |  | [![Apply](assets/apply.svg)](https://boards.greenhouse.io/robinhood/jobs/8417735?t=gh_src=&gh_jid=8417735) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/robinhood-software-engineering-intern-ios-summer-2027-3f8c8c053d59?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **West Bend Insurance Company** | Summer 2027 Intern - IT Software Engineer | West Bend, WI |  | [![Apply](assets/apply.svg)](https://careers-thesilverlining.icims.com/jobs/3752/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/west-bend-insurance-company-summer-2027-intern-it-software-engineer-f24a516437a5?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Xerox** | AI Vibe Coding Internship | Chicago, IL (hybrid) |  | [![Apply](assets/apply.svg)](https://xerox.avature.net/en_US/careers/JobDetail/AI-Vibe-Coding-Internship/52703) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/xerox-ai-vibe-coding-internship-5502e9aa876b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Blacksmith** | Software Engineering Intern | New York, NY | $80/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/Blacksmith/0536033c-4e6a-4aa5-8418-d412a4ae6374) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/blacksmith-software-engineering-intern-ae2187e74852?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Netic** | Software Engineer, Intern | San Francisco, CA | $145K–⁠175K/yr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/netic/4fdf0ad2-7cc7-465d-8045-80adf42e90f1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/netic-software-engineer-intern-b3cdacba85a2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
