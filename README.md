@@ -8,11 +8,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 656 internships by category
+### Browse 655 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (357)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (126)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (125)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (5)
 
@@ -511,7 +511,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Snorkel AI** | Research Internship — Human AI Systems | San Francisco, CA<br>New York, NY (hybrid) |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/snorkelai/jobs/6275141004) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/snorkel-ai-research-internship-human-ai-systems-8c3a84fa906d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Texas Instruments** | Machine Learning Research Engineering Intern - Kilby Labs | Dallas, TX |  | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25020328) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-machine-learning-research-engineering-intern-edac78cd0add?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Wayve** | Intern, Spatial AI | Vancouver, BC, Canada<br>Sunnyvale, CA | C$190K/yr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/wayve/4647155f-9251-4dd8-90e7-66acf43da25d) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wayve-intern-spatial-ai-6b8b01abc0b1?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Zoox** | PhD Data Scientist Intern \[Summer 2027\] 🎓 | Boston, MA<br>Foster City, CA | $8,500–⁠10.5K/mo | [![Apply](assets/apply.svg)](https://jobs.lever.co/zoox/1e4756a9-74a7-4406-b5d5-6c708db9d92d) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/zoox-phd-data-scientist-intern-summer-2027-c6824b746e67?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **PatientPoint - Invite Only** | Data Governance Engineer Intern | Cincinnati, OH (hybrid) |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/patientpointinviteonly/jobs/4758455005) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/patientpoint-invite-only-data-governance-engineer-intern-8bac0f1c57e1?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | 🔥 **Texas Instruments** | Systems Engineering Intern - Edge AI | Dallas, TX |  | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25016332) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-systems-engineering-intern-edge-ai-76f7d12673cd?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Lucid Motors** | Sales Strategy, Planning &amp; Analytics Intern | Amsterdam, NH |  | [![Apply](assets/apply.svg)](https://lucidmotors.com/careers/search/5306856007?gh_jid=5306856007) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/lucidmotors-sales-strategy-planning-and-analytics-intern-2d4a91fc684d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
