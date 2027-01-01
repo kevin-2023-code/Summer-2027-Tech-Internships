@@ -8,11 +8,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 634 internships by category
+### Browse 633 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (344)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (123)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (122)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (5)
 
@@ -528,7 +528,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Genmd** | Member of Technical Staff Intern, Applied AI | Palo Alto, CA | $45–⁠60/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/genmd/47c4fc76-f21f-402b-9d5c-45bafe30aa2c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/genmd-member-of-technical-staff-intern-applied-ai-4df6d62088a7?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Samsung Semiconductor** | Intern, AI Application Engineer | Folsom, CA | $28–⁠68/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8163994003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/samsung-semiconductor-intern-ai-application-engineer-d00b92251d9b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Divergent** | Summer 2027 Production Business Intelligence Intern | Torrance, CA | $39–⁠45/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/divergent/jobs/5393537008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/divergent-summer-2027-production-business-intelligence-intern-5e690104a12f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
-| **Flagship Pioneering** | Flagship Pioneering ML Internship | Cambridge, MA | $7,000–⁠9,000/mo | [![Apply](assets/apply.svg)](https://boards.greenhouse.io/flagshippioneeringinc/jobs/8782467002?gh_jid=8782467002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/flagship-pioneering-inc-flagship-pioneering-ml-internship-6dcf782ac9b7?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 📈 Quantitative Finance
 
