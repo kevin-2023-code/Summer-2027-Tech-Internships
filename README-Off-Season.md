@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 43 off-season internships by category
+### Browse 42 off-season internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (17)
+💻 **[Software Engineering](#-software-engineering)** (16)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (5)
 
@@ -67,7 +67,6 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 | **G-P** | Software Engineering Intern (6-Month Placement: January – June 2027) | Remote (Ireland) | Jan–Jun 2027 |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/globalizationpartners/jobs/8205550003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/globalizationpartners-software-engineering-intern-6-month-placement-4513bd9bbc9e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Skydio** | Hardware In Loop (HIL) Software Engineer Intern - Winter 2027 | San Mateo, CA | Winter 2027 |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/skydio/add7fd86-78e6-483e-98cd-cdfc1029fded) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/skydio-hardware-in-loop-hil-software-engineer-intern-winter-2027-1c90629d2e37?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Brave** | Software Engineering Intern - Waterloo University - Winter Session | Remote (Canada) | Winter |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/brave/jobs/8360001) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/brave-software-engineering-intern-waterloo-university-winter-b300fe4ac784?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Varda Space Industries** | Site Reliability Internship - Spring 2027 | El Segundo, CA | Spring 2027 |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/vardaspace/jobs/7824814003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/varda-space-industries-site-reliability-internship-spring-2027-1616fa043fed?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 🤖 Data Science, AI & Machine Learning
 
