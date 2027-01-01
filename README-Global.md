@@ -8,7 +8,7 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 230 internships by category
+### Browse 229 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (98)
 
@@ -16,7 +16,7 @@
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (10)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (18)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (17)
 
 📱 **[Product & Design](#-product--design)** (13)
 
@@ -269,7 +269,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | 🔥 **Texas Instruments** | Design Verification Engineering Intern 🛂 | Oulu, Finland | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25019766) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-design-verification-engineering-intern-ec48aa0732f9?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Layout Engineering Intern | Oulu, Finland | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25012986) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-layout-engineering-intern-154fb64f94b2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Validation Engineering Intern | Oulu, Finland | [![Apply](assets/apply.svg)](https://edbz.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/25012963) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/texas-instruments-validation-engineering-intern-4433b4d60158?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Axelera AI** | Hardware Lab Engineer Intern 🛂 | Florence | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/axelera/cac5f1c7-2eb7-4bfe-b67f-dfc23dc59c16) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/axelera-ai-hardware-lab-engineer-intern-81fb9d1de0ca?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 📱 Product & Design
 
