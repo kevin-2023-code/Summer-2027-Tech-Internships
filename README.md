@@ -8,7 +8,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 637 internships by category
+### Browse 634 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (344)
 
@@ -16,7 +16,7 @@ Use this list to find **tech internships** in software engineering, data science
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (5)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (57)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (54)
 
 📱 **[Product & Design](#-product--design)** (15)
 
@@ -602,9 +602,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Rivian and Volkswagen Group Technologies** | Mechatronics Lab Engineering Intern (January - August 2027) | Vancouver, BC, Canada | C$30–⁠34/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/rivianvw.tech/e1647212-5d09-4877-a172-da50ae46dfe8) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/rivian-and-volkswagen-group-technologies-mechatronics-lab-3503fcbfdd96?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Toyota Research Institute** | Robotics Intern, Mechanical Engineering | Cambridge, MA (hybrid) |  | [![Apply](assets/apply.svg)](https://jobs.lever.co/tri/8955d154-acfc-4e6b-a68c-14f1438034c9) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/toyota-research-institute-robotics-intern-mechanical-engineering-15d3c16e2891?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Clean Harbors** | Electrical Engineer Intern - Summer 2027 | Fallon, NV<br>El Dorado, AR |  | [![Apply](assets/apply.svg)](https://epyc.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX/job/168340) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/clean-harbors-electrical-engineer-intern-summer-2027-08e83d8d6f6e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Zoox** | Hardware Engineer Intern, Manufacturing Operations \[Summer 2027\] | Foster City, CA | $6,500–⁠8,500/mo | [![Apply](assets/apply.svg)](https://jobs.lever.co/zoox/53f5297a-fe30-4e1e-ab1c-96db5b23eded) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/zoox-hardware-engineer-intern-manufacturing-operations-summer-2027-bb979d41b4d1?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
-| ↳ | Hardware Engineer Intern, Vehicle Development \[Summer 2027\] | Foster City, CA | $6,500–⁠8,500/mo | [![Apply](assets/apply.svg)](https://jobs.lever.co/zoox/0accbf9e-9b09-4733-b495-fb6dce13ba62) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/zoox-hardware-engineer-intern-vehicle-development-summer-2027-98721d5b63e9?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
-| ↳ | Hardware Engineer Intern, Vehicle Systems \[Summer 2027\] | Foster City, CA | $6,500–⁠8,500/mo | [![Apply](assets/apply.svg)](https://jobs.lever.co/zoox/0c32245b-f51d-40d2-8e57-a0be1b744c5b) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/zoox-hardware-engineer-intern-vehicle-systems-summer-2027-a603a2a49f45?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 📱 Product & Design
 
