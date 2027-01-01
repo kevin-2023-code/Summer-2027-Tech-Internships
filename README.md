@@ -8,11 +8,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 633 internships by category
+### Browse 631 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (344)
+💻 **[Software Engineering](#-software-engineering)** (343)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (122)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (121)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (5)
 
@@ -235,7 +235,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Dassault Systèmes** | INTERNSHIP: Structures Software Engineer | Johnston, RI (hybrid) | $22–⁠40/hr | [![Apply](assets/apply.svg)](https://www.3ds.com/careers/jobs/internship-structures-software-engineer-551145) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/dassault-systemes-internship-structures-software-engineer-25cf93ddc72e?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 23d |
 | **EPRI** | Energy Supply Student Internship: Operational Technology (OT) Cyber Security | Charlotte, NC | $16–⁠29/hr | [![Apply](assets/apply.svg)](https://vhr-epri.wd1.myworkdayjobs.com/epricareers/job/Charlotte-NC/Energy-Supply-Student-Internship--Operational-Technology--OT--Cyber-Security_REQ-4208) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/epri-energy-supply-student-internship-operational-technology-ot-5b9ab5a7cd0f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 23d |
 | **Forward** | Productivity Engineering Intern | Santa Clara, CA |  | [![Apply](assets/apply.svg)](https://grnh.se/sogl88pc3us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/forward-productivity-engineering-intern-b53c530bc2fa?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 23d |
-| ↳ | Software Engineer Intern, Java – Apps Team | Santa Clara, CA |  | [![Apply](assets/apply.svg)](https://grnh.se/t6mhxqhx3us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/forward-software-engineer-intern-java-apps-team-9a515a66fe6b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 23d |
 | **General Dynamics Mission Systems** | Software Intern Engineer for Crypto and Cross Domain Solutions 🇺🇸 🛡️ | Scottsdale, AZ |  | [![Apply](assets/apply.svg)](https://careers-gdms.icims.com/jobs/88302/job) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/general-dynamics-mission-systems-software-intern-engineer-a4b63a3ccf1b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 23d |
 | **GreenLancer Energy** | Software Engineer Intern - Summer 2027 Internship 🛂 | Detroit, MI | $20/hr | [![Apply](assets/apply.svg)](https://ats.rippling.com/greenlancer/jobs/2881d279-dd39-48d8-a046-e970829c6bdc) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/greenlancer-energy-inc-software-engineer-intern-summer-2027-d23d7cd31ff9?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 23d |
 | **Intuitive Machines** | Intern, Flight Software Engineering 🛂 | Palo Alto, CA<br>San Jose, CA |  | [![Apply](assets/apply.svg)](https://intuitivemachines.wd115.myworkdayjobs.com/en-US/lanterisspace/job/Palo-Alto-CA/Intern--Flight-Software-Engineering_R24633) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/intuitive-machines-intern-flight-software-engineering-e6baf3c9a2f6?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 23d |
@@ -527,7 +526,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Engramme** | Machine Learning Engineer (Co-op / extended internship) | San Francisco, CA |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/engramme/36691537-e0fd-4aa9-9fcd-2618b433fac1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/engramme-machine-learning-engineer-co-op-extended-internship-fd14dec28e57?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Genmd** | Member of Technical Staff Intern, Applied AI | Palo Alto, CA | $45–⁠60/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/genmd/47c4fc76-f21f-402b-9d5c-45bafe30aa2c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/genmd-member-of-technical-staff-intern-applied-ai-4df6d62088a7?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Samsung Semiconductor** | Intern, AI Application Engineer | Folsom, CA | $28–⁠68/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8163994003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/samsung-semiconductor-intern-ai-application-engineer-d00b92251d9b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Divergent** | Summer 2027 Production Business Intelligence Intern | Torrance, CA | $39–⁠45/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/divergent/jobs/5393537008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/divergent-summer-2027-production-business-intelligence-intern-5e690104a12f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 📈 Quantitative Finance
 
