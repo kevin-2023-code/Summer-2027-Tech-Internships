@@ -8,11 +8,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 639 internships by category
+### Browse 638 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (345)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (124)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (123)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (5)
 
@@ -446,7 +446,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Tesla** | Internship, Machine Learning Software Engineer, Information Security (Summer 2027) | Bellevue, WA | $38–⁠50/hr | [![Apply](assets/apply.svg)](https://www.tesla.com/careers/search/job/293242) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tesla-internship-machine-learning-software-engineer-information-def2bac1f495?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 15d |
 | **Instacart** | Machine Learning Engineer, PhD Intern 🎓 | Remote (US) |  | [![Apply](assets/apply.svg)](https://instacart.careers/job/?gh_jid=8487902) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/instacart-machine-learning-engineer-phd-intern-68ff79638d64?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 16d |
 | **Metropolitan Transportation Authority** | Open Data Engineer, Emerging Talent Intern (Summer) 🛂 | New York, NY |  | [![Apply](assets/apply.svg)](https://jobs.jobvite.com/metropolitantransportationauthority/job/otDdBfwE) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/metropolitan-transportation-authority-open-data-engineer-emerging-d0d6fefcaa70?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 16d |
-| **Netradyne** | AI Research &amp; Engineering Intern-1 | San Diego, CA (hybrid) |  | [![Apply](assets/apply.svg)](https://grnh.se/8ipr64tu5us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/netradyne-ai-research-and-engineering-intern-1-26b58f17d597?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 16d |
 | **TerraPower** | AI Developer Intern 🇺🇸 | Bellevue, WA | $23–⁠29/hr | [![Apply](assets/apply.svg)](https://grnh.se/900kzfym9us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/terrapower-ai-developer-intern-5d15a172b2f4?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 16d |
 | **Woven by Toyota** | Machine Learning Platform Engineer (Internship) | Palo Alto, CA | $30–⁠55/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/woven-by-toyota/bdfc9bba-b623-4c73-a45e-88341a15bc4c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/woven-by-toyota-machine-learning-platform-engineer-internship-5a5f023bd4f1?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 16d |
 | **WPS** | Data &amp; AI Governance Analyst Intern- Summer 2027 🇺🇸 | Madison, WI (hybrid) | $20–⁠22/hr | [![Apply](assets/apply.svg)](https://recruiting2.ultipro.com/WIS1003/JobBoard/e6da0c90-f987-63dc-99a9-fb8c9014f57e/OpportunityDetail?opportunityId=63d9146b-6588-450f-9b4f-10dd8fc1bdfc) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/wps-data-and-ai-governance-analyst-intern-summer-2027-5038a9a9de00?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 16d |
