@@ -8,11 +8,11 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 232 internships by category
+### Browse 231 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (98)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (73)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (72)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (10)
 
@@ -228,7 +228,6 @@ _Roles outside the United States & Canada, and roles whose country the catalog c
 | **JPMorgan Chase** | 2027 Machine Learning Center of Excellence (NLP) - Internship | London, UK (hybrid) | [![Apply](assets/apply.svg)](https://jpmc.fa.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1001/job/210806793) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/jpmorgan-chase-2027-machine-learning-center-of-excellence-nlp-0779a64e2067?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Optiver** | 2027 Shanghai Machine Learning Engineer Summer Internship | Shanghai, China | [![Apply](assets/apply.svg)](https://www.optiver.com/join-us/jobs/8633966002/?gh_jid=8633966002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/optiver-2027-shanghai-machine-learning-engineer-summer-internship-54c8d3eb26ef?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Ledger** | Products Analytics Engineer - Internship | Paris, France (hybrid) | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/ledger/8147f1f8-bbe5-4c63-b1b6-115eaf6efad2) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/ledger-products-analytics-engineer-internship-f803bdcd77e8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Enterpret** | Machine Learning Intern | Bengaluru, India (hybrid) | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/enterpret/jobs/7723230003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/enterpret-machine-learning-intern-03b656ea8f22?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 | **Qube Research &amp; Technologies** | 2027 - Internship, Business Data Analytics | London, UK | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/quberesearchandtechnologies/jobs/8926633002) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/qube-research-and-technologies-2027-internship-business-data-d4bc225bdb68?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 📈 Quantitative Finance
