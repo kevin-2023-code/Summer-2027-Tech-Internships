@@ -8,9 +8,9 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 640 internships by category
+### Browse 639 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (346)
+💻 **[Software Engineering](#-software-engineering)** (345)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (124)
 
@@ -400,7 +400,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Engramme** | Back-End Software Engineer (Co-op / extended internship) | San Francisco, CA |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/engramme/9233d3f9-83d2-4967-ad97-176c11e16696) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/engramme-back-end-software-engineer-co-op-extended-internship-b5386059bc73?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | ↳ | Full-Stack Software Engineer (Co-op / extended internship) | San Francisco, CA |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/engramme/06517730-61e8-4e73-bd95-2816b391a9d2) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/engramme-full-stack-software-engineer-co-op-extended-internship-1db47f60bba2?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Figma** | PhD Intern, Software Engineer - Graphics (2027) 🎓 | New York, NY<br>San Francisco, CA |  | [![Apply](assets/apply.svg)](https://boards.greenhouse.io/figma/jobs/6219995004?gh_jid=6219995004) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/figma-phd-intern-software-engineer-graphics-2027-0a81483d9f3d?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **The Nuclear Company** | Summer 2027 Software Engineering Intern 🛂 | Washington, DC |  | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/thenuclearcompany/jobs/5383236008) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/the-nuclear-company-summer-2027-software-engineering-intern-0ccd9dc78875?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 🤖 Data Science, AI & Machine Learning
 
