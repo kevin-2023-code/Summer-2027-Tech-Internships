@@ -8,9 +8,9 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 638 internships by category
+### Browse 637 internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (345)
+💻 **[Software Engineering](#-software-engineering)** (344)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (123)
 
@@ -76,7 +76,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **CoxHealth** | General Intern – IT Software Engineer | Springfield, MO |  | [![Apply](assets/apply.svg)](https://coxhealth.wd5.myworkdayjobs.com/CoxHealth_External/job/Springfield-MO/General-Intern---IT-Software-Engineer_R21293-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/coxhealth-general-intern-it-software-engineer-51aab1096346?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 4d |
 | **Maximus** | Software Engineering Intern, Digital Solutions | Princeton, NJ |  | [![Apply](assets/apply.svg)](https://maximus.avature.net/careers/Job-Description?folderId=45786) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/maximus-software-engineering-intern-digital-solutions-14edda3558a0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 4d |
 | **Trinzic** | Software Application Developer Intern for GOES-R Series Satellites | Remote (US) | $20–⁠30/hr | [![Apply](assets/apply.svg)](https://careers.trinzic.com/us/en/job/R3002570) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/trinzic-software-application-developer-intern-for-goes-r-series-977a88d20aa8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 4d |
-| **CLEAR** | Engineering Intern | New York, NY | $50/hr | [![Apply](assets/apply.svg)](https://grnh.se/af7gqj2q1us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/clear-engineering-intern-dfd528d1662a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 5d |
 | **CLERA** | Product Engineer Intern, Mobile | United States (hybrid) |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/Clera/07b5eb62-a8b8-418e-87a3-b18a9201b20a) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/clera-product-engineer-intern-mobile-4ebee29bf73f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 5d |
 | **Guardant Health** | Software Engineer Intern | Palo Alto, CA (hybrid) |  | [![Apply](assets/apply.svg)](https://gh.wd1.myworkdayjobs.com/gh/job/Palo-Alto-CA/Software-Engineer-Intern--_R-101699-1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/guardant-health-software-engineer-intern-76a196c69834?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 8d |
 | **Parker Hannifin** | Software Engineering Intern 🇺🇸 | Hauppauge, NY | $21–⁠35/hr | [![Apply](assets/apply.svg)](https://parkercareers.ttcportals.com/jobs/18603097-software-engineering-intern?tm_job=71520-1A&tm_event=view&tm_company=1147) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/parker-hannifin-software-engineering-intern-715edb119adf?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 8d |
