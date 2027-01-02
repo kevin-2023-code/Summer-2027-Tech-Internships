@@ -8,11 +8,11 @@ Use this list to find **tech internships** in software engineering, data science
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 629 internships by category
+### Browse 628 internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (343)
 
-🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (121)
+🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (120)
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (5)
 
@@ -525,7 +525,6 @@ _Roles in the United States & Canada. Posted in the last 60 days, each with a di
 | **Tinder** | Machine Learning Engineer Intern | Palo Alto, CA (hybrid) | $47/hr | [![Apply](assets/apply.svg)](https://jobs.lever.co/matchgroup/860a839a-5be3-44dc-916f-eb2e71d67d72) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/tinder-machine-learning-engineer-intern-357333a7ffc8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Engramme** | Machine Learning Engineer (Co-op / extended internship) | San Francisco, CA |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/engramme/36691537-e0fd-4aa9-9fcd-2618b433fac1) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/engramme-machine-learning-engineer-co-op-extended-internship-fd14dec28e57?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 | **Genmd** | Member of Technical Staff Intern, Applied AI | Palo Alto, CA | $45–⁠60/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/genmd/47c4fc76-f21f-402b-9d5c-45bafe30aa2c) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/genmd-member-of-technical-staff-intern-applied-ai-4df6d62088a7?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
-| **Samsung Semiconductor** | Intern, AI Application Engineer | Folsom, CA | $28–⁠68/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/samsungsemiconductor/jobs/8163994003) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/samsung-semiconductor-intern-ai-application-engineer-d00b92251d9b?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 ## 📈 Quantitative Finance
 
