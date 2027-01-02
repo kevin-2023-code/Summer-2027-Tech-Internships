@@ -8,7 +8,7 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 43 off-season internships by category
+### Browse 44 off-season internships by category
 
 💻 **[Software Engineering](#-software-engineering)** (16)
 
@@ -16,7 +16,7 @@
 
 📈 **[Quantitative Finance](#-quantitative-finance)** (1)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (11)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (12)
 
 📱 **[Product & Design](#-product--design)** (2)
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 > **Looking for something else?**
 >
 > 🏠 For internships in the United States & Canada, see the [main list](./README.md)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (258)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (265)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -97,6 +97,7 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 | Company | Role | Location | Term | Pay | Application | Age |
 | --- | --- | --- | --- | --- | :---: | --- |
 | **Teradyne** | Design and Verification Engineering Co-Op, Spring 2027 🛂 | North Reading, MA | Spring 2027 | $26–⁠47/hr | [![Apply](assets/apply.svg)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-and-Verification-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1461920800/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/teradyne-design-and-verification-engineering-co-op-spring-2027-0bc94e2d87e0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 3d |
+| **Falcata** | Hardware Engineering Spring Intern 🇺🇸 🛡️ | Plymouth, MA | Spring |  | [![Apply](assets/apply.svg)](https://tsc.wd12.myworkdayjobs.com/TSC-Careers/job/Plymouth-MA/Hardware-Engineering-Spring-Intern_JR2876-2) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/falcata-hardware-engineering-spring-intern-55e4eedaa2ad?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 4d |
 | **Firefly Aerospace** | Internship - Propulsion Engineering - Spring 2027 🇺🇸 | Briggs, TX | Spring 2027 |  | [![Apply](assets/apply.svg)](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Internship---Propulsion-Engineering---Spring-2027_JR100179) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/firefly-aerospace-internship-propulsion-engineering-spring-2027-01e60eebc10c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 24d |
 | **Zimmer Biomet** | 2027 Spring Co-Op, Surgical Development Engineer (Hardware/Electrical Engineering Focus) 🛂 | Broadview Heights, OH | Spring 2027 |  | [![Apply](assets/apply.svg)](https://careers.zimmerbiomet.com/us/en/job/ZBUZBRUS14045EXTERNALENUS/2027-Spring-Co-Op-Surgical-Development-Engineer-Hardware-Electrical-Engineering-Focus) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/zimmer-biomet-2027-spring-co-op-surgical-development-engineer-3f32aca57805?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 25d |
 | **Jacobs** | Electrical Engineering Co-op - Spring 2027 🛂 | Boston, MA (hybrid) | Spring 2027 | $42K–⁠62.4K/yr | [![Apply](assets/apply.svg)](https://careers.jacobs.com/en_US/careers/JobDetail/Electrical-Engineering-Co-op-Spring-2027/49361) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/jacobs-electrical-engineering-co-op-spring-2027-c4c3f73adec8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 26d |
