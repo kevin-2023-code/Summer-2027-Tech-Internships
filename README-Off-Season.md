@@ -14,11 +14,11 @@
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (5)
 
-🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (10)
+🔧 **[Hardware & Electrical Engineering](#-hardware--electrical-engineering)** (11)
 
 📱 **[Product & Design](#-product--design)** (2)
 
-🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (9)
+🏭 **[Mechanical, Manufacturing & Other Engineering](#-mechanical-manufacturing--other-engineering)** (8)
 
 ---
 
@@ -37,7 +37,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 > **Looking for something else?**
 >
 > 🏠 For internships in the United States & Canada, see the [main list](./README.md)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (229)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (246)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -87,6 +87,7 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 | Company | Role | Location | Term | Pay | Application | Age |
 | --- | --- | --- | --- | --- | :---: | --- |
 | **Teradyne** | Design and Verification Engineering Co-Op, Spring 2027 🛂 | North Reading, MA | Spring 2027 | $26–⁠47/hr | [![Apply](assets/apply.svg)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Design-and-Verification-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1461920800/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/teradyne-design-and-verification-engineering-co-op-spring-2027-0bc94e2d87e0?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 3d |
+| **Firefly Aerospace** | Internship - Propulsion Engineering - Spring 2027 🇺🇸 | Briggs, TX | Spring 2027 |  | [![Apply](assets/apply.svg)](https://fireflyspace.wd115.myworkdayjobs.com/Firefly/job/Briggs-TX/Internship---Propulsion-Engineering---Spring-2027_JR100179) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/firefly-aerospace-internship-propulsion-engineering-spring-2027-01e60eebc10c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 24d |
 | **Zimmer Biomet** | 2027 Spring Co-Op, Surgical Development Engineer (Hardware/Electrical Engineering Focus) 🛂 | Broadview Heights, OH | Spring 2027 |  | [![Apply](assets/apply.svg)](https://careers.zimmerbiomet.com/us/en/job/ZBUZBRUS14045EXTERNALENUS/2027-Spring-Co-Op-Surgical-Development-Engineer-Hardware-Electrical-Engineering-Focus) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/zimmer-biomet-2027-spring-co-op-surgical-development-engineer-3f32aca57805?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 25d |
 | **Jacobs** | Electrical Engineering Co-op - Spring 2027 🛂 | Boston, MA (hybrid) | Spring 2027 | $42K–⁠62.4K/yr | [![Apply](assets/apply.svg)](https://careers.jacobs.com/en_US/careers/JobDetail/Electrical-Engineering-Co-op-Spring-2027/49361) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/jacobs-electrical-engineering-co-op-spring-2027-c4c3f73adec8?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 26d |
 | **Sunday** | Robotics Systems Engineering Intern - Spring 2027 | Redwood City, CA | Spring 2027 | $35/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/sunday/438e399c-2976-4897-b796-1f1daba2be50) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sunday-robotics-systems-engineering-intern-spring-2027-a3058daa400c?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 29d |
@@ -120,7 +121,6 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 | **Emerson** | Advanced Manufacturing Engineering Co-op - Spring 2027 🛂 | Elyria, OH | Spring 2027 |  | [![Apply](assets/apply.svg)](https://hdjq.fa.us2.oraclecloud.com/hcmUI/CandidateExperience/en/sites/CX_1/job/26014747) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/emerson-advanced-manufacturing-engineering-co-op-spring-2027-25b781faa03f?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **SharkNinja** | Spring 2027: Cost Engineering Co-op (January to June) | Needham, MA | Spring 2027 | $30–⁠34/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/sharkninjaoperatingllc/jobs/4730253006) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sharkninja-spring-2027-cost-engineering-co-op-january-to-june-2410c0a0e2b6?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
 | **Sunday** | Manufacturing Engineering Intern (Winter 2027) | Redwood City, CA | Winter 2027 | $35/hr | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/sunday/fc993997-fb7f-4977-bdff-f09c51d96bf6) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/sunday-manufacturing-engineering-intern-winter-2027-a28a50e10dab?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 1mo |
-| **Figure** | Integration &amp; Test - Mechanical Engineering Intern \[Winter 2027\] | San Jose, CA | Winter 2027 | $40–⁠45/hr | [![Apply](assets/apply.svg)](https://job-boards.greenhouse.io/figureai/jobs/4726631006) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/figure-integration-and-test-mechanical-engineering-intern-winter-63ea73a7e608?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 2mo |
 
 <!-- LISTINGS:END -->
 
