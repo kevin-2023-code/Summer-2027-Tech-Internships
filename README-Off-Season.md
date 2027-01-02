@@ -8,9 +8,9 @@
 
 <!-- LISTINGS:START — everything between these markers is generated hourly. Edit the scripts, not the table. -->
 
-### Browse 47 off-season internships by category
+### Browse 48 off-season internships by category
 
-💻 **[Software Engineering](#-software-engineering)** (16)
+💻 **[Software Engineering](#-software-engineering)** (17)
 
 🤖 **[Data Science, AI & Machine Learning](#-data-science-ai--machine-learning)** (6)
 
@@ -39,7 +39,7 @@ A role without a visa or citizenship mark is one whose posting does not say, or 
 > **Looking for something else?**
 >
 > 🏠 For internships in the United States & Canada, see the [main list](./README.md)  
-> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (306)  
+> 🌍 For roles outside the United States & Canada, see [README-Global.md](./README-Global.md) (309)  
 > 🎓 For new-grad roles, see [New-Grad-2027-Tech-Jobs](https://github.com/kevin-2023-code/New-Grad-2027-Tech-Jobs)  
 > 📝 For what these companies ask in interviews, see [Tech-Interview-Questions](https://github.com/kevin-2023-code/Tech-Interview-Questions)  
 > 🎯 For online-assessment questions, see [Tech-OA-Questions](https://github.com/kevin-2023-code/Tech-OA-Questions)  
@@ -55,6 +55,7 @@ _Roles in every country whose title names a winter, spring or fall term. Posted 
 | --- | --- | --- | --- | --- | :---: | --- |
 | **Imprivata** | Cloud Platform DevOps Co-op (January-June) | Waltham, MA (hybrid) | Jan–Jun | $32–⁠35/hr | [![Apply](assets/apply.svg)](https://app.jobvite.com/CompanyJobs/Job.aspx?j=oZMgBfwm) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/imprivata-cloud-platform-devops-co-op-january-june-f3b40d0a5b30?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 3d |
 | **Teradyne** | Software Engineering Co-Op, Spring 2027, (Teradyne, North Reading, MA) 🛂 | North Reading, MA | Spring 2027 | $26–⁠47/hr | [![Apply](assets/apply.svg)](https://jobs.teradyne.com/Teradyne/job/North-Reading-Software-Engineering-Co-Op%2C-Spring-2027%2C-%28Teradyne%2C-North-Reading%2C-MA%29-MA/1461696400/) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/teradyne-software-engineering-co-op-spring-2027-teradyne-north-a79190643682?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 4d |
+| **NOWADAYS** | Winter Product Engineer Co-op | San Francisco, CA | Winter |  | [![Apply](assets/apply.svg)](https://jobs.ashbyhq.com/nowadays/598950fa-5bda-404b-909e-6d00db383e6a) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/nowadays-winter-product-engineer-co-op-e0d6d533404a?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 10d |
 | **Crystal Dynamics** | Gameplay Engineer Intern \[Spring 2027\] | Remote (US) | Spring 2027 | $22–⁠25/hr | [![Apply](assets/apply.svg)](https://grnh.se/2t6v3m0i5us) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/crystal-dynamics-gameplay-engineer-intern-spring-2027-27a36d9d1297?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 15d |
 | 🔥 **Motorola Solutions** | Intern - Applications Engineer I - Software (Spring 2027) 🇺🇸 | Los Angeles, CA | Spring 2027 | $29–⁠35/hr | [![Apply](assets/apply.svg)](https://motorolasolutions.wd5.myworkdayjobs.com/en-US/Careers/job/Los-Angeles-CA/Intern---Applications-Engineer-I---Software--Spring-2027-_R71752) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/motorola-solutions-intern-applications-engineer-i-software-spring-acd24b1f4d00?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 15d |
 | **Collins Aerospace** | Software Engineering Co-op (Fall/Spring 2027) 🛂 | Cedar Rapids, IA | Fall / Spring 2027 |  | [![Apply](assets/apply.svg)](https://careers.rtx.com/global/en/job/01872683) [![TrueInterview](assets/ti.svg)](https://trueinterview.io/jobs/collins-aerospace-software-engineering-co-op-fall-spring-2027-d57cf1638734?utm_source=github&utm_medium=repo&utm_campaign=summer-2027-tech-internships) | 18d |
